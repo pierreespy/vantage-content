@@ -1,200 +1,109 @@
 {
-  "dateLong": "28 nov. 2026",
+  "dateLong": "29 nov. 2026",
   "ticker": [
-    {
-      "company": "LAMPSY HEALTH",
-      "amount": "€1.1M",
-      "kind": "lev"
-    },
-    {
-      "company": "MEDTRONIC",
-      "amount": "1er implant",
-      "kind": "tech"
-    },
-    {
-      "company": "PINNACLE NEURO",
-      "amount": "Spin-off",
-      "kind": "new"
-    },
-    {
-      "company": "EUDAMED",
-      "amount": "MDCG 2026-7",
-      "kind": "reg"
-    },
-    {
-      "company": "MEDIWHALE",
-      "amount": "FDA",
-      "kind": "reg"
-    },
-    {
-      "company": "FUDAN BCI",
-      "amount": "1er patient",
-      "kind": "tech"
-    }
+    { "company": "EUDAMED", "amount": "Échéance UDI", "kind": "reg" },
+    { "company": "GE HEALTHCARE", "amount": "CE", "kind": "reg" },
+    { "company": "MOLESENSE", "amount": "Prix SISA", "kind": "new" },
+    { "company": "THERMO FISHER", "amount": "FDA", "kind": "reg" },
+    { "company": "PARADROMICS", "amount": "NVIDIA", "kind": "tech" },
+    { "company": "SCIBASE", "amount": "Italie", "kind": "tech" }
   ],
   "lead": {
-    "kicker": "Levée & certification · Neurotech",
-    "title": "Lampsy Health lève 1,1 M€ pour lancer en Europe sa lampe de chevet qui détecte les crises d'épilepsie nocturnes sans capteur porté",
-    "deck": "Annoncé le 27 novembre, le tour de la startup portugaise, issue de l'Instituto Superior Técnico de Lisbonne, est mené par la Fundação Ageas et Portugal Ventures, avec Angels Way, Phira Ventures et des business angels stratégiques, en complément du Pre-Accelerator de l'EIC. Sa lampe intègre une caméra infrarouge et un algorithme d'IA embarqué qui reconnaît les mouvements des crises tonico-cloniques (plus de 97 % de précision revendiquée sur plus de 9 200 heures de données hospitalières) et alerte automatiquement les proches : déjà certifiée comme dispositif médical dans l'UE, elle vise un lancement commercial au premier trimestre 2027 en Europe et au Royaume-Uni, avec une liste d'attente de plus de 7 500 personnes dans 20 pays.",
-    "company": "Lampsy Health",
-    "stage": "Seed",
-    "sector": "Neurotech",
-    "pillar": "financement",
-    "signalType": "funding_round",
+    "kicker": "Échéance réglementaire · EUDAMED",
+    "title": "Fin du délai de grâce EUDAMED : depuis le 28 novembre, tout dispositif encore vendu dans l'UE doit être enregistré dans le module UDI",
+    "deck": "Les dispositifs médicaux et de diagnostic in vitro mis sur le marché avant le 28 mai 2026 et toujours commercialisés — dispositifs « legacy » comme dispositifs déjà certifiés MDR/IVDR — devaient être enregistrés au plus tard le 28 novembre 2026 dans le module UDI/Dispositifs de la base européenne, en application du règlement (UE) 2024/1860 et des articles 29 du MDR et 26 de l'IVDR ; un certificat CE valide ne dispense pas de cette obligation, et les autorités compétentes peuvent désormais prendre des mesures correctives contre les produits non enregistrés. Pour un investisseur, c'est un point de due diligence immédiat sur chaque medtech en portefeuille, avant l'échéance suivante du 28 mai 2027, date limite pour que les organismes notifiés versent dans EUDAMED les certificats MDR/IVDR émis avant mai 2026.",
+    "company": "Commission européenne",
+    "sector": "Réglementaire",
+    "pillar": "marche",
+    "signalType": "regulatory_milestone",
     "strength": 3,
-    "url": "https://tech.eu/2026/11/27/lampsy-health-raises-eur11m-to-shine-a-light-on-undetected-night-time-seizures/"
+    "url": "https://www.healthcare.digital/single-post/nelson-advisors-this-week-in-european-healthtech-medtech-and-health-ai-27th-november-2026"
   },
   "milestone": {
-    "company": "Medtronic",
-    "milestone": "Première mondiale",
-    "title": "L'hôpital Hammersmith de Londres implante le premier patient au monde avec Restoria, le nouveau pacemaker de stimulation du système de conduction de Medtronic",
-    "summary": "Réalisée la semaine précédant l'annonce du 27 novembre par l'équipe du Dr Daniel Keene (Imperial College Healthcare NHS Trust), l'implantation inaugure Restoria CSP, l'un des cinq pacemakers de la gamme Vitalis marquée CE en octobre. Au lieu de stimuler la paroi du ventricule droit, il cible les voies électriques naturelles du cœur, intègre un moniteur de morphologie pour suivre la stimulation dans le temps, se contrôle à distance et tolère mieux la radiothérapie.",
-    "why": "La stimulation du système de conduction (CSP) passe du geste d'expert, réalisé avec des stimulateurs conçus pour autre chose, à un produit dédié chez le leader du marché : c'est le signe que le standard de la stimulation cardiaque est en train de basculer. Pour les startups européennes du rythme (sondes, stimulateurs sans sonde, outils d'implantation), c'est le nouveau comparatif clinique et commercial à intégrer.",
-    "place": "Londres",
-    "sector": "Cardio",
-    "signalType": "clinical_update",
-    "url": "https://www.medicaldevice-network.com/news/uk-hospital-completes-world-first-implantation-of-new-medtronic-pacemaker/"
+    "company": "GE HealthCare",
+    "milestone": "Marquage CE",
+    "title": "GE HealthCare dévoile au RSNA le scanner Revolution Altitude, marqué CE avant toute clearance FDA",
+    "summary": "Annoncé le 26 novembre en amont du congrès de radiologie de Chicago (29 novembre - 3 décembre), le nouveau scanner associe le détecteur Lumia, qui réduirait le bruit électronique jusqu'à 30 %, à la reconstruction par deep learning TrueFidelity, pour une baisse de dose revendiquée jusqu'à 76 %. Il dispose déjà du marquage CE alors que sa clearance FDA est en attente ; le groupe présente aussi Photonova Spectra, scanner spectral à détecteur en silicium profond (huit niveaux d'énergie) autorisé par la FDA en mars 2026.",
+    "why": "Qu'un géant américain de l'imagerie obtienne le marquage CE avant le feu vert FDA montre que l'Europe redevient un marché de lancement crédible pour les scanners. La course à la baisse de dose et à la CT spectrale fixe aussi la barre que devront atteindre les startups européennes d'IA de reconstruction et de détecteurs.",
+    "place": "Chicago",
+    "sector": "Imagerie",
+    "signalType": "regulatory_milestone",
+    "url": "https://www.medicaldevice-network.com/news/ge-healthcare-introduces-new-ct-platforms-and-workflow-enhancements/"
   },
   "brefsEurope": [
     {
-      "company": "Pinnacle Neuroscience",
-      "place": "Cambridge",
-      "sector": "MedTech",
+      "company": "MoleSense",
+      "place": "Lausanne",
+      "sector": "Diagnostics",
       "pillar": "naissances",
       "signalType": "grant_award",
-      "strength": 3,
-      "title": "Cambridge crée la spin-off Pinnacle Neuroscience pour commercialiser eVRT, un « casque » de rééducation des vertiges à domicile",
-      "summary": "L'équipe du Pr Manohar Bance (SENSE Lab, université de Cambridge) obtient 248 783 £ d'UKRI pour préparer la fabrication et la certification du dispositif, et 149 918 £ du programme NIHR THRIVE pour le co-développer avec patients et soignants, après 145 000 £ de Cambridge Enterprise. Le capteur porté à l'oreille vérifie que les exercices de rééducation vestibulaire sont bien faits et une app permet au kiné d'ajuster le traitement ; la spin-off est en cours de création avec Cambridge Enterprise, un pilote à domicile est prévu.",
-      "url": "https://www.news-medical.net/news/20261127/Cambridge-researchers-develop-wearable-device-to-treat-balance-disorders.aspx"
+      "strength": 2,
+      "title": "La spin-off de l'EPFL MoleSense rafle trois prix au Swiss Italian Startup Award pour son patch qui lit les hormones dans la sueur",
+      "summary": "Annoncée le 26 novembre, la jeune pousse vaudoise remporte l'Allianz Award, le Lenz & Staehelin Award et le prix du public du concours SISA. Son patch canalise la sueur par des microcanaux vers des biocapteurs moléculaires à base d'ADN qui suivent en continu hormones stéroïdiennes et protéines inflammatoires pour surveiller les grossesses à risque ; déjà soutenue par Venture Kick (150 000 CHF), elle mène ses premiers essais avec des obstétriciens lausannois et vise une autorisation FDA et un lancement en 2029.",
+      "url": "https://www.startupticker.ch/index.php/en/news/global-recognition-for-innovative-swiss-startups"
     },
     {
-      "company": "Mölnlycke",
-      "place": "Göteborg",
-      "sector": "MedTech",
+      "company": "SciBase",
+      "place": "Stockholm",
+      "sector": "Diagnostics",
       "pillar": "marche",
-      "signalType": "leadership_hire",
+      "signalType": "early_partnership",
       "strength": 2,
-      "title": "Mölnlycke fait entrer Börje Ekholm (ex-Ericsson) et Kristian Villumsen (ex-Coloplast) à son conseil avant sa scission en deux sociétés",
-      "summary": "Annoncées le 26 novembre, les deux nominations doivent accompagner la séparation prévue du spécialiste suédois des pansements et des produits chirurgicaux en deux entités autonomes ; Sharon James quitte le conseil. L'arrivée d'un ancien patron de Coloplast, aujourd'hui président de Demant, signale une préparation sérieuse de la séparation — et de futurs mouvements de portefeuille dans le soin des plaies.",
-      "url": "https://news.cision.com/molnlycke/r/molnlycke-announces-changes-to-its-board-of-directors,c4429350"
-    },
-    {
-      "company": "Commission européenne",
-      "place": "Bruxelles",
-      "sector": "Réglementaire",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "La Commission publie le guide MDCG 2026-7 sur les rapports d'évaluation technique et les PSUR dans EUDAMED",
-      "summary": "Publié le 26 novembre, le guide encadre la façon dont les organismes notifiés déposent dans la base européenne leurs rapports d'évaluation de la documentation technique et leur évaluation des rapports périodiques de sécurité (PSUR) sous le MDR. Il arrive alors que les quatre premiers modules d'EUDAMED sont obligatoires depuis le 28 mai 2026 : la transparence des dossiers devient une réalité opérationnelle pour les fabricants, startups comprises.",
-      "url": "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en"
+      "title": "SciBase pousse en Italie Nevisense, sa détection non invasive du mélanome, avec le distributeur Kilabs",
+      "summary": "Annoncée le 27 novembre, la présentation de sa directrice médicale Jvalini Dwarkasing au congrès « Skin Cancer: What's New in 2026 » de l'Université de Bologne s'inscrit dans le travail mené avec Kilabs S.r.l. pour faire entrer dans la pratique clinique ce dispositif qui mesure l'impédance électrique de la peau (EIS). La PDG Pia Renaudin qualifie l'Italie de marché européen clé et prévient que l'obtention d'un remboursement y est indispensable : le prochain jalon à surveiller.",
+      "url": "https://www.prnewswire.com/news-releases/scibase-presents-at-the-skin-cancer-whats-new-in-2026-congress-in-bologna-302951789.html"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Mediwhale",
-      "place": "Séoul",
-      "sector": "Imagerie",
+      "company": "Thermo Fisher Scientific",
+      "place": "Waltham",
+      "sector": "Diagnostics",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
       "strength": 5,
-      "title": "Mediwhale obtient sa première 510(k) pour Dr. Noon CVD, une IA qui estime le risque cardiovasculaire à partir d'une photo de rétine",
-      "summary": "Annoncé le 27 novembre, le logiciel combine l'image du fond d'œil à l'âge et au sexe pour estimer le risque à 10 ans d'un premier événement cardiovasculaire athéroscléreux et classe le patient en trois catégories. Un comparable direct pour l'« oculomique », où plusieurs équipes européennes cherchent à faire de la rétine un biomarqueur de santé générale.",
-      "url": "https://www.prnewswire.com/news-releases/mediwhale-announces-first-fda-510k-clearance-for-its-retinal-ai-cardiovascular-risk-assessment-software-302951428.html"
+      "title": "La FDA étend l'autorisation de l'analyseur EXENT de Thermo Fisher au suivi du myélome multiple par spectrométrie de masse",
+      "summary": "Rapportée le 26 novembre, l'indication élargie du test EXENT GAM permet aux laboratoires de suivre l'évolution de la maladie et la réponse au traitement chez les patients atteints de myélome multiple ou de macroglobulinémie de Waldenström, et plus seulement d'aider au diagnostic initial ; le système, déployé dans 13 pays en trois ans, distingue les protéines monoclonales de la maladie des anticorps thérapeutiques. Un comparable utile pour les startups européennes de diagnostic par spectrométrie de masse.",
+      "url": "https://www.medicaldevice-network.com/news/thermo-fisher-fda-clearance-exent-assay/"
     },
     {
-      "company": "Université Fudan",
-      "place": "Shanghai",
+      "company": "Paradromics",
+      "place": "Austin",
       "sector": "Neurotech",
       "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 2,
-      "title": "Fudan et l'hôpital Huashan font parler une patiente atteinte de SLA avec une interface cerveau-machine sans fil de 512 canaux",
-      "summary": "Rapporté le 26 novembre, ce premier essai chinois d'une BCI invasive sans fil dédiée au chinois atteint plus de 95 % de précision à environ 80 caractères par minute en parole vocalisée, et plus de 90 % à environ 110 caractères par minute en parole silencieuse, restituée avec la voix clonée de la patiente. La course mondiale aux implants de communication s'accélère, aussi hors des États-Unis.",
-      "url": "https://realtech.media/news/rt-bd3583b07a2769565142e691_fudan_team_tests/"
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Paradromics s'allie à NVIDIA pour décoder la parole depuis le cerveau en moins de 10 millisecondes",
+      "summary": "Annoncé le 25 novembre, l'accord intègre la plateforme NVIDIA Holoscan et le calcul embarqué de NVIDIA à la pile logicielle de l'interface cerveau-machine de Paradromics, d'abord pour la communication : moins de 10 ms de latence visée pour une conversion directe cerveau-parole, moins de 100 ms pour une chaîne cerveau-texte-parole. Le signe que la bataille des BCI se joue aussi sur le logiciel temps réel, un terrain où les neurotechs européennes peuvent s'insérer.",
+      "url": "https://www.medicaldevice-network.com/news/paradromics-advances-bci-capabilities-with-nvidia-pair-up/"
     }
   ],
   "word": {
-    "term": "Automated Seizure Detection",
-    "full": "Automated Seizure Detection (détection automatique des crises d'épilepsie)",
-    "fr": "Détection automatique des crises d'épilepsie",
-    "field": "Neurologie · Dispositifs de surveillance",
-    "definition": "Des dispositifs (caméra, bracelet ou petit patch EEG) qui repèrent seuls, grâce à un algorithme, qu'une crise d'épilepsie est en cours — surtout les crises convulsives nocturnes — et préviennent immédiatement un proche ou un soignant.",
+    "term": "Sweat Biosensor",
+    "full": "Wearable Sweat Biosensor (biocapteur de sueur portable)",
+    "fr": "Biocapteur de sueur",
+    "field": "Diagnostic portable & wearables",
+    "definition": "Un patch ou capteur posé sur la peau qui recueille la sueur et y mesure en continu des molécules (électrolytes, lactate, hormones, protéines) pour suivre l'état de santé sans prise de sang.",
     "parts": [
-      {
-        "label": "Capteur",
-        "role": "caméra infrarouge et micro, bracelet (mouvement, activité électrodermale) ou électrode EEG"
-      },
-      {
-        "label": "Algorithme",
-        "role": "reconnaît la signature d'une crise (mouvements, signaux physiologiques ou cérébraux) en filtrant les fausses alertes"
-      },
-      {
-        "label": "Alerte",
-        "role": "notifie l'aidant ou l'équipe soignante et horodate l'événement pour le neurologue"
-      }
+      { "label": "Microfluidique", "role": "la collecte : de minuscules canaux amènent la sueur fraîche au capteur" },
+      { "label": "Élément de reconnaissance", "role": "la détection : enzyme, aptamère ou sonde ADN qui ne réagit qu'à la molécule visée" },
+      { "label": "Électronique & algorithme", "role": "la lecture : le signal est converti, transmis et interprété en tendances" }
     ],
     "how": [
-      {
-        "n": "1",
-        "h": "Captation",
-        "t": "Le dispositif enregistre en continu, sans gêner le sommeil : vidéo et son chez Lampsy ou Nelli, mouvement et réponse électrodermale au poignet chez Empatica, signal EEG sur patch chez Epitel."
-      },
-      {
-        "n": "2",
-        "h": "Analyse",
-        "t": "Un algorithme, souvent embarqué, compare le signal aux signatures des crises, en particulier tonico-cloniques ; ses performances sont mesurées contre la vidéo-EEG, l'examen de référence."
-      },
-      {
-        "n": "3",
-        "h": "Action",
-        "t": "En cas de crise probable, une alerte part vers les proches ou l'équipe, et le journal des événements alimente le suivi du traitement par le neurologue."
-      }
+      { "n": "1", "h": "Collecte", "t": "La sueur sécrétée sous le patch est aspirée par capillarité dans des microcanaux, ce qui évite l'évaporation et le mélange avec de la sueur ancienne." },
+      { "n": "2", "h": "Détection", "t": "Des biocapteurs, souvent électrochimiques ou à base d'ADN, transforment la présence d'un marqueur (sodium, lactate, cortisol…) en signal électrique, même à très faible concentration." },
+      { "n": "3", "h": "Interprétation", "t": "Le signal est envoyé à une application où des modèles prédictifs suivent les tendances et alertent en cas de profil anormal." }
     ],
-    "why": "Les crises nocturnes passent souvent inaperçues alors qu'elles sont associées au risque de mort subite inattendue dans l'épilepsie (SUDEP) : surveiller la nuit est un besoin non couvert pour les familles comme pour les hôpitaux. La catégorie s'est structurée réglementairement — 510(k) de Nelli (Neuro Event Labs) en 2025, EpiMonitor d'Empatica autorisé par la FDA et certifié MDR, plateforme REMI d'Epitel — et le passage au sans-contact (caméra) ouvre le marché du domicile. La levée de Lampsy montre qu'un dispositif certifié, peu coûteux et grand public peut se financer tôt avec une demande déjà visible.",
+    "why": "Après la glycémie et le rythme cardiaque, la chimie de la sueur est le prochain gisement des wearables : un marché grand public (sport, hydratation) qui sert de rampe de lancement vers des indications médicales à plus forte valeur (grossesse à risque, rein, stress). Les défis — débit de sueur variable, corrélation avec le sang, preuves cliniques — sont aussi ce qui sépare les gadgets des futurs dispositifs médicaux remboursés : la diligence porte d'abord sur la validation clinique.",
     "startups": [
-      {
-        "name": "Lampsy Health",
-        "use": "Lampe de chevet à caméra infrarouge et IA embarquée qui détecte les crises tonico-cloniques nocturnes et alerte les proches ; certifiée dispositif médical dans l'UE, 1,1 M€ levés en novembre 2026 auprès de la Fundação Ageas et de Portugal Ventures",
-        "place": "Lisbonne, Portugal"
-      },
-      {
-        "name": "Neuro Event Labs",
-        "use": "Nelli, système de surveillance des crises par analyse audio et vidéo sans capteur porté, autorisé par la FDA (510(k) K251506, novembre 2025) en complément de la surveillance en établissement ; soutenu par l'EIC Fund",
-        "place": "Tampere, Finlande"
-      },
-      {
-        "name": "Empatica",
-        "use": "EpiMonitor, couple bracelet EmbracePlus + application qui détecte les crises tonico-cloniques généralisées, autorisé par la FDA (K250515) pour adultes et enfants dès 6 ans et certifié sous le MDR européen",
-        "place": "Milan, Italie / Boston"
-      },
-      {
-        "name": "Epitel",
-        "use": "REMI, patchs EEG sans fil jetables portés jusqu'à 30 jours, avec l'outil d'IA Vigilenz qui signale a posteriori les crises électrographiques ; Series B de 26 M$ en 2026",
-        "place": "Salt Lake City, États-Unis"
-      }
+      { "name": "MoleSense", "use": "Spin-off de l'EPFL : patch à biocapteurs ADN qui suit hormones et marqueurs inflammatoires dans la sueur pour les grossesses à risque ; soutenue par Venture Kick", "place": "Lausanne, Suisse" },
+      { "name": "Onalabs", "use": "Moniteur thoracique à capteur de sueur jetable (lactate, hydratation, électrolytes) développé avec les athlètes du FC Barcelone", "place": "Barcelone, Espagne" },
+      { "name": "Epicore Biosystems", "use": "Patchs de sueur (Gx Sweat Patch avec Gatorade, suivi connecté de l'hydratation) ; Series B de 26 M$ pour étendre aux biomarqueurs rénaux et de santé féminine", "place": "Cambridge, États-Unis" }
     ],
     "sources": [
-      {
-        "publisher": "Tech.eu",
-        "title": "Lampsy Health raises €1.1M to shine a light on undetected night-time seizures",
-        "url": "https://tech.eu/2026/11/27/lampsy-health-raises-eur11m-to-shine-a-light-on-undetected-night-time-seizures/"
-      },
-      {
-        "publisher": "FDA (510(k) K251506)",
-        "title": "Nelli (Version 7.11) — Premarket Notification",
-        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251506"
-      },
-      {
-        "publisher": "FDA (510(k) K250515)",
-        "title": "EpiMonitor — 510(k) decision letter",
-        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250515.pdf"
-      },
-      {
-        "publisher": "The Next Web",
-        "title": "Only 27% of US hospitals can run an EEG. Epitel raised $26m for the rest",
-        "url": "https://thenextweb.com/news/epitel-26m-series-b-wireless-eeg-remote-seizure-monitoring"
-      }
+      { "publisher": "EPFL", "title": "Smart sweat patch helps doctors monitor high-risk pregnancies", "url": "https://actu.epfl.ch/news/smart-sweat-patch-helps-doctors-monitor-high-risk/" },
+      { "publisher": "Northwestern University (INVO)", "title": "The Gx Sweat Patch for personalized hydration management", "url": "https://www.invo.northwestern.edu/innovates/projects/gx-sweat-patch.html" },
+      { "publisher": "MobiHealthNews", "title": "Epicore Biosystems scores $26M to expand sweat-sensing wearable technology", "url": "https://www.mobihealthnews.com/news/epicore-biosystems-scores-26m-expand-sweat-sensing-wearable-technology" }
     ]
   }
 }

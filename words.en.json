@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "words": [
+    {
+      "term": "Sweat Biosensor",
+      "full": "Wearable Sweat Biosensor",
+      "fr": "Sweat biosensor",
+      "field": "Wearable diagnostics",
+      "definition": "A patch or sensor worn on the skin that collects sweat and continuously measures molecules in it (electrolytes, lactate, hormones, proteins) to track health without a blood draw.",
+      "parts": [
+        {
+          "label": "Microfluidics",
+          "role": "collection: tiny channels carry fresh sweat to the sensor"
+        },
+        {
+          "label": "Recognition element",
+          "role": "detection: an enzyme, aptamer or DNA probe that reacts only to the target molecule"
+        },
+        {
+          "label": "Electronics & algorithm",
+          "role": "readout: the signal is converted, transmitted and interpreted as trends"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Collection",
+          "t": "Sweat secreted under the patch is drawn by capillary action into microchannels, avoiding evaporation and mixing with old sweat."
+        },
+        {
+          "n": "2",
+          "h": "Detection",
+          "t": "Biosensors, often electrochemical or DNA-based, turn the presence of a marker (sodium, lactate, cortisol…) into an electrical signal, even at very low concentrations."
+        },
+        {
+          "n": "3",
+          "h": "Interpretation",
+          "t": "The signal is sent to an app where predictive models track trends and raise an alert on abnormal patterns."
+        }
+      ],
+      "why": "After glucose and heart rate, sweat chemistry is the next frontier for wearables: a consumer market (sport, hydration) that serves as a launchpad toward higher-value medical indications (high-risk pregnancy, kidney, stress). The hurdles — variable sweat rate, correlation with blood, clinical evidence — are also what separates gadgets from future reimbursed medical devices: diligence starts with clinical validation.",
+      "startups": [
+        {
+          "name": "MoleSense",
+          "use": "EPFL spin-off: DNA-biosensor patch tracking hormones and inflammatory markers in sweat for high-risk pregnancies; backed by Venture Kick",
+          "place": "Lausanne, Switzerland"
+        },
+        {
+          "name": "Onalabs",
+          "use": "Chest-strap monitor with a disposable sweat sensor (lactate, hydration, electrolytes) developed with FC Barcelona athletes",
+          "place": "Barcelona, Spain"
+        },
+        {
+          "name": "Epicore Biosystems",
+          "use": "Sweat patches (Gx Sweat Patch with Gatorade, connected hydration monitoring); $26M Series B to expand into kidney and women's health biomarkers",
+          "place": "Cambridge, United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EPFL",
+          "title": "Smart sweat patch helps doctors monitor high-risk pregnancies",
+          "url": "https://actu.epfl.ch/news/smart-sweat-patch-helps-doctors-monitor-high-risk/"
+        },
+        {
+          "publisher": "Northwestern University (INVO)",
+          "title": "The Gx Sweat Patch for personalized hydration management",
+          "url": "https://www.invo.northwestern.edu/innovates/projects/gx-sweat-patch.html"
+        },
+        {
+          "publisher": "MobiHealthNews",
+          "title": "Epicore Biosystems scores $26M to expand sweat-sensing wearable technology",
+          "url": "https://www.mobihealthnews.com/news/epicore-biosystems-scores-26m-expand-sweat-sensing-wearable-technology"
+        }
+      ],
+      "date": "2026-11-29",
+      "dateLong": "Nov 29, 2026"
+    },
     {
       "term": "PECAN",
       "full": "Prise En Charge Anticipée Numérique (early digital reimbursement)",

@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "words": [
+    {
+      "term": "Sweat Biosensor",
+      "full": "Wearable Sweat Biosensor (biocapteur de sueur portable)",
+      "fr": "Biocapteur de sueur",
+      "field": "Diagnostic portable & wearables",
+      "definition": "Un patch ou capteur posé sur la peau qui recueille la sueur et y mesure en continu des molécules (électrolytes, lactate, hormones, protéines) pour suivre l'état de santé sans prise de sang.",
+      "parts": [
+        {
+          "label": "Microfluidique",
+          "role": "la collecte : de minuscules canaux amènent la sueur fraîche au capteur"
+        },
+        {
+          "label": "Élément de reconnaissance",
+          "role": "la détection : enzyme, aptamère ou sonde ADN qui ne réagit qu'à la molécule visée"
+        },
+        {
+          "label": "Électronique & algorithme",
+          "role": "la lecture : le signal est converti, transmis et interprété en tendances"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Collecte",
+          "t": "La sueur sécrétée sous le patch est aspirée par capillarité dans des microcanaux, ce qui évite l'évaporation et le mélange avec de la sueur ancienne."
+        },
+        {
+          "n": "2",
+          "h": "Détection",
+          "t": "Des biocapteurs, souvent électrochimiques ou à base d'ADN, transforment la présence d'un marqueur (sodium, lactate, cortisol…) en signal électrique, même à très faible concentration."
+        },
+        {
+          "n": "3",
+          "h": "Interprétation",
+          "t": "Le signal est envoyé à une application où des modèles prédictifs suivent les tendances et alertent en cas de profil anormal."
+        }
+      ],
+      "why": "Après la glycémie et le rythme cardiaque, la chimie de la sueur est le prochain gisement des wearables : un marché grand public (sport, hydratation) qui sert de rampe de lancement vers des indications médicales à plus forte valeur (grossesse à risque, rein, stress). Les défis — débit de sueur variable, corrélation avec le sang, preuves cliniques — sont aussi ce qui sépare les gadgets des futurs dispositifs médicaux remboursés : la diligence porte d'abord sur la validation clinique.",
+      "startups": [
+        {
+          "name": "MoleSense",
+          "use": "Spin-off de l'EPFL : patch à biocapteurs ADN qui suit hormones et marqueurs inflammatoires dans la sueur pour les grossesses à risque ; soutenue par Venture Kick",
+          "place": "Lausanne, Suisse"
+        },
+        {
+          "name": "Onalabs",
+          "use": "Moniteur thoracique à capteur de sueur jetable (lactate, hydratation, électrolytes) développé avec les athlètes du FC Barcelone",
+          "place": "Barcelone, Espagne"
+        },
+        {
+          "name": "Epicore Biosystems",
+          "use": "Patchs de sueur (Gx Sweat Patch avec Gatorade, suivi connecté de l'hydratation) ; Series B de 26 M$ pour étendre aux biomarqueurs rénaux et de santé féminine",
+          "place": "Cambridge, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EPFL",
+          "title": "Smart sweat patch helps doctors monitor high-risk pregnancies",
+          "url": "https://actu.epfl.ch/news/smart-sweat-patch-helps-doctors-monitor-high-risk/"
+        },
+        {
+          "publisher": "Northwestern University (INVO)",
+          "title": "The Gx Sweat Patch for personalized hydration management",
+          "url": "https://www.invo.northwestern.edu/innovates/projects/gx-sweat-patch.html"
+        },
+        {
+          "publisher": "MobiHealthNews",
+          "title": "Epicore Biosystems scores $26M to expand sweat-sensing wearable technology",
+          "url": "https://www.mobihealthnews.com/news/epicore-biosystems-scores-26m-expand-sweat-sensing-wearable-technology"
+        }
+      ],
+      "date": "2026-11-29",
+      "dateLong": "29 nov. 2026"
+    },
     {
       "term": "PECAN",
       "full": "Prise En Charge Anticipée Numérique",
