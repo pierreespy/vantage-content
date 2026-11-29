@@ -2,6 +2,86 @@
   "generatedAt": "2026-11-29",
   "words": [
     {
+      "term": "CDSS",
+      "full": "Clinical Decision Support System",
+      "fr": "Clinical decision support system",
+      "field": "Clinical AI & medical software",
+      "definition": "Software that gives a clinician, at the right moment and for a specific patient, information that helps a decision: an alert, a reminder, a dose calculation, a recommendation or a triage steer.",
+      "parts": [
+        {
+          "label": "Knowledge base",
+          "role": "the know-how: drug references, guidelines, encoded care pathways"
+        },
+        {
+          "label": "Rules or AI engine",
+          "role": "the reasoning: it matches the patient's data against that knowledge"
+        },
+        {
+          "label": "Workflow integration",
+          "role": "the timing: the alert or suggestion appears inside the EHR or clinical software, not in a separate tool"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Capture",
+          "t": "The system reads the patient's data (current prescription, results, history) from the clinician's software."
+        },
+        {
+          "n": "2",
+          "h": "Match",
+          "t": "It compares them with its knowledge base: drug interaction, out-of-range dose, triage criterion, applicable guideline."
+        },
+        {
+          "n": "3",
+          "h": "Return",
+          "t": "It sends back targeted information (alert, priority ranking, sourced recommendation), and the clinician keeps the final decision."
+        }
+      ],
+      "why": "Generative AI is reviving an old market: language models are good at conversation but unreliable at calculating a dose, hence the comeback of deterministic engines that AI agents call as tools (Vidal plans to open its calculations via an MCP server in early 2027). For a VC, value lies in distribution (EHR integration) and evidence: at Barts, Deontics' solution is being evaluated for 18 months on capacity released and the 62-day cancer target, and Infermedica's triage products are MDR Class IIb certified.",
+      "startups": [
+        {
+          "name": "Synapse Medicine",
+          "use": "AI platform for appropriate medication use (sourced recommendations, regimen optimisation) for hospitals and telemedicine players; €25M Series B led by Korelya Capital in 2022",
+          "place": "Bordeaux, France"
+        },
+        {
+          "name": "Deontics",
+          "use": "Spin-out linked to Oxford, UCL and Cancer Research UK; its Cancer Pathways IQ, which combines patient data with published evidence, is being evaluated for 18 months in Barts Health's breast cancer MDTs",
+          "place": "London, UK"
+        },
+        {
+          "name": "Infermedica",
+          "use": "Triage and clinical decision support engine; its Clinical AI Triage, MDR Class IIb certified and registered with the MHRA, powers GP Triage's digital front door in NHS practices",
+          "place": "Wrocław, Poland"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "HealthIT.gov (ONC)",
+          "title": "Clinical Decision Support",
+          "url": "https://www.healthit.gov/topic/safety/clinical-decision-support"
+        },
+        {
+          "publisher": "DSIH",
+          "title": "Gaspard Desgeorge (Vidal) : « L'IA accélère et précise notre accès à la connaissance médicale »",
+          "url": "https://dsih.fr/articles/6481/gaspard-desgeorge-vidal-lia-accelere-et-precise-notre-acces-a-la-connaissance-medicale"
+        },
+        {
+          "publisher": "Resultsense",
+          "title": "Barts Health tests Deontics AI in breast cancer team meetings",
+          "url": "https://www.resultsense.com/news/2026-11-04-barts-deontics-breast-cancer-mdt-pilot/"
+        },
+        {
+          "publisher": "Infermedica",
+          "title": "GP Triage and Infermedica partner to bring certified AI triage to NHS general practice",
+          "url": "https://infermedica.com/blog/articles/gp-triage-and-infermedica-standardising-triage-in-nhs-practices"
+        }
+      ],
+      "date": "2026-11-29",
+      "dateLong": "Nov 29, 2026"
+    },
+    {
       "term": "circRNA",
       "full": "Circular RNA",
       "fr": "Circular RNA",

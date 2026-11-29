@@ -2,6 +2,86 @@
   "generatedAt": "2026-11-29",
   "words": [
     {
+      "term": "CDSS",
+      "full": "Clinical Decision Support System",
+      "fr": "Système d'aide à la décision clinique",
+      "field": "IA clinique & logiciel médical",
+      "definition": "Un logiciel qui fournit au soignant, au bon moment et pour un patient précis, une information utile à sa décision : alerte, rappel, calcul de dose, recommandation ou orientation.",
+      "parts": [
+        {
+          "label": "Base de connaissances",
+          "role": "le savoir : référentiels de médicaments, recommandations, parcours de soins encodés"
+        },
+        {
+          "label": "Moteur de règles ou d'IA",
+          "role": "le raisonnement : il confronte les données du patient à ce savoir"
+        },
+        {
+          "label": "Intégration au flux de travail",
+          "role": "le moment : l'alerte ou la suggestion apparaît dans le DPI ou le logiciel métier, pas dans un outil à part"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Capter",
+          "t": "Le système lit les données du patient (prescription en cours, résultats, antécédents) dans le logiciel du soignant."
+        },
+        {
+          "n": "2",
+          "h": "Confronter",
+          "t": "Il les compare à sa base de connaissances : interaction médicamenteuse, dose hors norme, critère de triage, recommandation applicable."
+        },
+        {
+          "n": "3",
+          "h": "Restituer",
+          "t": "Il renvoie une information ciblée (alerte, ordre de priorité, recommandation sourcée) et le soignant garde la décision finale."
+        }
+      ],
+      "why": "L'IA générative relance un marché ancien : les modèles de langage sont doués pour converser mais pas fiables pour calculer une dose, d'où le retour en grâce des moteurs déterministes que des agents IA appellent comme des outils (Vidal prévoit d'ouvrir ses calculs via un serveur MCP début 2027). Pour un VC, la valeur est dans la distribution (intégration aux DPI) et la preuve : à Barts, la solution de Deontics est évaluée 18 mois sur le temps libéré et le délai de 62 jours en cancérologie, et les produits de triage d'Infermedica sont certifiés MDR classe IIb.",
+      "startups": [
+        {
+          "name": "Synapse Medicine",
+          "use": "Plateforme d'IA d'aide au bon usage du médicament (recommandations sourcées, optimisation des traitements) pour hôpitaux et acteurs de la télémédecine ; Series B de 25 M€ menée par Korelya Capital en 2022",
+          "place": "Bordeaux, France"
+        },
+        {
+          "name": "Deontics",
+          "use": "Spin-out liée à Oxford, UCL et Cancer Research UK ; son Cancer Pathways IQ, qui croise données patient et preuves publiées, est évalué pendant 18 mois sur les RCP sein de Barts Health",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "Infermedica",
+          "use": "Moteur de triage et d'aide à la décision clinique ; son Clinical AI Triage, certifié MDR classe IIb et enregistré auprès de la MHRA, équipe la porte d'entrée numérique de GP Triage dans les cabinets du NHS",
+          "place": "Wrocław, Pologne"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "HealthIT.gov (ONC)",
+          "title": "Clinical Decision Support",
+          "url": "https://www.healthit.gov/topic/safety/clinical-decision-support"
+        },
+        {
+          "publisher": "DSIH",
+          "title": "Gaspard Desgeorge (Vidal) : « L'IA accélère et précise notre accès à la connaissance médicale »",
+          "url": "https://dsih.fr/articles/6481/gaspard-desgeorge-vidal-lia-accelere-et-precise-notre-acces-a-la-connaissance-medicale"
+        },
+        {
+          "publisher": "Resultsense",
+          "title": "Barts Health tests Deontics AI in breast cancer team meetings",
+          "url": "https://www.resultsense.com/news/2026-11-04-barts-deontics-breast-cancer-mdt-pilot/"
+        },
+        {
+          "publisher": "Infermedica",
+          "title": "GP Triage and Infermedica partner to bring certified AI triage to NHS general practice",
+          "url": "https://infermedica.com/blog/articles/gp-triage-and-infermedica-standardising-triage-in-nhs-practices"
+        }
+      ],
+      "date": "2026-11-29",
+      "dateLong": "29 nov. 2026"
+    },
+    {
       "term": "circRNA",
       "full": "Circular RNA (ARN circulaire)",
       "fr": "ARN circulaire",
