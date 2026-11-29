@@ -2,6 +2,76 @@
   "generatedAt": "2026-11-29",
   "words": [
     {
+      "term": "circRNA",
+      "full": "Circular RNA (ARN circulaire)",
+      "fr": "ARN circulaire",
+      "field": "Thérapies ARN & génétiques",
+      "definition": "Un ARN dont les deux extrémités sont soudées en boucle fermée, ce qui le protège des enzymes qui dégradent l'ARN messager classique et lui permet de produire une protéine plus longtemps.",
+      "parts": [
+        {
+          "label": "Séquence codante",
+          "role": "la recette : le gène de la protéine à produire"
+        },
+        {
+          "label": "IRES",
+          "role": "le démarreur : permet aux ribosomes de lire un ARN sans extrémité"
+        },
+        {
+          "label": "Vecteur",
+          "role": "le transport : nanoparticule lipidique ou AAV qui l'amène dans la cellule"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Circularisation",
+          "t": "L'ARN est produit puis refermé sur lui-même — ou, comme chez Circio, généré directement dans la cellule à partir d'un ADN apporté par un vecteur AAV."
+        },
+        {
+          "n": "2",
+          "h": "Traduction",
+          "t": "Sans extrémités, il échappe aux exonucléases ; les ribosomes le lisent en boucle grâce à une séquence IRES."
+        },
+        {
+          "n": "3",
+          "h": "Expression durable",
+          "t": "La protéine thérapeutique est produite plus longtemps et en plus grande quantité qu'avec un ARNm linéaire, à dose égale."
+        }
+      ],
+      "why": "L'ARN circulaire promet de corriger la principale faiblesse de l'ARNm (sa durée de vie courte) et d'augmenter le rendement des thérapies géniques AAV, donc d'abaisser les doses. Les plateformes encore indépendantes, en Europe comme en Chine, sont des cibles de partenariats et d'acquisitions.",
+      "startups": [
+        {
+          "name": "Circio",
+          "use": "Plateforme circVec qui fait produire de l'ARN circulaire par des vecteurs AAV ; jusqu'à 600 fois plus d'expression dans des organoïdes cardiaques humains",
+          "place": "Oslo, Norvège"
+        },
+        {
+          "name": "CirCode Biomed",
+          "use": "Thérapies à ARN circulaire en nanoparticules lipidiques ; HM2002 en phase I (Fast Track FDA), Series A+ menée par Fosun Health Capital",
+          "place": "Shanghai, Chine"
+        },
+        {
+          "name": "Sail Biomedicines",
+          "use": "Médicaments à ARN circulaire programmables issus de Flagship Pioneering",
+          "place": "Cambridge, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Circio (MFN)",
+          "title": "Circio reports major new milestones achieved for circVec heart and eye gene therapy programs in Q4 R&D webcast",
+          "url": "https://mfn.se/a/circio-holding/circio-reports-major-new-milestones-achieved-for-circvec-heart-and-eye-gene-therapy-programs-in-q4-randd-webcast"
+        },
+        {
+          "publisher": "PR Newswire",
+          "title": "CirCode Biomed Closes Series A+ Financing to Advance the World's Leading Circular RNA Therapeutics Pipeline",
+          "url": "https://www.prnewswire.com/news-releases/circode-biomed-closes-series-a-financing-to-advance-the-worlds-leading-circular-rna-therapeutics-pipeline-302950525.html"
+        }
+      ],
+      "date": "2026-11-29",
+      "dateLong": "29 nov. 2026"
+    },
+    {
       "term": "Sweat Biosensor",
       "full": "Wearable Sweat Biosensor (biocapteur de sueur portable)",
       "fr": "Biocapteur de sueur",

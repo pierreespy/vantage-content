@@ -2,6 +2,76 @@
   "generatedAt": "2026-11-29",
   "words": [
     {
+      "term": "circRNA",
+      "full": "Circular RNA",
+      "fr": "Circular RNA",
+      "field": "RNA & genetic therapies",
+      "definition": "An RNA whose two ends are joined into a closed loop, which shields it from the enzymes that degrade conventional messenger RNA and lets it produce a protein for longer.",
+      "parts": [
+        {
+          "label": "Coding sequence",
+          "role": "the recipe: the gene for the protein to be made"
+        },
+        {
+          "label": "IRES",
+          "role": "the starter: lets ribosomes read an RNA with no ends"
+        },
+        {
+          "label": "Vector",
+          "role": "the transport: a lipid nanoparticle or AAV that carries it into the cell"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Circularization",
+          "t": "The RNA is made and then closed on itself — or, as at Circio, generated directly inside the cell from DNA delivered by an AAV vector."
+        },
+        {
+          "n": "2",
+          "h": "Translation",
+          "t": "With no ends, it escapes exonucleases; ribosomes read it in a loop thanks to an IRES sequence."
+        },
+        {
+          "n": "3",
+          "h": "Lasting expression",
+          "t": "The therapeutic protein is produced for longer and in larger amounts than with a linear mRNA at the same dose."
+        }
+      ],
+      "why": "Circular RNA promises to fix mRNA's main weakness (its short lifespan) and to raise the yield of AAV gene therapies, and thus lower doses. Platforms still independent, in Europe as in China, are targets for partnerships and acquisitions.",
+      "startups": [
+        {
+          "name": "Circio",
+          "use": "circVec platform that has AAV vectors produce circular RNA; up to 600-fold more expression in human cardiac organoids",
+          "place": "Oslo, Norway"
+        },
+        {
+          "name": "CirCode Biomed",
+          "use": "Circular RNA therapies in lipid nanoparticles; HM2002 in phase I (FDA Fast Track), Series A+ led by Fosun Health Capital",
+          "place": "Shanghai, China"
+        },
+        {
+          "name": "Sail Biomedicines",
+          "use": "Programmable circular RNA medicines born out of Flagship Pioneering",
+          "place": "Cambridge, United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Circio (MFN)",
+          "title": "Circio reports major new milestones achieved for circVec heart and eye gene therapy programs in Q4 R&D webcast",
+          "url": "https://mfn.se/a/circio-holding/circio-reports-major-new-milestones-achieved-for-circvec-heart-and-eye-gene-therapy-programs-in-q4-randd-webcast"
+        },
+        {
+          "publisher": "PR Newswire",
+          "title": "CirCode Biomed Closes Series A+ Financing to Advance the World's Leading Circular RNA Therapeutics Pipeline",
+          "url": "https://www.prnewswire.com/news-releases/circode-biomed-closes-series-a-financing-to-advance-the-worlds-leading-circular-rna-therapeutics-pipeline-302950525.html"
+        }
+      ],
+      "date": "2026-11-29",
+      "dateLong": "Nov 29, 2026"
+    },
+    {
       "term": "Sweat Biosensor",
       "full": "Wearable Sweat Biosensor",
       "fr": "Sweat biosensor",

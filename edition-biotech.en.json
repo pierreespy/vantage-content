@@ -1,174 +1,109 @@
 {
-  "dateLong": "Nov 28, 2026",
+  "dateLong": "Nov 29, 2026",
   "ticker": [
-    { "company": "UNDARA", "amount": "€4.15M", "kind": "lev" },
-    { "company": "FARON", "amount": "1st patient", "kind": "tech" },
-    { "company": "THREEPOINT", "amount": "Spin-off", "kind": "new" },
-    { "company": "ALLIGATOR", "amount": "Asset sale", "kind": "mna" },
-    { "company": "EMA", "amount": "TEV", "kind": "reg" },
-    { "company": "OREXO", "amount": "SEK 175M", "kind": "lev" }
+    { "company": "THERATROP", "amount": "1st round", "kind": "lev" },
+    { "company": "CIRCIO", "amount": "600x organoids", "kind": "tech" },
+    { "company": "AFFIBODY", "amount": "Supply deal", "kind": "tech" },
+    { "company": "UCB", "amount": "HAS", "kind": "reg" },
+    { "company": "CUTISS", "amount": "EIC", "kind": "new" },
+    { "company": "CIRCODE", "amount": "Series A+", "kind": "lev" }
   ],
   "lead": {
-    "kicker": "Spin-off · Cell therapy",
-    "title": "Undara Bio, a Barcelona spin-off of CNIO, Hospital del Mar and Banc de Sang i Teixits, raises a €4.15M seed led by Invivo Partners for a cell immunotherapy against glioblastoma",
-    "deck": "The round, led by Invivo Partners with the Institut Català de Finances and BStartup (Banco Sabadell), is meant to take the first candidate from the RiPPLE platform (Redirected Immune Potentiation through Programmable Living Effectors), built on Luis Álvarez-Vallina's research, towards the clinic: engineered immune cells that target the tumour while reawakening the patient's own anti-tumour immunity, to get around the tumour heterogeneity and immune escape that defeat conventional T-cell therapies. Glioblastoma, the most common primary brain tumour in adults, carries a median survival of 15 to 16 months; the company, led by Carolina Pola with Luis Paz-Ares as co-founder, is CNIO's fourth equity stake, and CNIO has licensed it a jointly owned patent.",
-    "company": "Undara Bio",
+    "kicker": "Spin-off & first round · Radiotheranostics",
+    "title": "Karolinska Institutet spin-off THERATROP closes its first round to take its anti-TROP-2 radiotheranostics into the clinic",
+    "deck": "Announced on November 27, the round brings together Trio Impact Invest, Almi Invest, LSI Zeta, Venture.59 and KI Innovation (amount undisclosed) behind the Stockholm startup led by Klas Bratteby. Its platform pairs PET imaging that spots TROP-2-expressing tumors — and selects patients — with targeted radionuclide therapy against the same target: TROP-2, already validated by ADCs, becomes a playground for radioligands, a modality where Northern Europe has several players and big pharma keeps buying.",
+    "company": "THERATROP",
     "stage": "Seed",
-    "sector": "Cell therapy",
-    "pillar": "naissances",
+    "sector": "Oncology",
+    "pillar": "financement",
     "signalType": "funding_round",
     "strength": 3,
-    "url": "https://www.cnio.es/en/news/cnio-strengthens-its-commitment-to-cell-based-immunotherapy-for-solid-tumours-with-an-equity-stake-in-new-spin-off-undara-bio/"
+    "url": "https://nordiclifescience.org/theratrop-closes-first-investment-round/"
   },
   "milestone": {
-    "company": "Faron Pharmaceuticals",
-    "milestone": "1st patient · Phase 2b",
-    "title": "Faron doses the first patient in BEXERA, its first randomised placebo-controlled study of bexmarilimab in higher-risk myelodysplastic syndromes",
-    "summary": "Bexmarilimab is a humanised antibody against Clever-1, a receptor on immunosuppressive macrophages that is also expressed on malignant blasts in the bone marrow. The double-blind Phase 2b compares two doses (1 and 3 mg/kg) plus azacitidine against placebo plus azacitidine in around 90 treatment-naïve patients across the UK, the US and continental Europe; the first patient was dosed at King's College Hospital, London.",
-    "why": "In the Phase 1/2 BEXMAB study, the combination produced a 45% complete remission rate in the frontline setting, lasting a median 16.1 months: BEXERA must confirm that signal against a true control arm and set the Phase 3 dose. For the Turku biotech, it is the decisive test of the 'reprogram the macrophages' thesis in a blood cancer where azacitidine alone hits a ceiling.",
-    "place": "Turku",
-    "sector": "Oncology",
-    "signalType": "clinical_update",
-    "url": "https://www.biospace.com/press-releases/faron-announces-first-patient-dosed-in-phase-2b-bexera-trial-of-bexmarilimab-in-treatment-naive-hr-mds"
-  },
-  "deal": {
-    "company": "Alligator Bioscience",
-    "amount": "$0.75M upfront",
-    "round": "Asset sale",
-    "thesis": "The Lund biotech closed on November 27 the sale of all rights to mitazalimab, a CD40 agonist antibody, to US-based Biossil: $0.75M in cash, up to $108M in milestones and mid-single-digit royalties, with Biossil taking on all development, manufacturing and patent costs. The token entry price for a clinical asset shows how much of a buyer's market it is for cash-strapped biotechs: Alligator, which says its cash runs through December 31, 2027, now relies mostly on milestones and royalties from HLX22 (in Phase 3 at Henlius, data expected in the second half of 2027) and mitazalimab.",
-    "sector": "Oncology",
-    "url": "https://www.biospace.com/press-releases/alligator-bioscience-completes-sale-of-mitazalimab-to-biossil"
+    "company": "Circio",
+    "milestone": "Proof of concept",
+    "title": "Circio shows its circVec circular RNA boosts AAV gene therapy expression up to 600-fold in human heart organoids",
+    "summary": "Presented on November 27 in its R&D webcast, the first results combining circVec with two targeted AAV capsids show, after systemic injection, expression above the equivalent mRNA vector and highly specific to the heart, plus a clear gain in the eye with local delivery; in cardiac organoids derived from human iPS cells, circVec 3.2 reaches up to 600 times the expression of the benchmark vector. Pig and primate studies are due to start in Q2 2027, with first data in the second half.",
+    "why": "Getting more protein from the same vector dose is the crux of gene therapy: it could lower AAV doses, and with them toxicity and manufacturing cost. Circio, already testing circVec with a top-5 pharma and Solid Biosciences, is positioning itself as an \"expression engine\" supplier rather than a single-product developer.",
+    "place": "Oslo",
+    "sector": "Gene therapy",
+    "signalType": "publication_preprint",
+    "url": "https://mfn.se/a/circio-holding/circio-reports-major-new-milestones-achieved-for-circvec-heart-and-eye-gene-therapy-programs-in-q4-randd-webcast"
   },
   "brefsEurope": [
     {
-      "company": "Threepoint Therapeutics",
-      "place": "Hørsholm",
-      "sector": "RNA",
+      "company": "Affibody",
+      "place": "Solna",
+      "sector": "Oncology",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Affibody hands Danish Minerva Imaging the radiolabeling and distribution of its clinical radioligands, including ABY-271",
+      "summary": "The master clinical supply agreement, announced on November 26 (terms undisclosed), tasks the Ølstykke-based CRO/CDMO with radiolabeling and delivering Affibody's molecules for its trials, starting with ABY-271, a radioligand in a first-in-human study in HER2-positive metastatic breast cancer. Securing the isotope chain is the bottleneck of radiopharmaceuticals: a sign the program is gearing up to scale.",
+      "url": "https://nordiclifescience.org/affibody-signs-radiopharmaceutical-supply-deal-with-minerva-imaging/"
+    },
+    {
+      "company": "UCB",
+      "place": "Brussels",
+      "sector": "Rare diseases",
+      "pillar": "marche",
+      "signalType": "reimbursement",
+      "strength": 4,
+      "title": "France's HAS grants an important SMR and an ASMR IV to Kygevvi, the first treatment for thymidine kinase 2 deficiency",
+      "summary": "Published on November 27 after the Transparency Committee opinion of November 25, the favorable reimbursement opinion for the doxecitine/doxribtimine combination covers children and adults with TK2d whose onset was before age 12. HAS acknowledges an unmet medical need but judges the evidence low-level (a 47-patient single-arm phase II study, indirect comparison): a textbook case of how ultra-rare disease drugs are valued in France.",
+      "url": "https://www.has-sante.fr/jcms/p_4619860/fr/kygevvi-doxecitine/doxribtimine-deficit-en-thymidine-kinase-2-tk2d"
+    },
+    {
+      "company": "CUTISS",
+      "place": "Zurich",
+      "sector": "Cell therapy",
       "pillar": "naissances",
-      "signalType": "company_incorporation",
-      "strength": 3,
-      "title": "Contera Pharma spins its RNA business out into a new company, Threepoint Therapeutics, open to outside investors",
-      "summary": "Owned, like Contera, by South Korea's Bukwang Pharmaceutical and led by Thomas Sager, Threepoint takes over the October 2025 collaboration with Lundbeck and a portfolio headed by CP-102, an antisense oligonucleotide for Canavan disease and its first programme expected in the clinic. Contera keeps CP-012, a bedtime levodopa-carbidopa tablet heading into Phase 2 (DAWN-PD) in Parkinson's disease.",
-      "url": "https://european-biotechnology.com/latest-news/contera-spins-out-rna-drug-company-threepoint-opening-door-to-outside-investment/"
-    },
-    {
-      "company": "Cambridge Stem Cell Institute",
-      "place": "Cambridge",
-      "sector": "Research tools",
-      "pillar": "innovation",
       "signalType": "grant_award",
-      "strength": 2,
-      "title": "Cambridge opens a £20M national hub to validate human-based alternatives to animal models",
-      "summary": "Led by Matthias Zilbauer at the Cambridge Stem Cell Institute, with the MRC Laboratory of Molecular Biology and the Wellcome Sanger Institute, the hub opened on November 27 to validate organoids, advanced cell models and AI models (NAMs) and to build shared standards with regulators. The goal: cut the failure rate of more than 90% among drug candidates that enter clinical trials.",
-      "url": "https://www.cam.ac.uk/research/news/new-uk-hub-launches-to-advance-next-generation-human-disease-models"
-    },
-    {
-      "company": "EMA",
-      "place": "Amsterdam",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "EMA opens consultation on the criteria for the transferable exclusivity voucher for priority antibiotics",
-      "summary": "Created by the EU pharmaceutical reform, the voucher (TEV) adds 12 months of data protection to a product of the holder's choice; it will be requested in an initial marketing authorisation application once the provisions take effect, expected in December 2026. The CHMP draft requires an antimicrobial active against a multidrug-resistant organism, a significant clinical benefit and a new mechanism; comments are open until January 31, 2027.",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/public-health-threats/antimicrobial-resistance/priority-antimicrobials-transferable-data-exclusivity-vouchers"
-    },
-    {
-      "company": "DARWIN EU",
-      "place": "Amsterdam",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "publication_preprint",
-      "strength": 2,
-      "title": "An EMA DARWIN EU study shows obesity has become the leading indication for GLP-1s in Europe",
-      "summary": "Across more than 1.6 million people who started a GLP-1 between 2015 and 2025, in 12 databases from ten countries, obesity became the most common indication in several populations from 2022, driven by semaglutide and tirzepatide; prescribing dips coincide with shortages reported since 2022. A real-world evidence base that will weigh on future filings from obesity challengers.",
-      "url": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows"
-    },
-    {
-      "company": "Bavarian Nordic",
-      "place": "Copenhagen",
-      "sector": "Vaccines",
-      "pillar": "marche",
-      "signalType": "leadership_hire",
-      "strength": 2,
-      "title": "Bavarian Nordic hires its new CFO, Allan Bødskov Andersen, from Topsoe",
-      "summary": "Currently CFO of clean-energy group Topsoe, previously CFO of DLF and 16 years at Ørsted, where he worked on its IPO, he will join by June 2027 at the latest to succeed Henrik Juuel. An outside-industry profile picked by new CEO Tarja Stenvall.",
-      "url": "https://www.biospace.com/press-releases/allan-bødskov-andersen-appointed-chief-financial-officer-of-bavarian-nordic"
-    },
-    {
-      "company": "OXB",
-      "place": "Oxford",
-      "sector": "Gene therapy",
-      "pillar": "marche",
-      "signalType": "leadership_hire",
-      "strength": 2,
-      "title": "Viral vector manufacturer OXB adds former Sensorion CEO Nawal Ouzren to its board",
-      "summary": "CEO of French hearing-loss biotech Sensorion from 2017 to 2026, and previously at Shire and Baxalta, she joins OXB's board as an independent non-executive director on January 4, 2027. The Oxford CDMO makes lentiviral, AAV, adenoviral and MVA vectors at sites in the UK, Lyon, Strasbourg and the US.",
-      "url": "https://www.biospace.com/press-releases/oxb-appoints-nawal-ouzren-as-independent-non-executive-director"
-    },
-    {
-      "company": "Orexo",
-      "place": "Uppsala",
-      "sector": "Biotech",
-      "pillar": "financement",
-      "signalType": "funding_round",
       "strength": 3,
-      "title": "Orexo closes its rights issue: SEK 175M gross, 69.2% subscribed and topped up by DNB",
-      "summary": "Launched at SEK 0.80 per share for about SEK 253M, the issue brings in about SEK 175M gross and SEK 145M net; DNB Bank, which underwrote about SEK 159M, had to take up 28% of the shares. Dilution of about 86% for shareholders who did not participate, a sign of how hard it is for listed Nordic biotechs to raise money.",
-      "url": "https://mfn.se/a/orexo/orexo-announces-the-outcome-of-the-rights-issue"
+      "title": "CUTISS selected by the EIC Accelerator for denovoSkin, living human skin grown from the patient's own cells",
+      "summary": "Announced on November 25, the selection puts the Zurich company among the 35 winners picked from 88 interviews, with a grant (€2.5M in the standard package) plus an equity investment of undisclosed size. denovoSkin, a personalized tissue therapy, targets severe burns and reconstructive surgery.",
+      "url": "https://www.startupticker.ch/en/news/five-swiss-startups-selected-for-european-funding"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Moderna",
-      "place": "Entebbe",
-      "sector": "Vaccines",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 2,
-      "title": "Uganda launches Africa's first trial of an mRNA vaccine against Bundibugyo ebolavirus, with Moderna",
-      "summary": "The Uganda Virus Research Institute is enrolling 224 healthy volunteers aged 1 to 65 in this Phase 1 safety and immunogenicity study, against the strain behind the outbreak in the DRC, for which no vaccine or treatment exists. A real-world test of how fast the mRNA platform can respond to an outbreak.",
-      "url": "https://medicalxpress.com/news/2026-11-mrna-ebola-vaccine-trial-uganda.html"
-    },
-    {
-      "company": "Vertex Pharmaceuticals",
-      "place": "Boston",
-      "sector": "Immunology",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "FDA pushes back its decision on Vertex's povetacicept in IgA nephropathy by three months",
-      "summary": "Vertex's answer to a late-cycle information request was classed as a 'major amendment': the decision on this dual BAFF/APRIL inhibitor moves from November 30, 2026 to no later than February 28, 2027. A delay of the same length for this dual-target fusion protein, with the FDA saying only that it needs more review time.",
-      "url": "https://www.biospace.com/press-releases/vertex-announces-extension-of-pdufa-target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-biologics-license-application-for-povetacicept-in-iga-nephropathy"
+      "company": "CirCode Biomed",
+      "place": "Shanghai",
+      "sector": "RNA",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 4,
+      "title": "CirCode Biomed raises \"tens of millions of dollars\" in a Series A+ led by Fosun Health Capital for its circular RNA therapies",
+      "summary": "Announced on November 25, the round funds an AI platform for designing circular RNA and targeted lipid nanoparticles: HM2002 (VEGF-A, ischemic heart disease) is in phase I with an FDA IND and Fast Track, and in vivo CAR-T programs follow. The most advanced Chinese comparable for European circular RNA players such as Circio.",
+      "url": "https://www.prnewswire.com/news-releases/circode-biomed-closes-series-a-financing-to-advance-the-worlds-leading-circular-rna-therapeutics-pipeline-302950525.html"
     }
   ],
   "word": {
-    "term": "TAM",
-    "full": "Tumor-Associated Macrophages",
-    "fr": "Tumor-associated macrophages",
-    "field": "Immuno-oncology",
-    "definition": "Macrophages, the immune system's 'clean-up' cells, that the tumour recruits and turns to its advantage to hold back the immune attack: biotechs aim to reprogram them so they fight the cancer again.",
+    "term": "circRNA",
+    "full": "Circular RNA",
+    "fr": "Circular RNA",
+    "field": "RNA & genetic therapies",
+    "definition": "An RNA whose two ends are joined into a closed loop, which shields it from the enzymes that degrade conventional messenger RNA and lets it produce a protein for longer.",
     "parts": [
-      { "label": "Suppressive macrophage", "role": "the pro-tumour 'M2-like' state that dampens T cells and helps the tumour grow" },
-      { "label": "Target receptor", "role": "the molecular lever: Clever-1, CD47-SIRPα, CD40, LILRB or Toll-like receptors" },
-      { "label": "Reprogramming molecule", "role": "often an antibody that blocks the suppressive signal or activates the macrophage" }
+      { "label": "Coding sequence", "role": "the recipe: the gene for the protein to be made" },
+      { "label": "IRES", "role": "the starter: lets ribosomes read an RNA with no ends" },
+      { "label": "Vector", "role": "the transport: a lipid nanoparticle or AAV that carries it into the cell" }
     ],
     "how": [
-      { "n": "1", "h": "Recruitment", "t": "The tumour draws in monocytes from the blood, which mature on site into macrophages and take on an immunosuppressive profile." },
-      { "n": "2", "h": "Signal blockade", "t": "An antibody hits a receptor on these macrophages, such as Clever-1 for bexmarilimab or SIRPα, the 'don't eat me' signal, for BI 765063." },
-      { "n": "3", "h": "Anti-tumour switch", "t": "Once reprogrammed, macrophages engulf more tumour cells, present their antigens and re-energise T cells, which is why they are combined with other treatments." }
+      { "n": "1", "h": "Circularization", "t": "The RNA is made and then closed on itself — or, as at Circio, generated directly inside the cell from DNA delivered by an AAV vector." },
+      { "n": "2", "h": "Translation", "t": "With no ends, it escapes exonucleases; ribosomes read it in a loop thanks to an IRES sequence." },
+      { "n": "3", "h": "Lasting expression", "t": "The therapeutic protein is produced for longer and in larger amounts than with a linear mRNA at the same dose." }
     ],
-    "why": "After PD-1 inhibitors, the myeloid microenvironment is one of immuno-oncology's big frontiers: a University of Turku review counts nearly 200 agents tested in more than 700 trials. But monotherapy efficacy remains rare, around 5% response rates for several molecules, and many programmes have been dropped: value will go to combinations, patient-selection biomarkers and more macrophage-specific targets. Alligator's sale of mitazalimab (CD40) for $0.75M in cash and the start of Faron's controlled Phase 2b show both sides of the market.",
+    "why": "Circular RNA promises to fix mRNA's main weakness (its short lifespan) and to raise the yield of AAV gene therapies, and thus lower doses. Platforms still independent, in Europe as in China, are targets for partnerships and acquisitions.",
     "startups": [
-      { "name": "Faron Pharmaceuticals", "use": "Bexmarilimab, an anti-Clever-1 antibody that reprograms immunosuppressive macrophages; first patient dosed in November 2026 in the randomised Phase 2b BEXERA (higher-risk myelodysplastic syndromes, with azacitidine)", "place": "Turku, Finland" },
-      { "name": "Macomics", "use": "University of Edinburgh spin-out developing macrophage-targeting antibodies; MACO-355, a pan-LILRB antibody that reprograms suppressive macrophages preclinically, described in 2024 as in CMC and IND-enabling studies", "place": "Edinburgh, UK" },
-      { "name": "OSE Immunotherapeutics", "use": "BI 765063, an anti-SIRPα antibody that lifts the CD47-SIRPα 'don't eat me' signal to restore macrophage phagocytosis; in Phase 1 in advanced solid tumours, licensed to Boehringer Ingelheim", "place": "Nantes, France" }
+      { "name": "Circio", "use": "circVec platform that has AAV vectors produce circular RNA; up to 600-fold more expression in human cardiac organoids", "place": "Oslo, Norway" },
+      { "name": "CirCode Biomed", "use": "Circular RNA therapies in lipid nanoparticles; HM2002 in phase I (FDA Fast Track), Series A+ led by Fosun Health Capital", "place": "Shanghai, China" },
+      { "name": "Sail Biomedicines", "use": "Programmable circular RNA medicines born out of Flagship Pioneering", "place": "Cambridge, United States" }
     ],
     "sources": [
-      { "publisher": "British Journal of Cancer", "title": "Clinical landscape of macrophage-reprogramming cancer immunotherapies", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11333586/" },
-      { "publisher": "BioSpace (communiqué Faron)", "title": "Faron Announces First Patient Dosed in Phase 2b BEXERA Trial of Bexmarilimab in Treatment-Naïve HR-MDS", "url": "https://www.biospace.com/press-releases/faron-announces-first-patient-dosed-in-phase-2b-bexera-trial-of-bexmarilimab-in-treatment-naive-hr-mds" },
-      { "publisher": "Manufacturing Chemist", "title": "Macomics unveils Anti-Pan-LILRB monoclonal antibody programme", "url": "https://manufacturingchemist.com/Macomics-MACO-355-monoclonal-antibody-programme" },
-      { "publisher": "OSE Immunotherapeutics", "title": "Research & Development", "url": "https://www.ose-immuno.com/en/research-development/" }
+      { "publisher": "Circio (MFN)", "title": "Circio reports major new milestones achieved for circVec heart and eye gene therapy programs in Q4 R&D webcast", "url": "https://mfn.se/a/circio-holding/circio-reports-major-new-milestones-achieved-for-circvec-heart-and-eye-gene-therapy-programs-in-q4-randd-webcast" },
+      { "publisher": "PR Newswire", "title": "CirCode Biomed Closes Series A+ Financing to Advance the World's Leading Circular RNA Therapeutics Pipeline", "url": "https://www.prnewswire.com/news-releases/circode-biomed-closes-series-a-financing-to-advance-the-worlds-leading-circular-rna-therapeutics-pipeline-302950525.html" }
     ]
   }
 }
