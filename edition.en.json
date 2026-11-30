@@ -1,109 +1,121 @@
 {
-  "dateLong": "Nov 29, 2026",
+  "dateLong": "Nov 30, 2026",
   "ticker": [
-    { "company": "EUDAMED", "amount": "UDI deadline", "kind": "reg" },
-    { "company": "GE HEALTHCARE", "amount": "CE", "kind": "reg" },
-    { "company": "MOLESENSE", "amount": "SISA award", "kind": "new" },
-    { "company": "THERMO FISHER", "amount": "FDA", "kind": "reg" },
-    { "company": "PARADROMICS", "amount": "NVIDIA", "kind": "tech" },
-    { "company": "SCIBASE", "amount": "Italy", "kind": "tech" }
+    { "company": "SCREENPOINT", "amount": "FDA (filed)", "kind": "reg" },
+    { "company": "SIEMENS HEALTHINEERS", "amount": "FDA", "kind": "reg" },
+    { "company": "PHILIPS", "amount": "CE", "kind": "reg" },
+    { "company": "LIFCO", "amount": "Buyout", "kind": "mna" },
+    { "company": "ZHEJIANG UNIV.", "amount": "5/6 remissions", "kind": "tech" },
+    { "company": "NANOVISION", "amount": "NMPA", "kind": "reg" }
   ],
   "lead": {
-    "kicker": "Regulatory deadline · EUDAMED",
-    "title": "EUDAMED grace period ends: since November 28, every device still sold in the EU must be registered in the UDI module",
-    "deck": "Medical and in vitro diagnostic devices placed on the market before May 28, 2026 and still being sold — legacy devices as well as devices already certified under MDR/IVDR — had to be registered by November 28, 2026 in the UDI/Device module of the European database, under Regulation (EU) 2024/1860 and Article 29 MDR / Article 26 IVDR; a valid CE certificate does not waive the obligation, and competent authorities can now take corrective action against unregistered products. For investors, it is an immediate due-diligence check on every medtech in the portfolio, ahead of the next deadline on May 28, 2027, when notified bodies must upload to EUDAMED the MDR/IVDR certificates issued before May 2026.",
-    "company": "Commission européenne",
-    "sector": "Regulatory",
+    "kicker": "FDA submission · Imaging AI",
+    "title": "ScreenPoint Medical files TRI5 with the FDA, an AI that predicts 5-year breast cancer risk from a single mammogram, and launches its MammoCloud platform",
+    "deck": "Unveiled on November 29 at RSNA in Chicago, TRI5 (Transpara Risk Index 5-year) estimates a woman's five-year breast cancer risk from an existing 2D or 3D mammogram, with no questionnaire or extra imaging; its 510(k) is under review, backed by a retrospective study across six US and European sites, and an independent study in npj Digital Medicine on 112,621 NHS mammograms ranked it first of four algorithms (the top 14% of mammograms by score held 41.8% of future cancers). The Dutch company is also launching MammoCloud, which hosts its Transpara suite in the cloud — Montefiore Nyack Hospital (New York) is among the first deployments: it marks the shift from AI as a 'second reader' to risk-based personalized screening, days after a US rival's clearance (DeepHealth's Mammo Risk).",
+    "company": "ScreenPoint Medical",
+    "sector": "Imaging",
     "pillar": "marche",
     "signalType": "regulatory_milestone",
     "strength": 3,
-    "url": "https://www.healthcare.digital/single-post/nelson-advisors-this-week-in-european-healthtech-medtech-and-health-ai-27th-november-2026"
+    "url": "https://www.prnewswire.com/news-releases/screenpoint-expands-breast-ai-ecosystem-with-tri5-risk-assessment-and-mammocloud-302952114.html"
   },
   "milestone": {
-    "company": "GE HealthCare",
-    "milestone": "CE mark",
-    "title": "GE HealthCare unveils its Revolution Altitude CT at RSNA, CE-marked ahead of any FDA clearance",
-    "summary": "Announced on November 26 ahead of the Chicago radiology congress (November 29 - December 3), the new scanner pairs the Lumia detector, said to cut electronic noise by up to 30%, with TrueFidelity deep-learning reconstruction, for a claimed dose reduction of up to 76%. It already carries the CE mark while FDA clearance is pending; the group is also showing Photonova Spectra, a deep-silicon-detector spectral CT (eight energy bins) cleared by the FDA in March 2026.",
-    "why": "A US imaging giant securing the CE mark before the FDA green light shows Europe is once again a credible launch market for scanners. The race toward lower dose and spectral CT also sets the bar that European startups in AI reconstruction and detectors will have to clear.",
-    "place": "Chicago",
+    "company": "Siemens Healthineers",
+    "milestone": "FDA clearance",
+    "title": "FDA clears Siemens Healthineers' Magnetom Free.XL, a 0.55T MRI built to guide interventional radiology procedures",
+    "summary": "Announced on November 29, the clearance covers a low-field (0.55 tesla) MRI with a 100 cm flared bore (80 cm at isocenter, versus the usual 60–70 cm) and a raised isocenter for needle-based procedures; the low field reduces artifacts around metal instruments and tissue heating, and myNeedle Companion software plans needle trajectories in 3D, with Deep Resolve AI reconstruction.",
+    "why": "The Erlangen group is turning low-field MRI from a 'budget' scanner into an interventional tool: guiding biopsies and ablations under MRI, without X-rays, opens a market also targeted by European startups in accessible MRI and needle robotics.",
+    "place": "Erlangen",
     "sector": "Imaging",
     "signalType": "regulatory_milestone",
-    "url": "https://www.medicaldevice-network.com/news/ge-healthcare-introduces-new-ct-platforms-and-workflow-enhancements/"
+    "url": "https://www.dotmed.com/news/story/67048"
   },
   "brefsEurope": [
     {
-      "company": "MoleSense",
-      "place": "Lausanne",
-      "sector": "Diagnostics",
-      "pillar": "naissances",
-      "signalType": "grant_award",
-      "strength": 2,
-      "title": "EPFL spin-off MoleSense sweeps three prizes at the Swiss Italian Startup Award for its patch that reads hormones in sweat",
-      "summary": "Announced on November 26, the Vaud-based startup won the Allianz Award, the Lenz & Staehelin Award and the public award at the SISA competition. Its patch channels sweat through microchannels to DNA-based molecular biosensors that continuously track steroid hormones and inflammatory proteins to monitor high-risk pregnancies; already backed by Venture Kick (CHF 150,000), it is running first trials with Lausanne obstetricians and targets FDA authorization and a 2029 launch.",
-      "url": "https://www.startupticker.ch/index.php/en/news/global-recognition-for-innovative-swiss-startups"
+      "company": "Philips",
+      "place": "Amsterdam",
+      "sector": "Imaging",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "Philips launches SmartDiagnost at RSNA, a CE-marked digital radiography system pending 510(k), and unveils Novion, a future modular spectral and photon-counting CT",
+      "summary": "Introduced on November 29, SmartDiagnost (wireless detectors, UNIQUE 2 image processing, smart thorax collimation, 20-year expected service life) is CE marked, with FDA clearance pending. Philips is also showing Novion, a modular CT platform that is 'work in progress, not for sale', designed to combine spectral and photon-counting CT with in-room upgrades: the Dutch group's answer to Siemens, GE and Canon on next-generation detectors.",
+      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-smartdiagnost-a-premium-digital-radiography-system-for-today-s-radiology-teams.html"
     },
     {
-      "company": "SciBase",
-      "place": "Stockholm",
-      "sector": "Diagnostics",
-      "pillar": "marche",
-      "signalType": "early_partnership",
+      "company": "Lifco",
+      "place": "Padua",
+      "sector": "MedTech",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "Sweden's Lifco buys Italy's EG Medical, a maker of surgical instrument trays",
+      "summary": "Announced on November 27, the acquisition of 100% of EG Medical (Villafranca Padovana, 32 employees, about €11.9M in 2025 sales) will be consolidated into Lifco's Dental division in Q4; the price was not disclosed. Another example of serial acquirers' appetite for profitable niche medtech suppliers — an exit route for the sector's industrial SMEs.",
+      "url": "https://mfn.se/a/lifco/lifco-acquires-eg-medical-in-italy"
+    },
+    {
+      "company": "CHU d'Angers",
+      "place": "Angers",
+      "sector": "MedTech",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
       "strength": 2,
-      "title": "SciBase pushes Nevisense, its non-invasive melanoma detection, into Italy with distributor Kilabs",
-      "summary": "Announced on November 27, the presentation by chief medical officer Jvalini Dwarkasing at the University of Bologna's \"Skin Cancer: What's New in 2026\" congress is part of work with Kilabs S.r.l. to bring into clinical practice this device that measures the skin's electrical impedance (EIS). CEO Pia Renaudin calls Italy a key European market and warns that securing reimbursement there is essential: the next milestone to watch.",
-      "url": "https://www.prnewswire.com/news-releases/scibase-presents-at-the-skin-cancer-whats-new-in-2026-congress-in-bologna-302951789.html"
+      "title": "Angers University Hospital has operated on some thirty complex pelvic fractures fully endoscopically, a technique billed as a world first",
+      "summary": "Developed by Dr Guillaume David with the University of Angers anatomy lab, the approach uses a single small incision, a miniature camera and adapted instruments to reduce and fix acetabular fractures from the inner side of the pelvis; around thirty patients have been treated and the technique is now taught at Denver Health. A proving ground for makers of minimally invasive orthopedic instruments and implants.",
+      "url": "https://angers-infos.fr/premiere-mondiale-au-chu-dangers-une-fracture-complexe-du-bassin-operee-entierement-par-endoscopie/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Thermo Fisher Scientific",
-      "place": "Waltham",
-      "sector": "Diagnostics",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 5,
-      "title": "FDA expands clearance of Thermo Fisher's EXENT analyser to multiple myeloma monitoring by mass spectrometry",
-      "summary": "Reported on November 26, the expanded indication for the EXENT GAM assay lets labs track disease status and treatment response in patients with multiple myeloma or Waldenström's macroglobulinemia, not just aid initial diagnosis; the system, deployed in 13 countries over three years, separates disease-related monoclonal proteins from therapeutic antibodies. A useful comparable for European mass-spectrometry diagnostics startups.",
-      "url": "https://www.medicaldevice-network.com/news/thermo-fisher-fda-clearance-exent-assay/"
-    },
-    {
-      "company": "Paradromics",
-      "place": "Austin",
+      "company": "Université du Zhejiang",
+      "place": "Hangzhou",
       "sector": "Neurotech",
       "pillar": "innovation",
-      "signalType": "early_partnership",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "DeepAxtiv, a closed-loop deep brain stimulation system, claims remission in 5 of 6 patients with treatment-resistant depression",
+      "summary": "Wang Yueming's team, whose company Hangzhou Qingshi Yongjun is commercializing the system, reports a 100% response rate and 83% remission, with effects within one to eight weeks thanks to automatic targeting and stimulation tuning based on brain activity. Unpublished data, no control group: a signal for European psychiatric neuromodulation players to watch, not yet proof.",
+      "url": "https://insidebci.com/news/2026-11-28-zhejiang-university-deepaxtiv-closed-loop-dbs-treatment-resistant-depression-six-patients/"
+    },
+    {
+      "company": "Nanovision",
+      "place": "China",
+      "sector": "Imaging",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
       "strength": 3,
-      "title": "Paradromics teams up with NVIDIA to decode speech from the brain in under 10 milliseconds",
-      "summary": "Announced on November 25, the deal integrates the NVIDIA Holoscan platform and NVIDIA edge computing into Paradromics' brain-computer interface software stack, starting with communication: a target latency below 10 ms for direct brain-to-speech and below 100 ms for a brain-to-text-to-speech pipeline. A sign that the BCI battle is also being fought on real-time software, ground where European neurotechs can find a place.",
-      "url": "https://www.medicaldevice-network.com/news/paradromics-advances-bci-capabilities-with-nvidia-pair-up/"
+      "title": "Nanovision brings to RSNA the CompoundEye 24 Pro, a stationary multi-source CT scanner approved as Class III by China's NMPA",
+      "summary": "The 'phased-array CT' replaces mechanical tube rotation with electronic scanning of stationary sources and claims 0.165 mm spatial resolution; it has no clearance outside China. A disruptive challenger to the rotating architectures of Europe's leaders, to be watched for independent clinical evidence.",
+      "url": "https://www.prnewswire.com/news-releases/nanovision-brings-worlds-first-commercialized-phased-array-ct-to-rsna-2026-marking-a-new-era-in-ct-imaging-302952071.html"
     }
   ],
   "word": {
-    "term": "Sweat Biosensor",
-    "full": "Wearable Sweat Biosensor",
-    "fr": "Sweat biosensor",
-    "field": "Wearable diagnostics",
-    "definition": "A patch or sensor worn on the skin that collects sweat and continuously measures molecules in it (electrolytes, lactate, hormones, proteins) to track health without a blood draw.",
+    "term": "PCCT",
+    "full": "Photon-Counting Computed Tomography",
+    "fr": "Photon-counting CT scanner",
+    "field": "Imaging / detectors",
+    "definition": "A CT scanner whose detector counts the X-ray photons one by one and measures each one's energy, instead of simply summing the light they produce.",
     "parts": [
-      { "label": "Microfluidics", "role": "collection: tiny channels carry fresh sweat to the sensor" },
-      { "label": "Recognition element", "role": "detection: an enzyme, aptamer or DNA probe that reacts only to the target molecule" },
-      { "label": "Electronics & algorithm", "role": "readout: the signal is converted, transmitted and interpreted as trends" }
+      { "label": "Semiconductor (CdTe, CZT, silicon)", "role": "converts each X-ray photon directly into an electric charge" },
+      { "label": "Energy thresholds", "role": "sort each photon by energy level (several X-ray 'colors')" },
+      { "label": "Spectral reconstruction", "role": "builds high-resolution material-specific images (iodine, calcium…)" }
     ],
     "how": [
-      { "n": "1", "h": "Collection", "t": "Sweat secreted under the patch is drawn by capillary action into microchannels, avoiding evaporation and mixing with old sweat." },
-      { "n": "2", "h": "Detection", "t": "Biosensors, often electrochemical or DNA-based, turn the presence of a marker (sodium, lactate, cortisol…) into an electrical signal, even at very low concentrations." },
-      { "n": "3", "h": "Interpretation", "t": "The signal is sent to an app where predictive models track trends and raise an alert on abnormal patterns." }
+      { "n": "1", "h": "Direct conversion", "t": "The X-ray photon hits the semiconductor and creates electron-hole pairs in proportion to its energy, with no scintillator in between." },
+      { "n": "2", "h": "Counting and sorting", "t": "Each pulse above a threshold increments a counter: the detector knows how many photons arrived and in which energy band." },
+      { "n": "3", "h": "Multi-energy images", "t": "The electronics eliminate electronic noise; software combines the bands into sharper images at lower radiation and contrast dose." }
     ],
-    "why": "After glucose and heart rate, sweat chemistry is the next frontier for wearables: a consumer market (sport, hydration) that serves as a launchpad toward higher-value medical indications (high-risk pregnancy, kidney, stress). The hurdles — variable sweat rate, correlation with blood, clinical evidence — are also what separates gadgets from future reimbursed medical devices: diligence starts with clinical validation.",
+    "why": "Since the first clinical scanner was approved in 2021, all the majors (Siemens, GE, Canon, Philips with Novion) are moving to this detector generation: value is shifting to semiconductor materials, readout electronics and spectral software — building blocks where SMEs and startups (CZT, counting chips, compact scanners) can become suppliers or acquisition targets.",
     "startups": [
-      { "name": "MoleSense", "use": "EPFL spin-off: DNA-biosensor patch tracking hormones and inflammatory markers in sweat for high-risk pregnancies; backed by Venture Kick", "place": "Lausanne, Switzerland" },
-      { "name": "Onalabs", "use": "Chest-strap monitor with a disposable sweat sensor (lactate, hydration, electrolytes) developed with FC Barcelona athletes", "place": "Barcelona, Spain" },
-      { "name": "Epicore Biosystems", "use": "Sweat patches (Gx Sweat Patch with Gatorade, connected hydration monitoring); $26M Series B to expand into kidney and women's health biomarkers", "place": "Cambridge, United States" }
+      { "name": "MARS Bioimaging", "use": "Portable photon-counting extremity scanner, FDA 510(k) cleared in 2026, $15M Series A; Bracco installed one at its research center in Italy", "place": "Christchurch, New Zealand" },
+      { "name": "Advacam", "use": "Photon-counting detectors under CERN license (Timepix3) for spectral X-ray imaging and bio-imaging", "place": "Prague, Czechia" },
+      { "name": "Kromek", "use": "CZT detectors; development agreements for photon-counting CT and a CZT license to Siemens Healthineers for SPECT", "place": "Sedgefield, United Kingdom" }
     ],
     "sources": [
-      { "publisher": "EPFL", "title": "Smart sweat patch helps doctors monitor high-risk pregnancies", "url": "https://actu.epfl.ch/news/smart-sweat-patch-helps-doctors-monitor-high-risk/" },
-      { "publisher": "Northwestern University (INVO)", "title": "The Gx Sweat Patch for personalized hydration management", "url": "https://www.invo.northwestern.edu/innovates/projects/gx-sweat-patch.html" },
-      { "publisher": "MobiHealthNews", "title": "Epicore Biosystems scores $26M to expand sweat-sensing wearable technology", "url": "https://www.mobihealthnews.com/news/epicore-biosystems-scores-26m-expand-sweat-sensing-wearable-technology" }
+      { "publisher": "European Radiology", "title": "Photon-counting CT review (s00330-023-09545-9)", "url": "https://link.springer.com/content/pdf/10.1007/s00330-023-09545-9.pdf" },
+      { "publisher": "Radiology (RSNA)", "title": "Photon-counting detector CT review (radiol.240662)", "url": "https://pubs.rsna.org/doi/pdf/10.1148/radiol.240662" },
+      { "publisher": "Applied Radiology", "title": "MARS Bioimaging secures $15 million to expand spectral photon-counting CT imaging globally", "url": "https://www.appliedradiology.com/news/mars-bioimaging-secures-15-million-to-expand-spectral-photon-counting-ct-imaging-globally" },
+      { "publisher": "ADVACAM", "title": "Biomedical applications", "url": "https://advacam.com/application/biomedical/" }
     ]
   }
 }

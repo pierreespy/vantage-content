@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "words": [
+    {
+      "term": "PCCT",
+      "full": "Photon-Counting Computed Tomography",
+      "fr": "Photon-counting CT scanner",
+      "field": "Imaging / detectors",
+      "definition": "A CT scanner whose detector counts the X-ray photons one by one and measures each one's energy, instead of simply summing the light they produce.",
+      "parts": [
+        {
+          "label": "Semiconductor (CdTe, CZT, silicon)",
+          "role": "converts each X-ray photon directly into an electric charge"
+        },
+        {
+          "label": "Energy thresholds",
+          "role": "sort each photon by energy level (several X-ray 'colors')"
+        },
+        {
+          "label": "Spectral reconstruction",
+          "role": "builds high-resolution material-specific images (iodine, calcium…)"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Direct conversion",
+          "t": "The X-ray photon hits the semiconductor and creates electron-hole pairs in proportion to its energy, with no scintillator in between."
+        },
+        {
+          "n": "2",
+          "h": "Counting and sorting",
+          "t": "Each pulse above a threshold increments a counter: the detector knows how many photons arrived and in which energy band."
+        },
+        {
+          "n": "3",
+          "h": "Multi-energy images",
+          "t": "The electronics eliminate electronic noise; software combines the bands into sharper images at lower radiation and contrast dose."
+        }
+      ],
+      "why": "Since the first clinical scanner was approved in 2021, all the majors (Siemens, GE, Canon, Philips with Novion) are moving to this detector generation: value is shifting to semiconductor materials, readout electronics and spectral software — building blocks where SMEs and startups (CZT, counting chips, compact scanners) can become suppliers or acquisition targets.",
+      "startups": [
+        {
+          "name": "MARS Bioimaging",
+          "use": "Portable photon-counting extremity scanner, FDA 510(k) cleared in 2026, $15M Series A; Bracco installed one at its research center in Italy",
+          "place": "Christchurch, New Zealand"
+        },
+        {
+          "name": "Advacam",
+          "use": "Photon-counting detectors under CERN license (Timepix3) for spectral X-ray imaging and bio-imaging",
+          "place": "Prague, Czechia"
+        },
+        {
+          "name": "Kromek",
+          "use": "CZT detectors; development agreements for photon-counting CT and a CZT license to Siemens Healthineers for SPECT",
+          "place": "Sedgefield, United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "European Radiology",
+          "title": "Photon-counting CT review (s00330-023-09545-9)",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00330-023-09545-9.pdf"
+        },
+        {
+          "publisher": "Radiology (RSNA)",
+          "title": "Photon-counting detector CT review (radiol.240662)",
+          "url": "https://pubs.rsna.org/doi/pdf/10.1148/radiol.240662"
+        },
+        {
+          "publisher": "Applied Radiology",
+          "title": "MARS Bioimaging secures $15 million to expand spectral photon-counting CT imaging globally",
+          "url": "https://www.appliedradiology.com/news/mars-bioimaging-secures-15-million-to-expand-spectral-photon-counting-ct-imaging-globally"
+        },
+        {
+          "publisher": "ADVACAM",
+          "title": "Biomedical applications",
+          "url": "https://advacam.com/application/biomedical/"
+        }
+      ],
+      "date": "2026-11-30",
+      "dateLong": "Nov 30, 2026"
+    },
     {
       "term": "CDSS",
       "full": "Clinical Decision Support System",
