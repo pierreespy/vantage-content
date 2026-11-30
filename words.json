@@ -2,6 +2,81 @@
   "generatedAt": "2026-11-30",
   "words": [
     {
+      "term": "IL-2 Mutein",
+      "full": "Interleukin-2 mutein (IL-2 mutée)",
+      "fr": "Interleukine-2 mutée",
+      "field": "Immunologie & cytokines",
+      "definition": "Une version modifiée de l'interleukine-2, messager naturel du système immunitaire, dont quelques mutations orientent l'action vers un seul type de lymphocytes : les T régulateurs qui calment l'auto-immunité, ou au contraire les T tueurs qui attaquent les tumeurs.",
+      "parts": [
+        {
+          "label": "Squelette IL-2",
+          "role": "la cytokine naturelle qui fait proliférer les lymphocytes T"
+        },
+        {
+          "label": "Mutations ciblées",
+          "role": "le réglage d'affinité : favoriser ou bloquer la chaîne alpha (CD25) du récepteur"
+        },
+        {
+          "label": "Fc ou anticorps porteur",
+          "role": "l'allongement de durée de vie, voire l'adressage vers une cible comme PD-1"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Ingénierie",
+          "t": "On mute l'IL-2 pour modifier sa liaison au récepteur : SIM0278, par exemple, perd de l'affinité pour les lymphocytes T effecteurs tout en gardant une forte affinité pour les Treg."
+        },
+        {
+          "n": "2",
+          "h": "Activation sélective",
+          "t": "Injectée sous la peau, la molécule stimule surtout la population visée, sans l'activation massive et toxique de l'IL-2 naturelle à forte dose."
+        },
+        {
+          "n": "3",
+          "h": "Rééquilibrage",
+          "t": "Dans l'auto-immunité, l'expansion des Treg freine l'inflammation (dermatite atopique, pelade) ; en oncologie, les versions biaisées vers CD8 renforcent l'attaque antitumorale."
+        }
+      ],
+      "why": "Après des décennies de toxicité limitant l'IL-2 à forte dose, les premières données de phase 2 dans la dermatite atopique relancent la classe : une seule plateforme peut viser plusieurs maladies auto-immunes, et les pharmas en quête d'alternatives aux anti-cytokines multiplient les licences. Les jeunes sociétés européennes qui maîtrisent l'ingénierie fine du récepteur sont des cibles naturelles de partenariat.",
+      "startups": [
+        {
+          "name": "Egle Therapeutics",
+          "use": "EGL-003, mutéine d'IL-2 biaisée vers la chaîne alpha pour activer les Treg, en phase 1 dans la dermatite atopique ; pipeline oncologie anti-CTLA-4-IL-2",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Anaveon",
+          "use": "ANV600, agoniste IL-2Rβγ adressé à PD-1 pour expandre les lymphocytes T CD8 effecteurs (données de phase 1 à l'ASCO 2026) ; recentrage sur l'immunologie",
+          "place": "Bâle, Suisse"
+        },
+        {
+          "name": "Synthekine",
+          "use": "STK-012, agoniste partiel de l'IL-2 biaisé α/β, en phase 2 randomisée SYNERGY-101 dans le cancer du poumon PD-L1 négatif",
+          "place": "Menlo Park, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "PharmaTimes",
+          "title": "Simcere and Almirall report phase 2 study success",
+          "url": "https://pharmatimes.com/news/simcere-and-almirall-report-phase-2-study-success/"
+        },
+        {
+          "publisher": "Simcere",
+          "title": "Simcere's IL-2 Mutant Fusion Protein SIM0278 Entered Phase II Clinical Trial Stage",
+          "url": "https://en.simcere.com/news/detail.aspx?mtt=1541"
+        },
+        {
+          "publisher": "BioSpace (communiqué Anaveon)",
+          "title": "Anaveon Reports Clinical Benefit of ANV600 in the EXPAND-1 Phase 1 Clinical Trial at ASCO 2026 and Actively Seeks Partners for its Legacy Oncology Portfolio",
+          "url": "https://www.biospace.com/press-releases/anaveon-reports-clinical-benefit-of-anv600-in-the-expand-1-phase-1-clinical-trial-at-asco-2026-and-actively-seeks-partners-for-its-legacy-oncology-portfolio"
+        }
+      ],
+      "date": "2026-11-30",
+      "dateLong": "30 nov. 2026"
+    },
+    {
       "term": "PCCT",
       "full": "Photon-Counting Computed Tomography",
       "fr": "Scanner à comptage de photons",

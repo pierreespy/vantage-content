@@ -2,6 +2,81 @@
   "generatedAt": "2026-11-30",
   "words": [
     {
+      "term": "IL-2 Mutein",
+      "full": "Interleukin-2 mutein (mutated IL-2)",
+      "fr": "Mutated interleukin-2",
+      "field": "Immunology & cytokines",
+      "definition": "An engineered version of interleukin-2, a natural immune messenger, in which a few mutations steer its action toward a single type of lymphocyte: regulatory T cells that calm autoimmunity, or conversely killer T cells that attack tumors.",
+      "parts": [
+        {
+          "label": "IL-2 backbone",
+          "role": "the natural cytokine that makes T cells proliferate"
+        },
+        {
+          "label": "Targeted mutations",
+          "role": "the affinity dial: favor or block the receptor's alpha chain (CD25)"
+        },
+        {
+          "label": "Fc or carrier antibody",
+          "role": "extends half-life, or even targets the molecule to a marker such as PD-1"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Engineering",
+          "t": "IL-2 is mutated to change how it binds its receptor: SIM0278, for example, loses affinity for effector T cells while keeping high affinity for Tregs."
+        },
+        {
+          "n": "2",
+          "h": "Selective activation",
+          "t": "Injected under the skin, the molecule mainly stimulates the targeted population, without the massive, toxic activation of high-dose natural IL-2."
+        },
+        {
+          "n": "3",
+          "h": "Rebalancing",
+          "t": "In autoimmunity, expanding Tregs dampens inflammation (atopic dermatitis, alopecia areata); in oncology, CD8-biased versions strengthen the antitumor attack."
+        }
+      ],
+      "why": "After decades in which toxicity confined IL-2 to high-dose niches, the first Phase 2 data in atopic dermatitis are reviving the class: a single platform can target several autoimmune diseases, and pharma companies seeking alternatives to anti-cytokine drugs keep licensing assets. Young European companies with fine control of receptor engineering are natural partnering targets.",
+      "startups": [
+        {
+          "name": "Egle Therapeutics",
+          "use": "EGL-003, an alpha-biased IL-2 mutein that activates Tregs, in Phase 1 for atopic dermatitis; oncology pipeline including an anti-CTLA-4-IL-2 fusion",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Anaveon",
+          "use": "ANV600, a PD-1-targeted IL-2Rβγ agonist that expands effector CD8 T cells (Phase 1 data at ASCO 2026); refocusing on immunology",
+          "place": "Basel, Switzerland"
+        },
+        {
+          "name": "Synthekine",
+          "use": "STK-012, an α/β-biased IL-2 partial agonist, in the randomized Phase 2 SYNERGY-101 trial in PD-L1-negative lung cancer",
+          "place": "Menlo Park, United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "PharmaTimes",
+          "title": "Simcere and Almirall report phase 2 study success",
+          "url": "https://pharmatimes.com/news/simcere-and-almirall-report-phase-2-study-success/"
+        },
+        {
+          "publisher": "Simcere",
+          "title": "Simcere's IL-2 Mutant Fusion Protein SIM0278 Entered Phase II Clinical Trial Stage",
+          "url": "https://en.simcere.com/news/detail.aspx?mtt=1541"
+        },
+        {
+          "publisher": "BioSpace (Anaveon press release)",
+          "title": "Anaveon Reports Clinical Benefit of ANV600 in the EXPAND-1 Phase 1 Clinical Trial at ASCO 2026 and Actively Seeks Partners for its Legacy Oncology Portfolio",
+          "url": "https://www.biospace.com/press-releases/anaveon-reports-clinical-benefit-of-anv600-in-the-expand-1-phase-1-clinical-trial-at-asco-2026-and-actively-seeks-partners-for-its-legacy-oncology-portfolio"
+        }
+      ],
+      "date": "2026-11-30",
+      "dateLong": "Nov 30, 2026"
+    },
+    {
       "term": "PCCT",
       "full": "Photon-Counting Computed Tomography",
       "fr": "Photon-counting CT scanner",
