@@ -2,6 +2,86 @@
   "generatedAt": "2026-11-30",
   "words": [
     {
+      "term": "DCB0129",
+      "full": "Clinical Risk Management: its Application in the Manufacture of Health IT Systems",
+      "fr": "NHS clinical risk management standard for health software manufacturers",
+      "field": "Clinical safety & market access (NHS)",
+      "definition": "The mandatory standard in England requiring any maker of health software that can influence care to prove, with documentation, that it has identified and controlled the risks its product poses to patients.",
+      "parts": [
+        {
+          "label": "Clinical risk management system",
+          "role": "the governance: documented processes, competence and training, from the very start of development"
+        },
+        {
+          "label": "Hazard log",
+          "role": "the inventory: every harm scenario, its cause, its severity and the control that reduces it"
+        },
+        {
+          "label": "Clinical safety case report",
+          "role": "the proof: the report signed off by a Clinical Safety Officer and handed to the deploying organisation"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Analyse",
+          "t": "From the design stage, the manufacturer lists possible clinical hazards (missing information, wrong patient, misheard dose) and assesses their risk."
+        },
+        {
+          "n": "2",
+          "h": "Control and document",
+          "t": "It puts mitigations in place, records everything in the hazard log and has the case signed off by its Clinical Safety Officer."
+        },
+        {
+          "n": "3",
+          "h": "Hand over and monitor",
+          "t": "The buying organisation relies on this case for its own assessment under the sister standard DCB0160, and the manufacturer keeps monitoring risk after deployment."
+        }
+      ],
+      "why": "Without DCB0129 compliance, software cannot be placed on the NHS market: it is an entry ticket, and therefore a due diligence item for any investor in a startup targeting the UK. The standard is being overhauled (consultation from June 29 to September 11, 2026) to account for AI decision support and machine learning, and the boom in AI scribes is turning safety evidence into a market of its own, from clinical safety consulting to independent model evaluation.",
+      "startups": [
+        {
+          "name": "TORTUS",
+          "use": "Ambient voice technology certified UKCA Class IIa; supports hospitals with DCB0129/DCB0160 sign-off and shares its hazard logs with CCIOs",
+          "place": "United Kingdom"
+        },
+        {
+          "name": "DeepInfinity",
+          "use": "AI scribe registered with the MHRA as Class I medical device software; runs a DCB0129 clinical risk management system with a named Clinical Safety Officer, hazard log and clinical safety case report",
+          "place": "Ilford, United Kingdom"
+        },
+        {
+          "name": "DigiSafe",
+          "use": "Clinical safety consultancy: hazard logs and DCB0129 cases for manufacturers, DCB0160 assessments for ICBs and trusts, fractional Clinical Safety Officers",
+          "place": "Tadcaster, United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NHS Innovation Service (AI and Digital Regulations Service)",
+          "title": "Complying with NHS Digital clinical risk management standards",
+          "url": "https://digitalregulations.innovation.nhs.uk/regulations-and-guidance-for-developers/all-developers-guidance/complying-with-nhs-digital-clinical-risk-management-standards/"
+        },
+        {
+          "publisher": "NHS England",
+          "title": "National review of clinical risk management standards DCB0129 and DCB0160",
+          "url": "https://www.engage.england.nhs.uk/patient-safety/national-review-of-clinical-risk-management-standa/"
+        },
+        {
+          "publisher": "TORTUS",
+          "title": "NHS Trusts - TORTUS",
+          "url": "https://tortus.ai/hospitals"
+        },
+        {
+          "publisher": "DeepInfinity",
+          "title": "Regulatory & Clinical Safety - DeepInfinity",
+          "url": "https://deepinfinity.ai/regulatory"
+        }
+      ],
+      "date": "2026-11-30",
+      "dateLong": "Nov 30, 2026"
+    },
+    {
       "term": "IL-2 Mutein",
       "full": "Interleukin-2 mutein (mutated IL-2)",
       "fr": "Mutated interleukin-2",

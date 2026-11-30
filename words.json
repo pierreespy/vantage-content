@@ -2,6 +2,86 @@
   "generatedAt": "2026-11-30",
   "words": [
     {
+      "term": "DCB0129",
+      "full": "Clinical Risk Management: its Application in the Manufacture of Health IT Systems",
+      "fr": "Norme NHS de gestion du risque clinique pour les éditeurs de logiciels de santé",
+      "field": "Sécurité clinique & accès au marché (NHS)",
+      "definition": "La norme obligatoire en Angleterre qui impose à tout éditeur d'un logiciel de santé capable d'influencer les soins de prouver, documents à l'appui, qu'il a identifié et maîtrisé les risques que son produit fait courir aux patients.",
+      "parts": [
+        {
+          "label": "Système de gestion du risque clinique",
+          "role": "la gouvernance : processus, compétences et formation documentés, dès le début du développement"
+        },
+        {
+          "label": "Journal des dangers (hazard log)",
+          "role": "l'inventaire : chaque scénario de préjudice, sa cause, sa gravité et la mesure qui le réduit"
+        },
+        {
+          "label": "Dossier de sécurité clinique",
+          "role": "la preuve : le rapport signé par un Clinical Safety Officer, remis à l'établissement qui déploie"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Analyser",
+          "t": "Dès la conception, l'éditeur recense les dangers cliniques possibles (information manquante, mauvais patient, dose mal transcrite) et évalue leur risque."
+        },
+        {
+          "n": "2",
+          "h": "Maîtriser et documenter",
+          "t": "Il met en place des mesures de réduction, consigne tout dans le journal des dangers et fait valider le dossier par son Clinical Safety Officer."
+        },
+        {
+          "n": "3",
+          "h": "Transmettre et suivre",
+          "t": "L'établissement acheteur s'appuie sur ce dossier pour sa propre évaluation au titre de la norme sœur DCB0160, et l'éditeur continue de surveiller le risque après le déploiement."
+        }
+      ],
+      "why": "Sans conformité DCB0129, un logiciel ne peut pas être mis sur le marché du NHS : c'est un ticket d'entrée, et donc un point de due diligence pour tout investisseur dans une startup visant le marché britannique. La norme est en cours de refonte (consultation du 29 juin au 11 septembre 2026) pour tenir compte de l'IA d'aide à la décision et de l'apprentissage automatique, et l'explosion des scribes IA fait de la preuve de sécurité un marché en soi, du conseil en sécurité clinique à l'évaluation indépendante des modèles.",
+      "startups": [
+        {
+          "name": "TORTUS",
+          "use": "Transcription vocale ambiante certifiée UKCA classe IIa ; accompagne les hôpitaux dans la validation DCB0129/DCB0160 et fournit ses journaux des dangers aux CCIO",
+          "place": "Royaume-Uni"
+        },
+        {
+          "name": "DeepInfinity",
+          "use": "Scribe IA enregistré auprès de la MHRA comme logiciel dispositif médical de classe I ; applique un système de gestion du risque clinique DCB0129 avec Clinical Safety Officer nommé, journal des dangers et dossier de sécurité clinique",
+          "place": "Ilford, Royaume-Uni"
+        },
+        {
+          "name": "DigiSafe",
+          "use": "Conseil en sécurité clinique : journaux des dangers et dossiers DCB0129 pour les éditeurs, évaluations DCB0160 pour les ICB et trusts, Clinical Safety Officer à temps partagé",
+          "place": "Tadcaster, Royaume-Uni"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NHS Innovation Service (AI and Digital Regulations Service)",
+          "title": "Complying with NHS Digital clinical risk management standards",
+          "url": "https://digitalregulations.innovation.nhs.uk/regulations-and-guidance-for-developers/all-developers-guidance/complying-with-nhs-digital-clinical-risk-management-standards/"
+        },
+        {
+          "publisher": "NHS England",
+          "title": "National review of clinical risk management standards DCB0129 and DCB0160",
+          "url": "https://www.engage.england.nhs.uk/patient-safety/national-review-of-clinical-risk-management-standa/"
+        },
+        {
+          "publisher": "TORTUS",
+          "title": "NHS Trusts - TORTUS",
+          "url": "https://tortus.ai/hospitals"
+        },
+        {
+          "publisher": "DeepInfinity",
+          "title": "Regulatory & Clinical Safety - DeepInfinity",
+          "url": "https://deepinfinity.ai/regulatory"
+        }
+      ],
+      "date": "2026-11-30",
+      "dateLong": "30 nov. 2026"
+    },
+    {
       "term": "IL-2 Mutein",
       "full": "Interleukin-2 mutein (IL-2 mutée)",
       "fr": "Interleukine-2 mutée",
