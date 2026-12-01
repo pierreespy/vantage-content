@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-01",
   "words": [
     {
+      "term": "SaMD",
+      "full": "Software as a Medical Device",
+      "fr": "Software as a medical device",
+      "field": "Regulation & market access",
+      "definition": "Software that on its own fulfils a medical purpose, such as helping to diagnose or decide on treatment, without being part of a hardware medical device, and is therefore regulated as a medical device.",
+      "parts": [
+        {
+          "label": "Intended purpose",
+          "role": "the scope: what the software does, for which patients, by which users and in what setting"
+        },
+        {
+          "label": "Standalone software",
+          "role": "independence: it runs on a smartphone, a computer or the cloud, without being built into a medical device"
+        },
+        {
+          "label": "Risk class",
+          "role": "the bar: the higher the risk, the heavier the safety and performance evidence required"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Define the purpose",
+          "t": "The manufacturer writes a precise intended purpose statement; this is what makes the software a medical device and drives every regulatory requirement that follows."
+        },
+        {
+          "n": "2",
+          "h": "Classify and prove",
+          "t": "The intended purpose determines the software's risk level and therefore the safety and performance evidence that must be provided."
+        },
+        {
+          "n": "3",
+          "h": "Certify",
+          "t": "A notified body audits the file before CE marking: DERM, Skin Analytics' AI, was certified Class III, the highest class under the MDR, by Scarlet NB."
+        }
+      ],
+      "why": "According to the FDA, use of software as a medical device keeps growing, across smartphones, off-the-shelf platforms and virtual networks. For an investor, SaMD status and the class obtained are as much a moat as a cost: Skin Analytics' Class III lets it make autonomous decisions in NHS pathways, while Tandem Health's Class IIa underpins a rollout across 14 European countries. A poorly drafted intended purpose, by contrast, exposes a company to non-compliance, hence the importance of regulatory due diligence.",
+      "startups": [
+        {
+          "name": "Skin Analytics",
+          "use": "DERM skin cancer detection AI, CE-marked Class III under the MDR; used in 24 NHS hospitals with more than 230,000 patients assessed",
+          "place": "London, United Kingdom"
+        },
+        {
+          "name": "Tandem Health",
+          "use": "AI medical assistant (documentation, coding, decision support) certified as a Class IIa medical device under the MDR; used by about 10,000 care facilities in 14 European countries",
+          "place": "Stockholm, Sweden"
+        },
+        {
+          "name": "Femnov",
+          "use": "Developing software as a medical device to analyse transvaginal ultrasound for endometriosis detection; winner of Fundtruck 2026",
+          "place": "France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "U.S. Food and Drug Administration",
+          "title": "Software as a Medical Device (SaMD)",
+          "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd"
+        },
+        {
+          "publisher": "MHRA (GOV.UK)",
+          "title": "Crafting an intended purpose in the context of Software as a Medical Device (SaMD)",
+          "url": "https://www.gov.uk/government/publications/crafting-an-intended-purpose-in-the-context-of-software-as-a-medical-device-samd"
+        },
+        {
+          "publisher": "Skin Analytics (PR Newswire)",
+          "title": "The AI from Skin Analytics that caught 20,000 cancers in the UK is now certified for use on a standard smartphone",
+          "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260615EN83788"
+        },
+        {
+          "publisher": "kma Online",
+          "title": "Tandem Health verspricht Ärzten und Pflegenden eine Milliarde Stunden",
+          "url": "https://kma-online.de/aktuelles/it-digital-health/detail/ki-fuer-kliniken-telekom-investiert-in-tandem-health-56489"
+        }
+      ],
+      "date": "2026-12-01",
+      "dateLong": "Dec 1, 2026"
+    },
+    {
       "term": "PD-1×VEGF",
       "full": "PD-1 × VEGF bispecific antibody",
       "fr": "Anti-PD-1 and anti-VEGF bispecific antibody",
@@ -9213,91 +9293,6 @@
           "publisher": "BioSpace",
           "title": "Verdiva Bio presents preclinical data on investigational obesity drug candidates at the ADA 86th Scientific Sessions",
           "url": "https://www.biospace.com/press-releases/verdiva-bio-presents-preclinical-data-on-investigational-obesity-drug-candidates-at-the-american-diabetes-association-86th-scientific-sessions"
-        }
-      ],
-      "date": "2026-10-12",
-      "dateLong": "Oct 12, 2026"
-    },
-    {
-      "term": "SaMD",
-      "full": "Software as a Medical Device",
-      "fr": "Software as a medical device",
-      "field": "Regulatory & medical AI",
-      "definition": "Software that on its own, without being part of a hardware device, serves a medical purpose (helping diagnose, monitor or choose a treatment) and therefore needs a CE mark or FDA authorisation like any device.",
-      "parts": [
-        {
-          "label": "Medical purpose",
-          "role": "what makes it a device"
-        },
-        {
-          "label": "Risk class",
-          "role": "the level of scrutiny"
-        },
-        {
-          "label": "Clinical evidence",
-          "role": "the validation"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Qualify",
-          "t": "The software is shown to pursue a claimed medical purpose without being embedded in a hardware device."
-        },
-        {
-          "n": "2",
-          "h": "Certify",
-          "t": "A notified body assesses the file according to risk class (Class IIa for Scanvio Assist, assessed by TÜV SÜD)."
-        },
-        {
-          "n": "3",
-          "h": "Validate",
-          "t": "Clinical studies show real-world value, for example a randomised trial like PRECISE MDD for DeepPsy."
-        }
-      ],
-      "why": "For a VC, software copies at low marginal cost but the moat is regulatory: a CE mark or FDA clearance is a balance-sheet asset that can be sold to hardware makers, as Scanvio offers to ultrasound manufacturers.",
-      "startups": [
-        {
-          "name": "Scanvio Medical",
-          "use": "Scanvio Assist, AI guidance for endometriosis ultrasound; CE mark Class IIa under MDR in October 2026",
-          "place": "Switzerland"
-        },
-        {
-          "name": "DeepPsy",
-          "use": "EEG/ECG analysis software for depression; 500-patient randomised trial funded with CHF 1.99M by the SNSF",
-          "place": "Switzerland"
-        },
-        {
-          "name": "Brainomix",
-          "use": "e-Lung, CT-based quantification of pulmonary fibrosis, used in the Phase III INBUILD trial",
-          "place": "Oxford, UK"
-        },
-        {
-          "name": "Briya",
-          "use": "AIRE platform (AI and natural-language processing) that finds patients in imaging reports",
-          "place": "New York / Tel Aviv"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "U.S. FDA",
-          "title": "Software as a Medical Device (SaMD)",
-          "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd"
-        },
-        {
-          "publisher": "Startupticker.ch",
-          "title": "Scanvio Assist receives world's first CE mark for AI-assisted ultrasound in endometriosis",
-          "url": "https://startupticker.ch/index.php/en/news/scanvio-assist-receives-world-s-first-ce-mark-for-ai-assisted-ultrasound-in-endometriosis"
-        },
-        {
-          "publisher": "Startupticker.ch",
-          "title": "DeepPsy obtains CHF 1.99 million for four-year multicenter study",
-          "url": "https://startupticker.ch/en/news/deeppsy-s-obtains-chf-1-99-million-for-four-year-multicenter-study"
-        },
-        {
-          "publisher": "Medical Device Network",
-          "title": "AI use on existing radiology reports sees 360% rise in steatotic liver patient identification",
-          "url": "https://www.medicaldevice-network.com/news/ai-use-on-existing-radiology-reports-sees-360-rise-in-steatotic-liver-patient-identification/"
         }
       ],
       "date": "2026-10-12",

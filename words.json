@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-01",
   "words": [
     {
+      "term": "SaMD",
+      "full": "Software as a Medical Device",
+      "fr": "Logiciel dispositif médical",
+      "field": "Réglementaire & accès au marché",
+      "definition": "Un logiciel qui remplit à lui seul une finalité médicale, comme aider à diagnostiquer ou à décider d'une prise en charge, sans faire partie d'un appareil médical matériel, et qui est donc réglementé comme un dispositif médical.",
+      "parts": [
+        {
+          "label": "Finalité médicale (intended purpose)",
+          "role": "le périmètre : ce que fait le logiciel, pour quels patients, par quels utilisateurs et dans quel contexte"
+        },
+        {
+          "label": "Logiciel autonome",
+          "role": "l'indépendance : il tourne sur un smartphone, un ordinateur ou le cloud, sans être intégré à un appareil médical"
+        },
+        {
+          "label": "Classe de risque",
+          "role": "le niveau d'exigence : plus le risque est élevé, plus les preuves de sécurité et de performance attendues sont lourdes"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Définir la finalité",
+          "t": "L'éditeur rédige une déclaration de finalité précise ; c'est elle qui fait du logiciel un dispositif médical et qui conditionne toutes les exigences réglementaires suivantes."
+        },
+        {
+          "n": "2",
+          "h": "Classer et prouver",
+          "t": "La finalité détermine le niveau de risque du logiciel et donc les preuves de sécurité et de performance qu'il faudra apporter."
+        },
+        {
+          "n": "3",
+          "h": "Certifier",
+          "t": "Un organisme notifié audite le dossier avant le marquage CE : DERM, l'IA de Skin Analytics, a ainsi été certifiée en classe III, la plus élevée du règlement MDR, par Scarlet NB."
+        }
+      ],
+      "why": "Selon la FDA, l'usage des logiciels dispositifs médicaux ne cesse de croître, sur smartphones, plateformes du commerce ou réseaux virtuels. Pour un investisseur, le statut SaMD et la classe obtenue sont un fossé concurrentiel autant qu'un coût : la classe III de Skin Analytics l'autorise à rendre des décisions autonomes dans les parcours du NHS, la classe IIa de Tandem Health accompagne un déploiement dans 14 pays européens. Une finalité mal rédigée expose au contraire à la non-conformité, d'où l'importance de la due diligence réglementaire.",
+      "startups": [
+        {
+          "name": "Skin Analytics",
+          "use": "IA de détection des cancers de la peau DERM, marquée CE classe III sous le MDR ; utilisée dans 24 hôpitaux du NHS et plus de 230 000 patients évalués",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "Tandem Health",
+          "use": "Assistant médical IA (documentation, codage, aide à la décision) certifié dispositif médical de classe IIa sous le MDR ; utilisé par environ 10 000 structures de soins dans 14 pays européens",
+          "place": "Stockholm, Suède"
+        },
+        {
+          "name": "Femnov",
+          "use": "Développe un logiciel dispositif médical d'analyse des échographies endovaginales pour détecter l'endométriose ; lauréate du Fundtruck 2026",
+          "place": "France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "U.S. Food and Drug Administration",
+          "title": "Software as a Medical Device (SaMD)",
+          "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd"
+        },
+        {
+          "publisher": "MHRA (GOV.UK)",
+          "title": "Crafting an intended purpose in the context of Software as a Medical Device (SaMD)",
+          "url": "https://www.gov.uk/government/publications/crafting-an-intended-purpose-in-the-context-of-software-as-a-medical-device-samd"
+        },
+        {
+          "publisher": "Skin Analytics (PR Newswire)",
+          "title": "The AI from Skin Analytics that caught 20,000 cancers in the UK is now certified for use on a standard smartphone",
+          "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260615EN83788"
+        },
+        {
+          "publisher": "kma Online",
+          "title": "Tandem Health verspricht Ärzten und Pflegenden eine Milliarde Stunden",
+          "url": "https://kma-online.de/aktuelles/it-digital-health/detail/ki-fuer-kliniken-telekom-investiert-in-tandem-health-56489"
+        }
+      ],
+      "date": "2026-12-01",
+      "dateLong": "1 déc. 2026"
+    },
+    {
       "term": "PD-1×VEGF",
       "full": "PD-1 × VEGF bispecific antibody (anticorps bispécifique PD-1×VEGF)",
       "fr": "Anticorps bispécifique anti-PD-1 et anti-VEGF",
@@ -9213,91 +9293,6 @@
           "publisher": "BioSpace",
           "title": "Verdiva Bio presents preclinical data on investigational obesity drug candidates at the ADA 86th Scientific Sessions",
           "url": "https://www.biospace.com/press-releases/verdiva-bio-presents-preclinical-data-on-investigational-obesity-drug-candidates-at-the-american-diabetes-association-86th-scientific-sessions"
-        }
-      ],
-      "date": "2026-10-12",
-      "dateLong": "12 oct. 2026"
-    },
-    {
-      "term": "SaMD",
-      "full": "Software as a Medical Device",
-      "fr": "Logiciel en tant que dispositif médical",
-      "field": "Réglementaire & IA médicale",
-      "definition": "Un logiciel qui, à lui seul et sans faire partie d'un appareil, remplit une finalité médicale (aider à diagnostiquer, surveiller ou choisir un traitement) et doit donc obtenir un marquage CE ou une autorisation FDA comme un dispositif.",
-      "parts": [
-        {
-          "label": "Finalité médicale",
-          "role": "ce qui en fait un dispositif"
-        },
-        {
-          "label": "Classe de risque",
-          "role": "le niveau d'exigence"
-        },
-        {
-          "label": "Preuve clinique",
-          "role": "la validation"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Qualifier",
-          "t": "On établit que le logiciel poursuit une finalité médicale revendiquée, sans être intégré à un appareil."
-        },
-        {
-          "n": "2",
-          "h": "Certifier",
-          "t": "Un organisme notifié évalue le dossier selon la classe de risque (classe IIa pour Scanvio Assist, évalué par TÜV SÜD)."
-        },
-        {
-          "n": "3",
-          "h": "Valider",
-          "t": "Des études cliniques montrent l'intérêt réel du logiciel, par exemple un essai randomisé comme PRECISE MDD pour DeepPsy."
-        }
-      ],
-      "why": "Pour un VC, le logiciel se copie à coût marginal faible mais la barrière est réglementaire : un marquage CE ou une clearance FDA est un actif au bilan, qui peut se vendre aux fabricants de machines, comme le propose Scanvio aux fabricants d'échographes.",
-      "startups": [
-        {
-          "name": "Scanvio Medical",
-          "use": "Scanvio Assist, IA de guidage de l'échographie de l'endométriose ; marquage CE classe IIa sous MDR en octobre 2026",
-          "place": "Suisse"
-        },
-        {
-          "name": "DeepPsy",
-          "use": "Logiciel d'analyse EEG/ECG pour la dépression ; essai randomisé de 500 patients financé à 1,99 M CHF par le FNS",
-          "place": "Suisse"
-        },
-        {
-          "name": "Brainomix",
-          "use": "e-Lung, quantification de la fibrose pulmonaire sur scanner, utilisée dans l'essai de phase III INBUILD",
-          "place": "Oxford, Royaume-Uni"
-        },
-        {
-          "name": "Briya",
-          "use": "Plateforme AIRE (IA et traitement du langage) qui repère des patients dans les comptes rendus d'imagerie",
-          "place": "New York / Tel Aviv"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "U.S. FDA",
-          "title": "Software as a Medical Device (SaMD)",
-          "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd"
-        },
-        {
-          "publisher": "Startupticker.ch",
-          "title": "Scanvio Assist receives world's first CE mark for AI-assisted ultrasound in endometriosis",
-          "url": "https://startupticker.ch/index.php/en/news/scanvio-assist-receives-world-s-first-ce-mark-for-ai-assisted-ultrasound-in-endometriosis"
-        },
-        {
-          "publisher": "Startupticker.ch",
-          "title": "DeepPsy obtains CHF 1.99 million for four-year multicenter study",
-          "url": "https://startupticker.ch/en/news/deeppsy-s-obtains-chf-1-99-million-for-four-year-multicenter-study"
-        },
-        {
-          "publisher": "Medical Device Network",
-          "title": "AI use on existing radiology reports sees 360% rise in steatotic liver patient identification",
-          "url": "https://www.medicaldevice-network.com/news/ai-use-on-existing-radiology-reports-sees-360-rise-in-steatotic-liver-patient-identification/"
         }
       ],
       "date": "2026-10-12",
