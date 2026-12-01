@@ -1,121 +1,104 @@
 {
-  "dateLong": "30 nov. 2026",
+  "dateLong": "1 déc. 2026",
   "ticker": [
-    { "company": "SCREENPOINT", "amount": "FDA (soumis)", "kind": "reg" },
-    { "company": "SIEMENS HEALTHINEERS", "amount": "FDA", "kind": "reg" },
-    { "company": "PHILIPS", "amount": "CE", "kind": "reg" },
-    { "company": "LIFCO", "amount": "Rachat", "kind": "mna" },
-    { "company": "ZHEJIANG UNIV.", "amount": "5/6 rémissions", "kind": "tech" },
-    { "company": "NANOVISION", "amount": "NMPA", "kind": "reg" }
+    { "company": "SAFEHEAL", "amount": "Inclusions ✓", "kind": "tech" },
+    { "company": "BIOMÉRIEUX", "amount": "CE IVDR", "kind": "reg" },
+    { "company": "ICOMETRIX", "amount": "510(k) soumise", "kind": "reg" },
+    { "company": "KALEIDEX", "amount": "Rachat", "kind": "mna" },
+    { "company": "AAP IMPLANTATE", "amount": "€2M", "kind": "lev" },
+    { "company": "PROFOUND", "amount": "RCT 12 mois ✓", "kind": "tech" }
   ],
   "lead": {
-    "kicker": "Soumission FDA · IA d'imagerie",
-    "title": "ScreenPoint Medical soumet à la FDA TRI5, une IA qui prédit le risque de cancer du sein à 5 ans à partir d'une simple mammographie, et lance sa plateforme cloud MammoCloud",
-    "deck": "Annoncé le 29 novembre au congrès RSNA de Chicago, TRI5 (Transpara Risk Index 5-year) calcule le risque de cancer du sein à cinq ans depuis une mammographie 2D ou 3D déjà réalisée, sans questionnaire ni examen supplémentaire ; sa 510(k) est en cours d'examen, appuyée sur une étude rétrospective menée sur six sites aux États-Unis et en Europe, et une étude indépendante publiée dans npj Digital Medicine sur 112 621 mammographies du NHS l'a classé premier de quatre algorithmes (les 14 % de mammographies au score le plus élevé concentraient 41,8 % des futurs cancers). La société néerlandaise lance en parallèle MammoCloud, qui héberge sa suite Transpara dans le cloud — Montefiore Nyack Hospital (New York) est parmi les premiers déployés : c'est le passage du « second lecteur » au dépistage personnalisé par le risque, quelques jours après la clearance d'un concurrent américain (Mammo Risk de DeepHealth).",
-    "company": "ScreenPoint Medical",
-    "sector": "Imagerie",
-    "pillar": "marche",
-    "signalType": "regulatory_milestone",
-    "strength": 3,
-    "url": "https://www.prnewswire.com/news-releases/screenpoint-expands-breast-ai-ecosystem-with-tri5-risk-assessment-and-mammocloud-302952114.html"
+    "kicker": "Essai pivot · Chirurgie digestive",
+    "title": "SafeHeal boucle en avance les inclusions de son essai pivot américain SAFE-3CV : Colovac, la gaine qui veut supprimer la stomie de protection après chirurgie colorectale, se rapproche de la FDA",
+    "deck": "La medtech parisienne a annoncé le 30 novembre avoir inclus les 108 patients de son étude IDE SAFE-3CV, menée dans 12 centres américains et 6 européens, « en avance sur le calendrier » ; les données seront comparées par score de propension à l'étude contrôle SH-SOC23 (stomie de dérivation), pour un total de 240 patients, en vue d'une soumission FDA présentée comme imminente. Colovac, gaine endoluminale souple déjà marquée CE sous MDR et désignée Breakthrough Device par la FDA, protège l'anastomose pendant environ 8 jours puis se retire par endoscopie — de quoi éviter aux patients une poche temporaire et, le plus souvent, une seconde opération : c'est l'étape qui précède l'ouverture du marché américain, et typiquement le moment où se prépare le tour de commercialisation.",
+    "company": "SafeHeal",
+    "sector": "MedTech",
+    "pillar": "innovation",
+    "signalType": "clinical_update",
+    "strength": 4,
+    "url": "https://www.prnewswire.com/news-releases/safeheal-announces-enrollment-completion-in-ide-study-of-colovac-anastomosis-protection-technology-302952912.html"
   },
   "milestone": {
-    "company": "Siemens Healthineers",
-    "milestone": "Clearance FDA",
-    "title": "La FDA autorise le Magnetom Free.XL, IRM 0,55 T de Siemens Healthineers conçue pour guider les gestes de radiologie interventionnelle",
-    "summary": "Annoncée le 29 novembre, la clearance porte sur une IRM à bas champ (0,55 tesla) dotée d'un tunnel évasé de 100 cm (80 cm à l'isocentre, contre 60 à 70 cm habituellement) et d'un isocentre surélevé pour faciliter les gestes à l'aiguille ; le bas champ réduit les artefacts autour des instruments métalliques et l'échauffement des tissus, et le logiciel myNeedle Companion planifie la trajectoire de l'aiguille en 3D, le tout avec reconstruction par IA Deep Resolve.",
-    "why": "Le groupe d'Erlangen fait du bas champ non plus une IRM « au rabais » mais un outil de bloc : guider biopsies et ablations sous IRM, sans rayons X, ouvre un marché que visent aussi des startups européennes de l'IRM accessible et de la robotique à l'aiguille.",
-    "place": "Erlangen",
-    "sector": "Imagerie",
+    "company": "bioMérieux",
+    "milestone": "Marquage CE IVDR",
+    "title": "bioMérieux obtient le marquage CE sous IVDR de VIDAS Aspergillus Galactomannan Ag, un test automatisé qui détecte un marqueur de l'aspergillose invasive en une heure",
+    "summary": "Annoncé le 30 novembre, le test VIDAS ASGM recherche le galactomannane, un antigène libéré par le champignon Aspergillus, sur les automates VIDAS déjà installés dans les laboratoires hospitaliers ; il est lancé en Europe après son marquage CE sous le règlement IVDR.",
+    "why": "L'aspergillose invasive est une infection fongique à forte mortalité chez les patients vulnérables (immunodéprimés, greffés, hématologie) : un résultat en une heure sur un automate de routine permet de démarrer plus tôt l'antifongique ciblé. C'est aussi un nouveau produit franchissant la barrière IVDR, devenue le principal goulet d'accès au marché européen du diagnostic.",
+    "place": "Marcy-l'Étoile",
+    "sector": "Diagnostics",
     "signalType": "regulatory_milestone",
-    "url": "https://www.dotmed.com/news/story/67048"
+    "url": "https://www.biomerieux.com/corp/en/journalists/press-releases/VIDAS-Galactomannan-invasive-aspergillosis-immunoassay.html"
+  },
+  "deal": {
+    "company": "Kaleidex",
+    "amount": "Non communiqué",
+    "round": "M&A",
+    "thesis": "Le sous-traitant medtech britannique Kaleidex (huit sociétés au Royaume-Uni, en Irlande et en Allemagne) rachète Hering & Schneider, injecteur plastique d'Erlangen fondé en 1994, et ajoute pour la première fois l'injection plastique à son offre, quelques mois après Meditec Source à Tuttlingen. La thèse : la consolidation des sous-traitants européens par des plateformes « buy-and-build » qui veulent offrir aux fabricants de dispositifs un guichet unique, du prototype à la série.",
+    "sector": "MedTech",
+    "url": "https://www.etmm-online.com/kaleidex-acquires-hering-schneider-injection-moulding-a-581a12744ade65afbab315c83890a469/"
   },
   "brefsEurope": [
-    {
-      "company": "Philips",
-      "place": "Amsterdam",
-      "sector": "Imagerie",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "Philips lance au RSNA SmartDiagnost, radiographie numérique marquée CE en attente de 510(k), et dévoile Novion, futur scanner modulaire spectral et à comptage de photons",
-      "summary": "Présenté le 29 novembre, SmartDiagnost (détecteurs sans fil, traitement d'image UNIQUE 2, collimation thoracique automatique, durée de vie annoncée de 20 ans) est marqué CE, sa clearance FDA étant en attente. Philips montre aussi Novion, plateforme CT modulaire « en développement, non commercialisée » qui doit réunir CT spectral et CT à comptage de photons et s'upgrader en salle : le néerlandais répond à Siemens, GE et Canon sur la nouvelle génération de détecteurs.",
-      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-smartdiagnost-a-premium-digital-radiography-system-for-today-s-radiology-teams.html"
-    },
-    {
-      "company": "Lifco",
-      "place": "Padoue",
-      "sector": "MedTech",
-      "pillar": "financement",
-      "signalType": "acquisition",
-      "strength": 5,
-      "title": "Le suédois Lifco rachète l'italien EG Medical, fabricant de plateaux pour instruments chirurgicaux",
-      "summary": "Annoncé le 27 novembre, le rachat de 100 % d'EG Medical (Villafranca Padovana, 32 salariés, environ 11,9 M€ de ventes en 2025) sera consolidé dans la division Dental de Lifco au quatrième trimestre ; le prix n'est pas communiqué. Un exemple de plus de l'appétit des acquéreurs en série pour les sous-traitants medtech de niche rentables — un débouché de sortie pour les PME industrielles du secteur.",
-      "url": "https://mfn.se/a/lifco/lifco-acquires-eg-medical-in-italy"
-    },
-    {
-      "company": "CHU d'Angers",
-      "place": "Angers",
-      "sector": "MedTech",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 2,
-      "title": "Le CHU d'Angers opère une trentaine de fractures complexes du bassin entièrement par endoscopie, une technique présentée comme une première mondiale",
-      "summary": "Mise au point par le Dr Guillaume David avec le laboratoire d'anatomie de l'Université d'Angers, l'approche passe par une seule petite incision, avec caméra miniature et instruments adaptés, pour réduire et fixer les fractures du cotyle par la face interne du bassin ; une trentaine de patients ont été opérés et la technique est désormais enseignée à Denver Health. Un terrain de jeu pour les fabricants d'instruments et d'implants de chirurgie orthopédique mini-invasive.",
-      "url": "https://angers-infos.fr/premiere-mondiale-au-chu-dangers-une-fracture-complexe-du-bassin-operee-entierement-par-endoscopie/"
-    }
+    { "company": "icometrix", "place": "Louvain", "sector": "Imagerie", "pillar": "marche",
+      "signalType": "regulatory_milestone", "strength": 3,
+      "title": "icometrix (GE HealthCare) soumet à la FDA deux extensions d'icobrain : lésions à bord paramagnétique dans la SEP et segmentation des tumeurs cérébrales",
+      "summary": "Annoncée le 29 novembre à la RSNA, la 510(k) couvre l'évaluation automatique des lésions à bord paramagnétique (PRL, marqueur d'inflammation chronique reconnu par les critères de McDonald 2024) sur séquences SWI et un nouveau rapport icobrain tm qui mesure les volumes tumoraux dans le temps. La pépite belge, rachetée par GE HealthCare en 2025, élargit l'IA d'IRM cérébrale au-delà de la volumétrie.",
+      "url": "https://www.biospace.com/press-releases/ge-healthcares-icometrix-aims-to-advance-multiple-sclerosis-assessment-and-tumor-segmentation-with-u-s-fda-510k-submission-of-expanded-icobrain-capabilities" },
+    { "company": "Philips", "place": "Amsterdam", "sector": "Imagerie", "pillar": "innovation",
+      "signalType": "regulatory_milestone", "strength": 3,
+      "title": "Philips dévoile BlueSeal XE Ultra, IRM 1,5 T « sans hélium » aux gradients les plus puissants de sa catégorie, 510(k) en cours",
+      "summary": "Présenté à la RSNA le 30 novembre, le système scellé (environ 7 litres d'hélium à vie) atteint 46 mT/m et 240 T/m/s et consomme jusqu'à 35 % d'électricité en moins pendant l'examen grâce à des gradients au carbure de silicium. Un comparable utile : la course au bas coût d'exploitation de l'IRM, terrain aussi des nouveaux entrants à bas champ.",
+      "url": "https://www.mpo-mag.com/breaking-news/rsna-2026-philips-unveils-highest-gradient-performance-helium-free-1-5t-mri/" },
+    { "company": "Universitätsmedizin Frankfurt", "place": "Francfort", "sector": "Cardio", "pillar": "marche",
+      "signalType": "early_partnership", "strength": 2,
+      "title": "Le CHU de Francfort ouvre un centre cardiaque de 30 M€ avec quatre salles de cathétérisme, un bloc hybride et un scanner à comptage photonique",
+      "summary": "Inauguré fin novembre et financé par le Land de Hesse, le Martin-Kaltenbach-Zentrum réunit sur plus de 1 000 m² cinq angiographes de nouvelle génération à traitement d'image assisté par IA et un CT à comptage photonique, fournis par Siemens Healthineers. Un exemple concret de l'équipement « tout-en-un » qui structure la demande hospitalière en cardiologie interventionnelle.",
+      "url": "https://www.medconweb.de/blog/kliniknews/universitaetsmedizin-frankfurt-eroeffnet-neues-herzzentrum/" },
+    { "company": "aap Implantate", "place": "Berlin", "sector": "MedTech", "pillar": "financement",
+      "signalType": "funding_round", "strength": 3,
+      "title": "aap Implantate lève environ 2 M€ via une augmentation de capital sursouscrite de 15 % pour financer sa croissance en traumatologie",
+      "summary": "Annoncée le 30 novembre, l'opération place les 1 486 563 actions nouvelles à 1,35 € ; le fabricant berlinois d'implants de traumatologie, qui développe aussi un revêtement antibactérien à l'argent breveté en cours d'homologation, renforce ses fonds propres pour ses nouveaux produits et ses ventes, notamment aux États-Unis via aap Implants Inc.",
+      "url": "https://www.finanzen.net/nachricht/aktien/eqs-news-aap-implantate-ag-schlie-t-barkapitalerh-hung-mit-bezugsrecht-erfolgreich-ab-16093785" }
   ],
   "brefsIntl": [
-    {
-      "company": "Université du Zhejiang",
-      "place": "Hangzhou",
-      "sector": "Neurotech",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 2,
-      "title": "DeepAxtiv, stimulation cérébrale profonde en boucle fermée, revendique 5 rémissions sur 6 patients atteints de dépression résistante",
-      "summary": "L'équipe de Wang Yueming, dont la société Hangzhou Qingshi Yongjun commercialise le système, annonce 100 % de réponse et 83 % de rémission, avec un effet en une à huit semaines grâce à un ciblage et un réglage automatiques de la stimulation à partir de l'activité cérébrale. Données non publiées, sans groupe contrôle : un signal à suivre pour les européens de la neuromodulation psychiatrique, pas encore une preuve.",
-      "url": "https://insidebci.com/news/2026-11-28-zhejiang-university-deepaxtiv-closed-loop-dbs-treatment-resistant-depression-six-patients/"
-    },
-    {
-      "company": "Nanovision",
-      "place": "Chine",
-      "sector": "Imagerie",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "Nanovision présente au RSNA CompoundEye 24 Pro, scanner CT à sources multiples fixes autorisé en classe III par la NMPA chinoise",
-      "summary": "Le « phased-array CT » remplace la rotation mécanique du tube par un balayage électronique de sources fixes et revendique une résolution spatiale de 0,165 mm ; il n'a pas d'autorisation hors de Chine. Un concurrent de rupture face aux architectures rotatives des leaders européens, à surveiller sur preuves cliniques indépendantes.",
-      "url": "https://www.prnewswire.com/news-releases/nanovision-brings-worlds-first-commercialized-phased-array-ct-to-rsna-2026-marking-a-new-era-in-ct-imaging-302952071.html"
-    }
+    { "company": "Profound Medical", "place": "Toronto", "sector": "MedTech", "pillar": "innovation",
+      "signalType": "clinical_update", "strength": 4,
+      "title": "Essai randomisé CAPTAIN à 12 mois : l'ablation TULSA guidée par IRM préserve mieux continence et érection que la prostatectomie robotique",
+      "summary": "Présenté à la RSNA le 30 novembre sur 211 patients randomisés dans 23 centres (États-Unis, Canada, Europe) : 91 % de continence sans protection à 12 mois contre 55 % après prostatectomie robotique, et 60 % contre 32 % sur le critère combiné continence + érection. Premier essai de niveau 1 à défier frontalement le robot dans le cancer de la prostate localisé — un signal pour toutes les thérapies focales.",
+      "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/captain-level-1-randomized-trial-profounds-tulsa-procedure-achieves-primary-safety-endpoint-with-superior-12-month-continence-and-erectile-function-versus-robotic-radical-prostatectomy-and-comparable-histological-outcomes/2480527" },
+    { "company": "Harrison.ai", "place": "Sydney", "sector": "Imagerie", "pillar": "marche",
+      "signalType": "regulatory_milestone", "strength": 4,
+      "title": "Harrison.ai obtient la désignation Breakthrough Device de la FDA pour un logiciel qui rédige des brouillons de comptes rendus de radiologie",
+      "summary": "Annoncée le 30 novembre, la désignation vise un outil bâti sur ses modèles de fondation qui croise l'image, les examens antérieurs et l'historique clinique pour proposer un compte rendu que le radiologue relit et valide ; une étude pilote rapporte 49 % de temps de lecture en moins. Le « draft reporting » génératif entre dans le circuit réglementaire, un précédent pour les acteurs européens de l'IA d'imagerie.",
+      "url": "https://www.01net.it/harrison-ai-receives-fda-breakthrough-device-designation-for-foundation-model-based-draft-radiology-reporting/" }
   ],
   "word": {
-    "term": "PCCT",
-    "full": "Photon-Counting Computed Tomography",
-    "fr": "Scanner à comptage de photons",
-    "field": "Imagerie / détecteurs",
-    "definition": "Un scanner dont le détecteur compte un par un les photons X qui le traversent et mesure l'énergie de chacun, au lieu de simplement additionner la lumière qu'ils produisent.",
+    "term": "Breakthrough Device",
+    "full": "FDA Breakthrough Devices Program",
+    "fr": "Désignation « dispositif innovant de rupture » de la FDA",
+    "field": "Réglementaire & accès au marché",
+    "definition": "Un statut accordé par la FDA à un dispositif médical qui promet de mieux traiter ou diagnostiquer une maladie mortelle ou irréversiblement invalidante, et qui lui ouvre un dialogue privilégié et un examen prioritaire avec l'agence.",
     "parts": [
-      { "label": "Semi-conducteur (CdTe, CZT, silicium)", "role": "transforme chaque photon X directement en charge électrique" },
-      { "label": "Seuils d'énergie", "role": "trient chaque photon par niveau d'énergie (plusieurs « couleurs » de rayons X)" },
-      { "label": "Reconstruction spectrale", "role": "fabrique des images par matériau (iode, calcium…) à haute résolution" }
+      { "label": "Critère principal", "role": "une maladie mortelle ou irréversiblement invalidante, mieux prise en charge" },
+      { "label": "Critère de rupture", "role": "techno nouvelle, absence d'alternative ou avantage net sur l'existant" },
+      { "label": "Avantages", "role": "« sprints » avec la FDA, revue prioritaire, échanges interactifs" }
     ],
     "how": [
-      { "n": "1", "h": "Conversion directe", "t": "Le photon X frappe le semi-conducteur et crée des paires électron-trou en nombre proportionnel à son énergie, sans passer par un scintillateur." },
-      { "n": "2", "h": "Comptage et tri", "t": "Chaque impulsion dépassant un seuil incrémente un compteur : le détecteur sait combien de photons sont arrivés et dans quelle bande d'énergie." },
-      { "n": "3", "h": "Images multi-énergie", "t": "L'électronique élimine le bruit électronique ; le logiciel combine les bandes pour des images plus fines, à dose et à produit de contraste réduits." }
+      { "n": "1", "h": "Demande", "t": "La société dépose une Q-Submission dédiée, souvent avant tout essai pivot, en démontrant que son dispositif remplit les deux critères." },
+      { "n": "2", "h": "Accompagnement", "t": "Une fois désignée, elle peut négocier avec la FDA son plan de données et son protocole clinique (IDE), avec des réponses plus rapides." },
+      { "n": "3", "h": "Revue prioritaire", "t": "La soumission finale (510(k), De Novo ou PMA) est examinée en priorité ; la désignation n'abaisse pas pour autant le niveau de preuve exigé." }
     ],
-    "why": "Après le premier scanner clinique autorisé en 2021, tous les grands (Siemens, GE, Canon, Philips avec Novion) basculent vers cette génération de détecteurs : la valeur se déplace vers les matériaux semi-conducteurs, l'électronique de lecture et les logiciels spectraux — des briques où des PME et startups (CZT, puces de comptage, scanners compacts) peuvent devenir fournisseurs ou cibles de rachat.",
+    "why": "Pour un investisseur, c'est un signal faible de premier ordre : la FDA reconnaît un besoin médical fort, le chemin réglementaire se dérisque et le calendrier de sortie se raccourcit. Avec 1 320 désignations accordées mais seulement 210 autorisations de mise sur le marché (au 30 juin 2026), elle ne garantit rien : la valeur se crée quand l'essai pivot suit — exactement l'étape que SafeHeal vient de franchir.",
     "startups": [
-      { "name": "MARS Bioimaging", "use": "Scanner portable à comptage de photons pour les membres, clearance 510(k) FDA en 2026, Series A de 15 M$ ; Bracco en a installé un dans son centre de recherche en Italie", "place": "Christchurch, Nouvelle-Zélande" },
-      { "name": "Advacam", "use": "Détecteurs à comptage de photons sous licence CERN (Timepix3) pour l'imagerie X spectrale et le bio-imaging", "place": "Prague, Tchéquie" },
-      { "name": "Kromek", "use": "Détecteurs CZT ; accords de développement pour le CT à comptage de photons et licence CZT à Siemens Healthineers pour la SPECT", "place": "Sedgefield, Royaume-Uni" }
+      { "name": "SafeHeal", "use": "Colovac, gaine endoluminale qui protège l'anastomose colorectale, désignée Breakthrough ; inclusions de l'essai pivot IDE SAFE-3CV bouclées fin novembre 2026", "place": "Paris, France" },
+      { "name": "CorTec", "use": "Brain Interchange, interface cerveau-machine implantable en boucle fermée, désignée Breakthrough en avril 2026 pour la rééducation motrice après AVC", "place": "Fribourg-en-Brisgau, Allemagne" },
+      { "name": "Harrison.ai", "use": "Logiciel de brouillon de compte rendu de radiologie bâti sur ses modèles de fondation, désigné Breakthrough par la FDA le 30 novembre 2026", "place": "Sydney, Australie" }
     ],
     "sources": [
-      { "publisher": "European Radiology", "title": "Photon-counting CT review (s00330-023-09545-9)", "url": "https://link.springer.com/content/pdf/10.1007/s00330-023-09545-9.pdf" },
-      { "publisher": "Radiology (RSNA)", "title": "Photon-counting detector CT review (radiol.240662)", "url": "https://pubs.rsna.org/doi/pdf/10.1148/radiol.240662" },
-      { "publisher": "Applied Radiology", "title": "MARS Bioimaging secures $15 million to expand spectral photon-counting CT imaging globally", "url": "https://www.appliedradiology.com/news/mars-bioimaging-secures-15-million-to-expand-spectral-photon-counting-ct-imaging-globally" },
-      { "publisher": "ADVACAM", "title": "Biomedical applications", "url": "https://advacam.com/application/biomedical/" }
+      { "publisher": "FDA", "title": "Breakthrough Devices Program", "url": "https://www.fda.gov/medical-devices/how-study-and-market-your-device/breakthrough-devices-program" },
+      { "publisher": "PR Newswire", "title": "SafeHeal® Announces Enrollment Completion in IDE Study of Colovac® Anastomosis Protection Technology", "url": "https://www.prnewswire.com/news-releases/safeheal-announces-enrollment-completion-in-ide-study-of-colovac-anastomosis-protection-technology-302952912.html" },
+      { "publisher": "Medical Device Network", "title": "CorTec gains FDA breakthrough designation for stroke rehabilitation BCI", "url": "https://www.medicaldevice-network.com/news/cortec-gains-fda-breakthrough-designation-for-stroke-rehabilitation-bci/" },
+      { "publisher": "01net (communiqué Harrison.ai)", "title": "Harrison.ai Receives FDA Breakthrough Device Designation for Foundation Model Based Draft Radiology Reporting", "url": "https://www.01net.it/harrison-ai-receives-fda-breakthrough-device-designation-for-foundation-model-based-draft-radiology-reporting/" }
     ]
   }
 }
