@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-01",
   "words": [
     {
+      "term": "PD-1×VEGF",
+      "full": "PD-1 × VEGF bispecific antibody",
+      "fr": "Anti-PD-1 and anti-VEGF bispecific antibody",
+      "field": "Immuno-oncology",
+      "definition": "A single antibody that blocks both PD-1, the brake tumors pull to put T cells to sleep, and VEGF, the signal that lets them build new blood vessels.",
+      "parts": [
+        {
+          "label": "Anti-PD-1 arm",
+          "role": "the release: stops the tumor from disabling T cells"
+        },
+        {
+          "label": "Anti-VEGF (or VEGFR2) arm",
+          "role": "the blockade: cuts off the tumor's blood supply"
+        },
+        {
+          "label": "Tetravalent format",
+          "role": "the architecture: two binding sites per target to boost affinity for each"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Dual binding",
+          "t": "The antibody binds PD-1 on the surface of T cells and captures VEGF in the tumor; according to Summit, hitting both targets at once increases affinity for each."
+        },
+        {
+          "n": "2",
+          "h": "Immune wake-up",
+          "t": "Blocking PD-1 restores T cells' ability to recognize and destroy cancer cells, as Keytruda or Opdivo do."
+        },
+        {
+          "n": "3",
+          "h": "Vascular starvation",
+          "t": "Blocking VEGF reduces blood-vessel formation and may normalize tumor vasculature, which could ease combination with other treatments such as ADCs."
+        }
+      ],
+      "why": "Combining two separate drugs gave mixed results; bispecifics promise to do better in one molecule, and ivonescimab's win over Keytruda in HARMONi-3 validates the class. More than a dozen candidates are in the race, many of Chinese origin: licensing deals, ADC combinations and differentiated safety profiles (targeting VEGFR2 rather than VEGF, for instance) are the differentiation axes to watch.",
+      "startups": [
+        {
+          "name": "Ottimo Pharma",
+          "use": "Jankistomig, a PD-1×VEGFR2 bifunctional antibody designed to limit VEGF-related side effects; $140M Series A led by OrbiMed, Avoro and Samsara, now in the clinic",
+          "place": "London, UK / Boston"
+        },
+        {
+          "name": "Crescent Biopharma",
+          "use": "CR-001, a tetravalent PD-1×VEGF bispecific designed to replicate ivonescimab's pharmacology, in the ASCEND Phase 1/2 (up to 290 patients, sites in Europe) since February 2026",
+          "place": "Waltham, USA"
+        },
+        {
+          "name": "OncoC4",
+          "use": "Cesalatamig (AI-081), a tetravalent Fc-silenced PD-1/VEGF bispecific: 33% response rate at 10 mg/kg in anti-PD-(L)1-resistant lung cancer (SITC 2026)",
+          "place": "Rockville, USA"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BioPharma Dive",
+          "title": "Blocking PD-1 and VEGF: The bispecific cancer drugs that could best Keytruda",
+          "url": "https://www.biopharmadive.com/news/pd1-vegf-inhibitors-cancer-immunotherapy-bispecific-startups/741231/"
+        },
+        {
+          "publisher": "pharmaphorum",
+          "title": "Summit scales new heights on ivonescimab data",
+          "url": "https://pharmaphorum.com/news/summit-scales-new-heights-ivonescimab-data"
+        },
+        {
+          "publisher": "Stock Titan (Crescent Biopharma press release)",
+          "title": "Crescent Biopharma doses first patient in CR-001 trial",
+          "url": "https://www.stocktitan.net/news/CBIO/crescent-biopharma-announces-first-patient-dosed-in-ascend-phase-1-2-j48doaude73e.html"
+        },
+        {
+          "publisher": "BioSpace (OncoC4 press release)",
+          "title": "OncoC4 Reports Encouraging Phase 1/2 Data for Cesalatamig Monotherapy in Previously Treated Non-Small Cell Lung Cancer at SITC 2026",
+          "url": "https://www.biospace.com/press-releases/oncoc4-reports-encouraging-phase-1-2-data-for-cesalatamig-monotherapy-in-previously-treated-non-small-cell-lung-cancer-at-sitc-2026"
+        }
+      ],
+      "date": "2026-12-01",
+      "dateLong": "Dec 1, 2026"
+    },
+    {
       "term": "Breakthrough Device",
       "full": "FDA Breakthrough Devices Program",
       "fr": "FDA Breakthrough Device designation",

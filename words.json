@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-01",
   "words": [
     {
+      "term": "PD-1×VEGF",
+      "full": "PD-1 × VEGF bispecific antibody (anticorps bispécifique PD-1×VEGF)",
+      "fr": "Anticorps bispécifique anti-PD-1 et anti-VEGF",
+      "field": "Immuno-oncologie",
+      "definition": "Un seul anticorps qui bloque à la fois PD-1, le frein que les tumeurs actionnent pour endormir les lymphocytes T, et le VEGF, le signal qui leur permet de fabriquer de nouveaux vaisseaux sanguins.",
+      "parts": [
+        {
+          "label": "Bras anti-PD-1",
+          "role": "le déblocage : empêche la tumeur de neutraliser les lymphocytes T"
+        },
+        {
+          "label": "Bras anti-VEGF (ou VEGFR2)",
+          "role": "le blocus : coupe l'approvisionnement sanguin de la tumeur"
+        },
+        {
+          "label": "Format tétravalent",
+          "role": "l'architecture : deux sites de liaison par cible pour renforcer l'affinité sur chacune"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Double liaison",
+          "t": "L'anticorps se fixe sur PD-1 à la surface des lymphocytes T et capte le VEGF présent dans la tumeur ; selon Summit, viser les deux cibles en même temps augmente l'affinité pour chacune."
+        },
+        {
+          "n": "2",
+          "h": "Réveil immunitaire",
+          "t": "Le blocage de PD-1 rend aux lymphocytes T leur capacité à reconnaître et détruire les cellules cancéreuses, comme Keytruda ou Opdivo."
+        },
+        {
+          "n": "3",
+          "h": "Asphyxie vasculaire",
+          "t": "Le blocage du VEGF réduit la formation de vaisseaux et pourrait normaliser la vascularisation tumorale, ce qui faciliterait l'association avec d'autres traitements comme les ADC."
+        }
+      ],
+      "why": "Les associations de deux médicaments séparés avaient donné des résultats mitigés ; les bispécifiques promettent de faire mieux en une molécule, et la victoire d'ivonescimab sur Keytruda dans HARMONi-3 valide la classe. Plus d'une douzaine de candidats sont en course, beaucoup d'origine chinoise : les licences, les associations avec des ADC et les profils de tolérance différenciés (viser VEGFR2 plutôt que le VEGF, par exemple) deviennent les axes de différenciation à surveiller.",
+      "startups": [
+        {
+          "name": "Ottimo Pharma",
+          "use": "Jankistomig, anticorps bifonctionnel PD-1×VEGFR2 conçu pour limiter les effets indésirables liés au VEGF ; Series A de 140 M$ menée par OrbiMed, Avoro et Samsara, entré en clinique",
+          "place": "Londres, Royaume-Uni / Boston"
+        },
+        {
+          "name": "Crescent Biopharma",
+          "use": "CR-001, bispécifique tétravalent PD-1×VEGF conçu pour reproduire la pharmacologie d'ivonescimab, en phase 1/2 ASCEND (jusqu'à 290 patients, centres en Europe) depuis février 2026",
+          "place": "Waltham, États-Unis"
+        },
+        {
+          "name": "OncoC4",
+          "use": "Cesalatamig (AI-081), bispécifique tétravalent PD-1/VEGF à Fc silencieux : 33 % de réponses à la dose de 10 mg/kg dans le cancer du poumon résistant aux anti-PD-(L)1 (SITC 2026)",
+          "place": "Rockville, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BioPharma Dive",
+          "title": "Blocking PD-1 and VEGF: The bispecific cancer drugs that could best Keytruda",
+          "url": "https://www.biopharmadive.com/news/pd1-vegf-inhibitors-cancer-immunotherapy-bispecific-startups/741231/"
+        },
+        {
+          "publisher": "pharmaphorum",
+          "title": "Summit scales new heights on ivonescimab data",
+          "url": "https://pharmaphorum.com/news/summit-scales-new-heights-ivonescimab-data"
+        },
+        {
+          "publisher": "Stock Titan (communiqué Crescent Biopharma)",
+          "title": "Crescent Biopharma doses first patient in CR-001 trial",
+          "url": "https://www.stocktitan.net/news/CBIO/crescent-biopharma-announces-first-patient-dosed-in-ascend-phase-1-2-j48doaude73e.html"
+        },
+        {
+          "publisher": "BioSpace (communiqué OncoC4)",
+          "title": "OncoC4 Reports Encouraging Phase 1/2 Data for Cesalatamig Monotherapy in Previously Treated Non-Small Cell Lung Cancer at SITC 2026",
+          "url": "https://www.biospace.com/press-releases/oncoc4-reports-encouraging-phase-1-2-data-for-cesalatamig-monotherapy-in-previously-treated-non-small-cell-lung-cancer-at-sitc-2026"
+        }
+      ],
+      "date": "2026-12-01",
+      "dateLong": "1 déc. 2026"
+    },
+    {
       "term": "Breakthrough Device",
       "full": "FDA Breakthrough Devices Program",
       "fr": "Désignation « dispositif innovant de rupture » de la FDA",
