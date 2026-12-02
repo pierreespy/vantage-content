@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-02",
   "words": [
     {
+      "term": "P-CAB",
+      "full": "Potassium-Competitive Acid Blocker",
+      "fr": "Bloqueur acide compétitif du potassium",
+      "field": "Gastro-entérologie",
+      "definition": "Un médicament qui coupe la production d'acide de l'estomac en bloquant de façon réversible la pompe à protons à l'endroit où elle fixe le potassium, sans avoir besoin, comme les IPP, d'être activé par l'acide.",
+      "parts": [
+        {
+          "label": "Pompe H+/K+-ATPase",
+          "role": "la cible : l'enzyme des cellules pariétales qui sécrète l'acide dans l'estomac"
+        },
+        {
+          "label": "Site de liaison du potassium",
+          "role": "la serrure : le P-CAB s'y fixe à la place du potassium et bloque l'échange"
+        },
+        {
+          "label": "Molécule base faible",
+          "role": "la clé : elle se concentre dans les canalicules acides des cellules pariétales, où elle reste longtemps"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Accumulation",
+          "t": "Stable en milieu acide, la molécule n'a pas besoin d'enrobage gastro-résistant ; base faible, elle s'accumule dans les canalicules des cellules pariétales qui produisent l'acide."
+        },
+        {
+          "n": "2",
+          "h": "Blocage compétitif",
+          "t": "Elle se fixe de façon réversible et non covalente sur le site du potassium, sur les pompes actives comme au repos, alors que les IPP se lient de façon irréversible et seulement aux pompes actives."
+        },
+        {
+          "n": "3",
+          "h": "Contrôle rapide et stable",
+          "t": "L'acidité baisse dès les premières prises, quels que soient les repas et le profil génétique CYP2C19 du patient, là où les IPP demandent 3 à 5 jours pour atteindre leur plein effet."
+        }
+      ],
+      "why": "Le reflux est l'un des plus gros marchés de médecine générale, dominé par des IPP génériques qui laissent mal soignées les formes érosives sévères. Les P-CAB sont en train de prouver leur supériorité en tête-à-tête (HEEALING1 de Cinclus le 1er décembre, programme TRIUMpH du tegoprazan) et Voquezna (vonoprazan) est déjà vendu aux États-Unis dans le reflux érosif et non érosif comme contre H. pylori. La première génération (SCH28080, puis linaprazan, ex-AZD0865) avait été abandonnée, notamment pour toxicité hépatique : le promédicament de Cinclus montre qu'un actif délaissé peut être recyclé, avec des partenariats régionaux (Zentiva en Europe) pour financer la phase 3.",
+      "startups": [
+        {
+          "name": "Cinclus Pharma",
+          "use": "Linaprazan glurate, promédicament P-CAB : phase 3 HEEALING1 positive (85 % contre 59 % de cicatrisation des œsophagites sévères à 4 semaines), seconde phase 3 HEEALING2 prévue en 2027",
+          "place": "Stockholm, Suède"
+        },
+        {
+          "name": "Phathom Pharmaceuticals",
+          "use": "Commercialise Voquezna (vonoprazan) aux États-Unis dans l'œsophagite érosive, le reflux non érosif et H. pylori ; phase 3 en prise à la demande et phase 2 dans l'œsophagite à éosinophiles",
+          "place": "Florham Park, États-Unis"
+        },
+        {
+          "name": "Sebela Pharmaceuticals",
+          "use": "NDA déposée le 9 janvier 2026 pour le tegoprazan (licence de HK inno.N) dans trois indications du reflux, après le programme de phase 3 TRIUMpH (plus de 2 000 patients) ; décision attendue en janvier 2027",
+          "place": "Roswell, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Frontiers in Physiology (PMC)",
+          "title": "Potassium-competitive acid blockers and advances in the management of patients with acid-related diseases: a narrative review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12757290"
+        },
+        {
+          "publisher": "MFN (communiqué Cinclus Pharma)",
+          "title": "Cinclus Pharma Announces Positive Results from Phase III HEEALING1 Study of Linaprazan Glurate in Erosive GERD",
+          "url": "https://mfn.se/a/cincluspharma/cinclus-pharma-announces-positive-results-from-phase-iii-heealing1-study-of-linaprazan-glurate-in-erosive-gerd"
+        },
+        {
+          "publisher": "BioSpace (communiqué Sebela)",
+          "title": "Sebela Pharmaceuticals Announces Submission of New Drug Application to FDA for Tegoprazan for the Treatment of Gastroesophageal Reflux Disease",
+          "url": "https://www.biospace.com/press-releases/sebela-pharmaceuticals-announces-submission-of-new-drug-application-to-fda-for-tegoprazan-for-the-treatment-of-gastroesophageal-reflux-disease"
+        },
+        {
+          "publisher": "BioSpace (communiqué Phathom)",
+          "title": "Phathom Pharmaceuticals Highlights Breadth of Independent Vonoprazan Research at Digestive Disease Week 2026 Annual Meeting",
+          "url": "https://www.biospace.com/press-releases/phathom-pharmaceuticals-highlights-breadth-of-independent-vonoprazan-research-at-digestive-disease-week-2026-annual-meeting"
+        }
+      ],
+      "date": "2026-12-02",
+      "dateLong": "2 déc. 2026"
+    },
+    {
       "term": "Bioresorbable Scaffold",
       "full": "Bioresorbable Tissue Scaffold",
       "fr": "Échafaudage biorésorbable",

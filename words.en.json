@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-02",
   "words": [
     {
+      "term": "P-CAB",
+      "full": "Potassium-Competitive Acid Blocker",
+      "fr": "Potassium-competitive acid blocker",
+      "field": "Gastroenterology",
+      "definition": "A drug that shuts down stomach acid production by reversibly blocking the proton pump at the spot where it binds potassium, without needing to be activated by acid as PPIs do.",
+      "parts": [
+        {
+          "label": "H+/K+-ATPase pump",
+          "role": "the target: the parietal-cell enzyme that secretes acid into the stomach"
+        },
+        {
+          "label": "Potassium-binding site",
+          "role": "the lock: the P-CAB binds there instead of potassium and blocks the exchange"
+        },
+        {
+          "label": "Weak-base molecule",
+          "role": "the key: it concentrates in the acidic canaliculi of parietal cells, where it lingers"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Accumulation",
+          "t": "Stable in acid, the molecule needs no enteric coating; as a weak base, it accumulates in the canaliculi of the acid-producing parietal cells."
+        },
+        {
+          "n": "2",
+          "h": "Competitive blockade",
+          "t": "It binds reversibly and non-covalently to the potassium site, on both active and resting pumps, whereas PPIs bind irreversibly and only to active pumps."
+        },
+        {
+          "n": "3",
+          "h": "Fast, stable control",
+          "t": "Acidity drops from the first doses, regardless of meals and the patient's CYP2C19 genotype, whereas PPIs need 3 to 5 days to reach full effect."
+        }
+      ],
+      "why": "Reflux is one of primary care's biggest markets, dominated by generic PPIs that leave severe erosive disease poorly treated. P-CABs are now proving superiority head-to-head (Cinclus's HEEALING1 on December 1, tegoprazan's TRIUMpH program) and Voquezna (vonoprazan) is already sold in the US for erosive and non-erosive reflux and H. pylori. The first generation (SCH28080, then linaprazan, formerly AZD0865) was abandoned, notably over liver toxicity: Cinclus's prodrug shows a shelved asset can be recycled, with regional partnerships (Zentiva in Europe) helping fund Phase 3.",
+      "startups": [
+        {
+          "name": "Cinclus Pharma",
+          "use": "Linaprazan glurate, a P-CAB prodrug: positive Phase 3 HEEALING1 (85% vs 59% healing of severe esophagitis at 4 weeks), second Phase 3 HEEALING2 planned for 2027",
+          "place": "Stockholm, Sweden"
+        },
+        {
+          "name": "Phathom Pharmaceuticals",
+          "use": "Markets Voquezna (vonoprazan) in the US for erosive esophagitis, non-erosive reflux and H. pylori; Phase 3 in on-demand dosing and Phase 2 in eosinophilic esophagitis",
+          "place": "Florham Park, USA"
+        },
+        {
+          "name": "Sebela Pharmaceuticals",
+          "use": "Filed an NDA on January 9, 2026 for tegoprazan (licensed from HK inno.N) in three reflux indications, after the TRIUMpH Phase 3 program (over 2,000 patients); decision expected January 2027",
+          "place": "Roswell, USA"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Frontiers in Physiology (PMC)",
+          "title": "Potassium-competitive acid blockers and advances in the management of patients with acid-related diseases: a narrative review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12757290"
+        },
+        {
+          "publisher": "MFN (Cinclus Pharma press release)",
+          "title": "Cinclus Pharma Announces Positive Results from Phase III HEEALING1 Study of Linaprazan Glurate in Erosive GERD",
+          "url": "https://mfn.se/a/cincluspharma/cinclus-pharma-announces-positive-results-from-phase-iii-heealing1-study-of-linaprazan-glurate-in-erosive-gerd"
+        },
+        {
+          "publisher": "BioSpace (Sebela press release)",
+          "title": "Sebela Pharmaceuticals Announces Submission of New Drug Application to FDA for Tegoprazan for the Treatment of Gastroesophageal Reflux Disease",
+          "url": "https://www.biospace.com/press-releases/sebela-pharmaceuticals-announces-submission-of-new-drug-application-to-fda-for-tegoprazan-for-the-treatment-of-gastroesophageal-reflux-disease"
+        },
+        {
+          "publisher": "BioSpace (Phathom press release)",
+          "title": "Phathom Pharmaceuticals Highlights Breadth of Independent Vonoprazan Research at Digestive Disease Week 2026 Annual Meeting",
+          "url": "https://www.biospace.com/press-releases/phathom-pharmaceuticals-highlights-breadth-of-independent-vonoprazan-research-at-digestive-disease-week-2026-annual-meeting"
+        }
+      ],
+      "date": "2026-12-02",
+      "dateLong": "Dec 2, 2026"
+    },
+    {
       "term": "Bioresorbable Scaffold",
       "full": "Bioresorbable Tissue Scaffold",
       "fr": "Bioresorbable scaffold",
