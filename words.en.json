@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-02",
   "words": [
     {
+      "term": "CAC",
+      "full": "Computer-Assisted Coding",
+      "fr": "Computer-assisted medical coding",
+      "field": "Administrative AI & hospital reimbursement",
+      "definition": "Software that reads the clinical documentation of a hospital stay and automatically proposes the diagnosis and procedure codes that determine the hospital's payment, which a human coder then validates.",
+      "parts": [
+        {
+          "label": "Record reading (NLP / AI)",
+          "role": "extraction: understanding reports, letters and hospital information system data"
+        },
+        {
+          "label": "Coding classifications",
+          "role": "translation: converting clinical information into ICD-10 and procedure codes"
+        },
+        {
+          "label": "Human validation",
+          "role": "control: the coder or medical information department approves, corrects or rejects each suggestion"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Read",
+          "t": "The software analyses the documents and data in the record, relying on mappings between clinical terminologies and classifications (for example SNOMED CT to ICD-10)."
+        },
+        {
+          "n": "2",
+          "h": "Propose",
+          "t": "It presents candidate codes and flags uncoded diagnoses or missing evidence in the documentation."
+        },
+        {
+          "n": "3",
+          "h": "Validate",
+          "t": "The coder validates each suggestion before billing: at Calliora, medical controlling approves everything; newer tools aim to fully automate only simple cases."
+        }
+      ],
+      "why": "Coding directly drives hospital revenue, and the pressure is rising: in Germany, from 1 January 2027, a hospital with at least 80% of audited invoices left unchallenged faces a 5% audit rate, versus 20% or even 40% otherwise. Automation remains imperfect, though — an AMIA study measured 54.1% sensitivity for an NLP approach against roughly 76.3% projected for human coders — hence human-in-the-loop models. For a VC, it is a market with immediate ROI where European startups raise fast, like Parallel with a $20M Series A led by Index Ventures.",
+      "startups": [
+        {
+          "name": "Parallel",
+          "use": "AI agents that read the hospital-stay record, extract ICD-10 and procedure codes and enter them into the hospital's software; around 100 client facilities, $20M Series A led by Index Ventures",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Calliora",
+          "use": "AI software that checks hospital invoices by linking documentation, hospital IT data and coding to spot uncoded diagnoses and missing evidence; a double-digit number of hospitals across five German states, $6M round led by Bertelsmann Healthcare Investments and Redalpine",
+          "place": "Munich, Germany"
+        },
+        {
+          "name": "Recare",
+          "use": "Coding and MD audit management modules co-developed with Artemed, Evangelisches Krankenhaus Mettmann and the Alexianer group; raised up to €37M in January led by DNV",
+          "place": "Berlin, Germany"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "AMIA Annual Symposium Proceedings (PMC)",
+          "title": "Computer-Assisted Diagnostic Coding: Effectiveness of an NLP-based approach using SNOMED CT to ICD-10 mappings",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6371260"
+        },
+        {
+          "publisher": "kma Online",
+          "title": "MD-Prüfquote 2027 – Kliniken suchen Hilfe bei Softwareanbietern",
+          "url": "https://kma-online.de/aktuelles/it-digital-health/detail/calliora-recare-tiplu-und-dedalus-ki-in-der-abrechnung-56447"
+        },
+        {
+          "publisher": "The Next Web",
+          "title": "Parallel raises €20M to deploy AI agents for hospital administrative work across Europe",
+          "url": "https://thenextweb.com/news/parallel-hospital-ai-agents-20m-index-ventures"
+        },
+        {
+          "publisher": "TICsanté",
+          "title": "Parallel a signé avec une centaine d'hôpitaux pour déployer l'IA sur le codage médical",
+          "url": "https://www.ticsante.com/story?ID=8489"
+        }
+      ],
+      "date": "2026-12-02",
+      "dateLong": "Dec 2, 2026"
+    },
+    {
       "term": "P-CAB",
       "full": "Potassium-Competitive Acid Blocker",
       "fr": "Potassium-competitive acid blocker",

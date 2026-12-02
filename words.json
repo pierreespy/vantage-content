@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-02",
   "words": [
     {
+      "term": "CAC",
+      "full": "Computer-Assisted Coding",
+      "fr": "Codage médical assisté par ordinateur",
+      "field": "IA administrative & financement hospitalier",
+      "definition": "Un logiciel qui lit la documentation clinique d'un séjour et propose automatiquement les codes de diagnostics et d'actes qui déterminent le paiement de l'hôpital, qu'un codeur humain valide ensuite.",
+      "parts": [
+        {
+          "label": "Lecture du dossier (NLP / IA)",
+          "role": "l'extraction : comprendre comptes rendus, lettres et données du système d'information hospitalier"
+        },
+        {
+          "label": "Référentiels de codage",
+          "role": "la traduction : convertir l'information clinique en codes CIM-10 et en codes d'actes"
+        },
+        {
+          "label": "Validation humaine",
+          "role": "le contrôle : le codeur ou le département d'information médicale approuve, corrige ou rejette chaque proposition"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Lire",
+          "t": "Le logiciel analyse les documents et les données du dossier, en s'appuyant sur des correspondances entre terminologies cliniques et classifications (par exemple SNOMED CT vers CIM-10)."
+        },
+        {
+          "n": "2",
+          "h": "Proposer",
+          "t": "Il présente des codes candidats et signale les diagnostics non codés ou les preuves manquantes dans la documentation."
+        },
+        {
+          "n": "3",
+          "h": "Valider",
+          "t": "Le codeur valide chaque suggestion avant facturation : chez Calliora, le contrôle de gestion médicale approuve tout ; les outils plus récents visent à n'automatiser entièrement que les cas simples."
+        }
+      ],
+      "why": "Le codage conditionne directement les recettes hospitalières, et la pression monte : en Allemagne, à partir du 1er janvier 2027, un hôpital dont au moins 80 % des factures contrôlées ne sont pas contestées est audité à 5 %, contre 20 % voire 40 % sinon. L'automatisation reste toutefois imparfaite — une étude AMIA mesurait 54,1 % de sensibilité pour une approche NLP contre environ 76,3 % projetés pour des codeurs humains — d'où des modèles « humain dans la boucle ». Pour un VC, c'est un marché de ROI immédiat où des startups européennes lèvent vite, comme Parallel avec une Series A de 20 M$ menée par Index Ventures.",
+      "startups": [
+        {
+          "name": "Parallel",
+          "use": "Agents IA qui lisent le dossier du séjour, en extraient les codes CIM-10 et d'actes et les saisissent dans le logiciel de l'hôpital ; environ 100 établissements clients, Series A de 20 M$ menée par Index Ventures",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Calliora",
+          "use": "Logiciel d'IA qui contrôle les factures hospitalières en reliant documentation, données du SIH et codage pour repérer diagnostics non codés et preuves manquantes ; un nombre d'hôpitaux à deux chiffres dans cinq Länder, tour de 6 M$ mené par Bertelsmann Healthcare Investments et Redalpine",
+          "place": "Munich, Allemagne"
+        },
+        {
+          "name": "Recare",
+          "use": "Modules de codage et de gestion des contrôles du MD co-développés avec Artemed, l'Evangelisches Krankenhaus Mettmann et le groupe Alexianer ; jusqu'à 37 M€ levés en janvier sous la conduite de DNV",
+          "place": "Berlin, Allemagne"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "AMIA Annual Symposium Proceedings (PMC)",
+          "title": "Computer-Assisted Diagnostic Coding: Effectiveness of an NLP-based approach using SNOMED CT to ICD-10 mappings",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6371260"
+        },
+        {
+          "publisher": "kma Online",
+          "title": "MD-Prüfquote 2027 – Kliniken suchen Hilfe bei Softwareanbietern",
+          "url": "https://kma-online.de/aktuelles/it-digital-health/detail/calliora-recare-tiplu-und-dedalus-ki-in-der-abrechnung-56447"
+        },
+        {
+          "publisher": "The Next Web",
+          "title": "Parallel raises €20M to deploy AI agents for hospital administrative work across Europe",
+          "url": "https://thenextweb.com/news/parallel-hospital-ai-agents-20m-index-ventures"
+        },
+        {
+          "publisher": "TICsanté",
+          "title": "Parallel a signé avec une centaine d'hôpitaux pour déployer l'IA sur le codage médical",
+          "url": "https://www.ticsante.com/story?ID=8489"
+        }
+      ],
+      "date": "2026-12-02",
+      "dateLong": "2 déc. 2026"
+    },
+    {
       "term": "P-CAB",
       "full": "Potassium-Competitive Acid Blocker",
       "fr": "Bloqueur acide compétitif du potassium",
