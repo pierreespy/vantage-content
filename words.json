@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-02",
   "words": [
+    {
+      "term": "Bioresorbable Scaffold",
+      "full": "Bioresorbable Tissue Scaffold",
+      "fr": "Échafaudage biorésorbable",
+      "field": "Biomatériaux · Chirurgie reconstructrice",
+      "definition": "Une charpente poreuse en polymère, implantée dans le corps, qui guide la repousse des propres tissus du patient puis se dégrade et disparaît, sans laisser d'implant permanent.",
+      "parts": [
+        {
+          "label": "Polymère résorbable",
+          "role": "la matière, par exemple la polycaprolactone, qui se dégrade lentement dans l'organisme"
+        },
+        {
+          "label": "Architecture poreuse",
+          "role": "la charpente, souvent imprimée en 3D, qui donne la forme et laisse entrer cellules et vaisseaux"
+        },
+        {
+          "label": "Tissu du patient",
+          "role": "la graisse ou les cellules autologues qui colonisent la structure et la remplacent"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Implantation",
+          "t": "Le chirurgien place l'échafaudage dans la cavité à combler (par exemple après une tumorectomie), parfois rempli de la propre graisse de la patiente, en un seul geste."
+        },
+        {
+          "n": "2",
+          "h": "Colonisation",
+          "t": "Les tissus du patient pénètrent les pores, se vascularisent et reconstituent progressivement le volume, en quelques mois."
+        },
+        {
+          "n": "3",
+          "h": "Résorption",
+          "t": "Le polymère se dégrade (de l'ordre d'un an pour certains dispositifs) et laisse un tissu naturel, sans corps étranger ni chirurgie de retrait."
+        }
+      ],
+      "why": "C'est la promesse de la medtech régénérative : remplacer un implant permanent par une structure temporaire qui laisse place aux tissus du patient. La valeur se joue sur des preuves longues et un parcours d'implant de classe III : d'où l'intérêt des données à 5 ans de Tensive, qui vise un marquage CE en 2027, et de l'essai de BellaSeno en Australie. L'Europe aligne plusieurs startups indépendantes sur ce créneau, toutes avant leur premier marquage CE — la fenêtre classique pour entrer.",
+      "startups": [
+        {
+          "name": "Tensive",
+          "use": "REGENERA, échafaudage résorbable posé pendant la tumorectomie : 5 ans de suivi sans événement indésirable lié au dispositif, marquage CE visé en 2027",
+          "place": "Milan, Italie"
+        },
+        {
+          "name": "BellaSeno",
+          "use": "Échafaudages mammaires en polycaprolactone imprimés en 3D et remplis de graisse autologue : 30 patientes opérées en Australie sur deux essais à juillet 2026",
+          "place": "Leipzig, Allemagne"
+        },
+        {
+          "name": "Lattice Medical",
+          "use": "MAT(T)ISSE, chambre d'ingénierie tissulaire imprimée en 3D qui régénère le tissu adipeux en 3 à 6 mois puis se dégrade en un an ; financée par l'EIC Accelerator",
+          "place": "Loos, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "GlobeNewswire (via The Manila Times)",
+          "title": "Tensive reports 5 years follow-up from first-in-human clinical trial confirms REGENERA™ delivered natural breast reconstruction after lumpectomy",
+          "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/tensive-reports-5-years-follow-up-from-first-in-human-clinical-trial-confirms-regenera-delivered-natural-breast-reconstruction-after-lumpectomy/2480753"
+        },
+        {
+          "publisher": "3DPrint.com",
+          "title": "30 Women Have Had Breasts Restored with BellaSeno's Resorbable Scaffolds",
+          "url": "https://3dprint.com/328177/30-women-get-resorbable-breast-scaffolds/"
+        },
+        {
+          "publisher": "CORDIS — Commission européenne",
+          "title": "Breast self-reconstruction: The Promise of Breast Reconstruction with patients' own tissue",
+          "url": "https://cordis.europa.eu/project/id/190174063"
+        }
+      ],
+      "date": "2026-12-02",
+      "dateLong": "2 déc. 2026"
+    },
     {
       "term": "SaMD",
       "full": "Software as a Medical Device",
