@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-03",
   "words": [
     {
+      "term": "FHIR",
+      "full": "Fast Healthcare Interoperability Resources",
+      "fr": "Ressources d'interopérabilité rapide en santé (standard HL7)",
+      "field": "Interopérabilité & infrastructure de données de santé",
+      "definition": "Un standard de HL7 qui découpe l'information médicale en briques normalisées (patient, observation, compte rendu…) échangeables entre logiciels sous forme de fichiers JSON ou XML, comme le font les API du web.",
+      "parts": [
+        {
+          "label": "Ressources",
+          "role": "les briques : chaque contenu échangeable (plan de soins, compte rendu diagnostique, en-tête de message…) est une ressource aux métadonnées communes"
+        },
+        {
+          "label": "Profils (StructureDefinition)",
+          "role": "l'adaptation : des règles qui contraignent une ressource (champs obligatoires, cardinalités, terminologies) pour un pays ou un usage"
+        },
+        {
+          "label": "Extensions et CapabilityStatement",
+          "role": "la souplesse et le contrat : ajouter ce que le cœur du standard ne prévoit pas, et décrire les interfaces qu'expose un système"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Modéliser",
+          "t": "Les données d'un logiciel (dossier patient, laboratoire…) sont converties en ressources FHIR, par exemple depuis des messages HL7 v2 ou des documents C-CDA grâce à des outils de mapping."
+        },
+        {
+          "n": "2",
+          "h": "Profiler",
+          "t": "Les équipes publient des profils et des guides d'implémentation (sur des registres comme Simplifier.net) qui fixent les règles locales : c'est ce qui rend deux systèmes réellement compatibles."
+        },
+        {
+          "n": "3",
+          "h": "Échanger",
+          "t": "Un serveur FHIR stocke les ressources et les expose via une API ; des applications tierces s'y branchent, notamment avec SMART on FHIR, sans développement d'interface spécifique."
+        }
+      ],
+      "why": "FHIR est devenu le socle commun des projets de partage de données, des entrepôts hospitaliers aux applications connectées au dossier patient : Arkhn le cite parmi les standards de ses entrepôts de données de santé, aux côtés d'OMOP et SNOMED CT. Pour un VC, l'intérêt est double : la couche d'infrastructure (serveurs, terminologies, outils de mapping et de profilage) est un marché d'éditeurs spécialisés, et chaque startup clinique qui sait se brancher en FHIR réduit son coût d'intégration à l'hôpital — un levier direct sur la vitesse de déploiement.",
+      "startups": [
+        {
+          "name": "Firely",
+          "use": "Éditeur de Simplifier.net, registre et plateforme de publication de profils et guides d'implémentation FHIR, ainsi que de Firely Server, de l'éditeur de profils Forge et de Firely Terminal",
+          "place": "Amsterdam, Pays-Bas"
+        },
+        {
+          "name": "Kodjin (Edenlab)",
+          "use": "Serveur FHIR événementiel avec SMART on FHIR, service de terminologies et Data Mapper qui convertit HL7 v2, C-CDA et formats propriétaires en ressources FHIR",
+          "place": "Tallinn, Estonie"
+        },
+        {
+          "name": "Arkhn",
+          "use": "Construit depuis 2019 des entrepôts de données de santé souverains chez ses partenaires hospitaliers, certifié HDS et ISO 27001, en standardisant les données en OMOP, FHIR, SNOMED CT et CCAM",
+          "place": "Paris, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "HL7 International",
+          "title": "Overview - FHIR v5.0.0",
+          "url": "https://hl7.org/fhir/overview.html"
+        },
+        {
+          "publisher": "Simplifier.net (Firely)",
+          "title": "About - SIMPLIFIER.NET",
+          "url": "https://simplifier.net/about"
+        },
+        {
+          "publisher": "Kodjin (Edenlab)",
+          "title": "AI-Powered Healthcare Data Platform",
+          "url": "https://kodjin.com/"
+        },
+        {
+          "publisher": "Arkhn",
+          "title": "Notre offre — Expert des entrepôts de données de santé souverains",
+          "url": "https://uploads-ssl.webflow.com/64c8b5b4f99e7b87ac6f0bdd/66435f10c1c4a60998918c65_Arkhn_Flyer_Offre.pdf"
+        }
+      ],
+      "date": "2026-12-03",
+      "dateLong": "3 déc. 2026"
+    },
+    {
       "term": "Neuroplastogen",
       "full": "Neuroplastogen (non-hallucinogenic psychoplastogen)",
       "fr": "Neuroplastogène",
@@ -8133,78 +8213,6 @@
       ],
       "date": "2026-10-20",
       "dateLong": "20 oct. 2026"
-    },
-    {
-      "term": "FHIR",
-      "full": "Fast Healthcare Interoperability Resources",
-      "fr": "Standard d'échange de données de santé HL7 FHIR",
-      "field": "Interopérabilité",
-      "definition": "Un standard HL7 qui découpe les données de santé en « ressources » modulaires pour que des systèmes différents puissent les échanger.",
-      "parts": [
-        {
-          "label": "Ressources",
-          "role": "les briques de contenu échangeables"
-        },
-        {
-          "label": "Références",
-          "role": "relient les ressources entre elles"
-        },
-        {
-          "label": "Extensions",
-          "role": "couvrent ce que la base ne prévoit pas"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Modéliser",
-          "t": "Chaque contenu est une ressource, avec métadonnées communes et un texte lisible par l'humain."
-        },
-        {
-          "n": "2",
-          "h": "Composer",
-          "t": "Un cas d'usage combine plusieurs ressources via des références plutôt qu'une seule."
-        },
-        {
-          "n": "3",
-          "h": "Exposer",
-          "t": "Un Capability Statement décrit les interfaces proposées ; les ressources sont représentées en JSON ou XML."
-        }
-      ],
-      "why": "Angle VC : c'est la couche de tuyauterie de l'IA clinique et de l'espace européen des données de santé. Partir de FHIR peut fournir base de données, API et jeux d'exemple, donc des années de développement en moins — un marché d'outils plutôt que d'applications.",
-      "startups": [
-        {
-          "name": "Health Samurai",
-          "use": "Aidbox : plateforme et serveur FHIR-first qui utilise FHIR comme modèle de données interne, avec SQL sur FHIR ; licence commerciale"
-        },
-        {
-          "name": "Edenlab",
-          "use": "Kodjin : serveur FHIR faisant partie de la Kodjin Interoperability Suite ; licence commerciale à tarif fixe"
-        },
-        {
-          "name": "Medplum",
-          "use": "Plateforme FHIR-native open source de bout en bout, avec un palier communautaire auto-hébergé gratuit"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "HL7",
-          "title": "FHIR Overview",
-          "url": "https://www.hl7.org/fhir/overview.html"
-        },
-        {
-          "publisher": "Medblocks",
-          "title": "What does it take to build a FHIR-first EHR? (Aidbox, Health Samurai CTO)",
-          "url": "https://medblocks.com/blog/what-does-it-take-to-build-a-fhir-first-ehr-aidbox"
-        },
-        {
-          "publisher": "SPsoft",
-          "title": "Top 8 FHIR servers for healthcare",
-          "url": "https://spsoft.com/tech-insights/top-8-fhir-servers-for-healthcare-in-2025/"
-        }
-      ],
-      "date": "2026-10-19",
-      "dateLong": "19 oct. 2026"
     },
     {
       "term": "DEL",
