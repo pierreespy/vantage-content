@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "words": [
+    {
+      "term": "IVDR",
+      "full": "In Vitro Diagnostic Medical Devices Regulation (UE) 2017/746",
+      "fr": "Règlement européen sur les dispositifs médicaux de diagnostic in vitro",
+      "field": "Réglementaire · Diagnostic",
+      "definition": "Le règlement européen qui encadre depuis mai 2022 tous les tests de diagnostic in vitro (analyses de sang, tests génétiques, logiciels d'IA qui lisent des lames de biopsie…) et impose à la grande majorité d'entre eux l'examen d'un organisme notifié avant le marquage CE.",
+      "parts": [
+        {
+          "label": "Classes A à D",
+          "role": "le niveau de risque, du simple réactif au test VIH"
+        },
+        {
+          "label": "Organisme notifié",
+          "role": "l'auditeur indépendant obligatoire dès la classe B"
+        },
+        {
+          "label": "Preuve de performance",
+          "role": "validité scientifique, analytique et clinique à démontrer"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Classer",
+          "t": "Le fabricant range son test dans l'une des quatre classes selon le risque pour le patient ; les tests d'oncologie qui orientent un traitement tombent souvent en classe C."
+        },
+        {
+          "n": "2",
+          "h": "Démontrer",
+          "t": "Il constitue un dossier de performance (validité scientifique, performance analytique et clinique), là où l'ancienne directive IVDD se contentait souvent d'une auto-déclaration."
+        },
+        {
+          "n": "3",
+          "h": "Certifier puis surveiller",
+          "t": "Un organisme notifié audite le dossier et délivre le certificat CE ; le fabricant doit ensuite suivre les performances après mise sur le marché. Les produits « historiques » ont jusqu'à fin 2027 (classe D), 2028 (classe C) ou 2029 (classes B et A stérile) pour basculer."
+        }
+      ],
+      "why": "Selon la Commission, environ 85 % des tests passent désormais par un organisme notifié : c'est un coût et un délai, mais aussi une barrière à l'entrée. Pour un VC, une startup de diagnostic déjà certifiée IVDR (comme Spotlight Medical ou Stratipath) a franchi l'étape réglementaire la plus risquée et peut se concentrer sur les preuves cliniques et le remboursement — et la révision MDR/IVDR discutée par le Conseil le 8 décembre pourrait alléger les renouvellements de certificats.",
+      "startups": [
+        {
+          "name": "Spotlight Medical",
+          "use": "Spin-off de l'Institut Curie : myStage Dx, test pronostique IA du cancer du sein lu sur lame H&E, marqué CE sous l'IVDR (juin 2026), validé sur ABCSG-8",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Stratipath",
+          "use": "Stratipath Breast, profilage pronostique IA du cancer du sein sur lames numérisées, recertifié CE sous l'IVDR en juin 2026 après un premier marquage IVDD en 2022",
+          "place": "Stockholm, Suède"
+        },
+        {
+          "name": "Aiosyn",
+          "use": "Spin-off du Radboudumc : Aiosyn Mitosis Breast, premier logiciel de comptage des mitoses certifié IVDR (janvier 2025)",
+          "place": "Nimègue, Pays-Bas"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Commission européenne (DG SANTE)",
+          "title": "Transitional provisions – Medical devices and in vitro diagnostics",
+          "url": "https://health.ec.europa.eu/medical-devices-vitro-diagnostics/transitional-provisions_en"
+        },
+        {
+          "publisher": "Business Wire",
+          "title": "Spotlight Medical Secures IVDR CE Marking for myStage Dx, Its AI-Enabled Prognostic Test for ER+/HER2- Early Breast Cancer",
+          "url": "https://www.businesswire.com/news/home/20260623685284/en/Spotlight-Medical-Secures-IVDR-CE-Marking-for-myStage-Dx-Its-AI-Enabled-Prognostic-Test-for-ERHER2-Early-Breast-Cancer"
+        },
+        {
+          "publisher": "Nordic Life Science",
+          "title": "Stratipath has received CE marking under the In Vitro Diagnostic Regulation",
+          "url": "https://nordiclifescience.org/stratipath-has-received-ce-marking-under-the-in-vitro-diagnostic-regulation/"
+        },
+        {
+          "publisher": "Radboudumc",
+          "title": "Aiosyn behaalt IVDR CE markering voor mitosetelling met AI",
+          "url": "https://www.radboudumc.nl/en/partners/news-1/Aiosyn-behaalt-IVDR-CE-markering-voor-mitosetelling-met-AI"
+        }
+      ],
+      "date": "2026-12-03",
+      "dateLong": "3 déc. 2026"
+    },
     {
       "term": "CAC",
       "full": "Computer-Assisted Coding",
