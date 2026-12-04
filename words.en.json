@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "words": [
+    {
+      "term": "Sham-Controlled Trial",
+      "full": "Sham-Controlled Randomized Trial",
+      "fr": "Sham-controlled trial (simulated-procedure control)",
+      "field": "Clinical evidence for medical devices",
+      "definition": "A trial in which the control group receives a fake intervention (a switched-off implant, a simulated procedure) indistinguishable from the real one, to separate the device's true effect from the placebo effect.",
+      "parts": [
+        {
+          "label": "Randomization",
+          "role": "assign patients at random to the active or sham arm"
+        },
+        {
+          "label": "Simulated procedure",
+          "role": "reproduce the procedure or implant without delivering therapy"
+        },
+        {
+          "label": "Double blinding",
+          "role": "keep patients and assessors unaware of who is treated"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Identical implantation",
+          "t": "All patients receive the same procedure or implant; only randomization decides whether therapy is switched on."
+        },
+        {
+          "n": "2",
+          "h": "Maintaining the blind",
+          "t": "Stimulation or current must be imperceptible, and the clinicians measuring outcomes do not know the allocation."
+        },
+        {
+          "n": "3",
+          "h": "Comparing endpoints",
+          "t": "The gap between active and sham arms gives the device's own effect, which the FDA and notified bodies require for a new indication."
+        }
+      ],
+      "why": "For first-in-class technologies (neuromodulation, denervation, obesity), a sham-controlled trial is often the only evidence that convinces the FDA and payers: longer and costlier than a single-arm study, but a positive result strongly de-risks value. For a VC, the pivotal trial design directly shapes how much must be raised and how credible the exit is.",
+      "startups": [
+        {
+          "name": "ONWARD Medical",
+          "use": "Testing its implanted ARC-IM spinal cord stimulator in Empower BP, a randomized double-blind sham-controlled pivotal trial, active in Europe since December 2026",
+          "place": "Eindhoven (Netherlands)"
+        },
+        {
+          "name": "Berlin Heals",
+          "use": "Running C-MIC IV, a 60-patient double-blind sham-controlled trial of its cardiac microcurrent implant in six European countries",
+          "place": "Zug (Switzerland)"
+        },
+        {
+          "name": "PRECISIS",
+          "use": "Won FDA IDE approval for the EASEE4US pivotal trial (about 200 patients, randomized, double-blind, sham-controlled) of its epicranial stimulation for epilepsy",
+          "place": "Heidelberg (Germany)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "Design Considerations for Pivotal Clinical Investigations for Medical Devices",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/design-considerations-pivotal-clinical-investigations-medical-devices"
+        },
+        {
+          "publisher": "RAPS",
+          "title": "FDA finalizes guidance on weight-loss devices",
+          "url": "https://www.raps.org/news-and-articles/news-articles/2026/3/fda-finalizes-guidance-on-weight-loss-devices"
+        },
+        {
+          "publisher": "Berlin Heals (via PR Newswire)",
+          "title": "Berlin Heals Initiates International Randomized, Double-Blind, Sham-Controlled C-MIC IV Trial",
+          "url": "https://www.thailand-business-news.com/?p=341132"
+        },
+        {
+          "publisher": "Practical Neurology",
+          "title": "FDA Authorizes Pivotal US Trial of Minimally Invasive Neuromodulation System for Drug-Resistant Epilepsy",
+          "url": "https://practicalneurology.com/news/fda-authorizes-pivotal-us-trial-of-minimally-invasive-neuromodulation-system-for-drug-resistant-epilepsy/2484428/"
+        }
+      ],
+      "date": "2026-12-04",
+      "dateLong": "Dec 4, 2026"
+    },
     {
       "term": "FHIR",
       "full": "Fast Healthcare Interoperability Resources",

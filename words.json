@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "words": [
+    {
+      "term": "Sham-Controlled Trial",
+      "full": "Sham-Controlled Randomized Trial (essai contrôlé contre procédure simulée)",
+      "fr": "Essai contrôlé contre sham (procédure simulée)",
+      "field": "Preuve clinique des dispositifs médicaux",
+      "definition": "Un essai où le groupe contrôle reçoit une intervention factice (un implant éteint, une procédure simulée) indiscernable de la vraie, pour séparer l'effet réel du dispositif de l'effet placebo.",
+      "parts": [
+        {
+          "label": "Randomisation",
+          "role": "répartir les patients au hasard entre bras actif et bras sham"
+        },
+        {
+          "label": "Procédure simulée",
+          "role": "reproduire le geste ou l'implant sans délivrer la thérapie"
+        },
+        {
+          "label": "Double aveugle",
+          "role": "empêcher patients et évaluateurs de savoir qui est traité"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Implantation identique",
+          "t": "Tous les patients reçoivent le même geste ou le même implant ; seul un tirage au sort décide si la thérapie est activée."
+        },
+        {
+          "n": "2",
+          "h": "Maintien de l'aveugle",
+          "t": "La stimulation ou le courant doit être imperceptible, et les cliniciens qui mesurent les résultats ignorent l'allocation."
+        },
+        {
+          "n": "3",
+          "h": "Comparaison des critères",
+          "t": "L'écart entre bras actif et bras sham donne l'effet propre du dispositif, celui qu'exigent FDA et organismes notifiés pour une indication nouvelle."
+        }
+      ],
+      "why": "Pour une technologie « first-in-class » (neuromodulation, dénervation, obésité), un essai contre sham est souvent la seule preuve qui convainc la FDA et les payeurs : plus long et plus cher qu'un essai à bras unique, mais un résultat positif dérisque fortement la valeur. Pour un VC, le design de l'essai pivot conditionne directement le montant à lever et la crédibilité de la sortie.",
+      "startups": [
+        {
+          "name": "ONWARD Medical",
+          "use": "Teste son stimulateur médullaire implanté ARC-IM dans Empower BP, essai pivot randomisé en double aveugle contre sham, actif en Europe depuis décembre 2026",
+          "place": "Eindhoven (Pays-Bas)"
+        },
+        {
+          "name": "Berlin Heals",
+          "use": "Mène C-MIC IV, essai de 60 patients en double aveugle contre sham de son implant à microcourant cardiaque, dans six pays européens",
+          "place": "Zoug (Suisse)"
+        },
+        {
+          "name": "PRECISIS",
+          "use": "A obtenu de la FDA l'IDE de l'essai pivot EASEE4US (environ 200 patients, randomisé, en double aveugle contre sham) pour sa stimulation épicrânienne contre l'épilepsie",
+          "place": "Heidelberg (Allemagne)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "Design Considerations for Pivotal Clinical Investigations for Medical Devices",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/design-considerations-pivotal-clinical-investigations-medical-devices"
+        },
+        {
+          "publisher": "RAPS",
+          "title": "FDA finalizes guidance on weight-loss devices",
+          "url": "https://www.raps.org/news-and-articles/news-articles/2026/3/fda-finalizes-guidance-on-weight-loss-devices"
+        },
+        {
+          "publisher": "Berlin Heals (via PR Newswire)",
+          "title": "Berlin Heals Initiates International Randomized, Double-Blind, Sham-Controlled C-MIC IV Trial",
+          "url": "https://www.thailand-business-news.com/?p=341132"
+        },
+        {
+          "publisher": "Practical Neurology",
+          "title": "FDA Authorizes Pivotal US Trial of Minimally Invasive Neuromodulation System for Drug-Resistant Epilepsy",
+          "url": "https://practicalneurology.com/news/fda-authorizes-pivotal-us-trial-of-minimally-invasive-neuromodulation-system-for-drug-resistant-epilepsy/2484428/"
+        }
+      ],
+      "date": "2026-12-04",
+      "dateLong": "4 déc. 2026"
+    },
     {
       "term": "FHIR",
       "full": "Fast Healthcare Interoperability Resources",
