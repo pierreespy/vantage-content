@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-04",
   "words": [
     {
+      "term": "LBP",
+      "full": "Live Biotherapeutic Product",
+      "fr": "Live biotherapeutic product",
+      "field": "Microbiome & immunology",
+      "definition": "A medicine whose active ingredient is made of living microorganisms, most often gut bacteria, selected and manufactured under controlled conditions to prevent or treat a disease, and which is not a vaccine.",
+      "parts": [
+        {
+          "label": "Live strains",
+          "role": "the active ingredient: a single strain or a defined consortium of bacteria, selected for a specific effect"
+        },
+        {
+          "label": "Formulation",
+          "role": "the protection: gastro-resistant capsules and cold storage so that bacteria, often oxygen-sensitive, reach the gut alive"
+        },
+        {
+          "label": "Quality control",
+          "role": "the guarantee: identity, purity, absence of contaminants and activity checked batch after batch, as for any medicine"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Selection",
+          "t": "Researchers isolate bacteria linked to a benefit (for example in patients who respond well to immunotherapy) and test their effects on immunity, the gut barrier or pathogens in the lab."
+        },
+        {
+          "n": "2",
+          "h": "Manufacturing",
+          "t": "The strains are grown under pharmaceutical standards, sometimes without oxygen, then put into capsules; batch-to-batch variation must be limited and scale-up must not alter the bacteria."
+        },
+        {
+          "n": "3",
+          "h": "Action",
+          "t": "Taken by mouth, the product settles in the gut, sometimes after antibiotic preconditioning, and acts locally, for example by steering immune cells to help a cancer immunotherapy."
+        }
+      ],
+      "why": "Microbiome therapy has moved from makeshift stool transfers to defined, reproducible medicines, which reassures regulators and investors: Microbiotica raised a £36M Series C in October and Vedanta $60M in August ahead of its Phase 3 data. But the field remains demanding: the troubles at MaaT Pharma, whose donor-microbiota therapy received a negative EMA opinion for lacking a comparison group, are a reminder that solid controlled trials and well-controlled manufacturing are needed to convince.",
+      "startups": [
+        {
+          "name": "Microbiotica",
+          "use": "Wellcome Sanger Institute spinout: MB097, a nine-strain consortium combined with pembrolizumab in anti-PD-1-resistant melanoma (Phase 1b MELODY-1, 41 patients, data at ESMO 2026) and MB310 in ulcerative colitis; £36M Series C in October 2026 for Phase 2",
+          "place": "Cambridge, UK"
+        },
+        {
+          "name": "Exeliom Biosciences",
+          "use": "EXL01, a single unmodified strain of Faecalibacterium prausnitzii in gastro-resistant capsules, evaluated in six Phase 2 trials (gastric, liver, lung and kidney cancers, infections, Crohn's disease); nearly €32M raised",
+          "place": "France"
+        },
+        {
+          "name": "Vedanta Biosciences",
+          "use": "VE303, a defined bacterial consortium in the Phase 3 RESTORATiVE303 trial to prevent recurrent C. difficile infection; $60M raised in August 2026, results expected in the first half of 2027",
+          "place": "Cambridge, USA"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Frontiers in Microbiology (PMC)",
+          "title": "Comparing technology and regulatory landscape of probiotics as food, dietary supplements and live biotherapeutics",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770255/"
+        },
+        {
+          "publisher": "PharmaTimes",
+          "title": "Microbiotica presents phase 1b data for MB097 at ESMO 2026",
+          "url": "https://pharmatimes.com/news/microbiotica-presents-phase-1b-data-for-mb097-at-esmo-2026/"
+        },
+        {
+          "publisher": "Université Paris-Saclay",
+          "title": "Exeliom Biosciences: a new generation of microbiota-derived biotherapies",
+          "url": "https://www.universite-paris-saclay.fr/en/news/exeliom-biosciences-new-generation-microbiota-derived-biotherapies"
+        },
+        {
+          "publisher": "Business Wire (Vedanta Biosciences press release)",
+          "title": "Vedanta Biosciences Secures $60 Million in Funding and Strengthens Leadership Team Ahead of Pivotal Phase 3 Data",
+          "url": "https://www.businesswire.com/news/home/20260805317893/en/"
+        }
+      ],
+      "date": "2026-12-04",
+      "dateLong": "Dec 4, 2026"
+    },
+    {
       "term": "DTAC",
       "full": "Digital Technology Assessment Criteria",
       "fr": "Digital Technology Assessment Criteria for health and social care (NHS)",
@@ -8602,86 +8682,6 @@
           "publisher": "Unite.AI",
           "title": "Tandem Health raises $100M Series B to build AI clinic operating system",
           "url": "https://unite.ai/tandem-health-raises-100m-series-b-to-build-ai-clinic-operating-system"
-        }
-      ],
-      "date": "2026-10-18",
-      "dateLong": "Oct 18, 2026"
-    },
-    {
-      "term": "LBP",
-      "full": "Live Biotherapeutic Product",
-      "fr": "Live biotherapeutic product",
-      "field": "Microbiome",
-      "definition": "A medicine containing live micro-organisms (bacteria or yeast) intended to prevent or treat a disease, and that is not a vaccine.",
-      "parts": [
-        {
-          "label": "Live strains",
-          "role": "the active ingredient"
-        },
-        {
-          "label": "Formulation",
-          "role": "the vehicle (oral capsule)"
-        },
-        {
-          "label": "Manufacturing process",
-          "role": "the quality guarantee"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Selection",
-          "t": "Bacterial strains linked to a clinical effect are identified, often from healthy donors' microbiota."
-        },
-        {
-          "n": "2",
-          "h": "Formulation",
-          "t": "Strains are produced under controlled conditions and formulated, e.g. as a once-daily oral capsule."
-        },
-        {
-          "n": "3",
-          "h": "Clinical trial",
-          "t": "The product is tested like a drug: safety first, then efficacy versus placebo (Microbiotica is entering Phase 2 in ulcerative colitis)."
-        }
-      ],
-      "why": "A distinct class of medicines recognised by the FDA and EMA, with drug-level evidence requirements but unusual manufacturing chemistry. European rounds are multiplying (Microbiotica, Mbiomics), with a first microbiome marketing application under EMA review at MaaT Pharma.",
-      "startups": [
-        {
-          "name": "Microbiotica",
-          "use": "MB310: 8-strain live capsule, positive Phase 1b then Phase 2 funded by a £36M round",
-          "place": "Cambridge, UK"
-        },
-        {
-          "name": "Mbiomics",
-          "use": "Live biotherapeutic products, €30M Series A (third closing) to move into the clinic",
-          "place": "Munich, Germany"
-        },
-        {
-          "name": "MaaT Pharma",
-          "use": "Xervyteg (MaaT013), microbiome ecosystem therapy under EMA marketing review in acute GvHD",
-          "place": "Lyon, France"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "European Biotechnology",
-          "title": "Microbiotica raises £36M to test gut-bacteria capsule in ulcerative colitis",
-          "url": "https://european-biotechnology.com/latest-news/microbiotica-raises-36m-to-test-gut-bacteria-capsule-in-ulcerative-colitis/"
-        },
-        {
-          "publisher": "Munich Startup",
-          "title": "Mbiomics: 30 million euros in third Series A closing",
-          "url": "https://www.munich-startup.de/en/news/mbiomics-30-million-euros-in-third-series-a-closing"
-        },
-        {
-          "publisher": "PubMed Central",
-          "title": "Live biotherapeutic products: the importance of a defined regulatory framework",
-          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8080583/"
-        },
-        {
-          "publisher": "Business Wire",
-          "title": "MaaT Pharma submits Marketing Authorization Application to the EMA for Xervyteg (MaaT013)",
-          "url": "https://businesswire.com/news/home/20250602568637/en/MaaT-Pharma-Advances-Toward-Commercialization-And-Submits-Marketing-Authorization-Application-to-the-European-Medicines-Agency-EMA-for-Xervyteg-MaaT013-in-Acute-Graft-versus-Host-Disease"
         }
       ],
       "date": "2026-10-18",

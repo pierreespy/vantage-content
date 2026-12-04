@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-04",
   "words": [
     {
+      "term": "LBP",
+      "full": "Live Biotherapeutic Product",
+      "fr": "Produit biothérapeutique vivant",
+      "field": "Microbiome & immunologie",
+      "definition": "Un médicament dont le principe actif est fait de micro-organismes vivants, le plus souvent des bactéries de l'intestin, choisis et produits de façon contrôlée pour prévenir ou soigner une maladie, et qui n'est pas un vaccin.",
+      "parts": [
+        {
+          "label": "Souches vivantes",
+          "role": "le principe actif : une souche unique ou un consortium défini de bactéries, sélectionnées pour un effet précis"
+        },
+        {
+          "label": "Formulation",
+          "role": "la protection : gélules gastro-résistantes et conservation au froid pour que les bactéries, souvent sensibles à l'oxygène, arrivent vivantes dans l'intestin"
+        },
+        {
+          "label": "Contrôle qualité",
+          "role": "la garantie : identité, pureté, absence de contaminants et activité vérifiées lot après lot, comme pour tout médicament"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Sélection",
+          "t": "Les chercheurs isolent des bactéries associées à un bénéfice (par exemple chez des patients qui répondent bien à l'immunothérapie) et testent en laboratoire leurs effets sur l'immunité, la barrière intestinale ou les pathogènes."
+        },
+        {
+          "n": "2",
+          "h": "Fabrication",
+          "t": "Les souches sont cultivées selon les règles pharmaceutiques, parfois sans oxygène, puis mises en gélules ; il faut limiter les variations d'un lot à l'autre et vérifier que la montée en échelle ne modifie pas les bactéries."
+        },
+        {
+          "n": "3",
+          "h": "Action",
+          "t": "Pris par la bouche, le produit s'installe dans l'intestin, parfois après une préparation antibiotique, et agit localement, par exemple en orientant les cellules immunitaires pour aider une immunothérapie contre le cancer."
+        }
+      ],
+      "why": "Le traitement par microbiote est passé du transfert de selles artisanal à des médicaments définis et reproductibles, ce qui rassure régulateurs et investisseurs : Microbiotica a levé 36 M£ en Series C en octobre et Vedanta 60 M$ en août avant ses données de phase 3. Mais le secteur reste exigeant : les difficultés de MaaT Pharma, dont la thérapie à base de microbiote de donneurs a reçu un avis négatif de l'EMA faute de groupe de comparaison, rappellent qu'il faut des essais contrôlés solides et une fabrication maîtrisée pour convaincre.",
+      "startups": [
+        {
+          "name": "Microbiotica",
+          "use": "Spin-off du Wellcome Sanger Institute : MB097, consortium de neuf souches associé au pembrolizumab dans le mélanome résistant aux anti-PD-1 (phase 1b MELODY-1, 41 patients, données à l'ESMO 2026) et MB310 dans la rectocolite hémorragique ; Series C de 36 M£ en octobre 2026 pour la phase 2",
+          "place": "Cambridge, Royaume-Uni"
+        },
+        {
+          "name": "Exeliom Biosciences",
+          "use": "EXL01, souche unique non modifiée de Faecalibacterium prausnitzii en gélules gastro-résistantes, évaluée dans six essais de phase 2 (cancers gastrique, du foie, du poumon et du rein, infections, maladie de Crohn) ; près de 32 M€ levés",
+          "place": "France"
+        },
+        {
+          "name": "Vedanta Biosciences",
+          "use": "VE303, consortium défini de bactéries en phase 3 RESTORATiVE303 pour prévenir les rechutes d'infection à C. difficile ; 60 M$ levés en août 2026, résultats attendus au premier semestre 2027",
+          "place": "Cambridge, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Frontiers in Microbiology (PMC)",
+          "title": "Comparing technology and regulatory landscape of probiotics as food, dietary supplements and live biotherapeutics",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770255/"
+        },
+        {
+          "publisher": "PharmaTimes",
+          "title": "Microbiotica presents phase 1b data for MB097 at ESMO 2026",
+          "url": "https://pharmatimes.com/news/microbiotica-presents-phase-1b-data-for-mb097-at-esmo-2026/"
+        },
+        {
+          "publisher": "Université Paris-Saclay",
+          "title": "Exeliom Biosciences: a new generation of microbiota-derived biotherapies",
+          "url": "https://www.universite-paris-saclay.fr/en/news/exeliom-biosciences-new-generation-microbiota-derived-biotherapies"
+        },
+        {
+          "publisher": "Business Wire (communiqué Vedanta Biosciences)",
+          "title": "Vedanta Biosciences Secures $60 Million in Funding and Strengthens Leadership Team Ahead of Pivotal Phase 3 Data",
+          "url": "https://www.businesswire.com/news/home/20260805317893/en/"
+        }
+      ],
+      "date": "2026-12-04",
+      "dateLong": "4 déc. 2026"
+    },
+    {
       "term": "DTAC",
       "full": "Digital Technology Assessment Criteria",
       "fr": "Critères d'évaluation des technologies numériques en santé (NHS)",
@@ -8602,86 +8682,6 @@
           "publisher": "Unite.AI",
           "title": "Tandem Health raises $100M Series B to build AI clinic operating system",
           "url": "https://unite.ai/tandem-health-raises-100m-series-b-to-build-ai-clinic-operating-system"
-        }
-      ],
-      "date": "2026-10-18",
-      "dateLong": "18 oct. 2026"
-    },
-    {
-      "term": "LBP",
-      "full": "Live Biotherapeutic Product",
-      "fr": "Produit biothérapeutique vivant",
-      "field": "Microbiome",
-      "definition": "Médicament contenant des micro-organismes vivants (bactéries ou levures) destiné à prévenir ou traiter une maladie, qui n'est pas un vaccin.",
-      "parts": [
-        {
-          "label": "Souches vivantes",
-          "role": "le principe actif"
-        },
-        {
-          "label": "Formulation",
-          "role": "le véhicule (capsule orale)"
-        },
-        {
-          "label": "Procédé de fabrication",
-          "role": "la garantie qualité"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Sélection",
-          "t": "On identifie des souches bactériennes associées à un effet clinique, issues du microbiote de donneurs sains."
-        },
-        {
-          "n": "2",
-          "h": "Formulation",
-          "t": "Les souches sont produites en conditions contrôlées puis formulées, par ex. en capsule orale à prise quotidienne."
-        },
-        {
-          "n": "3",
-          "h": "Essai clinique",
-          "t": "Le produit est testé comme un médicament : sécurité, puis efficacité contre placebo (Microbiotica entre en Phase 2 dans la rectocolite hémorragique)."
-        }
-      ],
-      "why": "Une classe distincte de médicaments reconnue par la FDA et l'EMA, avec des exigences de preuve de médicament mais une chimie de fabrication particulière. Les tours européens se multiplient (Microbiotica, Mbiomics), avec un premier dossier d'AMM microbiome en cours à l'EMA chez MaaT Pharma.",
-      "startups": [
-        {
-          "name": "Microbiotica",
-          "use": "MB310 : capsule de 8 souches vivantes, Phase 1b positive puis Phase 2 financée par un tour de 36 £M",
-          "place": "Cambridge, Royaume-Uni"
-        },
-        {
-          "name": "Mbiomics",
-          "use": "Produits biothérapeutiques vivants, Series A de 30 M€ (3e closing) pour passer en clinique",
-          "place": "Munich, Allemagne"
-        },
-        {
-          "name": "MaaT Pharma",
-          "use": "Xervyteg (MaaT013), thérapie écosystème microbiome en dossier d'AMM à l'EMA dans la GvHD aiguë",
-          "place": "Lyon, France"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "European Biotechnology",
-          "title": "Microbiotica raises £36M to test gut-bacteria capsule in ulcerative colitis",
-          "url": "https://european-biotechnology.com/latest-news/microbiotica-raises-36m-to-test-gut-bacteria-capsule-in-ulcerative-colitis/"
-        },
-        {
-          "publisher": "Munich Startup",
-          "title": "Mbiomics: 30 million euros in third Series A closing",
-          "url": "https://www.munich-startup.de/en/news/mbiomics-30-million-euros-in-third-series-a-closing"
-        },
-        {
-          "publisher": "PubMed Central",
-          "title": "Live biotherapeutic products: the importance of a defined regulatory framework",
-          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8080583/"
-        },
-        {
-          "publisher": "Business Wire",
-          "title": "MaaT Pharma submits Marketing Authorization Application to the EMA for Xervyteg (MaaT013)",
-          "url": "https://businesswire.com/news/home/20250602568637/en/MaaT-Pharma-Advances-Toward-Commercialization-And-Submits-Marketing-Authorization-Application-to-the-European-Medicines-Agency-EMA-for-Xervyteg-MaaT013-in-Acute-Graft-versus-Host-Disease"
         }
       ],
       "date": "2026-10-18",
