@@ -1,100 +1,237 @@
 {
-  "dateLong": "3 déc. 2026",
+  "dateLong": "4 déc. 2026",
   "ticker": [
-    { "company": "ULTROMICS", "amount": "Nouveau CEO", "kind": "tech" },
-    { "company": "BRAVIS", "amount": "10 000 patients", "kind": "tech" },
-    { "company": "AFFIDEA", "amount": "Site Mayo Clinic", "kind": "mna" },
-    { "company": "HEALTHROTA", "amount": "449 k£", "kind": "tech" },
-    { "company": "GEMATIK", "amount": "dgMP T1 2027", "kind": "reg" },
-    { "company": "SNAPPIE", "amount": "Prix 15 000 €", "kind": "new" }
+    {
+      "company": "TANDEM",
+      "amount": "Cloud souverain",
+      "kind": "tech"
+    },
+    {
+      "company": "QARE",
+      "amount": "1,1 M urgences évitées",
+      "kind": "tech"
+    },
+    {
+      "company": "CARISTO",
+      "amount": "NICE",
+      "kind": "reg"
+    },
+    {
+      "company": "ASSURIC",
+      "amount": "2 M£",
+      "kind": "lev"
+    },
+    {
+      "company": "HEALTHY HUB",
+      "amount": "5 lauréats",
+      "kind": "new"
+    },
+    {
+      "company": "EZA (SAZ)",
+      "amount": "Planif. IA lits",
+      "kind": "tech"
+    }
   ],
   "lead": {
-    "kicker": "Nomination · IA clinique",
-    "title": "Ultromics, spin-off d'Oxford de l'IA échocardiographique, nomme Shantanu Gaur (ex-Allurion) CEO ; le cofondateur Ross Upton devient CSO",
-    "deck": "Annoncée le 2 décembre, la réorganisation confie au Dr Shantanu Gaur, diplômé de Harvard Medical School et cofondateur d'Allurion (qu'il a mené à plus de 50 pays, plus de 100 M$ de capital de croissance et une cotation au NYSE), l'expansion commerciale auprès des systèmes de santé américains, tandis que Ross Upton, qui a conduit la société du statut de spin-off de l'université d'Oxford à l'usage clinique courant, prend la direction scientifique pour développer des modèles d'IA auto-apprenants en biologie cardiovasculaire. Le logiciel EchoGo, qui repère l'insuffisance cardiaque à fraction d'éjection préservée (HFpEF) et l'amylose cardiaque sur des échographies de routine, cumule six clearances FDA, un remboursement Medicare, 23 sites hospitaliers américains et plus de 600 000 examens analysés. Pour un investisseur, c'est le schéma classique de la société qui sépare exécution commerciale et R&D « foundation model » en recrutant un CEO rompu aux levées de croissance : un signal à surveiller avant un prochain tour.",
-    "company": "Ultromics",
+    "kicker": "Cloud souverain · IA clinique",
+    "title": "Tandem Health lance Sovereign Health avec Scaleway : son assistant médical d'IA certifié classe IIa tourne sur des modèles open source hébergés en Europe",
+    "deck": "Annoncée le 3 décembre, l'offre fait tourner le scribe médical, l'assistant de codage et l'outil d'aide à la décision clinique de Tandem — certifiés dispositifs médicaux de classe IIa au titre du MDR après évaluation par un organisme notifié — sur des modèles open source que la société héberge et opère elle-même dans les datacenters européens de Scaleway (groupe Iliad), sans qu'aucune donnée patient ne quitte les serveurs européens ; Tandem revendique le premier assistant médical d'IA européen ainsi certifié et déployé sur un cloud européen, proposé aux nouveaux clients comme aux clients existants qui le choisissent. Scaleway a été retenu en avril 2026 comme futur hébergeur du Health Data Hub français et Tandem a levé en septembre une Series B de 100 M$ menée par le Scaleup Europe Fund géré par EQT. Pour un VC, la souveraineté devient un argument commercial et réglementaire face aux IA adossées à des infrastructures non européennes ; reste que les modèles utilisés et leurs performances chiffrées ne sont pas publiés.",
+    "company": "Tandem Health",
+    "stage": "Series B",
     "sector": "IA clinique",
     "pillar": "marche",
-    "signalType": "leadership_hire",
+    "signalType": "early_partnership",
     "strength": 3,
-    "url": "https://hitconsultant.net/2026/12/02/ultromics-appoints-shantanu-gaur-ceo-ross-upton-cso/"
+    "url": "https://www.mysih.fr/tandem-health-et-scaleway-lancent-sovereign-health-pour-developper-lia-en-sante-sur-un-cloud-souverain-europeen-avec-des-modeles-open-source-2/"
   },
   "milestone": {
-    "company": "Bravis ziekenhuis",
-    "milestone": "10 000 patients en télésurveillance",
-    "title": "L'hôpital néerlandais Bravis dépasse les 10 000 patients suivis par télésurveillance à domicile",
-    "summary": "La télésurveillance couvre désormais 19 parcours de soins : ECG enregistrés à domicile en cas de suspicion de trouble du rythme, suivi à distance du rythme cardiaque fœtal, questionnaires numériques de récupération après chirurgie ; les données arrivent par application au centre de surveillance de l'hôpital. Depuis début 2025, Bravis opère avec tanteLouise et Thuiszorg West-Brabant un centre régional de surveillance et de coordination pour l'ouest du Brabant et l'est de la Zélande, que les organisations de médecins généralistes veulent rejoindre.",
-    "why": "Lancé pendant la pandémie, le dispositif passe d'un projet hospitalier à une infrastructure régionale partagée entre hôpital, soins à domicile et bientôt médecine de ville : c'est ce changement d'échelle qui crée un marché pour les plateformes de télésurveillance. L'effet sur les hospitalisations et la charge de travail reste toutefois à démontrer, reconnaît l'article.",
-    "place": "Roosendaal",
+    "company": "Qare",
+    "milestone": "Étude d'impact CEMKA",
+    "title": "Téléconsultation : jusqu'à 1,1 million de passages aux urgences évités en 2025, selon une étude CEMKA réalisée pour Qare",
+    "summary": "Menée de juillet à novembre 2026 sur les données réelles de 2,3 millions de téléconsultations Qare en 2025, une enquête auprès de 1 086 patients et de 90 médecins et une modélisation médico-économique, l'étude estime que plus d'un patient sur trois serait sinon allé vers les urgences, SOS Médecins ou le SAMU, d'où jusqu'à 1,1 million de passages évités (environ 5 % du total) et 187 M€ d'économies nettes pour l'Assurance maladie, soit 27 € par téléconsultation. Les sociétés de téléconsultation agréées ont réalisé en 2025 environ 7 des 15,5 millions de téléconsultations remboursées, contre 6 % en 2021.",
+    "why": "C'est l'argumentaire chiffré que le secteur apporte au débat sur sa régulation : l'étude plaide pour l'intégration de la téléconsultation au Service d'accès aux soins, l'assouplissement du plafond de 20 % d'activité et l'alignement des tarifs sur le présentiel. Prudence toutefois : l'étude est commanditée par Qare et ses chiffres reposent sur une modélisation et sur les alternatives déclarées par les patients, non sur des parcours observés.",
+    "place": "Paris",
     "sector": "Télésanté",
     "signalType": "clinical_update",
-    "url": "https://www.icthealth.nl/nieuws/bravis-passeert-grens-van-10000-patienten-met-thuismeten"
+    "url": "https://www.mysih.fr/teleconsultation-11-million-de-passages-aux-urgences-evites-en-2025-selon-une-etude-cemka-realisee-pour-qare/"
+  },
+  "deal": {
+    "company": "Assuric",
+    "amount": "2 M£",
+    "round": "Seed",
+    "thesis": "Fondée en 2024 via Entrepreneur First par le Dr Paul Jewell, interne du NHS formé à Oxford et Clinical Safety Officer, et Matt Jennings, ex-ingénieur de Palantir, Assuric automatise par des agents d'IA la conformité des produits de santé numérique (suivi des changements produit, collecte de preuves, rédaction de la documentation, alertes sur les risques), avec décision humaine et journalisation de chaque action ; tour mené par Eka Ventures (sur son deuxième fonds de 107 M$) avec Founders Capital et Proximo Ventures. Plus de 120 clients, dont Accurx, DrDoctor et Circle Health Group, et Tandem Health aurait atteint la conformité aux critères DTAC du NHS en deux semaines au lieu de six mois en moyenne : à mesure que l'IA clinique se multiplie, la conformité devient un goulot d'étranglement — et donc un marché ; les fonds serviront à renforcer les équipes et à entrer dans l'UE et aux États-Unis.",
+    "sector": "Digital Health",
+    "url": "https://techfundingnews.com/assuric-raises-2m-led-by-eka-ventures-to-bring-ai-agents-into-healthcare-compliance"
   },
   "brefsEurope": [
-    { "company": "Affidea", "place": "Londres", "sector": "Digital Health", "pillar": "financement",
-      "signalType": "acquisition", "strength": 3,
-      "title": "Affidea reprend le centre londonien de la Mayo Clinic et rejoint son programme de données Mayo Clinic Platform Insights",
-      "summary": "Annoncée le 1er décembre, la collaboration prévoit que le site ambulatoire de Mayo Clinic à Londres passe sous la marque Affidea le 4 janvier 2027 ; le groupe européen (plus de 450 centres ambulatoires) intégrera par étapes Platform Insights, testera des technologies issues du programme Accelerate de Mayo Clinic Platform et opérera un programme de longévité à Londres. Les premières applications d'IA et le calendrier ne sont pas encore précisés : un comparable qui montre les grands réseaux ambulatoires s'adosser à des plateformes de données cliniques.",
-      "url": "https://www.icthealth.org/news/mayo-clinic-and-affidea-join-forces-on-ai-enabled-care" },
-    { "company": "HealthRota", "place": "Rotherham", "sector": "Logiciel hospitalier", "pillar": "marche",
-      "signalType": "early_partnership", "strength": 2,
-      "title": "Les hôpitaux de Rotherham et Barnsley confient à HealthRota un marché commun de 449 k£ pour la gestion des plannings médicaux",
-      "summary": "Le contrat, passé conjointement par les deux NHS Foundation Trusts, court de novembre 2026 à décembre 2029 (extension possible jusqu'en décembre 2030) et couvre licences, déploiement, migration des données, intégration, formation et maintenance d'un système d'e-rostering médical. Les achats groupés entre trusts voisins deviennent un canal d'entrée pour les éditeurs britanniques spécialisés.",
-      "url": "https://htn.co.uk/2026/12/01/the-rotherham-and-barnsley-hospital-share-449k-joint-procurement-for-e-rostering-solution/" },
-    { "company": "gematik", "place": "Allemagne", "sector": "Réglementaire", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 2,
-      "title": "La gematik annonce la recherche plein texte dans le dossier patient ePA pour tous en 2027 et le déploiement national de la médication numérique dès le T1 2027",
-      "summary": "Au sommet numérique de la KV Westfalen-Lippe à Dortmund, son CEO Florian Fuhrmann a indiqué que la phase pilote du processus de médication numérique (dgMP), lancée à l'été 2026, est terminée et que le déploiement national se prépare pour le premier trimestre 2027 ; il a aussi reconnu que l'infrastructure télématique n'est pas aussi stable que souhaité. La KBV a reproché un manque d'implication des éditeurs de logiciels de cabinet : autant de chantiers d'intégration pour ces fournisseurs.",
-      "url": "https://www.aerzteblatt.de/themen/e-health/gematik-volltextsuche-in-der-elektronischen-patientenakte-kommendes-jahr-fur-alle-verfugbar-b4e98981-6f56-4895-8534-9374f9dd0499" },
-    { "company": "Wrightington, Wigan and Leigh Teaching Hospitals NHS FT", "place": "Wigan", "sector": "Logiciel hospitalier", "pillar": "innovation",
-      "signalType": "early_partnership", "strength": 2,
-      "title": "En numérisant les demandes d'échocardiographie dans le dossier patient Sunrise d'Altera, l'hôpital de Wigan économise environ 45 journées de médecin en six mois",
-      "summary": "Le trust a étendu Sunrise à toutes les demandes d'échographie cardiaque des patients adultes hospitalisés sur ses trois sites : fini les formulaires portés à la main, moins de tâches en suspens après la visite, une liste en temps réel qui permet à l'infirmière d'insuffisance cardiaque d'intervenir plus tôt. Les données alimentent aussi l'audit national NICOR ; l'article n'avance en revanche aucun chiffre sur la durée de séjour.",
-      "url": "https://htworld.co.uk/news/digital-health/digital-echo-system-cuts-heart-failure-patients-hospital-stays-sb26/" },
-    { "company": "PROVES", "place": "Pays-Bas", "sector": "Données de santé", "pillar": "innovation",
-      "signalType": "early_partnership", "strength": 2,
-      "title": "Aux Pays-Bas, une preuve de concept relie dans les deux sens le réseau national LSP et l'infrastructure Nuts pour échanger des données de médication",
-      "summary": "Menée par PROVES à la demande du ministère de la Santé (VWS), la PoC a conçu puis testé techniquement l'échange bidirectionnel via les fonctions génériques (identification, authentification, localisation, consentement), en partie avec des composants simulés, et livre 28 constats et recommandations. Aucune validation en environnement de production n'a encore eu lieu ; prochaines étapes : raccordement au programme Medicatieoverdracht, cadre juridique et pilotes.",
-      "url": "https://www.icthealth.nl/nieuws/poc-verkent-uitwisseling-medicatiegegevens-tussen-nuts-en-lsp" },
-    { "company": "Anap", "place": "France", "sector": "Logiciel hospitalier", "pillar": "innovation",
-      "signalType": "early_partnership", "strength": 2,
-      "title": "L'Anap lance « Votre Cockpit DATA Blocs », une application gratuite de pilotage des blocs opératoires",
-      "summary": "À partir des heures réelles d'intervention, de l'occupation des salles et des vacations programmées, l'outil calcule automatiquement une dizaine d'indicateurs harmonisés (taux d'occupation, retards de début, fins anticipées, activité non programmée) sans préparation des données. Selon l'Anap, un bloc de 10 salles avec 15 minutes de retard moyen au démarrage perd 2 h 30 d'activité potentielle par jour : un outil public gratuit qui fixe aussi la barre pour les éditeurs privés d'optimisation des blocs.",
-      "url": "https://www.mysih.fr/lanap-lance-un-cockpit-data-dedie-aux-blocs-operatoires/" },
-    { "company": "PSW", "place": "Pays-Bas", "sector": "IA clinique", "pillar": "naissances",
-      "signalType": "grant_award", "strength": 2,
-      "title": "Snappie, l'outil d'IA de PSW pour rédiger les plans d'accompagnement, remporte le prix CZ de l'IA en santé (15 000 €)",
-      "summary": "Développé par PSW, prestataire de soins pour personnes en situation de handicap, Snappie aide les accompagnants à rédiger et mettre à jour les plans d'accompagnement. Il l'emporte devant NKI-AVL avec Kaiko (préparation de la première consultation en oncologie), Hadoks (assistant de triage IA), Huisartsenteam avec Bluecape scripts et le Maasstad Ziekenhuis avec son IA ambiante pour les infirmiers : un panorama des usages d'IA administrative que l'assureur CZ juge prêts pour la pratique.",
-      "url": "https://www.skipr.nl/nieuws/snappie-winnaar-cz-innovatieprijs-voor-ai-toepassingen-in-de-zorg/" }
+    {
+      "company": "Caristo Diagnostics",
+      "place": "Oxford",
+      "sector": "IA clinique",
+      "pillar": "marche",
+      "signalType": "reimbursement",
+      "strength": 4,
+      "title": "Le NICE recommande le logiciel d'IA CaRi-Heart de Caristo pour un usage financé par le NHS",
+      "summary": "Le logiciel de cette spin-off de l'université d'Oxford mesure l'inflammation coronaire sur les scanners coronaires de routine (FAI-Score) et calcule le risque de décès cardiovasculaire à dix ans ; la recommandation soutient un usage de routine financé par le NHS chez les adultes évalués pour une maladie coronaire dont le scanner ne montre pas de rétrécissement majeur. Elle suit une autorisation De Novo de la FDA en juillet 2026 et un pilote lancé en 2023 dans cinq trusts du NHS, où les médecins ont modifié leurs recommandations de traitement pour plus de la moitié des plus de 2 000 patients.",
+      "url": "https://www.yahoo.com/news/science/articles/nice-greenlights-caristo-ai-coronary-114144397.html"
+    },
+    {
+      "company": "Healthy Hub",
+      "place": "Allemagne",
+      "sector": "Digital Health",
+      "pillar": "naissances",
+      "signalType": "grant_award",
+      "strength": 2,
+      "title": "Healthy Hub 2026 : cinq lauréats sur 54 candidatures, de l'appli eatappie contre les troubles alimentaires au dépistage oculaire par IA de Skleo Health",
+      "summary": "Les cinq gagnants — eatappie (MindGeneration), meal&heal (Münster), Ocumeda, Skleo Health et KLIMAS avec Probatix Health (autotest HbA1c à domicile) — développeront leurs offres dans des projets pilotes avec des caisses d'assurance maladie (BIG direkt gesund, mhplus, SBK, IKK Südwest) en vue d'un usage dans le régime légal allemand. Un canal d'accès direct aux payeurs pour des pousses encore peu financées.",
+      "url": "https://e-health-com.de/details-news/54-bewerbungen-5-gewinner-das-sind-die-healthy-hub-sieger-2026/"
+    },
+    {
+      "company": "Expertisecentrum Zorgalgoritmen (SAZ)",
+      "place": "Drachten",
+      "sector": "Logiciel hospitalier",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "L'hôpital frison Nij Smellinghe est le premier à utiliser le planificateur de capacité par IA du centre d'algorithmes des hôpitaux généraux néerlandais",
+      "summary": "Développés par l'EZA, initiative des Samenwerkende Algemene Ziekenhuizen, avec les soignants de l'hôpital, les outils estiment la date de sortie prévue des patients et prévoient l'occupation des lits des jours suivants à partir des données d'admission quasi temps réel du dossier patient HiX de ChipSoft, le tout sur une plateforme de données neutre et hébergée sur site. L'article ne donne encore aucun chiffre d'impact : un modèle de mutualisation entre hôpitaux qui concurrence les éditeurs privés de gestion des lits.",
+      "url": "https://www.skipr.nl/nieuws/nij-smellinghe-heeft-primeur-met-ai-gedreven-capaciteitsplanner-van-saz/"
+    },
+    {
+      "company": "IMAG Lausitz (Land de Brandebourg)",
+      "place": "Lusace",
+      "sector": "Réglementaire",
+      "pillar": "marche",
+      "signalType": "grant_award",
+      "strength": 3,
+      "title": "Le Brandebourg débloque 60 M€ des fonds de sortie du charbon pour un réseau de santé numérique en Lusace",
+      "summary": "Le groupe interministériel IMAG Lausitz a validé le financement d'un réseau reliant médecine hospitalière et ambulatoire, conçu comme modèle de référence transposable de soins intersectoriels et numériques, prochaine étape de la « Modellregion Gesundheit Lausitz » autour de la nouvelle université de médecine Carl Thiem. Les partenaires techniques ne sont pas encore nommés : un futur appel d'offres à suivre pour les éditeurs.",
+      "url": "https://www.aerzteblatt.de/themen/e-health/lausitz-erhalt-60-millionen-fur-digitales-gesundheitsnetzwerk-ff28c57a-8f8c-418d-9de9-a626c946c6d0"
+    },
+    {
+      "company": "ZonMw",
+      "place": "La Haye",
+      "sector": "Réglementaire",
+      "pillar": "marche",
+      "signalType": "grant_award",
+      "strength": 2,
+      "title": "ZonMw ouvre 2,6 M€ de subventions pour étudier comment les centres de soins à distance peuvent absorber les crises hospitalières",
+      "summary": "Ouvert depuis le 1er décembre aux organismes de recherche et hautes écoles (300 000 € à 1,5 M€ par projet, dépôt jusqu'au 23 février 2027), l'appel du programme Doorgang Reguliere Zorg porte sur les centres de soins et de services médicaux (ZMSC) qui suivent les patients à distance : transfert de patients, financement et responsabilité médicale en temps de crise. Quatorze projets d'extension de ces centres ont déjà été financés.",
+      "url": "https://www.icthealth.nl/nieuws/zonmw-opent-subsidie-voor-onderzoek-naar-zorg-op-afstand-in-crisistijd"
+    },
+    {
+      "company": "AlbionVC",
+      "place": "Londres",
+      "sector": "Fonds",
+      "pillar": "financement",
+      "signalType": "publication_preprint",
+      "strength": 2,
+      "title": "Healthtech européenne : 1 239 startups et scale-ups cartographiées par AlbionVC, et une année 2026 projetée à un record de 10 Md$ hors Isomorphic Labs",
+      "summary": "La cinquième édition de la carte recense 8,35 Md$ levés de janvier à octobre en 828 tours, avec une projection à 10,02 Md$ (15,02 Md$ en incluant la Series C de 5 Md$ d'Isomorphic Labs) ; le seed reste stable autour de 1 Md$ par an tandis que le capital se concentre sur les Series B et au-delà. Le Royaume-Uni capte environ un tiers des deals et des montants, devant la France et la Suède, et la plupart des nouveaux entrants sont « AI-first ».",
+      "url": "https://albion.vc/spotlight/deep-dives/european-healthtech-market-map-2026/"
+    }
   ],
-  "brefsIntl": [],
+  "brefsIntl": [
+    {
+      "company": "Blackbird Health",
+      "place": "Allentown",
+      "sector": "Santé mentale",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 4,
+      "stage": "Series B",
+      "title": "Blackbird Health lève 32 M$ en Series B menée par Questa Capital pour sa santé mentale pédiatrique hybride",
+      "summary": "Le tour, avec New Markets Venture Partners, Frist Cressey Ventures et Define Ventures, porte le total levé à 55 M$ ; la société, qui associe soins virtuels et en présentiel et une plateforme d'analyse des données longitudinales des patients, revendique plus de 25 000 enfants suivis et vise quatre nouveaux États en 2027. Un comparable pour les plateformes européennes de santé mentale de l'enfant.",
+      "url": "https://hitconsultant.net/2026/12/03/blackbird-health-raises-32-million-series-b-precision-pediatric-mental-health/"
+    },
+    {
+      "company": "K Health",
+      "place": "Tampa",
+      "sector": "Télésanté",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Tampa General Hospital choisit K Health pour lancer début 2027 des soins primaires virtuels assistés par IA dans toute la Floride",
+      "summary": "Les médecins du Tampa General Medical Group consulteront via PatientGPT, la plateforme d'IA clinique de K Health intégrée à Epic, qui recueille symptômes et antécédents avant chaque visite, sept jours sur sept. K Health revendique plus de 4 millions de consultations chez ses partenaires, dont Mayo Clinic et Cedars-Sinai : le modèle « IA en amont, médecin de l'hôpital en aval » que visent aussi les acteurs européens de la téléconsultation.",
+      "url": "https://hitconsultant.net/2026/12/03/tampa-general-hospital-k-health-ai-enabled-virtual-primary-care-florida/"
+    }
+  ],
   "word": {
-    "term": "FHIR",
-    "full": "Fast Healthcare Interoperability Resources",
-    "fr": "Ressources d'interopérabilité rapide en santé (standard HL7)",
-    "field": "Interopérabilité & infrastructure de données de santé",
-    "definition": "Un standard de HL7 qui découpe l'information médicale en briques normalisées (patient, observation, compte rendu…) échangeables entre logiciels sous forme de fichiers JSON ou XML, comme le font les API du web.",
+    "term": "DTAC",
+    "full": "Digital Technology Assessment Criteria",
+    "fr": "Critères d'évaluation des technologies numériques en santé (NHS)",
+    "field": "Réglementaire & accès au marché (Royaume-Uni)",
+    "definition": "Le référentiel du NHS anglais qui fixe les standards minimaux qu'une technologie numérique de santé ou d'aide sociale doit remplir pour être achetée et utilisée par le NHS et les services sociaux.",
     "parts": [
-      { "label": "Ressources", "role": "les briques : chaque contenu échangeable (plan de soins, compte rendu diagnostique, en-tête de message…) est une ressource aux métadonnées communes" },
-      { "label": "Profils (StructureDefinition)", "role": "l'adaptation : des règles qui contraignent une ressource (champs obligatoires, cardinalités, terminologies) pour un pays ou un usage" },
-      { "label": "Extensions et CapabilityStatement", "role": "la souplesse et le contrat : ajouter ce que le cœur du standard ne prévoit pas, et décrire les interfaces qu'expose un système" }
+      {
+        "label": "Sécurité clinique et protection des données",
+        "role": "le socle : démontrer que le produit ne met pas le patient en danger (gestion des risques, marquage UKCA ou équivalent s'il s'agit d'un dispositif médical) et qu'il respecte les règles de protection des données"
+      },
+      {
+        "label": "Assurance technique et interopérabilité",
+        "role": "la robustesse : sécurité informatique du produit et capacité à échanger des données avec les systèmes du NHS"
+      },
+      {
+        "label": "Utilisabilité et accessibilité",
+        "role": "l'usage : conformité au guide de bonnes pratiques GOV.UK pour les technologies numériques de santé"
+      }
     ],
     "how": [
-      { "n": "1", "h": "Modéliser", "t": "Les données d'un logiciel (dossier patient, laboratoire…) sont converties en ressources FHIR, par exemple depuis des messages HL7 v2 ou des documents C-CDA grâce à des outils de mapping." },
-      { "n": "2", "h": "Profiler", "t": "Les équipes publient des profils et des guides d'implémentation (sur des registres comme Simplifier.net) qui fixent les règles locales : c'est ce qui rend deux systèmes réellement compatibles." },
-      { "n": "3", "h": "Échanger", "t": "Un serveur FHIR stocke les ressources et les expose via une API ; des applications tierces s'y branchent, notamment avec SMART on FHIR, sans développement d'interface spécifique." }
+      {
+        "n": "1",
+        "h": "Auto-évaluer",
+        "t": "Le développeur passe en revue les critères et vérifie que sa technologie atteint les standards minimaux, y compris les critères d'évaluation des risques de l'acheteur."
+      },
+      {
+        "n": "2",
+        "h": "Documenter",
+        "t": "Il intègre ces standards dès la conception et produit les preuves : marquage UKCA ou équivalent, système de gestion des risques, conformité aux guides de sécurité clinique et de protection des données."
+      },
+      {
+        "n": "3",
+        "h": "Faire valider à l'achat",
+        "t": "L'établissement du NHS acheteur examine le DTAC rempli par le fournisseur lors de l'achat pour vérifier le niveau de base ; non obligatoire en droit, l'exercice est présenté comme essentiel."
+      }
     ],
-    "why": "FHIR est devenu le socle commun des projets de partage de données, des entrepôts hospitaliers aux applications connectées au dossier patient : Arkhn le cite parmi les standards de ses entrepôts de données de santé, aux côtés d'OMOP et SNOMED CT. Pour un VC, l'intérêt est double : la couche d'infrastructure (serveurs, terminologies, outils de mapping et de profilage) est un marché d'éditeurs spécialisés, et chaque startup clinique qui sait se brancher en FHIR réduit son coût d'intégration à l'hôpital — un levier direct sur la vitesse de déploiement.",
+    "why": "Le DTAC est le ticket d'entrée de fait sur le marché du NHS, et sa préparation se compte souvent en mois : Tandem Health l'aurait bouclé en deux semaines au lieu de six mois en moyenne grâce aux agents d'Assuric, qui vient de lever 2 M£. Pour un VC, c'est double signal : la conformité devient une couche logicielle à part entière (AlbionVC note l'émergence d'une couche d'outils de sûreté et d'assurance de l'IA clinique), et une startup déjà conforme DTAC raccourcit d'autant son cycle de vente au Royaume-Uni, premier marché healthtech européen.",
     "startups": [
-      { "name": "Firely", "use": "Éditeur de Simplifier.net, registre et plateforme de publication de profils et guides d'implémentation FHIR, ainsi que de Firely Server, de l'éditeur de profils Forge et de Firely Terminal", "place": "Amsterdam, Pays-Bas" },
-      { "name": "Kodjin (Edenlab)", "use": "Serveur FHIR événementiel avec SMART on FHIR, service de terminologies et Data Mapper qui convertit HL7 v2, C-CDA et formats propriétaires en ressources FHIR", "place": "Tallinn, Estonie" },
-      { "name": "Arkhn", "use": "Construit depuis 2019 des entrepôts de données de santé souverains chez ses partenaires hospitaliers, certifié HDS et ISO 27001, en standardisant les données en OMOP, FHIR, SNOMED CT et CCAM", "place": "Paris, France" }
+      {
+        "name": "Assuric",
+        "use": "Agents d'IA qui automatisent la conformité des produits de santé numérique (preuves, documentation, risques) ; seed de 2 M£ mené par Eka Ventures, plus de 120 clients dont Accurx et DrDoctor",
+        "place": "Londres, Royaume-Uni"
+      },
+      {
+        "name": "TORTUS",
+        "use": "Assistant clinique d'IA ambiante pour le NHS, déclaré conforme DTAC et certifié UKCA classe IIa, qui rédige notes, courriers et adressages et les intègre au dossier patient",
+        "place": "Royaume-Uni"
+      },
+      {
+        "name": "Tandem Health",
+        "use": "Assistant médical d'IA (scribe, codage, aide à la décision) qui aurait atteint la conformité DTAC du NHS en deux semaines avec Assuric ; Series B de 100 M$ menée par le Scaleup Europe Fund",
+        "place": "Stockholm, Suède"
+      }
     ],
     "sources": [
-      { "publisher": "HL7 International", "title": "Overview - FHIR v5.0.0", "url": "https://hl7.org/fhir/overview.html" },
-      { "publisher": "Simplifier.net (Firely)", "title": "About - SIMPLIFIER.NET", "url": "https://simplifier.net/about" },
-      { "publisher": "Kodjin (Edenlab)", "title": "AI-Powered Healthcare Data Platform", "url": "https://kodjin.com/" },
-      { "publisher": "Arkhn", "title": "Notre offre — Expert des entrepôts de données de santé souverains", "url": "https://uploads-ssl.webflow.com/64c8b5b4f99e7b87ac6f0bdd/66435f10c1c4a60998918c65_Arkhn_Flyer_Offre.pdf" }
+      {
+        "publisher": "NHS Innovation Service — Digital regulations",
+        "title": "Using the Digital Technology Assessment Criteria (DTAC)",
+        "url": "https://digitalregulations.innovation.nhs.uk/regulations-and-guidance-for-developers/all-developers-guidance/using-the-digital-technology-assessment-criteria-dtac"
+      },
+      {
+        "publisher": "Tech Funding News",
+        "title": "Assuric raises £2M led by Eka Ventures to bring AI agents into healthcare compliance",
+        "url": "https://techfundingnews.com/assuric-raises-2m-led-by-eka-ventures-to-bring-ai-agents-into-healthcare-compliance"
+      },
+      {
+        "publisher": "TORTUS",
+        "title": "TORTUS - Regulated clinical AI, built with the NHS",
+        "url": "https://tortus.ai/"
+      },
+      {
+        "publisher": "AlbionVC",
+        "title": "European HealthTech Market Map 2026",
+        "url": "https://albion.vc/spotlight/deep-dives/european-healthtech-market-map-2026/"
+      }
     ]
   }
 }

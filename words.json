@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-04",
   "words": [
     {
+      "term": "DTAC",
+      "full": "Digital Technology Assessment Criteria",
+      "fr": "Critères d'évaluation des technologies numériques en santé (NHS)",
+      "field": "Réglementaire & accès au marché (Royaume-Uni)",
+      "definition": "Le référentiel du NHS anglais qui fixe les standards minimaux qu'une technologie numérique de santé ou d'aide sociale doit remplir pour être achetée et utilisée par le NHS et les services sociaux.",
+      "parts": [
+        {
+          "label": "Sécurité clinique et protection des données",
+          "role": "le socle : démontrer que le produit ne met pas le patient en danger (gestion des risques, marquage UKCA ou équivalent s'il s'agit d'un dispositif médical) et qu'il respecte les règles de protection des données"
+        },
+        {
+          "label": "Assurance technique et interopérabilité",
+          "role": "la robustesse : sécurité informatique du produit et capacité à échanger des données avec les systèmes du NHS"
+        },
+        {
+          "label": "Utilisabilité et accessibilité",
+          "role": "l'usage : conformité au guide de bonnes pratiques GOV.UK pour les technologies numériques de santé"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Auto-évaluer",
+          "t": "Le développeur passe en revue les critères et vérifie que sa technologie atteint les standards minimaux, y compris les critères d'évaluation des risques de l'acheteur."
+        },
+        {
+          "n": "2",
+          "h": "Documenter",
+          "t": "Il intègre ces standards dès la conception et produit les preuves : marquage UKCA ou équivalent, système de gestion des risques, conformité aux guides de sécurité clinique et de protection des données."
+        },
+        {
+          "n": "3",
+          "h": "Faire valider à l'achat",
+          "t": "L'établissement du NHS acheteur examine le DTAC rempli par le fournisseur lors de l'achat pour vérifier le niveau de base ; non obligatoire en droit, l'exercice est présenté comme essentiel."
+        }
+      ],
+      "why": "Le DTAC est le ticket d'entrée de fait sur le marché du NHS, et sa préparation se compte souvent en mois : Tandem Health l'aurait bouclé en deux semaines au lieu de six mois en moyenne grâce aux agents d'Assuric, qui vient de lever 2 M£. Pour un VC, c'est double signal : la conformité devient une couche logicielle à part entière (AlbionVC note l'émergence d'une couche d'outils de sûreté et d'assurance de l'IA clinique), et une startup déjà conforme DTAC raccourcit d'autant son cycle de vente au Royaume-Uni, premier marché healthtech européen.",
+      "startups": [
+        {
+          "name": "Assuric",
+          "use": "Agents d'IA qui automatisent la conformité des produits de santé numérique (preuves, documentation, risques) ; seed de 2 M£ mené par Eka Ventures, plus de 120 clients dont Accurx et DrDoctor",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "TORTUS",
+          "use": "Assistant clinique d'IA ambiante pour le NHS, déclaré conforme DTAC et certifié UKCA classe IIa, qui rédige notes, courriers et adressages et les intègre au dossier patient",
+          "place": "Royaume-Uni"
+        },
+        {
+          "name": "Tandem Health",
+          "use": "Assistant médical d'IA (scribe, codage, aide à la décision) qui aurait atteint la conformité DTAC du NHS en deux semaines avec Assuric ; Series B de 100 M$ menée par le Scaleup Europe Fund",
+          "place": "Stockholm, Suède"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NHS Innovation Service — Digital regulations",
+          "title": "Using the Digital Technology Assessment Criteria (DTAC)",
+          "url": "https://digitalregulations.innovation.nhs.uk/regulations-and-guidance-for-developers/all-developers-guidance/using-the-digital-technology-assessment-criteria-dtac"
+        },
+        {
+          "publisher": "Tech Funding News",
+          "title": "Assuric raises £2M led by Eka Ventures to bring AI agents into healthcare compliance",
+          "url": "https://techfundingnews.com/assuric-raises-2m-led-by-eka-ventures-to-bring-ai-agents-into-healthcare-compliance"
+        },
+        {
+          "publisher": "TORTUS",
+          "title": "TORTUS - Regulated clinical AI, built with the NHS",
+          "url": "https://tortus.ai/"
+        },
+        {
+          "publisher": "AlbionVC",
+          "title": "European HealthTech Market Map 2026",
+          "url": "https://albion.vc/spotlight/deep-dives/european-healthtech-market-map-2026/"
+        }
+      ],
+      "date": "2026-12-04",
+      "dateLong": "4 déc. 2026"
+    },
+    {
       "term": "Sham-Controlled Trial",
       "full": "Sham-Controlled Randomized Trial (essai contrôlé contre procédure simulée)",
       "fr": "Essai contrôlé contre sham (procédure simulée)",
