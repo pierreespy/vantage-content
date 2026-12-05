@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "words": [
+    {
+      "term": "tDCS",
+      "full": "Transcranial Direct Current Stimulation",
+      "fr": "Stimulation transcrânienne à courant continu",
+      "field": "Neuromodulation non invasive",
+      "definition": "Un casque ou des électrodes posées sur le cuir chevelu font passer un courant électrique très faible (de l'ordre de 2 mA) qui modifie l'excitabilité de zones précises du cerveau, sans chirurgie ni médicament.",
+      "parts": [
+        {
+          "label": "Électrodes",
+          "role": "anode et cathode placées sur le crâne au-dessus de la zone ciblée"
+        },
+        {
+          "label": "Générateur",
+          "role": "délivre un courant continu faible et contrôlé pendant la séance"
+        },
+        {
+          "label": "Protocole",
+          "role": "fixe intensité, durée et nombre de séances, souvent piloté par une application"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Positionnement",
+          "t": "Les électrodes sont placées selon un montage standard ou calculé à partir de l'IRM du patient, par exemple au-dessus du cortex préfrontal dorsolatéral dans la dépression."
+        },
+        {
+          "n": "2",
+          "h": "Stimulation",
+          "t": "Un courant d'environ 2 mA circule pendant 20 à 30 minutes : sous l'anode, les neurones deviennent plus excitables, sous la cathode moins."
+        },
+        {
+          "n": "3",
+          "h": "Cure",
+          "t": "Répétées plusieurs fois par semaine pendant des semaines, souvent à domicile avec suivi à distance, les séances visent un effet durable sur l'humeur ou la récupération."
+        }
+      ],
+      "why": "La tDCS a franchi en 2025 le cap de la FDA avec l'approbation PMA du casque de Flow Neuroscience contre la dépression, et l'Europe en concentre les pionniers. Le verrou n'est plus l'autorisation mais le remboursement et la preuve d'efficacité face au sham : chaque prise en charge obtenue, comme celle de Bottneuro par Helsana, déverrouille un modèle locatif récurrent à domicile, bien plus scalable que les cures en clinique.",
+      "startups": [
+        {
+          "name": "Flow Neuroscience",
+          "use": "Casque tDCS FL-100 piloté par smartphone, approuvé par la FDA (PMA) fin 2025 pour la dépression majeure modérée à sévère de l'adulte",
+          "place": "Malmö (Suède)"
+        },
+        {
+          "name": "Sooma Medical",
+          "use": "Premier fabricant de tDCS certifié MDR (2023), plus de 20 000 patients traités à domicile sur prescription, désignation Breakthrough Device de la FDA ; 5 M€ levés auprès de Voima Ventures",
+          "place": "Helsinki (Finlande)"
+        },
+        {
+          "name": "Bottneuro",
+          "use": "Neurostimulateur transcrânien Miamind à électrodes positionnées d'après l'IRM du patient, remboursé jusqu'à 90 % par Helsana contre la dépression résistante",
+          "place": "Bâle (Suisse)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "Premarket Approval P230024 – Summary of Safety and Effectiveness Data (Flow FL-100)",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230024B.pdf"
+        },
+        {
+          "publisher": "PubMed",
+          "title": "US FDA approves home-delivered tDCS for treating depression",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41475514/"
+        },
+        {
+          "publisher": "TNW",
+          "title": "Brain stimulation tech wins €5M to fight depression at home",
+          "url": "https://thenextweb.com/news/brain-stimulation-tech-wins-e5m-to-fight-depression-at-home"
+        },
+        {
+          "publisher": "Startupticker",
+          "title": "Bottneuro's Miamind Neurostimulator receives first insurance coverage for depression",
+          "url": "https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression"
+        }
+      ],
+      "date": "2026-12-05",
+      "dateLong": "5 déc. 2026"
+    },
     {
       "term": "LBP",
       "full": "Live Biotherapeutic Product",

@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "words": [
+    {
+      "term": "tDCS",
+      "full": "Transcranial Direct Current Stimulation",
+      "fr": "Transcranial direct current stimulation",
+      "field": "Non-invasive neuromodulation",
+      "definition": "A headset or electrodes on the scalp pass a very weak electrical current (around 2 mA) that changes the excitability of specific brain areas, with no surgery and no drug.",
+      "parts": [
+        {
+          "label": "Electrodes",
+          "role": "anode and cathode placed on the scalp over the target area"
+        },
+        {
+          "label": "Generator",
+          "role": "delivers a weak, controlled direct current during the session"
+        },
+        {
+          "label": "Protocol",
+          "role": "sets intensity, duration and number of sessions, often managed through an app"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Placement",
+          "t": "Electrodes are positioned using a standard montage or one computed from the patient's MRI, for example over the dorsolateral prefrontal cortex in depression."
+        },
+        {
+          "n": "2",
+          "h": "Stimulation",
+          "t": "A current of about 2 mA flows for 20 to 30 minutes: neurons under the anode become more excitable, those under the cathode less so."
+        },
+        {
+          "n": "3",
+          "h": "Course",
+          "t": "Repeated several times a week for weeks, often at home with remote monitoring, sessions aim for a lasting effect on mood or recovery."
+        }
+      ],
+      "why": "tDCS cleared the FDA bar in 2025 with the PMA approval of Flow Neuroscience's depression headset, and Europe is home to most of its pioneers. The bottleneck is no longer authorization but reimbursement and proof of efficacy against sham: every coverage win, like Bottneuro's with Helsana, unlocks a recurring at-home rental model far more scalable than in-clinic courses.",
+      "startups": [
+        {
+          "name": "Flow Neuroscience",
+          "use": "Smartphone-driven FL-100 tDCS headset, FDA-approved (PMA) in late 2025 for moderate to severe major depression in adults",
+          "place": "Malmö (Sweden)"
+        },
+        {
+          "name": "Sooma Medical",
+          "use": "First tDCS maker certified under the MDR (2023), more than 20,000 patients treated at home on prescription, FDA Breakthrough Device designation; raised €5M led by Voima Ventures",
+          "place": "Helsinki (Finland)"
+        },
+        {
+          "name": "Bottneuro",
+          "use": "Miamind transcranial neurostimulator with electrodes positioned from the patient's MRI, reimbursed up to 90% by Helsana for treatment-resistant depression",
+          "place": "Basel (Switzerland)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "Premarket Approval P230024 – Summary of Safety and Effectiveness Data (Flow FL-100)",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230024B.pdf"
+        },
+        {
+          "publisher": "PubMed",
+          "title": "US FDA approves home-delivered tDCS for treating depression",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41475514/"
+        },
+        {
+          "publisher": "TNW",
+          "title": "Brain stimulation tech wins €5M to fight depression at home",
+          "url": "https://thenextweb.com/news/brain-stimulation-tech-wins-e5m-to-fight-depression-at-home"
+        },
+        {
+          "publisher": "Startupticker",
+          "title": "Bottneuro's Miamind Neurostimulator receives first insurance coverage for depression",
+          "url": "https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression"
+        }
+      ],
+      "date": "2026-12-05",
+      "dateLong": "Dec 5, 2026"
+    },
     {
       "term": "LBP",
       "full": "Live Biotherapeutic Product",
