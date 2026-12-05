@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-05",
   "words": [
     {
+      "term": "ASO",
+      "full": "Antisense Oligonucleotide",
+      "fr": "Oligonucléotide antisens",
+      "field": "ARN thérapeutique",
+      "definition": "Un court brin d'acide nucléique synthétique, de 15 à 30 « lettres », conçu pour s'apparier à un ARN précis de la cellule afin de le détruire ou d'en modifier la lecture, et ainsi réduire, corriger ou rétablir la production d'une protéine.",
+      "parts": [
+        {
+          "label": "Séquence antisens",
+          "role": "le ciblage : une suite de bases complémentaire de l'ARN visé, qui s'y colle comme une fermeture éclair"
+        },
+        {
+          "label": "Chimie modifiée",
+          "role": "la résistance : squelette phosphorothioate et sucres modifiés (2'-MOE, LNA) qui protègent le brin de la dégradation et renforcent l'accroche"
+        },
+        {
+          "label": "Voie d'administration",
+          "role": "l'acheminement : injection dans le liquide céphalorachidien pour le cerveau, sous-cutanée ou couplée au sucre GalNAc pour viser le foie"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Appariement",
+          "t": "Une fois dans la cellule, l'ASO repère et se fixe sur son ARN cible, un ARN messager ou un ARN régulateur non codant, grâce à la complémentarité des bases."
+        },
+        {
+          "n": "2",
+          "h": "Destruction ou blocage",
+          "t": "Les ASO dits « gapmers » forment un hybride que l'enzyme RNase H découpe, ce qui détruit l'ARN ; d'autres se contentent de masquer une zone pour empêcher des protéines de s'y fixer."
+        },
+        {
+          "n": "3",
+          "h": "Effet sur la protéine",
+          "t": "Résultat : moins de protéine toxique (huntingtine mutée par exemple), ou un épissage corrigé qui rétablit une protéine utile, comme le nusinersen dans l'amyotrophie spinale."
+        }
+      ],
+      "why": "Plus de vingt ans après le premier ASO approuvé, la modalité revient en force : on sait désormais l'amener au cerveau ou au foie, et une même chimie peut être réorientée vers une nouvelle cible en changeant seulement la séquence, ce qui rend les plateformes capital-efficientes. Les jeunes pousses européennes l'utilisent pour des cibles hors de portée des petites molécules, des expansions de répétitions dans les maladies neurologiques aux ARN non codants, comme Lemba qui sort de l'ombre cette semaine.",
+      "startups": [
+        {
+          "name": "Vico Therapeutics",
+          "use": "VO659, ASO injecté dans le liquide céphalorachidien qui vise les répétitions CAG à l'origine de la maladie de Huntington et des ataxies SCA1 et SCA3 ; phase 1/2a en Europe, baisse de 38 % de la huntingtine mutée rapportée à quatre mois, désignations orphelines UE et FDA",
+          "place": "Leyde, Pays-Bas"
+        },
+        {
+          "name": "Hybridize Therapeutics",
+          "use": "Spin-off de Leyde spécialisée dans les ARN antisens ; programme contre la néphropathie à virus BK des greffés du rein licencié en 2022 à AiCuris, avec un paiement initial et jusqu'à 100 M€ d'étapes plus des redevances",
+          "place": "Leyde, Pays-Bas"
+        },
+        {
+          "name": "Lemba Therapeutics",
+          "use": "Plateforme MOSAIC qui conçoit des ASO contre les longs ARN non codants régulateurs ; candidat LMB-103 dans l'arthrose du genou en études pré-IND, sortie de stealth le 3 décembre 2026",
+          "place": "Nimègue, Pays-Bas / Miami"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Molecular Therapy (PMC)",
+          "title": "Clinical Applications of Single-Stranded Oligonucleotides: Current Landscape of Approved and In-Development Therapeutics",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7854307/"
+        },
+        {
+          "publisher": "Ataxia UK",
+          "title": "VICO Therapeutics Clinical Trial updates",
+          "url": "https://www.ataxia.org.uk/research-news/vico-therapeutics-clinical-trial-updates/"
+        },
+        {
+          "publisher": "European Biotechnology Magazine",
+          "title": "Aicuris licences antisense RNA know-how from Hybridize Therapeutics",
+          "url": "https://european-biotechnology.com/?p=5975"
+        },
+        {
+          "publisher": "BioSpace (communiqué Lemba Therapeutics)",
+          "title": "Lemba Therapeutics Emerges from Stealth to Reprogram Disease Through Regulatory RNA Biology",
+          "url": "https://www.biospace.com/press-releases/lemba-therapeutics-emerges-from-stealth-to-reprogram-disease-through-regulatory-rna-biology"
+        }
+      ],
+      "date": "2026-12-05",
+      "dateLong": "5 déc. 2026"
+    },
+    {
       "term": "tDCS",
       "full": "Transcranial Direct Current Stimulation",
       "fr": "Stimulation transcrânienne à courant continu",
@@ -12229,64 +12309,6 @@
       ],
       "date": "2026-08-31",
       "dateLong": "31 août 2026"
-    },
-    {
-      "term": "ASO",
-      "full": "Antisense Oligonucleotide",
-      "fr": "Oligonucléotide antisens",
-      "field": "Biotech · Modalité thérapeutique RNA-targeting",
-      "definition": "Un court brin d'ADN ou d'ARN synthétique conçu pour se lier à un ARN messager précis et moduler la production d'une protéine — en la bloquant, en la dégradant ou, à l'inverse, en l'augmentant.",
-      "parts": [
-        {
-          "label": "Séquence",
-          "role": "le guidage"
-        },
-        {
-          "label": "Chimie du squelette",
-          "role": "la stabilité"
-        },
-        {
-          "label": "Mécanisme d'action",
-          "role": "l'effet biologique"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Conception",
-          "t": "Le brin d'ASO est synthétisé pour être exactement complémentaire d'une séquence de l'ARN cible, avec des modifications chimiques (LNA, 2'-MOE) qui le protègent des nucléases."
-        },
-        {
-          "n": "2",
-          "h": "Hybridation",
-          "t": "Une fois délivré dans la cellule, l'ASO se lie à l'ARN cible par appariement de bases classique (Watson-Crick)."
-        },
-        {
-          "n": "3",
-          "h": "Effet",
-          "t": "Selon la chimie choisie, la liaison recrute la RNase H1 qui dégrade l'ARN cible, ou bloque simplement sa traduction ou son épissage — sans jamais toucher à l'ADN."
-        }
-      ],
-      "why": "Pour un VC santé, l'ASO est une modalité qui a fait ses preuves cliniques (plusieurs approbations FDA depuis 2016) tout en restant plus simple et moins coûteuse à fabriquer qu'un biologique classique : une même plateforme chimique se redéploie d'une cible à l'autre, ce qui rend chaque nouveau tour plus lisible — et attire un syndicat d'investisseurs spécialistes de la modalité plutôt que de l'indication.",
-      "startups": [
-        {
-          "name": "AusperBio",
-          "use": "Vient de boucler un Series C de 120 M$ pour faire avancer AHB-137, son ASO ciblant l'ARN du virus de l'hépatite B, vers la Phase 3 et la commercialisation.",
-          "place": "San Francisco, États-Unis"
-        },
-        {
-          "name": "Secarna Pharmaceuticals",
-          "use": "Plateforme ASO propriétaire LNAplus ; vient d'annoncer des résultats positifs d'une collaboration avec VERAXA Biotech sur des conjugués anticorps-oligonucléotide en auto-immunité.",
-          "place": "Munich, Allemagne"
-        },
-        {
-          "name": "Stoke Therapeutics",
-          "use": "Développe des ASO « TANGO » qui augmentent, plutôt que suppriment, l'expression d'un gène sain ; a dosé son premier patient dans l'essai de Phase 1 OSPREY pour l'atrophie optique dominante autosomique.",
-          "place": "Massachusetts, États-Unis"
-        }
-      ],
-      "date": "2026-08-29",
-      "dateLong": "29 août 2026"
     },
     {
       "term": "ODD",
