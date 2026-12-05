@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-05",
   "words": [
     {
+      "term": "RAG",
+      "full": "Retrieval-Augmented Generation",
+      "fr": "Retrieval-augmented generation",
+      "field": "Clinical AI",
+      "definition": "A technique that makes a language model first search a library of chosen sources (guidelines, papers, local protocols) and then write its answer from those retrieved passages only, citing them.",
+      "parts": [
+        {
+          "label": "Corpus",
+          "role": "the library: official guidelines, local protocols, medicines references and peer-reviewed papers, version-controlled and kept up to date"
+        },
+        {
+          "label": "Retriever",
+          "role": "the librarian: chunks the documents, runs semantic and keyword search, then re-ranks the most relevant passages"
+        },
+        {
+          "label": "Generator",
+          "role": "the writer: the language model that drafts the answer from the retrieved passages, with a citation for each key point"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Index",
+          "t": "Library documents are split into chunks and turned into numerical representations; the index is rebuilt after each major guideline update."
+        },
+        {
+          "n": "2",
+          "h": "Retrieve",
+          "t": "For each question, the system combines vector and keyword search, then re-ranks the chunks to keep only the most relevant."
+        },
+        {
+          "n": "3",
+          "h": "Generate and cite",
+          "t": "The model writes its answer from those chunks, cites its sources and should abstain when no relevant evidence is found; the clinician verifies."
+        }
+      ],
+      "why": "It is the architecture behind the clinical answer engines winning over doctors: grounding answers in a controlled corpus reduces hallucinations, creates an audit trail and lets knowledge be updated without retraining the model. Vera Health, which has just obtained a CE mark and passed one million registered clinicians, shows the race is now about regulatory trust; for a VC, differentiation shifts to the corpus (access to guidelines, local protocols), certification and EHR integration — bearing in mind that a citation alone does not guarantee a correct answer.",
+      "startups": [
+        {
+          "name": "Vera Health",
+          "use": "Clinical search engine whose every answer links to peer-reviewed papers and guidelines; CE-marked under the MDR, more than one million registered clinicians, Series A led by Threshold Ventures",
+          "place": "San Francisco (French founders)"
+        },
+        {
+          "name": "iatroX",
+          "use": "AI clinical assistant for UK clinicians built on a citation-first question-and-answer architecture backed by NICE and international guidance",
+          "place": "London, United Kingdom"
+        },
+        {
+          "name": "Medwise AI",
+          "use": "Customisable AI question-and-answer tool that integrates international, national and local guidelines to answer at the point of care; Innovate UK-funded and used in the NHS",
+          "place": "Leeds, United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "iatroX",
+          "title": "RAG in clinical AI: how retrieval-augmented generation improves safety, speed and trust for UK healthcare",
+          "url": "https://www.iatrox.com/blog/rag-clinical-ai-nhs-dtac-nice-esf-fhir-cds"
+        },
+        {
+          "publisher": "PR Newswire",
+          "title": "Vera Health Passes One Million Registered Clinicians and Becomes a CE-Marked Medical Device",
+          "url": "https://www.prnewswire.com/news-releases/vera-health-passes-one-million-registered-clinicians-and-becomes-a-ce-marked-medical-device-302955578.html"
+        },
+        {
+          "publisher": "Vera Health",
+          "title": "Best Clinical AI for UK Doctors Aligned with NICE Guidelines (2026)",
+          "url": "https://www.verahealth.ai/blog/clinical-ai-uk-doctors-nice-guidelines-2026"
+        },
+        {
+          "publisher": "Innovate UK Business Connect",
+          "title": "Innovate UK backs Medwise AI's healthy dose of productivity for clinicians",
+          "url": "https://iuk-business-connect.org.uk/casestudy/innovate-uk-backs-medwise-ais-healthy-dose-of-productivity-for-clinicians/"
+        }
+      ],
+      "date": "2026-12-05",
+      "dateLong": "Dec 5, 2026"
+    },
+    {
       "term": "ASO",
       "full": "Antisense Oligonucleotide",
       "fr": "Antisense oligonucleotide",

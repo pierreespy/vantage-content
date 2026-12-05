@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-05",
   "words": [
     {
+      "term": "RAG",
+      "full": "Retrieval-Augmented Generation",
+      "fr": "Génération augmentée par la recherche documentaire",
+      "field": "IA clinique",
+      "definition": "Une technique qui oblige un modèle de langage à chercher d'abord des passages dans une bibliothèque de sources choisies (recommandations, articles, protocoles locaux) puis à rédiger sa réponse à partir de ces seuls extraits, en les citant.",
+      "parts": [
+        {
+          "label": "Corpus",
+          "role": "la bibliothèque : recommandations officielles, protocoles locaux, référentiels du médicament, articles revus par les pairs, versionnés et mis à jour"
+        },
+        {
+          "label": "Moteur de recherche",
+          "role": "le documentaliste : découpage des documents, recherche sémantique et par mots-clés, puis reclassement des extraits les plus pertinents"
+        },
+        {
+          "label": "Générateur",
+          "role": "le rédacteur : le modèle de langage qui formule la réponse à partir des extraits retrouvés, avec une citation par point clé"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Indexer",
+          "t": "Les documents de la bibliothèque sont découpés en fragments et transformés en représentations numériques ; l'index est réindexé à chaque mise à jour majeure des recommandations."
+        },
+        {
+          "n": "2",
+          "h": "Retrouver",
+          "t": "À chaque question, le système combine recherche vectorielle et par mots-clés, puis reclasse les fragments pour ne garder que les plus pertinents."
+        },
+        {
+          "n": "3",
+          "h": "Générer et citer",
+          "t": "Le modèle rédige sa réponse à partir de ces fragments, cite ses sources et doit s'abstenir quand aucune preuve pertinente n'est trouvée ; le clinicien vérifie."
+        }
+      ],
+      "why": "C'est l'architecture des moteurs de réponse clinique qui conquièrent les médecins : ancrer la réponse dans un corpus contrôlé réduit les hallucinations, crée une piste d'audit et permet de mettre à jour les connaissances sans réentraîner le modèle. Vera Health, qui vient d'obtenir le marquage CE et de dépasser le million de cliniciens inscrits, montre que la course se joue désormais sur la confiance réglementaire ; pour un VC, la différenciation se déplace vers le corpus (accès aux recommandations, protocoles locaux), la certification et l'intégration au dossier patient — sachant qu'une citation ne garantit pas à elle seule une réponse juste.",
+      "startups": [
+        {
+          "name": "Vera Health",
+          "use": "Moteur de recherche clinique dont chaque réponse renvoie à des articles revus par les pairs et à des recommandations ; marquage CE au titre du MDR, plus d'un million de cliniciens inscrits, Series A menée par Threshold Ventures",
+          "place": "San Francisco (fondateurs français)"
+        },
+        {
+          "name": "iatroX",
+          "use": "Assistant clinique d'IA pour les soignants britanniques bâti sur une architecture de questions-réponses « citation d'abord » adossée aux recommandations du NICE et internationales",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "Medwise AI",
+          "use": "Outil de questions-réponses d'IA personnalisable qui intègre recommandations internationales, nationales et protocoles locaux pour répondre au point de soin ; financé par Innovate UK, utilisé dans le NHS",
+          "place": "Leeds, Royaume-Uni"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "iatroX",
+          "title": "RAG in clinical AI: how retrieval-augmented generation improves safety, speed and trust for UK healthcare",
+          "url": "https://www.iatrox.com/blog/rag-clinical-ai-nhs-dtac-nice-esf-fhir-cds"
+        },
+        {
+          "publisher": "PR Newswire",
+          "title": "Vera Health Passes One Million Registered Clinicians and Becomes a CE-Marked Medical Device",
+          "url": "https://www.prnewswire.com/news-releases/vera-health-passes-one-million-registered-clinicians-and-becomes-a-ce-marked-medical-device-302955578.html"
+        },
+        {
+          "publisher": "Vera Health",
+          "title": "Best Clinical AI for UK Doctors Aligned with NICE Guidelines (2026)",
+          "url": "https://www.verahealth.ai/blog/clinical-ai-uk-doctors-nice-guidelines-2026"
+        },
+        {
+          "publisher": "Innovate UK Business Connect",
+          "title": "Innovate UK backs Medwise AI's healthy dose of productivity for clinicians",
+          "url": "https://iuk-business-connect.org.uk/casestudy/innovate-uk-backs-medwise-ais-healthy-dose-of-productivity-for-clinicians/"
+        }
+      ],
+      "date": "2026-12-05",
+      "dateLong": "5 déc. 2026"
+    },
+    {
       "term": "ASO",
       "full": "Antisense Oligonucleotide",
       "fr": "Oligonucléotide antisens",
