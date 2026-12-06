@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-06",
   "words": [
     {
+      "term": "Glycoconjugate Vaccine",
+      "full": "Glycoconjugate Vaccine",
+      "fr": "Glycoconjugate vaccine",
+      "field": "Antibacterial vaccines",
+      "definition": "A vaccine that chemically or biologically attaches a sugar from a bacterium's surface to a carrier protein, so that the immune system, including that of infants and older adults, learns to recognize that sugar durably.",
+      "parts": [
+        {
+          "label": "Carbohydrate antigen",
+          "role": "the target: a capsular polysaccharide or O antigen of the bacterium, specific to each serotype"
+        },
+        {
+          "label": "Carrier protein",
+          "role": "the trigger: tetanus or diphtheria toxoid, CRM197 or protein D, which recruits T-cell help"
+        },
+        {
+          "label": "Conjugation",
+          "role": "the link: chemistry that grafts the sugar onto the protein, or bioconjugation carried out directly inside an engineered bacterium"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Uptake",
+          "t": "The injected vaccine is taken up by antigen-presenting cells and by the B cells that recognize the bacterial sugar."
+        },
+        {
+          "n": "2",
+          "h": "T-cell help",
+          "t": "The protein part is broken down and presented to helper T cells, which in turn activate the sugar-specific B cells, something a sugar alone cannot do."
+        },
+        {
+          "n": "3",
+          "h": "Memory",
+          "t": "The result: high-affinity IgG antibodies and memory cells, even in infants, where older polysaccharide vaccines failed before age 2."
+        }
+      ],
+      "why": "Since the first conjugate vaccine against Haemophilus influenzae type b, approved in 1987, the technology has protected generations of children against pneumococcus and meningococcus, and the race is now about how many serotypes one shot can cover, up to 31. The big open field is E. coli, which causes urinary tract infections and serious invasive infections in older adults and has no approved vaccine, after the 2025 Phase 3 failure of the J&J and Sanofi candidate: young European companies are rethinking the approach, such as Baxiva, which targets capsular antigens and has just hired the architect of J&J's programme.",
+      "startups": [
+        {
+          "name": "Baxiva",
+          "use": "ETH Zurich spin-off: multivalent glycoconjugate vaccine against extraintestinal pathogenic E. coli (ExPEC) targeting capsular and O antigens; backed by $3M from CARB-X (August 2025), Jan Poolman appointed chief scientific officer in December 2026",
+          "place": "Schlieren, Switzerland"
+        },
+        {
+          "name": "Vaxcyte",
+          "use": "VAX-31, a 31-valent pneumococcal conjugate vaccine; Phase 2 in 900 infants announced on December 1, 2026, with tolerability comparable to Prevnar 20 and the immunogenicity benchmark met for all 11 serotypes unique to the candidate",
+          "place": "United States"
+        },
+        {
+          "name": "Inventprise",
+          "use": "IVT PCV-25, a 25-valent pneumococcal conjugate vaccine; Phase 2 in 421 infants against Prevnar 20, estimated completion December 31, 2026",
+          "place": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FEMS Microbiology Reviews (PMC)",
+          "title": "Potential targets for next generation antimicrobial glycoconjugate vaccines",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5995208/"
+        },
+        {
+          "publisher": "CIDRAP",
+          "title": "Trial data explain failure of invasive E coli vaccine",
+          "url": "https://www.cidrap.umn.edu/adult-non-flu-vaccines/trial-data-explain-failure-invasive-e-coli-vaccine"
+        },
+        {
+          "publisher": "CARB-X",
+          "title": "Baxiva - Carb-X",
+          "url": "https://carb-x.org/gallery/baxiva"
+        },
+        {
+          "publisher": "Pharmacy Times",
+          "title": "VAX-31 Matches PCV20 Safety Profile, Meets Immunogenicity Benchmark for Unique Serotypes in Infant Phase 2 Study",
+          "url": "https://www.pharmacytimes.com/view/vax-31-matches-pcv20-safety-profile-meets-immunogenicity-benchmark-for-unique-serotypes-in-infant-phase-2-study"
+        }
+      ],
+      "date": "2026-12-06",
+      "dateLong": "Dec 6, 2026"
+    },
+    {
       "term": "HSAT",
       "full": "Home Sleep Apnea Test",
       "fr": "Home sleep apnea test (home respiratory polygraphy)",

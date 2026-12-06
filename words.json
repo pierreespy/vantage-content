@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-06",
   "words": [
     {
+      "term": "Glycoconjugate Vaccine",
+      "full": "Glycoconjugate Vaccine (vaccin glycoconjugué)",
+      "fr": "Vaccin glycoconjugué",
+      "field": "Vaccins antibactériens",
+      "definition": "Un vaccin qui attache chimiquement ou biologiquement un sucre de la surface d'une bactérie à une protéine porteuse, afin que le système immunitaire, y compris celui des nourrissons et des personnes âgées, apprenne durablement à reconnaître ce sucre.",
+      "parts": [
+        {
+          "label": "Antigène glucidique",
+          "role": "la cible : polysaccharide de la capsule ou antigène O de la bactérie, propre à chaque sérotype"
+        },
+        {
+          "label": "Protéine porteuse",
+          "role": "le déclencheur : anatoxine tétanique ou diphtérique, CRM197 ou protéine D, qui mobilise l'aide des lymphocytes T"
+        },
+        {
+          "label": "Conjugaison",
+          "role": "le lien : chimie qui greffe le sucre sur la protéine, ou bioconjugaison réalisée directement dans une bactérie modifiée"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Capture",
+          "t": "Le vaccin injecté est capté par les cellules présentatrices d'antigène et par les lymphocytes B qui reconnaissent le sucre de la bactérie."
+        },
+        {
+          "n": "2",
+          "h": "Aide des lymphocytes T",
+          "t": "La partie protéique est découpée et présentée aux lymphocytes T auxiliaires, qui activent en retour les lymphocytes B spécifiques du sucre, ce qu'un sucre seul ne sait pas faire."
+        },
+        {
+          "n": "3",
+          "h": "Mémoire",
+          "t": "Résultat : des anticorps IgG de haute affinité et des cellules mémoire, y compris chez le nourrisson, là où les anciens vaccins polysaccharidiques échouaient avant 2 ans."
+        }
+      ],
+      "why": "Depuis le premier vaccin conjugué contre Haemophilus influenzae b, approuvé en 1987, la technologie a protégé des générations d'enfants contre le pneumocoque et le méningocoque, et la course porte aujourd'hui sur le nombre de sérotypes couverts, jusqu'à 31 dans un même vaccin. Le grand terrain vierge reste E. coli, responsable d'infections urinaires et d'infections invasives graves chez les personnes âgées et contre lequel aucun vaccin n'est approuvé, après l'échec en 2025 de la phase 3 du candidat de J&J et Sanofi : de jeunes pousses européennes repensent l'approche, comme Baxiva qui vise les antigènes de capsule et vient de recruter l'architecte du programme de J&J.",
+      "startups": [
+        {
+          "name": "Baxiva",
+          "use": "Spin-off de l'ETH Zurich : vaccin glycoconjugué multivalent contre les E. coli extra-intestinaux (ExPEC), qui cible les antigènes de capsule et O ; soutenue par 3 M$ de CARB-X (août 2025), Jan Poolman nommé directeur scientifique en décembre 2026",
+          "place": "Schlieren, Suisse"
+        },
+        {
+          "name": "Vaxcyte",
+          "use": "VAX-31, vaccin pneumococcique conjugué 31-valent ; phase 2 chez 900 nourrissons annoncée le 1er décembre 2026, tolérance comparable à Prevnar 20 et seuil d'immunogénicité atteint pour les 11 sérotypes propres au candidat",
+          "place": "États-Unis"
+        },
+        {
+          "name": "Inventprise",
+          "use": "IVT PCV-25, vaccin pneumococcique conjugué 25-valent ; phase 2 chez 421 nourrissons contre Prevnar 20, fin estimée au 31 décembre 2026",
+          "place": "États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FEMS Microbiology Reviews (PMC)",
+          "title": "Potential targets for next generation antimicrobial glycoconjugate vaccines",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5995208/"
+        },
+        {
+          "publisher": "CIDRAP",
+          "title": "Trial data explain failure of invasive E coli vaccine",
+          "url": "https://www.cidrap.umn.edu/adult-non-flu-vaccines/trial-data-explain-failure-invasive-e-coli-vaccine"
+        },
+        {
+          "publisher": "CARB-X",
+          "title": "Baxiva - Carb-X",
+          "url": "https://carb-x.org/gallery/baxiva"
+        },
+        {
+          "publisher": "Pharmacy Times",
+          "title": "VAX-31 Matches PCV20 Safety Profile, Meets Immunogenicity Benchmark for Unique Serotypes in Infant Phase 2 Study",
+          "url": "https://www.pharmacytimes.com/view/vax-31-matches-pcv20-safety-profile-meets-immunogenicity-benchmark-for-unique-serotypes-in-infant-phase-2-study"
+        }
+      ],
+      "date": "2026-12-06",
+      "dateLong": "6 déc. 2026"
+    },
+    {
       "term": "HSAT",
       "full": "Home Sleep Apnea Test",
       "fr": "Test d'apnée du sommeil à domicile (polygraphie ventilatoire)",
