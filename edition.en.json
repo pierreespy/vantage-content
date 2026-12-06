@@ -1,114 +1,121 @@
 {
-  "dateLong": "Dec 5, 2026",
+  "dateLong": "Dec 6, 2026",
   "ticker": [
-    { "company": "BOTTNEURO", "amount": "Helsana", "kind": "reg" },
-    { "company": "PIUR IMAGING", "amount": "Fujifilm EU", "kind": "tech" },
-    { "company": "OXFORD MEDICAL PRODUCTS", "amount": "$18.5M", "kind": "lev" },
-    { "company": "HTS LABS", "amount": "BGF", "kind": "lev" },
-    { "company": "PHOTOCURE", "amount": "AI 91%", "kind": "tech" },
-    { "company": "BOSTON SCIENTIFIC", "amount": "FDA", "kind": "reg" }
+    { "company": "SLEEP CYCLE", "amount": "Study ✓", "kind": "tech" },
+    { "company": "DIATIRO", "amount": "FDA", "kind": "reg" },
+    { "company": "CHRU DE TOURS", "amount": "1st in France", "kind": "tech" },
+    { "company": "UNDAE SCIENCE", "amount": "CHF 1.5M", "kind": "lev" },
+    { "company": "DELTAMED", "amount": "€10.25M", "kind": "mna" },
+    { "company": "ACCURAY", "amount": "1st patients", "kind": "tech" }
   ],
   "lead": {
-    "kicker": "Reimbursement · Neurotech",
-    "title": "Bottneuro wins first insurer coverage for Miamind, its at-home transcranial neurostimulator for treatment-resistant depression",
-    "deck": "Announced on December 3, Swiss insurer Helsana has been covering up to 90% of the treatment through its PRIMEO supplemental plan since November 1: monthly device rental for up to six months, personalized planning based on the patient's MRI, custom manufacturing, supplies and training. It is the first payer to fund the therapy from this University of Basel spin-off, registered with Swissmedic as a custom-made device: a market-access signal that typically precedes the next funding round.",
-    "company": "Bottneuro",
-    "sector": "Neurotech",
-    "pillar": "marche",
-    "signalType": "reimbursement",
+    "kicker": "Clinical validation · Sleep diagnostics",
+    "title": "Sleep Cycle hits every target in its US study of smartphone-based sleep apnea detection and readies a 510(k) filing",
+    "deck": "Announced on Dec 2, the results cover 402 adults enrolled at several US sleep clinics and compared against home polygraphy: 92.1% sensitivity and 85.3% specificity for moderate-to-severe apnea (AHI ≥ 15), clearing every pre-specified threshold despite lower-than-expected enrollment of severe patients. The Swedish company is preparing an FDA pre-submission meeting ahead of a 510(k), is pursuing EU Class IIa certification and plans to launch Apnea Alert in Europe and the UK in early 2027: a consumer app trying to become a medical screening device, with no wearable sensor.",
+    "company": "Sleep Cycle",
+    "sector": "Diagnostics",
+    "pillar": "innovation",
+    "signalType": "clinical_update",
     "strength": 4,
-    "url": "https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression"
+    "url": "https://www.tradingview.com/news/modular_finance:685381f764351:0-sleep-cycle-s-sleep-apnea-risk-detection-meets-all-pre-specified-targets-in-us-clinical-study-fda-submission-moves-forward/"
   },
   "milestone": {
-    "company": "Piur Imaging",
-    "milestone": "European distribution",
-    "title": "Fujifilm Healthcare Europe to distribute Piur Imaging's AI-assisted tomographic 3D thyroid ultrasound across the EU, UK, Norway and Switzerland",
-    "summary": "Announced on December 3, the agreement, effective since October 1, makes Fujifilm the distributor of the Piur tUS Infinity system: a 3D sensor mounted on Arietta probes reconstructs the thyroid as a volume, then AI segments the gland and nodules, takes measurements and proposes ACR TI-RADS classification elements for the clinician to approve. Official launch at the BMUS congress on December 8–10, with commercial availability from December 8.",
-    "why": "For a European imaging medtech, plugging its software into an ultrasound maker's sales network is the fastest revenue accelerator. Standardized 3D ultrasound targets a highly operator-dependent exam, where tracking thyroid nodules from one visit to the next remains poorly reproducible.",
-    "place": "Vienna",
-    "sector": "Imaging",
-    "signalType": "early_partnership",
-    "url": "https://healthcare-in-europe.com/en/news/thyroid-ultrasound-ai-fujifilm-piur.html"
-  },
-  "deal": {
-    "company": "Oxford Medical Products",
-    "amount": "$18.5M",
-    "round": "Series A",
-    "thesis": "Led by Adjuvo with Joyance Partners, Nesta Impact Investments, former OrganOx CEO Craig Marshall and chairman Nicholas Edwards, this Series A (equity plus non-dilutive) funds the 2027 market launch of Sirona, a once-daily drug-free hydrogel capsule that swells in the stomach to prolong satiety. In a 39-patient randomized placebo-controlled pilot, average weight loss reached 6.4% over 24 weeks: a bet on a cheap, mechanical, low-friction alternative in the shadow of GLP-1s, with regulatory review under way in the UK and Europe.",
+    "company": "Diatiro",
+    "milestone": "FDA 510(k) clearance",
+    "title": "Diatiro wins 510(k) clearance for KidneyPod, the first FDA-cleared device to keep the donor kidney cold during transplant surgery",
+    "summary": "Announced on Dec 2, the clearance covers a sterile, single-use pouch that holds the graft at 2–8°C for up to 60 minutes while the surgeon connects the vessels before blood flow is restored, using phase-change cooling and high-performance insulation with no pumps, tubing or active refrigeration. The device, conceived by transplant surgeon Keith Hansen, founder and CEO, had received Breakthrough Device designation in March 2022.",
+    "why": "The vascular anastomosis is the one moment when the kidney rewarms unprotected; a simple disposable product that keeps it cold creates a new category in transplantation, a field where device innovation remains rare. A useful comparable for European medtechs working on organ perfusion and preservation.",
+    "place": "San Francisco",
     "sector": "MedTech",
-    "url": "https://techfundingnews.com/drug-free-weight-loss-pill-maker-oxford-medical-products-raises-18-5m/"
+    "signalType": "regulatory_milestone",
+    "url": "https://www.prnewswire.com/news-releases/kidneypod-is-the-first-device-fda-cleared-to-keep-donor-kidneys-cold-during-transplant-surgery-302956195.html"
   },
   "brefsEurope": [
-    { "company": "Photocure", "place": "Oslo", "sector": "Diagnostics", "pillar": "innovation",
-      "signalType": "conference_abstract", "strength": 2,
-      "title": "Photocure: AI trained on blue light cystoscopy detects bladder tumors with 91.4% sensitivity at SUO 2026",
-      "summary": "Presented on December 3 by Moffitt Cancer Center on 266 lesions and about 82,000 frames, the model outperformed an AI trained on white light, with similar specificity. A second abstract (Johns Hopkins, randomized study, 86 patients) showed a 23% greater median reduction in genomic tumor burden after blue light-guided resection, measured with Veracyte's UroAmp urine assay.",
-      "url": "https://www.prnewswire.com/news-releases/complementary-technologies-to-advance-precision-bladder-cancer-care-with-blc-new-abstracts-presented-at-suo-2026-302957813.html" },
-    { "company": "Nyxoah", "place": "Mont-Saint-Guibert", "sector": "Neurotech", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 2,
-      "title": "Nyxoah, the Belgian pioneer of hypoglossal nerve stimulation for sleep apnea, receives a Nasdaq notice for trading below $1",
-      "summary": "Notified on December 3 after 30 consecutive sessions below the threshold since October 21, the company has until June 1, 2027 to regain compliance; operations are unaffected. A comparable showing how hard it is for US-listed European medtechs to turn an approved device into valuation.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415882/0/en/nyxoah-receives-nasdaq-notification-regarding-minimum-bid-price-deficiency.html" },
-    { "company": "HTS Labs", "place": "Maynooth", "sector": "Diagnostics", "pillar": "financement",
-      "signalType": "funding_round", "strength": 3,
-      "title": "HTS Labs, an Irish outsourced pathology provider, raises a multimillion-euro investment from BGF",
-      "summary": "Co-founded in 2021 by Patrick Clarke, Steve Hartnett and Jihad Elbasir, the lab, which runs diagnostic testing for Irish hospitals and clinics, will fund expanded diagnostic services and hiring in Maynooth; Suzanne Lawrence joins the board as non-executive chair.",
-      "url": "https://www.siliconrepublic.com/business/maynooths-hts-labs-expand-team-multi-million-euro-bgf-investment" },
-    { "company": "Untethered Ventures", "place": "Athens", "sector": "Fund", "pillar": "financement",
-      "signalType": "funding_round", "strength": 3,
-      "title": "Untethered Ventures launches a €40M debut fund anchored by the EIF for AI and deep tech in health, from pre-seed to Series A",
-      "summary": "Based in Athens and San Francisco, the fund run by partners Kristina Serafim, Greg Horner and Ioanna Mylonaki, backed by the European Investment Fund through EquiFund II, targets more than 20 portfolio companies with first checks of €0.5M to €2.5M in health data, diagnostics, digital health and medtech. A new early-stage door in an under-covered geography.",
-      "url": "https://www.prnewswire.com/news-releases/untethered-ventures-launches-a-40-million-fund-to-back-tech-companies-forging-the-future-of-human-health-302957017.html" },
-    { "company": "Phyxiom", "place": "Ireland", "sector": "Digital Health", "pillar": "naissances",
-      "signalType": "grant_award", "strength": 2,
-      "title": "Irish Medtech Awards: Phyxiom named Emerging Company of the Year, catheter maker ICS Medical Devices Company of the Year",
-      "summary": "Presented on December 3 in Galway, the award recognizes Phyxiom, launched commercially in 2025 for asthma and COPD care, already used in 16 HSE severe asthma clinics and now in the NHS. ICS Medical Devices, a Galway contract manufacturer founded in 2019, and Deciphex (digital pathology, Innovation award) round out the winners.",
-      "url": "https://www.siliconrepublic.com/business/ics-takes-top-prize-at-irish-medtech-awards-phyxiom-best-emerging-company" }
+    {
+      "company": "CHRU de Tours",
+      "place": "Tours",
+      "sector": "MedTech",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 3,
+      "title": "A first in France: CHRU de Tours and the Rothschild Foundation hospital implant MED-EL's fully invisible TICI Unico cochlear implant on the same day",
+      "summary": "Operated on Dec 4 by Profs David Bakhos and Emmanuel Lescanne, a woman in her thirties with severe-to-profound hearing loss received the implant, whose microphone, processor and rechargeable battery sit entirely under the skin, with the electrode inserted robotically. Available in Europe since September but not reimbursed by French national health insurance, the procedure was funded by more than €50,000 from donors (the Audilab network, Generali and the hospital's endowment fund): the bottleneck is now reimbursement.",
+      "url": "https://www.chu-tours.fr/actualites/liste-des-actualites/pour-la-premiere-fois-en-france-lequipe-chirurgicale-dorl-du-chru-de-tours-pose-un-implant-cochleaire-totalement-invisible-qui-doit-permettre-a-une-patiente-de-recouvrer-l/"
+    },
+    {
+      "company": "Undae Science",
+      "place": "Vaud (Switzerland)",
+      "sector": "Diagnostics",
+      "pillar": "naissances",
+      "signalType": "funding_round",
+      "strength": 3,
+      "stage": "Seed",
+      "title": "Undae Science, a University of Lausanne spin-off, closes an oversubscribed CHF 1.5M seed round for its mattress topper that diagnoses sleep disorders",
+      "summary": "Announced on Dec 4, the round (initial target CHF 1.1M) came entirely from business angels, including CHF 250,000 via the OOMNIUM platform. Noctae, a mattress topper fitted with pressure sensors, monitors patients at home over several nights instead of one, helping clinicians assess severity and treatment effectiveness; CEO and co-founder Shanaz Diessler is already preparing the next round.",
+      "url": "https://bioalps.org/undae-science-closes-its-seed-round-oversubscribed-at-chf-1-5-million/"
+    },
+    {
+      "company": "DeltaMed",
+      "place": "Friedberg (Germany)",
+      "sector": "Biomaterials",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "US-based Pac-Dent closes its acquisition of DeltaMed, the German maker of light-curing dental resins, sold by Prodways for €10.25M",
+      "summary": "Completed on Dec 3 after Prodways shareholders approved it the day before, the deal values the business at roughly six times the ~€1.6M recurring EBITDA disclosed in October. DeltaMed becomes the European R&D and manufacturing center of Pac-Dent, which is assembling materials, 3D printers (Ackuretta) and digital workflow software: a comparable for consolidation in dental 3D printing.",
+      "url": "https://www.webdisclosure.com/press-release/prodways-group-completes-the-sale-of-its-materials-business-to-pac-dent-UWhswkWvkTO"
+    }
   ],
   "brefsIntl": [
-    { "company": "Boston Scientific", "place": "Marlborough (Massachusetts)", "sector": "Cardio", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 5,
-      "title": "Boston Scientific wins FDA approval for Seismiq 4CE, its coronary lithotripsy catheter, taking on J&J's Shockwave",
-      "summary": "Approved for severely calcified coronary lesions, the catheter from the Bolt Medical acquisition (up to $664M) showed 93.3% freedom from major adverse cardiac events at 30 days in its pivotal trial; launch in early 2027, in a global coronary IVL market Leerink puts at about $1B.",
-      "url": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/" },
-    { "company": "CMS", "place": "Baltimore", "sector": "Regulatory", "pillar": "marche",
-      "signalType": "reimbursement", "strength": 3,
-      "title": "Medicare proposes covering glucose sensors for non-insulin type 2 diabetics, but under strict conditions",
-      "summary": "The December 3 proposed LCD requires at least three months on oral glucose-lowering drugs and an A1c above 7% or time in range below 70%: about 6 million newly eligible patients per William Blair, far from the most bullish scenarios. Dexcom fell more than 15%; comments are open until January 16.",
-      "url": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/" },
-    { "company": "ECRI", "place": "Plymouth Meeting (Pennsylvania)", "sector": "Regulatory", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 3,
-      "title": "FDA taps ECRI to monitor the real-world performance of AI-enabled medical devices in US hospitals",
-      "summary": "The CDRH contract, announced on December 3, sets up performance tracking of AI devices in clinical use, a public dashboard and independent testing of selected products; hospital recruitment runs through March 2027. A future must-pass for European medical AI developers targeting the US market.",
-      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html" }
+    {
+      "company": "Accuray",
+      "place": "Témara (Morocco)",
+      "sector": "MedTech",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 3,
+      "title": "A Moroccan clinic treats the world's first patients with Helix, Accuray's low-cost CT-guided helical radiotherapy system",
+      "summary": "Announced on Dec 3 by the Clinique d'Oncologie Tarik Ibn Ziad (Nova Vita network), the first three cases, a head-and-neck lymphoma, a breast cancer and a lower-limb sarcoma, launch a system CE-marked in 2024 and designed for emerging markets, with beam-on times quoted as low as two minutes. A signal in the race for affordable radiotherapy, distributed in Morocco by T2S.",
+      "url": "https://www.prnewswire.com/news-releases/accuray-announces-moroccan-clinic-as-the-first-in-the-world-to-treat-cancer-patients-with-the-ct-guided-helical-radiation-delivery-system-accuray-helix-302957228.html"
+    },
+    {
+      "company": "Gestala",
+      "place": "China",
+      "sector": "Neurotech",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 3,
+      "title": "China's Gestala raises about $45M for a non-invasive ultrasound brain-computer interface, bringing it to nearly ¥900M in under a year",
+      "summary": "Led by Hongruida Investment with JD-affiliated funds, Shunxi Fund and Songqing Capital, the Pre-Series A of more than ¥300M announced on Dec 4 follows two angel rounds in March and July for a company founded in January 2026. First target: chronic pain, ahead of insomnia and stroke rehabilitation; a first product is due to be unveiled in January 2027, with no regulatory clearance yet.",
+      "url": "https://dealroom.co/news/179015-china-s-gestala-raises-45m-for-ultrasound-brain-interface/"
+    }
   ],
   "word": {
-    "term": "tDCS",
-    "full": "Transcranial Direct Current Stimulation",
-    "fr": "Transcranial direct current stimulation",
-    "field": "Non-invasive neuromodulation",
-    "definition": "A headset or electrodes on the scalp pass a very weak electrical current (around 2 mA) that changes the excitability of specific brain areas, with no surgery and no drug.",
+    "term": "HSAT",
+    "full": "Home Sleep Apnea Test",
+    "fr": "Home sleep apnea test (home respiratory polygraphy)",
+    "field": "Sleep diagnostics",
+    "definition": "A simplified recording that patients carry out at home, in their own bed, to measure breathing and oxygen levels overnight and diagnose obstructive sleep apnea without spending a night in a sleep lab.",
     "parts": [
-      { "label": "Electrodes", "role": "anode and cathode placed on the scalp over the target area" },
-      { "label": "Generator", "role": "delivers a weak, controlled direct current during the session" },
-      { "label": "Protocol", "role": "sets intensity, duration and number of sessions, often managed through an app" }
+      { "label": "Airflow sensor", "role": "nasal pressure or thermistor that detects pauses and drops in breathing" },
+      { "label": "Respiratory effort", "role": "chest and abdominal belts or jaw movements to tell obstructive from central apnea" },
+      { "label": "Oximeter", "role": "measures oxygen saturation and pulse at each event" }
     ],
     "how": [
-      { "n": "1", "h": "Placement", "t": "Electrodes are positioned using a standard montage or one computed from the patient's MRI, for example over the dorsolateral prefrontal cortex in depression." },
-      { "n": "2", "h": "Stimulation", "t": "A current of about 2 mA flows for 20 to 30 minutes: neurons under the anode become more excitable, those under the cathode less so." },
-      { "n": "3", "h": "Course", "t": "Repeated several times a week for weeks, often at home with remote monitoring, sessions aim for a lasting effect on mood or recovery." }
+      { "n": "1", "h": "Prescription", "t": "A physician orders the test for an adult without major cardiorespiratory disease who is sleepy and shows signs of moderate-to-severe apnea (snoring, witnessed breathing pauses, hypertension)." },
+      { "n": "2", "h": "Recording", "t": "The patient applies the sensors at home and sleeps normally; at least four hours of usable airflow and oximetry data are needed, over one night or more." },
+      { "n": "3", "h": "Interpretation", "t": "An algorithm and then a physician calculate the apnea-hypopnea index (above 15 per hour, apnea is moderate to severe); if the test is negative or inconclusive, in-lab polysomnography takes over." }
     ],
-    "why": "tDCS cleared the FDA bar in 2025 with the PMA approval of Flow Neuroscience's depression headset, and Europe is home to most of its pioneers. The bottleneck is no longer authorization but reimbursement and proof of efficacy against sham: every coverage win, like Bottneuro's with Helsana, unlocks a recurring at-home rental model far more scalable than in-clinic courses.",
+    "why": "Endorsed by the American Academy of Sleep Medicine as an alternative to polysomnography in uncomplicated adults, home testing relieves sleep labs, the bottleneck in diagnosis. Value is shifting to more discreet, multi-night, AI-read sensors, such as the Sunrise Air cleared by the FDA in May 2026, while apps like Sleep Cycle try to move upstream into screening: the line between screening and diagnosis, and the reimbursement that comes with it, is the real battleground.",
     "startups": [
-      { "name": "Flow Neuroscience", "use": "Smartphone-driven FL-100 tDCS headset, FDA-approved (PMA) in late 2025 for moderate to severe major depression in adults", "place": "Malmö (Sweden)" },
-      { "name": "Sooma Medical", "use": "First tDCS maker certified under the MDR (2023), more than 20,000 patients treated at home on prescription, FDA Breakthrough Device designation; raised €5M led by Voima Ventures", "place": "Helsinki (Finland)" },
-      { "name": "Bottneuro", "use": "Miamind transcranial neurostimulator with electrodes positioned from the patient's MRI, reimbursed up to 90% by Helsana for treatment-resistant depression", "place": "Basel (Switzerland)" }
+      { "name": "Sunrise", "use": "Chin-worn sensor that records jaw movements; its Sunrise Air version, rechargeable and multi-night with airflow, oximetry and snoring analysis, won 510(k) clearance in May 2026", "place": "Namur (Belgium)" },
+      { "name": "Acurable", "use": "AcuPebble SA100, a small acoustic sensor that analyzes physiological sounds for automated home apnea testing, FDA-cleared as a Class II device; Series A of about €11M led by Kibo Ventures", "place": "London (UK)" },
+      { "name": "Undae Science", "use": "Noctae mattress topper with pressure sensors for multi-night home monitoring of sleep disorders; CHF 1.5M seed closed in December 2026", "place": "Vaud (Switzerland)" }
     ],
     "sources": [
-      { "publisher": "FDA", "title": "Premarket Approval P230024 – Summary of Safety and Effectiveness Data (Flow FL-100)", "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230024B.pdf" },
-      { "publisher": "PubMed", "title": "US FDA approves home-delivered tDCS for treating depression", "url": "https://pubmed.ncbi.nlm.nih.gov/41475514/" },
-      { "publisher": "TNW", "title": "Brain stimulation tech wins €5M to fight depression at home", "url": "https://thenextweb.com/news/brain-stimulation-tech-wins-e5m-to-fight-depression-at-home" },
-      { "publisher": "Startupticker", "title": "Bottneuro's Miamind Neurostimulator receives first insurance coverage for depression", "url": "https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression" }
+      { "publisher": "Journal of Clinical Sleep Medicine (AASM)", "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/" },
+      { "publisher": "American Academy of Sleep Medicine", "title": "FDA clearance for Sunrise Air home sleep test", "url": "https://aasm.org/fda-clearance-for-sunrise-air-home-sleep-test/" },
+      { "publisher": "Acurable", "title": "Acurable receives US FDA clearance for its home sleep apnoea testing device AcuPebble SA100", "url": "https://acurable.com/en/blog/acupebble-sa100-FDA-clearance/" }
     ]
   }
 }

@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "words": [
+    {
+      "term": "HSAT",
+      "full": "Home Sleep Apnea Test",
+      "fr": "Test d'apnée du sommeil à domicile (polygraphie ventilatoire)",
+      "field": "Diagnostic du sommeil",
+      "definition": "Un enregistrement simplifié que le patient réalise chez lui, dans son lit, pour mesurer sa respiration et son oxygénation pendant la nuit et diagnostiquer une apnée obstructive du sommeil sans passer une nuit au laboratoire.",
+      "parts": [
+        {
+          "label": "Capteur de flux",
+          "role": "pression nasale ou thermistance qui détecte les arrêts et baisses de la respiration"
+        },
+        {
+          "label": "Effort respiratoire",
+          "role": "sangles thoraco-abdominales ou mouvements de la mâchoire pour distinguer apnée obstructive et centrale"
+        },
+        {
+          "label": "Oxymètre",
+          "role": "mesure la saturation en oxygène et le pouls à chaque événement"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Prescription",
+          "t": "Un médecin prescrit le test à un adulte sans pathologie cardiorespiratoire lourde, somnolent et présentant des signes d'apnée modérée à sévère (ronflement, pauses respiratoires constatées, hypertension)."
+        },
+        {
+          "n": "2",
+          "h": "Enregistrement",
+          "t": "Le patient pose les capteurs chez lui et dort normalement ; il faut au moins quatre heures de données exploitables de flux et d'oxymétrie, sur une nuit ou plus."
+        },
+        {
+          "n": "3",
+          "h": "Interprétation",
+          "t": "Un algorithme puis un médecin calculent l'index d'apnées-hypopnées (au-delà de 15 par heure, l'apnée est modérée à sévère) ; si le test est négatif ou non concluant, une polysomnographie en laboratoire prend le relais."
+        }
+      ],
+      "why": "Recommandé par l'American Academy of Sleep Medicine comme alternative à la polysomnographie chez l'adulte non compliqué, le test à domicile désengorge les laboratoires du sommeil, goulot du diagnostic. La valeur se déplace vers des capteurs plus discrets, multi-nuits et lus par IA, comme le Sunrise Air autorisé par la FDA en mai 2026, tandis que des applications comme Sleep Cycle tentent de descendre en amont vers le dépistage : la frontière entre dépistage et diagnostic, et le remboursement qui va avec, est le vrai terrain de jeu.",
+      "startups": [
+        {
+          "name": "Sunrise",
+          "use": "Capteur porté sur le menton qui enregistre les mouvements de la mâchoire ; sa version Sunrise Air, rechargeable et multi-nuits avec flux, oxymétrie et analyse du ronflement, a obtenu la 510(k) en mai 2026",
+          "place": "Namur (Belgique)"
+        },
+        {
+          "name": "Acurable",
+          "use": "AcuPebble SA100, petit capteur acoustique qui analyse les sons physiologiques pour un test d'apnée à domicile automatisé, autorisé par la FDA comme dispositif de classe II ; Series A d'environ 11 M€ menée par Kibo Ventures",
+          "place": "Londres (Royaume-Uni)"
+        },
+        {
+          "name": "Undae Science",
+          "use": "Surmatelas Noctae à capteurs de pression pour un suivi des troubles du sommeil à domicile sur plusieurs nuits ; seed de 1,5 M CHF bouclé en décembre 2026",
+          "place": "Vaud (Suisse)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Clinical Sleep Medicine (AASM)",
+          "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/"
+        },
+        {
+          "publisher": "American Academy of Sleep Medicine",
+          "title": "FDA clearance for Sunrise Air home sleep test",
+          "url": "https://aasm.org/fda-clearance-for-sunrise-air-home-sleep-test/"
+        },
+        {
+          "publisher": "Acurable",
+          "title": "Acurable receives US FDA clearance for its home sleep apnoea testing device AcuPebble SA100",
+          "url": "https://acurable.com/en/blog/acupebble-sa100-FDA-clearance/"
+        }
+      ],
+      "date": "2026-12-06",
+      "dateLong": "6 déc. 2026"
+    },
     {
       "term": "RAG",
       "full": "Retrieval-Augmented Generation",

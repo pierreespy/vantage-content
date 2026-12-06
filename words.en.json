@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "words": [
+    {
+      "term": "HSAT",
+      "full": "Home Sleep Apnea Test",
+      "fr": "Home sleep apnea test (home respiratory polygraphy)",
+      "field": "Sleep diagnostics",
+      "definition": "A simplified recording that patients carry out at home, in their own bed, to measure breathing and oxygen levels overnight and diagnose obstructive sleep apnea without spending a night in a sleep lab.",
+      "parts": [
+        {
+          "label": "Airflow sensor",
+          "role": "nasal pressure or thermistor that detects pauses and drops in breathing"
+        },
+        {
+          "label": "Respiratory effort",
+          "role": "chest and abdominal belts or jaw movements to tell obstructive from central apnea"
+        },
+        {
+          "label": "Oximeter",
+          "role": "measures oxygen saturation and pulse at each event"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Prescription",
+          "t": "A physician orders the test for an adult without major cardiorespiratory disease who is sleepy and shows signs of moderate-to-severe apnea (snoring, witnessed breathing pauses, hypertension)."
+        },
+        {
+          "n": "2",
+          "h": "Recording",
+          "t": "The patient applies the sensors at home and sleeps normally; at least four hours of usable airflow and oximetry data are needed, over one night or more."
+        },
+        {
+          "n": "3",
+          "h": "Interpretation",
+          "t": "An algorithm and then a physician calculate the apnea-hypopnea index (above 15 per hour, apnea is moderate to severe); if the test is negative or inconclusive, in-lab polysomnography takes over."
+        }
+      ],
+      "why": "Endorsed by the American Academy of Sleep Medicine as an alternative to polysomnography in uncomplicated adults, home testing relieves sleep labs, the bottleneck in diagnosis. Value is shifting to more discreet, multi-night, AI-read sensors, such as the Sunrise Air cleared by the FDA in May 2026, while apps like Sleep Cycle try to move upstream into screening: the line between screening and diagnosis, and the reimbursement that comes with it, is the real battleground.",
+      "startups": [
+        {
+          "name": "Sunrise",
+          "use": "Chin-worn sensor that records jaw movements; its Sunrise Air version, rechargeable and multi-night with airflow, oximetry and snoring analysis, won 510(k) clearance in May 2026",
+          "place": "Namur (Belgium)"
+        },
+        {
+          "name": "Acurable",
+          "use": "AcuPebble SA100, a small acoustic sensor that analyzes physiological sounds for automated home apnea testing, FDA-cleared as a Class II device; Series A of about €11M led by Kibo Ventures",
+          "place": "London (UK)"
+        },
+        {
+          "name": "Undae Science",
+          "use": "Noctae mattress topper with pressure sensors for multi-night home monitoring of sleep disorders; CHF 1.5M seed closed in December 2026",
+          "place": "Vaud (Switzerland)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Clinical Sleep Medicine (AASM)",
+          "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/"
+        },
+        {
+          "publisher": "American Academy of Sleep Medicine",
+          "title": "FDA clearance for Sunrise Air home sleep test",
+          "url": "https://aasm.org/fda-clearance-for-sunrise-air-home-sleep-test/"
+        },
+        {
+          "publisher": "Acurable",
+          "title": "Acurable receives US FDA clearance for its home sleep apnoea testing device AcuPebble SA100",
+          "url": "https://acurable.com/en/blog/acupebble-sa100-FDA-clearance/"
+        }
+      ],
+      "date": "2026-12-06",
+      "dateLong": "Dec 6, 2026"
+    },
     {
       "term": "RAG",
       "full": "Retrieval-Augmented Generation",
