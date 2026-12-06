@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-06",
   "words": [
     {
+      "term": "Virtual Ward",
+      "full": "Virtual Ward (Hospital at Home)",
+      "fr": "Hôpital virtuel / hospitalisation à domicile connectée",
+      "field": "Télésurveillance",
+      "definition": "Un service qui soigne à domicile un patient qui aurait sinon occupé un lit d'hôpital, en le suivant à distance grâce à des appareils connectés et à une équipe hospitalière joignable en permanence.",
+      "parts": [
+        {
+          "label": "Équipe clinique",
+          "role": "le pilote : médecins, infirmiers, pharmaciens et kinésithérapeutes, avec une revue quotidienne par un consultant et une ligne joignable 24 h/24"
+        },
+        {
+          "label": "Appareils et application",
+          "role": "les capteurs : tensiomètre, oxymètre de pouls ou autres dispositifs portés, reliés à une app sur smartphone qui transmet les constantes"
+        },
+        {
+          "label": "Plateforme de suivi",
+          "role": "la tour de contrôle : tableau de bord clinicien qui centralise les mesures, déclenche les alertes et, idéalement, échange avec le dossier patient"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Admettre",
+          "t": "Sur orientation, le patient (insuffisance cardiaque, BPCO, infection sous antibiotiques intraveineux, fragilité…) évite l'hospitalisation ou sort plus tôt pour poursuivre ses soins chez lui."
+        },
+        {
+          "n": "2",
+          "h": "Surveiller",
+          "t": "Les appareils collectent automatiquement les constantes, l'équipe garde un contact régulier, y compris par téléphone, et ajuste chaque jour le traitement."
+        },
+        {
+          "n": "3",
+          "h": "Escalader ou sortir",
+          "t": "Si l'état se dégrade ou si les mesures sont anormales, le patient revient à l'hôpital ; sinon, il est confié à son médecin traitant une fois les soins terminés."
+        }
+      ],
+      "why": "L'hôpital virtuel s'attaque au premier goulot des systèmes de santé, le manque de lits : à West Hertfordshire, la journée y coûte environ 118 £ contre 569 £ en service classique, pour 1,33 M£ d'économies nettes sur un an. Pour un VC, la valeur se déplace du simple boîtier de télésurveillance vers des offres complètes (logistique des appareils, équipe clinique, intégration au dossier patient), adossées à des contrats publics pluriannuels ; le risque tient à la dépendance aux budgets des acheteurs publics et aux sorties d'acteurs généralistes, comme Best Buy, qui a revendu Current Health à son cofondateur en 2025.",
+      "startups": [
+        {
+          "name": "Doccla",
+          "use": "Opère des hôpitaux virtuels clés en main : appareils non invasifs livrés et gérés, équipe clinique enregistrée auprès de la CQC pour la surveillance et l'escalade, données partagées avec le dossier patient ; plus de 40 trusts et ICB du NHS nommés",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "Tucuvi",
+          "use": "Son agent vocal LOLA appelle les patients, recueille constantes et symptômes et alerte l'équipe soignante, notamment dans des unités d'hospitalisation à domicile ; Series A de 17 M€ menée par Cathay Innovation et Kfund début 2026",
+          "place": "Madrid, Espagne"
+        },
+        {
+          "name": "Current Health",
+          "use": "Plateforme d'hospitalisation à domicile utilisée par Mass General Brigham, Geisinger ou Atrium Health ; redevenue indépendante en 2025 après son rachat auprès de Best Buy par son cofondateur",
+          "place": "Royaume-Uni / États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Royal Devon University Healthcare NHS Foundation Trust",
+          "title": "What is Acute Hospital at Home (virtual ward)?",
+          "url": "https://www.royaldevon.nhs.uk/news/what-is-acute-hospital-at-home-virtual-ward/"
+        },
+        {
+          "publisher": "HTN",
+          "title": "West Hertfordshire Teaching on EPR optimisation, automation, robotics, virtual hospital",
+          "url": "https://htn.co.uk/2026/12/04/west-hertfordshire-teaching-on-epr-optimisation-automation-robotics-virtual-hospital/"
+        },
+        {
+          "publisher": "Doccla",
+          "title": "Virtual Wards, Remote Patient Monitoring, Proactive Care | Doccla",
+          "url": "https://www.doccla.com/"
+        },
+        {
+          "publisher": "Healthcare Dive",
+          "title": "Best Buy divests home care firm Current Health",
+          "url": "https://www.healthcaredive.com/news/best-buy-sells-current-health-home-care-christopher-mcghee/751645/"
+        }
+      ],
+      "date": "2026-12-06",
+      "dateLong": "6 déc. 2026"
+    },
+    {
       "term": "Glycoconjugate Vaccine",
       "full": "Glycoconjugate Vaccine (vaccin glycoconjugué)",
       "fr": "Vaccin glycoconjugué",
@@ -8618,76 +8698,6 @@
       ],
       "date": "2026-10-21",
       "dateLong": "21 oct. 2026"
-    },
-    {
-      "term": "Virtual Ward",
-      "full": "Virtual Ward (lit virtuel / hospitalisation à domicile)",
-      "fr": "Service hospitalier à domicile avec télésurveillance",
-      "field": "Télésurveillance",
-      "definition": "Un service qui suit à domicile, avec des capteurs et une équipe soignante à distance, des patients qui auraient autrement occupé un lit d'hôpital.",
-      "parts": [
-        {
-          "label": "Capteurs",
-          "role": "les constantes du patient mesurées chez lui"
-        },
-        {
-          "label": "Algorithmes d'alerte",
-          "role": "le repérage des dégradations"
-        },
-        {
-          "label": "Équipe clinique",
-          "role": "l'intervention à distance ou à domicile"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Équiper",
-          "t": "Le patient reçoit des capteurs (wearables) qui transmettent ses mesures."
-        },
-        {
-          "n": "2",
-          "h": "Détecter",
-          "t": "Des modèles d'apprentissage automatique identifient les patients à risque de dégradation à partir des données de capteurs de qualité clinique."
-        },
-        {
-          "n": "3",
-          "h": "Agir",
-          "t": "L'équipe soignante intervient pour éviter l'admission ou raccourcir le séjour."
-        }
-      ],
-      "why": "Angle VC : un lit virtuel est un poste budgété par les systèmes de santé (Essex en compte 292, 426 avec les autres capacités). Les acteurs européens se financent pour s'étendre au-delà du Royaume-Uni. Point d'attention : l'absence de financement national récurrent, qui oblige les organisations à l'intégrer à leurs budgets.",
-      "startups": [
-        {
-          "name": "Doccla",
-          "use": "Plateforme de virtual ward et de télésurveillance utilisée par des trusts du NHS ; Série B de 35 M£ menée par Lakestar pour s'étendre en France et dans la zone DACH",
-          "place": "Londres"
-        },
-        {
-          "name": "Huma",
-          "use": "Plateforme de suivi à distance déployée dans de nombreux hôpitaux, dont au NHS ; Série D de 80 M$ en 2024",
-          "place": "Londres"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "HTN",
-          "title": "Essex ICB outlines role of digital in 2026/27 system winter plan",
-          "url": "https://htn.co.uk/2026/10/16/essex-icb-outlines-role-of-digital-in-2026-27-system-winter-plan/"
-        },
-        {
-          "publisher": "HIT Consultant",
-          "title": "Doccla Secures $45.9M to Scale Virtual Ward Solutions Across Europe",
-          "url": "https://hitconsultant.net/2024/09/03/doccla-virtual-ward-solutions-funding/"
-        },
-        {
-          "publisher": "IT Brief UK",
-          "title": "Doccla: AI virtual wards ease NHS backlog and admissions",
-          "url": "https://itbrief.co.uk/story/doccla-ai-virtual-wards-ease-nhs-backlog-admissions"
-        }
-      ],
-      "date": "2026-10-20",
-      "dateLong": "20 oct. 2026"
     },
     {
       "term": "Neoantigen Vaccine",

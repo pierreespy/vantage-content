@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-06",
   "words": [
     {
+      "term": "Virtual Ward",
+      "full": "Virtual Ward (Hospital at Home)",
+      "fr": "Virtual hospital / connected hospital at home",
+      "field": "Remote monitoring",
+      "definition": "A service that treats at home a patient who would otherwise occupy a hospital bed, monitoring them remotely through connected devices and a hospital team reachable around the clock.",
+      "parts": [
+        {
+          "label": "Clinical team",
+          "role": "the pilot: doctors, nurses, pharmacists and physiotherapists, with a daily consultant review and a line open 24/7"
+        },
+        {
+          "label": "Devices and app",
+          "role": "the sensors: blood pressure monitor, pulse oximeter or other wearables, linked to a smartphone app that transmits vital signs"
+        },
+        {
+          "label": "Monitoring platform",
+          "role": "the control tower: a clinician dashboard that centralises readings, triggers alerts and, ideally, exchanges data with the patient record"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Admit",
+          "t": "On referral, the patient (heart failure, COPD, infection on IV antibiotics, frailty…) avoids admission or leaves hospital earlier to continue care at home."
+        },
+        {
+          "n": "2",
+          "h": "Monitor",
+          "t": "Devices collect vital signs automatically, the team stays in regular contact, including by phone, and adjusts treatment daily."
+        },
+        {
+          "n": "3",
+          "h": "Escalate or discharge",
+          "t": "If the patient deteriorates or readings are abnormal, they return to hospital; otherwise they are handed back to their GP once care is complete."
+        }
+      ],
+      "why": "Virtual wards tackle health systems' first bottleneck, the shortage of beds: at West Hertfordshire, a day costs about £118 versus £569 on a standard ward, for £1.33M in net savings over a year. For a VC, value is shifting from the simple remote-monitoring box to full-service offers (device logistics, clinical team, patient-record integration) backed by multi-year public contracts; the risk lies in dependence on public buyers' budgets and in exits by generalist players, such as Best Buy, which sold Current Health back to its co-founder in 2025.",
+      "startups": [
+        {
+          "name": "Doccla",
+          "use": "Runs turnkey virtual wards: non-invasive devices delivered and managed, a CQC-registered clinical team for monitoring and escalation, data shared with the patient record; more than 40 named NHS trusts and ICBs",
+          "place": "London, United Kingdom"
+        },
+        {
+          "name": "Tucuvi",
+          "use": "Its voice agent LOLA calls patients, collects vital signs and symptoms and alerts the care team, including in hospital-at-home units; €17M Series A led by Cathay Innovation and Kfund in early 2026",
+          "place": "Madrid, Spain"
+        },
+        {
+          "name": "Current Health",
+          "use": "Hospital-at-home platform used by Mass General Brigham, Geisinger and Atrium Health; independent again since 2025 after its co-founder bought it back from Best Buy",
+          "place": "United Kingdom / United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Royal Devon University Healthcare NHS Foundation Trust",
+          "title": "What is Acute Hospital at Home (virtual ward)?",
+          "url": "https://www.royaldevon.nhs.uk/news/what-is-acute-hospital-at-home-virtual-ward/"
+        },
+        {
+          "publisher": "HTN",
+          "title": "West Hertfordshire Teaching on EPR optimisation, automation, robotics, virtual hospital",
+          "url": "https://htn.co.uk/2026/12/04/west-hertfordshire-teaching-on-epr-optimisation-automation-robotics-virtual-hospital/"
+        },
+        {
+          "publisher": "Doccla",
+          "title": "Virtual Wards, Remote Patient Monitoring, Proactive Care | Doccla",
+          "url": "https://www.doccla.com/"
+        },
+        {
+          "publisher": "Healthcare Dive",
+          "title": "Best Buy divests home care firm Current Health",
+          "url": "https://www.healthcaredive.com/news/best-buy-sells-current-health-home-care-christopher-mcghee/751645/"
+        }
+      ],
+      "date": "2026-12-06",
+      "dateLong": "Dec 6, 2026"
+    },
+    {
       "term": "Glycoconjugate Vaccine",
       "full": "Glycoconjugate Vaccine",
       "fr": "Glycoconjugate vaccine",
@@ -8618,76 +8698,6 @@
       ],
       "date": "2026-10-21",
       "dateLong": "Oct 21, 2026"
-    },
-    {
-      "term": "Virtual Ward",
-      "full": "Virtual Ward (hospital at home with remote monitoring)",
-      "fr": "Hospital-at-home service with remote monitoring",
-      "field": "Remote monitoring",
-      "definition": "A service that follows patients at home, with sensors and a remote care team, who would otherwise occupy a hospital bed.",
-      "parts": [
-        {
-          "label": "Sensors",
-          "role": "the patient's vitals measured at home"
-        },
-        {
-          "label": "Alert algorithms",
-          "role": "spotting deterioration"
-        },
-        {
-          "label": "Clinical team",
-          "role": "intervening remotely or at home"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Equip",
-          "t": "The patient receives sensors (wearables) that transmit measurements."
-        },
-        {
-          "n": "2",
-          "h": "Detect",
-          "t": "Machine-learning models identify patients at risk of deterioration from clinical-grade sensor data."
-        },
-        {
-          "n": "3",
-          "h": "Act",
-          "t": "The care team steps in to avoid admission or shorten the stay."
-        }
-      ],
-      "why": "VC angle: a virtual bed is a budgeted line for health systems (Essex counts 292, 426 with other capacity). European players raise money to expand beyond the UK. Watch point: the lack of recurring national funding, which forces organizations to build it into their own budgets.",
-      "startups": [
-        {
-          "name": "Doccla",
-          "use": "Virtual ward and remote monitoring platform used by NHS trusts; £35M Series B led by Lakestar to expand in France and the DACH region",
-          "place": "London"
-        },
-        {
-          "name": "Huma",
-          "use": "Remote monitoring platform deployed in many hospitals, including in the NHS; $80M Series D in 2024",
-          "place": "London"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "HTN",
-          "title": "Essex ICB outlines role of digital in 2026/27 system winter plan",
-          "url": "https://htn.co.uk/2026/10/16/essex-icb-outlines-role-of-digital-in-2026-27-system-winter-plan/"
-        },
-        {
-          "publisher": "HIT Consultant",
-          "title": "Doccla Secures $45.9M to Scale Virtual Ward Solutions Across Europe",
-          "url": "https://hitconsultant.net/2024/09/03/doccla-virtual-ward-solutions-funding/"
-        },
-        {
-          "publisher": "IT Brief UK",
-          "title": "Doccla: AI virtual wards ease NHS backlog and admissions",
-          "url": "https://itbrief.co.uk/story/doccla-ai-virtual-wards-ease-nhs-backlog-admissions"
-        }
-      ],
-      "date": "2026-10-20",
-      "dateLong": "Oct 20, 2026"
     },
     {
       "term": "Neoantigen Vaccine",
