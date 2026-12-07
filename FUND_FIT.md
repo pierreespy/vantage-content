@@ -13,7 +13,12 @@ Pour chaque gestionnaire listé (`NEW` ou `STALE`), recherche sur son site offic
 communiqués récents :
 - **tous ses véhicules qui investissent en santé** (fonds santé, équipe santé d'un fonds
   généraliste, fonds thématiques : ex. Bpifrance -> Patient Autonome, InnoBio 2, Large Venture…).
-  `vehicleHint` donne des pistes, pas une liste complète. Ne garde que des véhicules actifs
+  `vehicleHint` donne des pistes, pas une liste complète.
+  **Exclus** (ne les liste pas comme véhicules) : les studios / startup studios et
+  incubateurs qui n'investissent que dans les sociétés qu'ils créent eux-mêmes (ex. MD Start
+  chez Sofinnova), les aides et subventions (Bourse French Tech, i-Lab, prêts d'innovation
+  Bpifrance…) et les programmes d'accélération sans prise de participation. Un véhicule
+  doit pouvoir investir dans une startup externe qui vient le solliciter. Ne garde que des véhicules actifs
   (période d'investissement ouverte) ; un véhicule clos : `"active": false`.
 - pour chaque véhicule : `stages` (parmi preseed, seed, serie-a, serie-b, serie-c, growth,
   listed), `sectors`, `themes` (la thèse en une ou deux phrases, FR) + `themesEn`, `geo`,

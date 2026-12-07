@@ -193,7 +193,6 @@ export function publish(p, lang) {
             k,
             (p.fit[k] || []).map((x) => ({
               fund: x.fund,
-              vehicle: x.vehicle ?? null,
               score: x.score,
               why: (en ? x.whyEn : x.why) ?? null,
             })),
