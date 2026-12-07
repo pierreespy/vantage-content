@@ -1,227 +1,150 @@
 {
-  "dateLong": "Dec 6, 2026",
+  "dateLong": "Dec 7, 2026",
   "ticker": [
-    {
-      "company": "BAXIVA",
-      "amount": "Ex-J&J CSO",
-      "kind": "new"
-    },
-    {
-      "company": "NANOBIOTIX",
-      "amount": "Fast Track",
-      "kind": "reg"
-    },
-    {
-      "company": "ASTRAZENECA",
-      "amount": "5-yr OS",
-      "kind": "tech"
-    },
-    {
-      "company": "REVOLUTION MED.",
-      "amount": "EU launch",
-      "kind": "reg"
-    },
-    {
-      "company": "INNEXIS",
-      "amount": "Kundl campus",
-      "kind": "mna"
-    },
-    {
-      "company": "INSILICO",
-      "amount": "36th candidate",
-      "kind": "tech"
-    }
+    { "company": "ENTERPRISE TX", "amount": "EU orphan", "kind": "reg" },
+    { "company": "REFEYN", "amount": "$32M", "kind": "lev" },
+    { "company": "GENOMICS", "amount": "$220M", "kind": "mna" },
+    { "company": "SANTHERA", "amount": "G-BA", "kind": "reg" },
+    { "company": "ROSEMONT", "amount": "Buys Aytu", "kind": "mna" },
+    { "company": "GSK", "amount": "Ph3 cardio", "kind": "tech" }
   ],
   "lead": {
-    "kicker": "Appointment · Vaccines",
-    "title": "ETH Zurich spin-off Baxiva hires Jan Poolman, architect of J&J's E. coli vaccine, to lead its science",
-    "deck": "The Schlieren-based startup, which is developing a multivalent glycoconjugate vaccine against extraintestinal pathogenic E. coli (ExPEC) by targeting their capsular (K) and O antigens, announced on December 4 that Jan Poolman has joined as chief scientific officer. At GSK he helped bring eight vaccines to licensure (pneumococcal, meningococcal, Hib, pertussis), then built the Johnson & Johnson R&D team that took the first ExPEC candidate into Phase 3. That candidate, ExPEC9V, was halted in February 2025 for lack of efficacy despite a strong antibody response: hiring the person who knows its pitfalls, at a preclinical company backed so far by $3M from CARB-X, clearly sets up the move toward the clinic and a first real financing round, in a market with no approved vaccine.",
-    "company": "Baxiva",
-    "sector": "Vaccines",
+    "kicker": "Orphan designation · Cystic fibrosis",
+    "title": "Enterprise Therapeutics wins backing from the EMA's orphan committee for ETD001, its inhaled ENaC blocker in cystic fibrosis",
+    "deck": "The British biotech, based at the Sussex Innovation Centre near Brighton, announced on December 1 a positive recommendation from the EMA's Committee for Orphan Medicinal Products (COMP) for ETD001, an inhaled epithelial sodium channel (ENaC) blocker designed to better hydrate and clear mucus from the airways. The drug met its primary endpoint in Phase 2 in May 2026 (+3.4 points of percent-predicted FEV1 versus placebo over 28 days, p = 0.0053), where Big Pharma's ENaC candidates failed a decade ago: the designation, which unlocks European incentives including market exclusivity, comes as the company prepares longer Phase 2b trials, combinations with CFTR modulators and a trial in non-CF bronchiectasis, and therefore most likely a next financing round.",
+    "company": "Enterprise Therapeutics",
+    "sector": "Respiratory diseases",
     "pillar": "marche",
-    "signalType": "leadership_hire",
+    "signalType": "regulatory_milestone",
     "strength": 3,
-    "url": "https://startupticker.ch/en/news/experienced-executives-join-swiss-startups-and-scale-ups"
+    "url": "https://pharmafile.com/news/enterprise-therapeutics-wins-eu-orphan-designation-for-cystic-fibrosis-drug/"
   },
   "milestone": {
-    "company": "Nanobiotix",
-    "milestone": "FDA Fast Track",
-    "title": "FDA grants Fast Track status to Nanobiotix's radioenhancer JNJ-1900 in stage III lung cancer",
-    "summary": "Announced on December 2, the designation covers JNJ-1900 (NBTXR3), hafnium oxide nanoparticles injected once into the tumor to amplify the effect of radiotherapy, given with chemoradiotherapy followed by durvalumab in patients with unresectable stage IIB or III non-small cell lung cancer. The product is being tested in the randomized Phase 2 CONVERGE trial sponsored by Johnson & Johnson, which has licensed it from the French company since 2023; early data in seven patients showed six responses, four of them complete.",
-    "why": "Fast Track brings more frequent FDA interactions and a rolling submission of the future application, without implying efficacy: an accelerator for an asset whose development J&J is funding. For the European ecosystem, it is regulatory validation of an approach that strengthens a standard treatment, radiotherapy, rather than replacing it, and a second such designation after the one obtained in head and neck cancer.",
-    "place": "Paris",
-    "sector": "Oncology",
-    "signalType": "regulatory_milestone",
-    "url": "https://pharmacally.com/jnj-1900-fda-fast-track-designation-lung-cancer/"
+    "company": "Genomics",
+    "milestone": "Partnership extended",
+    "title": "Vertex extends its alliance with Oxford-based Genomics by four years to find targets in human genetics, in a deal that can exceed $220M",
+    "summary": "Announced on November 30, the extension prolongs a collaboration that began in 2018: Genomics uses its human genetic data to identify and validate drug targets, select biomarkers and study how genetic variation affects disease. The company will receive more than $220M if all research, development, regulatory and commercial milestones are met, plus tiered royalties on sales; its Mystra platform brings together more than 45,000 genome-wide association studies (GWAS).",
+    "why": "A big drugmaker renewing an eight-year partnership is proof that the platform delivers useful targets, not just data. For investors, Genomics illustrates a British TechBio model that monetizes human genetics through pharma deals rather than its own pipeline, on a documented thesis: genetically supported targets succeed markedly more often in the clinic.",
+    "place": "Oxford",
+    "sector": "AI drug discovery",
+    "signalType": "early_partnership",
+    "url": "https://pharmafile.com/news/genomics-and-vertex-extend-drug-discovery-collaboration-in-deal-worth-up-to-us220m/"
+  },
+  "deal": {
+    "company": "Refeyn",
+    "amount": "$32M",
+    "round": "Series C",
+    "thesis": "The Oxford company, which sells mass photometry (a label-free measurement of single molecules in solution), closed an oversubscribed round of more than $32M on December 1 with two new investors, Fulcrum and Lansdowne Partners, alongside Oxford Science Enterprises and Northpond Ventures, with no lead announced. With more than 700 instruments installed in over 30 countries for research, it is now going after quality control in manufacturing, starting with empty/full AAV capsid analysis in gene therapy, a method now recognized by the ISO 16921-2 standard and referenced in chapter <1067> of the US Pharmacopeia. A bet on bioprocessing tools, a segment closer to revenue than drug discovery.",
+    "sector": "Research tools",
+    "url": "https://www.news-medical.net/news/20261201/Refeyn-raises-over-2432-million-in-oversubscribed-funding-round-to-accelerate-growth-in-biomanufacturing.aspx"
   },
   "brefsEurope": [
     {
-      "company": "AstraZeneca",
-      "place": "Cambridge",
-      "sector": "Oncology",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "AstraZeneca: combined with chemotherapy, Tagrisso keeps more than 40% of EGFR-mutated lung cancer patients alive at five years",
-      "summary": "According to the updated exploratory analysis of the Phase 3 FLAURA2 trial presented on December 4 at ESMO Asia, about 41% of patients on osimertinib plus chemotherapy were alive at five years, versus about 27% on osimertinib alone, with median survival of 47.5 months versus 37.6 months (HR 0.72). A new bar for biotechs developing ADCs or bispecifics in first-line treatment of this cancer.",
-      "url": "https://www.biospace.com/press-releases/tagrisso-osimertinib-plus-chemotherapy-demonstrated-unprecedented-landmark-survival-in-egfr-mutated-advanced-lung-cancer-with-more-than-40-of-patients-alive-at-five-years"
-    },
-    {
-      "company": "Revolution Medicines",
-      "place": "Germany",
-      "sector": "Oncology",
+      "company": "Santhera Pharmaceuticals",
+      "place": "Pratteln",
+      "sector": "Rare diseases",
       "pillar": "marche",
-      "signalType": "regulatory_milestone",
+      "signalType": "reimbursement",
       "strength": 3,
-      "title": "Revolution Medicines launches its RAS inhibitor Rasonque in Germany and Austria, the first EU countries to sell it",
-      "summary": "Less than three weeks after the European authorization of November 16, daraxonrasib, a once-daily pill that blocks the active forms of RAS, has been available since December 4 for previously treated adults with metastatic pancreatic adenocarcinoma, with or without an identified RAS mutation. Other markets will depend on pricing negotiations and national assessments: a real-world test of access to targeted therapies in a cancer with few options.",
-      "url": "https://www.biospace.com/press-releases/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-metastatic-pancreatic-cancer"
+      "title": "Germany: G-BA grants Agamree a non-quantifiable added benefit in children aged 2 to 4 with Duchenne",
+      "summary": "In a December 3 resolution, the German assessment body found a \"hint\" of added benefit, which cannot be quantified, for vamorolone, Santhera's dissociative steroid, in patients aged 2 to under 4, based on a single uncontrolled Phase 2 trial in 10 children. The decision covers roughly 18 to 31 patients, but it frames price negotiations in Europe's largest market for this small age group.",
+      "url": "https://europepharmatoday.com/news/gba-agamree-vamorolone-dmd-under-four-december-2026"
     },
     {
-      "company": "Evotec",
-      "place": "Hamburg",
-      "sector": "Biologics",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Just – Evotec Biologics supplies its J.CHO cell line to Fred Hutch to produce an anti-CD45 radioimmunotherapy",
-      "summary": "Announced on December 3, the agreement lets the Seattle cancer center use the high-expression system of Evotec's biologics unit and its stable cell line development services to produce antibodies and related proteins, starting with its radioisotope-linked anti-CD45 agent. A showcase for the German group's antibody manufacturing business.",
-      "url": "https://finanzwire.com/press-release/evotec-ag-nasdaq-evtcy-just-evotec-biologics-to-develop-jcho-high-expression-system-for-development-of-novel-oncology-biologic-CdTCwsA89YO"
-    },
-    {
-      "company": "NIHR",
-      "place": "London",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "grant_award",
-      "strength": 3,
-      "title": "UK health research institute commits more than £39M to host more industry clinical trials in the NHS",
-      "summary": "Announced on December 3, the funding, drawn from the investment programme tied to the branded medicines pricing agreement (VPAG), goes to 39 hospital trusts and 54 primary care organisations in England, about 75% of it outside London and the South East: MRI scanners, specialist pharmacies, next-generation sequencing at Great Ormond Street. The goal is more capacity for industry-sponsored trials, a selling point for biotechs choosing where to recruit patients.",
-      "url": "https://pharmatimes.com/news/39m-funding-boost-for-nhs-clinical-trials/"
-    },
-    {
-      "company": "Innexis",
-      "place": "Kundl",
-      "sector": "Biotech",
+      "company": "Rosemont Pharmaceuticals",
+      "place": "Leeds",
+      "sector": "Neuroscience",
       "pillar": "financement",
       "signalType": "acquisition",
-      "strength": 3,
-      "title": "Innexis completes its purchase of Novartis's Kundl pharmaceutical campus in Tyrol",
-      "summary": "Announced as completed on December 3 (terms undisclosed), the deal covers the roughly 264,000 m² site, more than 100 buildings and its infrastructure, with 30 employees transferring; Novartis keeps its production buildings and laboratories there. The operator, already present in Marburg, Jena and Orth, wants to attract other pharma and biotech companies: regulated space available for startups scaling up manufacturing.",
-      "url": "http://www.bionity.com/en/news/1190490/innexis-successfully-completes-acquisition-of-the-life-science-campus-kundl.html"
+      "strength": 5,
+      "title": "UK-based Rosemont, backed by Inflexion, buys US CNS specialist Aytu BioPharma",
+      "summary": "Announced on December 2, the tender offer is worth $2.70 per share in cash, a 41.1% premium to the 30-day volume-weighted average price, with the unanimous approval of Aytu's board and closing targeted for late December. Rosemont thus gains an adult and pediatric commercial portfolio and a US base: an example of European private equity buying American presence rather than R&D.",
+      "url": "https://pharmafile.com/news/rosemont-pharmaceuticals-agrees-to-acquire-us-cns-specialist-aytu-biopharma/"
+    },
+    {
+      "company": "Pharmability",
+      "place": "Nordics",
+      "sector": "Immunology",
+      "pillar": "financement",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Pharmability selected among eight Nordic companies for DNB Carnegie and Back Bay's investor-access programme",
+      "summary": "Announced on December 2, its selection for the 2026/2027 Healthcare Investment Access programme is meant to prepare the biotech to raise money from European and US investors, with a forum in Zurich in February 2027 and then New York in May. Its candidate TIR-C, an oligonucleotide applied to the skin for atopic dermatitis, is in Phase 1b in Sweden: an upstream signal that a financing round is being prepared.",
+      "url": "http://www.bionity.com/en/news/1190464/pharmability-selected-for-dnb-carnegie-and-back-bays-healthcare-investment-access-programme.html"
+    },
+    {
+      "company": "GSK",
+      "place": "London",
+      "sector": "Vaccines",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "GSK launches a Phase 3 trial in more than 16,000 adults to test whether its Shingrix shingles vaccine cuts heart attacks and strokes",
+      "summary": "The trial, reported on December 4, could enroll more than 16,000 people aged 50 or older with at least two cardiovascular risk factors, after observational studies suggested a heart benefit. If it succeeds, it would open a label expansion and strengthen the idea that an anti-infective vaccine can serve cardiovascular prevention, an argument for Europe's young vaccine companies.",
+      "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Insilico Medicine",
-      "place": "Cambridge (Massachusetts)",
+      "company": "Incyte",
+      "place": "Wilmington",
+      "sector": "Immunology",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 4,
+      "title": "Incyte's povorcitinib, already sold in Europe as Povofortay, succeeds in both Phase 3 trials in prurigo nodularis",
+      "summary": "According to results published on December 4, the STOP-PN1 and STOP-PN2 trials met their combined primary endpoint at 24 weeks (itch reduction and lesion clearance) at both the 45 mg and 75 mg doses, and Incyte will seek approval. This oral JAK1 inhibitor, already approved in hidradenitis suppurativa in Europe, adds competitive pressure on European biotechs in inflammatory dermatology.",
+      "url": "https://www.clinicaltrialsarena.com/news/incyte-to-seek-approval-of-povorcitinib-in-pn-on-phase-iii-data/"
+    },
+    {
+      "company": "Talus Bio",
+      "place": "Seattle",
       "sector": "AI drug discovery",
-      "pillar": "innovation",
-      "signalType": "publication_preprint",
-      "strength": 2,
-      "title": "Insilico Medicine nominates ISM3167, an oral apelin receptor agonist, as its 36th AI-generated preclinical candidate",
-      "summary": "According to preclinical data released on December 4, adding the pill to tirzepatide or orforglipron in obese mice raised weight loss to 28%, versus 10.8% and 15% for those drugs alone, while preserving muscle mass. A signal in the race for combinations that cut weight without wasting muscle, a field where European biotechs are also positioning themselves.",
-      "url": "https://www.biospace.com/press-releases/ai-against-aging-target-insilico-medicine-nominates-oral-biased-apj-agonist-ism3167-as-preclinical-candidate"
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 3,
+      "title": "Talus Bio raises $14M led by Two Bear Capital and Abstract Ventures to predict molecule binding without protein structures",
+      "summary": "Announced on December 2, the round will fund its Ptarmigan models, launched in October, which predict how a small molecule binds to a protein without knowing its structure, using the in-house MARMOT proteomics platform. A comparable for European AI chemistry players betting on proprietary data rather than structure alone.",
+      "url": "https://www.prnewswire.com/news-releases/talus-bio-adds-14-million-to-scale-structure-free-ai-drug-discovery-across-the-entire-human-proteome-302954610.html"
     },
     {
-      "company": "Avenzo Therapeutics",
-      "place": "San Diego",
-      "sector": "Oncology",
-      "pillar": "innovation",
-      "signalType": "conference_abstract",
-      "strength": 2,
-      "title": "First human data for the Nectin-4 × TROP2 bispecific ADC from Avenzo and its Chinese partner VelaVigo",
-      "summary": "Presented on December 4 at ESMO Asia, the Chinese Phase 1 study of VBC103 (AVZO-103) treated 48 heavily pretreated patients; among 11 urothelial cancer patients previously exposed to an MMAE-payload ADC, four responses were seen, two of them confirmed. The US BEACON-1 trial is still escalating doses, with data expected in the second half of 2027: a benchmark for European developers of bispecific ADCs.",
-      "url": "https://www.biospace.com/press-releases/avenzo-therapeutics-announces-preliminary-results-from-partner-velavigos-phase-1-china-based-study-of-vbc103-avzo-103-a-potential-first-in-class-nectin-4-trop2-bispecific-adc-presented-at-esmo-asia-congress-2026"
-    },
-    {
-      "company": "Vironexis Biotherapeutics",
-      "place": "San Diego",
-      "sector": "Gene therapy",
-      "pillar": "innovation",
-      "signalType": "conference_abstract",
-      "strength": 2,
-      "title": "At ASH, Vironexis will give an oral presentation on its gene therapy that turns the liver into a T-cell engager factory",
-      "summary": "Announced on December 4, the December 12 talk will cover VNX-101, a single AAV vector infusion that makes the liver produce a CD19 × CD3 bispecific protein; interim data from the SENTRY-CD19 trial report deep remissions with no detectable residual disease in relapsed acute lymphoblastic leukemia. An off-the-shelf alternative to CAR-T and repeated bispecific infusions, to watch at the meeting.",
-      "url": "https://www.biospace.com/press-releases/vironexis-announces-oral-presentation-of-interim-first-in-human-data-on-vnx-101-a-single-infusion-t-cell-engager-gene-therapy-at-the-68th-ash-annual-meeting"
+      "company": "Basking Biosciences",
+      "place": "United States",
+      "sector": "Neuroscience",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 4,
+      "title": "FDA grants Fast Track to Basking's BB-031, a reversible thrombolytic for ischemic stroke also being tested in the UK",
+      "summary": "Gidaptivon (BB-031) is being evaluated in the Phase 2 RAISE trial, whose second part is enrolling about 180 patients treated up to 24 hours after stroke onset, with new sites in the UK and Australia. Its antidote BB-025, an oligonucleotide that neutralizes the drug in case of bleeding, has completed Phase 1: a novel safety approach to thrombolysis.",
+      "url": "https://www.pharmaceutical-technology.com/news/fda-fast-track-baskings-bb-031/"
     }
   ],
   "word": {
-    "term": "Glycoconjugate Vaccine",
-    "full": "Glycoconjugate Vaccine",
-    "fr": "Glycoconjugate vaccine",
-    "field": "Antibacterial vaccines",
-    "definition": "A vaccine that chemically or biologically attaches a sugar from a bacterium's surface to a carrier protein, so that the immune system, including that of infants and older adults, learns to recognize that sugar durably.",
+    "term": "GWAS",
+    "full": "Genome-Wide Association Study",
+    "fr": "Genome-wide association study",
+    "field": "Human genetics & target discovery",
+    "definition": "A study that compares the DNA of very large numbers of people, with and without a disease, to spot genetic variants that are more common in patients, and therefore genes that could become drug targets.",
     "parts": [
-      {
-        "label": "Carbohydrate antigen",
-        "role": "the target: a capsular polysaccharide or O antigen of the bacterium, specific to each serotype"
-      },
-      {
-        "label": "Carrier protein",
-        "role": "the trigger: tetanus or diphtheria toxoid, CRM197 or protein D, which recruits T-cell help"
-      },
-      {
-        "label": "Conjugation",
-        "role": "the link: chemistry that grafts the sugar onto the protein, or bioconjugation carried out directly inside an engineered bacterium"
-      }
+      { "label": "Genotyped cohorts", "role": "the fuel: thousands to millions of genomes linked to health data, often from biobanks" },
+      { "label": "Association test", "role": "the filter: each variant across the genome is statistically tested to see whether it is more frequent in patients" },
+      { "label": "Variant-to-gene assignment", "role": "the bridge: linking a signal, very often located in non-coding DNA, to the gene it actually controls" }
     ],
     "how": [
-      {
-        "n": "1",
-        "h": "Uptake",
-        "t": "The injected vaccine is taken up by antigen-presenting cells and by the B cells that recognize the bacterial sugar."
-      },
-      {
-        "n": "2",
-        "h": "T-cell help",
-        "t": "The protein part is broken down and presented to helper T cells, which in turn activate the sugar-specific B cells, something a sugar alone cannot do."
-      },
-      {
-        "n": "3",
-        "h": "Memory",
-        "t": "The result: high-affinity IgG antibodies and memory cells, even in infants, where older polysaccharide vaccines failed before age 2."
-      }
+      { "n": "1", "h": "Genotype", "t": "Hundreds of thousands to millions of variable DNA positions are read in each participant, patient or control." },
+      { "n": "2", "h": "Associate", "t": "Statistics highlight the regions of the genome where one version of a variant is markedly more common in patients." },
+      { "n": "3", "h": "Link and validate", "t": "The causal gene behind each signal must then be identified, for example by mapping the 3D folding of DNA, and lab work must confirm that modulating it changes the disease." }
     ],
-    "why": "Since the first conjugate vaccine against Haemophilus influenzae type b, approved in 1987, the technology has protected generations of children against pneumococcus and meningococcus, and the race is now about how many serotypes one shot can cover, up to 31. The big open field is E. coli, which causes urinary tract infections and serious invasive infections in older adults and has no approved vaccine, after the 2025 Phase 3 failure of the J&J and Sanofi candidate: young European companies are rethinking the approach, such as Baxiva, which targets capsular antigens and has just hired the architect of J&J's programme.",
+    "why": "According to an analysis published in Nature in 2024, a drug whose mechanism is supported by human genetics is about 2.6 times more likely to succeed in clinical development. The advantage is strongest for rare inherited diseases and somewhat smaller for GWAS signals, partly because it is hard to know which gene they point to. The more certain that link, the higher the success rate: this is precisely the bottleneck targeted by young British companies, while Vertex extends its bet on Genomics and its more than 45,000 GWAS.",
     "startups": [
-      {
-        "name": "Baxiva",
-        "use": "ETH Zurich spin-off: multivalent glycoconjugate vaccine against extraintestinal pathogenic E. coli (ExPEC) targeting capsular and O antigens; backed by $3M from CARB-X (August 2025), Jan Poolman appointed chief scientific officer in December 2026",
-        "place": "Schlieren, Switzerland"
-      },
-      {
-        "name": "Vaxcyte",
-        "use": "VAX-31, a 31-valent pneumococcal conjugate vaccine; Phase 2 in 900 infants announced on December 1, 2026, with tolerability comparable to Prevnar 20 and the immunogenicity benchmark met for all 11 serotypes unique to the candidate",
-        "place": "United States"
-      },
-      {
-        "name": "Inventprise",
-        "use": "IVT PCV-25, a 25-valent pneumococcal conjugate vaccine; Phase 2 in 421 infants against Prevnar 20, estimated completion December 31, 2026",
-        "place": "United States"
-      }
+      { "name": "Genomics", "use": "Mystra platform (more than 45,000 GWAS, AI interface launched in June 2026) to identify and validate targets; Vertex alliance extended by four years in November 2026, more than $220M in potential milestones", "place": "Oxford, UK" },
+      { "name": "Nucleome Therapeutics", "use": "Oxford spin-out: its Micro Capture-C 3D genome mapping technique links disease-associated non-coding variants to their target genes; £37.5M Series A led by M Ventures, NTP464 antibody in IND-enabling studies", "place": "Oxford, UK" },
+      { "name": "Enhanced Genomics", "use": "Formerly Enhanc3D Genomics, a Babraham Institute spin-out: GenLink platform linking GWAS risk loci to their target genes via Hi-C; Series A extended to $19M in September 2025 (BGF, Parkwalk, Meltwind)", "place": "Cambridge, UK" }
     ],
     "sources": [
-      {
-        "publisher": "FEMS Microbiology Reviews (PMC)",
-        "title": "Potential targets for next generation antimicrobial glycoconjugate vaccines",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5995208/"
-      },
-      {
-        "publisher": "CIDRAP",
-        "title": "Trial data explain failure of invasive E coli vaccine",
-        "url": "https://www.cidrap.umn.edu/adult-non-flu-vaccines/trial-data-explain-failure-invasive-e-coli-vaccine"
-      },
-      {
-        "publisher": "CARB-X",
-        "title": "Baxiva - Carb-X",
-        "url": "https://carb-x.org/gallery/baxiva"
-      },
-      {
-        "publisher": "Pharmacy Times",
-        "title": "VAX-31 Matches PCV20 Safety Profile, Meets Immunogenicity Benchmark for Unique Serotypes in Infant Phase 2 Study",
-        "url": "https://www.pharmacytimes.com/view/vax-31-matches-pcv20-safety-profile-meets-immunogenicity-benchmark-for-unique-serotypes-in-infant-phase-2-study"
-      }
+      { "publisher": "Nature (PMC)", "title": "Refining the impact of genetic evidence on clinical success", "url": "https://pmc.ncbi.nlm.nih.gov/articles/11096124/" },
+      { "publisher": "Pharmafile", "title": "Genomics Ltd and Vertex extend drug discovery collaboration in deal worth up to US$220m", "url": "https://pharmafile.com/news/genomics-and-vertex-extend-drug-discovery-collaboration-in-deal-worth-up-to-us220m/" },
+      { "publisher": "PharmiWeb", "title": "Nucleome Therapeutics nominates first preclinical development candidate", "url": "https://www.pharmiweb.com/press-release/2026-01-08/nucleome-therapeutics-nominates-first-preclinical-development-candidate" }
     ]
   }
 }

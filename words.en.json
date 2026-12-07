@@ -2,6 +2,81 @@
   "generatedAt": "2026-12-07",
   "words": [
     {
+      "term": "GWAS",
+      "full": "Genome-Wide Association Study",
+      "fr": "Genome-wide association study",
+      "field": "Human genetics & target discovery",
+      "definition": "A study that compares the DNA of very large numbers of people, with and without a disease, to spot genetic variants that are more common in patients, and therefore genes that could become drug targets.",
+      "parts": [
+        {
+          "label": "Genotyped cohorts",
+          "role": "the fuel: thousands to millions of genomes linked to health data, often from biobanks"
+        },
+        {
+          "label": "Association test",
+          "role": "the filter: each variant across the genome is statistically tested to see whether it is more frequent in patients"
+        },
+        {
+          "label": "Variant-to-gene assignment",
+          "role": "the bridge: linking a signal, very often located in non-coding DNA, to the gene it actually controls"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Genotype",
+          "t": "Hundreds of thousands to millions of variable DNA positions are read in each participant, patient or control."
+        },
+        {
+          "n": "2",
+          "h": "Associate",
+          "t": "Statistics highlight the regions of the genome where one version of a variant is markedly more common in patients."
+        },
+        {
+          "n": "3",
+          "h": "Link and validate",
+          "t": "The causal gene behind each signal must then be identified, for example by mapping the 3D folding of DNA, and lab work must confirm that modulating it changes the disease."
+        }
+      ],
+      "why": "According to an analysis published in Nature in 2024, a drug whose mechanism is supported by human genetics is about 2.6 times more likely to succeed in clinical development. The advantage is strongest for rare inherited diseases and somewhat smaller for GWAS signals, partly because it is hard to know which gene they point to. The more certain that link, the higher the success rate: this is precisely the bottleneck targeted by young British companies, while Vertex extends its bet on Genomics and its more than 45,000 GWAS.",
+      "startups": [
+        {
+          "name": "Genomics",
+          "use": "Mystra platform (more than 45,000 GWAS, AI interface launched in June 2026) to identify and validate targets; Vertex alliance extended by four years in November 2026, more than $220M in potential milestones",
+          "place": "Oxford, UK"
+        },
+        {
+          "name": "Nucleome Therapeutics",
+          "use": "Oxford spin-out: its Micro Capture-C 3D genome mapping technique links disease-associated non-coding variants to their target genes; £37.5M Series A led by M Ventures, NTP464 antibody in IND-enabling studies",
+          "place": "Oxford, UK"
+        },
+        {
+          "name": "Enhanced Genomics",
+          "use": "Formerly Enhanc3D Genomics, a Babraham Institute spin-out: GenLink platform linking GWAS risk loci to their target genes via Hi-C; Series A extended to $19M in September 2025 (BGF, Parkwalk, Meltwind)",
+          "place": "Cambridge, UK"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Nature (PMC)",
+          "title": "Refining the impact of genetic evidence on clinical success",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/11096124/"
+        },
+        {
+          "publisher": "Pharmafile",
+          "title": "Genomics Ltd and Vertex extend drug discovery collaboration in deal worth up to US$220m",
+          "url": "https://pharmafile.com/news/genomics-and-vertex-extend-drug-discovery-collaboration-in-deal-worth-up-to-us220m/"
+        },
+        {
+          "publisher": "PharmiWeb",
+          "title": "Nucleome Therapeutics nominates first preclinical development candidate",
+          "url": "https://www.pharmiweb.com/press-release/2026-01-08/nucleome-therapeutics-nominates-first-preclinical-development-candidate"
+        }
+      ],
+      "date": "2026-12-07",
+      "dateLong": "Dec 7, 2026"
+    },
+    {
       "term": "OPM-MEG",
       "full": "Optically Pumped Magnetometer Magnetoencephalography",
       "fr": "Optically pumped magnetometer magnetoencephalography",

@@ -2,6 +2,81 @@
   "generatedAt": "2026-12-07",
   "words": [
     {
+      "term": "GWAS",
+      "full": "Genome-Wide Association Study (étude d'association pangénomique)",
+      "fr": "Étude d'association pangénomique",
+      "field": "Génétique humaine & découverte de cibles",
+      "definition": "Une étude qui compare l'ADN de très nombreuses personnes, malades ou non, pour repérer les variations génétiques plus fréquentes chez les malades, et donc les gènes qui pourraient devenir des cibles de médicaments.",
+      "parts": [
+        {
+          "label": "Cohortes génotypées",
+          "role": "le carburant : des milliers à des millions de génomes reliés à des données de santé, souvent issus de biobanques"
+        },
+        {
+          "label": "Test d'association",
+          "role": "le filtre : chaque variant du génome est testé statistiquement pour voir s'il est plus fréquent chez les malades"
+        },
+        {
+          "label": "Assignation variant-gène",
+          "role": "le pont : relier un signal, très souvent situé dans l'ADN non codant, au gène qu'il contrôle réellement"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Génotyper",
+          "t": "On lit des centaines de milliers à des millions de positions variables de l'ADN chez chaque participant, malade ou témoin."
+        },
+        {
+          "n": "2",
+          "h": "Associer",
+          "t": "Les statistiques font ressortir les régions du génome où une version d'un variant est nettement plus fréquente chez les malades."
+        },
+        {
+          "n": "3",
+          "h": "Relier et valider",
+          "t": "Il faut ensuite identifier le gène causal derrière chaque signal, par exemple en cartographiant le repliement 3D de l'ADN, puis vérifier en laboratoire que le moduler change la maladie."
+        }
+      ],
+      "why": "Selon une analyse publiée dans Nature en 2024, un médicament dont le mécanisme est soutenu par la génétique humaine a environ 2,6 fois plus de chances de réussir son développement clinique. L'avantage est le plus fort pour les maladies héréditaires rares, et un peu moindre pour les signaux GWAS, en partie parce qu'on sait mal à quel gène les rattacher. Plus ce lien est sûr, meilleur est le taux de succès : c'est précisément ce goulet d'étranglement que visent des jeunes pousses britanniques, pendant que Vertex prolonge son pari sur Genomics et ses plus de 45 000 GWAS.",
+      "startups": [
+        {
+          "name": "Genomics",
+          "use": "Plateforme Mystra (plus de 45 000 GWAS, interface d'IA lancée en juin 2026) pour identifier et valider des cibles ; alliance avec Vertex prolongée de quatre ans en novembre 2026, plus de 220 M$ de jalons potentiels",
+          "place": "Oxford, Royaume-Uni"
+        },
+        {
+          "name": "Nucleome Therapeutics",
+          "use": "Spin-off d'Oxford : sa technique de cartographie 3D du génome Micro Capture-C relie les variants non codants associés aux maladies à leurs gènes cibles ; Series A de 37,5 M£ menée par M Ventures, anticorps NTP464 en études précliniques réglementaires",
+          "place": "Oxford, Royaume-Uni"
+        },
+        {
+          "name": "Enhanced Genomics",
+          "use": "Ex-Enhanc3D Genomics, spin-off du Babraham Institute : plateforme GenLink qui relie les locus de risque GWAS à leurs gènes cibles par Hi-C ; Series A portée à 19 M$ en septembre 2025 (BGF, Parkwalk, Meltwind)",
+          "place": "Cambridge, Royaume-Uni"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Nature (PMC)",
+          "title": "Refining the impact of genetic evidence on clinical success",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/11096124/"
+        },
+        {
+          "publisher": "Pharmafile",
+          "title": "Genomics Ltd and Vertex extend drug discovery collaboration in deal worth up to US$220m",
+          "url": "https://pharmafile.com/news/genomics-and-vertex-extend-drug-discovery-collaboration-in-deal-worth-up-to-us220m/"
+        },
+        {
+          "publisher": "PharmiWeb",
+          "title": "Nucleome Therapeutics nominates first preclinical development candidate",
+          "url": "https://www.pharmiweb.com/press-release/2026-01-08/nucleome-therapeutics-nominates-first-preclinical-development-candidate"
+        }
+      ],
+      "date": "2026-12-07",
+      "dateLong": "7 déc. 2026"
+    },
+    {
       "term": "OPM-MEG",
       "full": "Optically Pumped Magnetometer Magnetoencephalography",
       "fr": "Magnétoencéphalographie à magnétomètres à pompage optique",
