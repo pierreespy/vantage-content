@@ -54,6 +54,11 @@ Règles :
   trouvée et qui correspond bien à cette société (même nom, même pays, même activité) ;
   jamais un profil de fondateur ni une URL devinée. Sinon `null`.
 
+## 3bis. Fit fonds
+
+Ajoute `evidence` et `fitInputs` comme décrit dans `FUND_FIT.md` (partie B), y compris
+pour toute société dont `--check` renvoie `"fit":"missing"`.
+
 ## 4. Fusionner et publier
 
 ```bash
@@ -61,5 +66,5 @@ node remember-startups.mjs startups-candidates.json
 rm startups-candidates.json
 ```
 
-Puis ajoute au `git add` de la routine : `startups.json startups.en.json startups-db.json`.
+Puis ajoute au `git add` de la routine : `startups.json startups.en.json startups-db.json funds/theses.json`.
 Un échec de cette étape n'empêche jamais la publication de l'édition.

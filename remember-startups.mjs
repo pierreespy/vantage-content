@@ -35,10 +35,11 @@
  *   - Aucune rétention : la base grossit indéfiniment, dédup par nom (casse/accents ignorés).
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { computeFit, EVIDENCE_MAX } from './fit.mjs';
 
 export const MIN_CONFIDENCE = 0.7;
 export const LOCK_DAYS = 30;
-const FIELDS = ['country', 'founded', 'sector', 'stage', 'lastRound', 'linkedin'];
+const FIELDS = ['country', 'founded', 'sector', 'stage', 'lastRound', 'linkedin', 'evidence'];
 /** Seules les pages entreprise LinkedIn sont acceptées. */
 const LINKEDIN_RE = /^https:\/\/(www\.)?linkedin\.com\/company\/[^/?#\s]+\/?$/i;
 /** Champs traduits : `x` (FR) et `xEn` (EN) vont et viennent ensemble. */
@@ -82,6 +83,9 @@ export function sanitize(p) {
   }
   const li = str(p.linkedin);
   out.linkedin = ok('linkedin') && li && LINKEDIN_RE.test(li) ? li.replace(/^https:\/\/linkedin/i, 'https://www.linkedin') : null;
+  const ev = Number(p.evidence);
+  out.evidence = ok('evidence') && Number.isInteger(ev) && ev >= 0 && ev <= EVIDENCE_MAX ? ev : null;
+  out.fitInputs = Array.isArray(p.fitInputs) ? p.fitInputs : null;
   out.sources = Array.isArray(p.sources) ? p.sources.filter((u) => /^https?:\/\//.test(u)).slice(0, 4) : [];
   return out;
 }
@@ -100,26 +104,37 @@ export function hasNewFact(cur, next) {
 }
 
 /** Fusionne `proposals` dans `base` (objet nom -> fiche). Renvoie { base, log }. */
-export function mergeProfiles(base, proposals, today) {
+export function mergeProfiles(base, proposals, today, theses = {}) {
   const index = new Map(Object.keys(base).map((k) => [fold(k), k]));
   const log = [];
   for (const raw of proposals) {
     const next = sanitize(raw);
     if (!next.name) continue;
     const key = index.get(fold(next.name));
+    const { fitInputs, ...fields } = next;
+    const withFit = (p) =>
+      fitInputs ? { ...p, fit: computeFit(p, fitInputs, theses), fitAt: today } : p;
     if (!key) {
-      base[next.name] = { ...next, createdAt: today, updatedAt: today };
+      base[next.name] = withFit({ ...fields, createdAt: today, updatedAt: today });
       index.set(fold(next.name), next.name);
       log.push(`+ ${next.name} (nouvelle fiche)`);
       continue;
     }
     const cur = base[key];
-    if (!hasNewFact(cur, next)) {
+    // Fit fonds manquant (fiche créée avant que les thèses existent) : on le complète
+    // sans toucher au reste de la fiche, hors barrière des 30 j.
+    if (!cur.fit && fitInputs && !hasNewFact(cur, fields)) {
+      base[key] = withFit(cur);
+      log.push(`f ${key} (fit fonds ajouté)`);
+      continue;
+    }
+    if (!hasNewFact(cur, fields)) {
       log.push(`= ${key} (rien de nouveau)`);
       continue;
     }
     const age = daysBetween(cur.updatedAt || cur.createdAt || '1970-01-01', today);
     if (age < LOCK_DAYS) {
+      if (!cur.fit && fitInputs) base[key] = withFit(cur);
       log.push(`# ${key} (mise à jour il y a ${age} j, verrouillée ${LOCK_DAYS - age} j de plus)`);
       continue;
     }
@@ -131,7 +146,7 @@ export function mergeProfiles(base, proposals, today) {
     }
     merged.sources = [...new Set([...(next.sources || []), ...(cur.sources || [])])].slice(0, 4);
     merged.updatedAt = today;
-    base[key] = merged;
+    base[key] = withFit(merged);
     log.push(`~ ${key} (fiche mise à jour)`);
   }
   return { base, log };
@@ -149,6 +164,7 @@ export function status(base, name, today) {
     stage: cur.stage,
     lastRound: cur.lastRound,
     updatedAt: cur.updatedAt,
+    fit: cur.fit ? 'ok' : 'missing',
   };
 }
 
@@ -171,6 +187,19 @@ export function publish(p, lang) {
         }
       : null,
     linkedin: p.linkedin ?? null,
+    fit: p.fit
+      ? Object.fromEntries(
+          ['today', 'watch'].map((k) => [
+            k,
+            (p.fit[k] || []).map((x) => ({
+              fund: x.fund,
+              vehicle: x.vehicle ?? null,
+              score: x.score,
+              why: (en ? x.whyEn : x.why) ?? null,
+            })),
+          ])
+        )
+      : null,
     updatedAt: p.updatedAt,
   };
 }
@@ -204,7 +233,13 @@ function main() {
   }
   const cand = JSON.parse(readFileSync(candPath, 'utf8'));
   const proposals = Array.isArray(cand?.profiles) ? cand.profiles : [];
-  const { base, log } = mergeProfiles(readBase(dbPath), proposals, today);
+  let theses = {};
+  try {
+    theses = JSON.parse(readFileSync('funds/theses.json', 'utf8')).theses || {};
+  } catch {
+    // pas encore de thèses : les fiches sont écrites sans Fit fonds
+  }
+  const { base, log } = mergeProfiles(readBase(dbPath), proposals, today, theses);
   writeFileSync(dbPath, JSON.stringify({ generatedAt: today, profiles: base }, null, 2) + '\n');
   for (const lang of ['fr', 'en']) {
     const startups = Object.values(base)

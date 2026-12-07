@@ -1,0 +1,60 @@
+# Fit fonds (thèses des fonds + adéquation des startups)
+
+Deux volets. Le calcul des scores est fait par `fit.mjs` (déterministe) : l'IA fournit des
+notes qualitatives et des faits, jamais le score final.
+
+## A. Thèses des fonds (une fois par jour, dans la routine MedTech seulement)
+
+```bash
+node remember-funds.mjs --check 6
+```
+
+Pour chaque gestionnaire listé (`NEW` ou `STALE`), recherche sur son site officiel et ses
+communiqués récents :
+- **tous ses véhicules qui investissent en santé** (fonds santé, équipe santé d'un fonds
+  généraliste, fonds thématiques : ex. Bpifrance -> Patient Autonome, InnoBio 2, Large Venture…).
+  `vehicleHint` donne des pistes, pas une liste complète. Ne garde que des véhicules actifs
+  (période d'investissement ouverte) ; un véhicule clos : `"active": false`.
+- pour chaque véhicule : `stages` (parmi preseed, seed, serie-a, serie-b, serie-c, growth,
+  listed), `sectors`, `themes` (la thèse en une ou deux phrases, FR) + `themesEn`, `geo`,
+  `ticket`, `minEvidence` (niveau de preuve minimum où il entre, échelle ci-dessous).
+- `portfolio` : les participations santé publiques du gestionnaire (noms exacts, ≤ 60).
+- `sources` : pages réellement consultées.
+
+Écris `funds-candidates.json` = `{ "theses": [ { "id": "<id de funds.json>", ... } ] }`, puis :
+
+```bash
+node remember-funds.mjs funds-candidates.json && rm funds-candidates.json
+```
+
+Si un gestionnaire n'a aucun véhicule santé confirmé, ne propose rien pour lui et signale-le
+dans le récap (Pierre décidera de le retirer de `funds/funds.json`).
+
+**Échelle de preuve (`evidence` / `minEvidence`)** :
+0 recherche / préclinique · 1 premier essai chez l'humain ou pilote clinique · 2 essai pivot
+ou résultats cliniques solides · 3 marquage CE / autorisation FDA · 4 commercialisé ou remboursé.
+
+## B. Fit d'une startup (dans `STARTUP_PROFILES.md`)
+
+Quand tu rédiges une fiche (`NEW`), une mise à jour (`KNOWN` avec fait nouveau) ou quand
+`--check` indique `"fit":"missing"`, ajoute à la proposition :
+- `evidence` (0-4, échelle ci-dessus) + sa confiance dans `confidence.evidence` ;
+- `fitInputs` : pour les ~8 gestionnaires de `funds/theses.json` les plus plausibles (lis-le),
+  un objet par véhicule pertinent :
+
+```jsonc
+{ "fund": "bpifrance", "vehicle": "Patient Autonome",
+  "thesis": 90,      // 0-100 : la startup colle-t-elle à la thèse/techno du véhicule ?
+  "portfolio": 70,   // 0-100 : ressemble-t-elle à ses participations ? (cite-les dans peers)
+  "peers": ["Société X", "Société Y"],
+  "geo": 100,        // 0-100 : dans sa zone géographique ?
+  "why": "Thérapie numérique qui rend le patient acteur, proche de X et Y en portefeuille.",
+  "whyEn": "Digital therapeutic empowering patients, close to X and Y in the portfolio." }
+```
+
+Règles : note honnêtement, sans tenir compte du stade ni des preuves (le script s'en
+charge : il classe en « Aujourd'hui » si le véhicule peut investir maintenant, en « À suivre »
+si c'est trop tôt, et écarte les véhicules pour qui la startup est trop avancée). `peers`
+doivent venir du `portfolio` du gestionnaire. Une phrase `why` factuelle, sans superlatif.
+Pour un `"fit":"missing"` seul (fiche `LOCKED` ou sans fait nouveau), propose uniquement
+`name`, `evidence`, `confidence.evidence` et `fitInputs`.
