@@ -193,6 +193,8 @@ export function publish(p, lang) {
             k,
             (p.fit[k] || []).map((x) => ({
               fund: x.fund,
+              // Seul Bpifrance affiche son véhicule (Patient Autonome, Large Venture…).
+              vehicle: x.fundId === 'bpifrance' ? x.vehicle ?? null : null,
               score: x.score,
               why: (en ? x.whyEn : x.why) ?? null,
             })),

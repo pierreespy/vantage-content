@@ -44,6 +44,9 @@ mets 1 plutôt que 0.
 0 recherche / préclinique (y compris tests sur fantômes, sur banc, sur animal) · 1 premier essai chez l'humain ou pilote clinique · 2 essai pivot
 ou résultats cliniques solides · 3 marquage CE / autorisation FDA · 4 commercialisé ou remboursé.
 
+Affichage : seul **Bpifrance** montre son véhicule dans l'app (« Bpifrance · Patient
+Autonome ») ; pour tous les autres gestionnaires, seul le nom s'affiche.
+
 ## B. Fit d'une startup (dans `STARTUP_PROFILES.md`)
 
 Quand tu rédiges une fiche (`NEW`), une mise à jour (`KNOWN` avec fait nouveau) ou quand

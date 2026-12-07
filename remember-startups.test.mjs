@@ -53,3 +53,12 @@ test('linkedin : page entreprise seulement', () => {
   assert.equal(bad.linkedin, null);
   assert.equal(sanitize(p({ linkedin: 'https://www.linkedin.com/company/x' })).linkedin, null);
 });
+
+test('véhicule publié pour Bpifrance seulement', () => {
+  const fit = { today: [
+    { fund: 'Bpifrance', fundId: 'bpifrance', vehicle: 'Patient Autonome', score: 88 },
+    { fund: 'Eurazeo', fundId: 'eurazeo', vehicle: 'Nov Santé', score: 76 } ], watch: [] };
+  const out = publish({ name: 'P', fit }, 'fr').fit.today;
+  assert.equal(out[0].vehicle, 'Patient Autonome');
+  assert.equal(out[1].vehicle, null);
+});
