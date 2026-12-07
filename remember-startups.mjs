@@ -19,7 +19,8 @@
  *     Fiche = {
  *       name, country, countryEn, founded, sector, sectorEn, stage, stageEn,
  *       lastRound: { round, roundEn, amount, amountEn, date: "AAAA-MM", lead } | null,
- *       confidence: { country, founded, sector, stage, lastRound },   // 0..1, interne
+ *       linkedin: "https://www.linkedin.com/company/<slug>" | null,
+ *       confidence: { country, founded, sector, stage, lastRound, linkedin },   // 0..1, interne
  *       sources: [ "https://..." ]
  *     }
  *
@@ -37,7 +38,9 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 export const MIN_CONFIDENCE = 0.7;
 export const LOCK_DAYS = 30;
-const FIELDS = ['country', 'founded', 'sector', 'stage', 'lastRound'];
+const FIELDS = ['country', 'founded', 'sector', 'stage', 'lastRound', 'linkedin'];
+/** Seules les pages entreprise LinkedIn sont acceptées. */
+const LINKEDIN_RE = /^https:\/\/(www\.)?linkedin\.com\/company\/[^/?#\s]+\/?$/i;
 /** Champs traduits : `x` (FR) et `xEn` (EN) vont et viennent ensemble. */
 const PAIRED = { country: 'countryEn', sector: 'sectorEn', stage: 'stageEn' };
 
@@ -77,6 +80,8 @@ export function sanitize(p) {
   } else {
     out.lastRound = null;
   }
+  const li = str(p.linkedin);
+  out.linkedin = ok('linkedin') && li && LINKEDIN_RE.test(li) ? li.replace(/^https:\/\/linkedin/i, 'https://www.linkedin') : null;
   out.sources = Array.isArray(p.sources) ? p.sources.filter((u) => /^https?:\/\//.test(u)).slice(0, 4) : [];
   return out;
 }
@@ -165,6 +170,7 @@ export function publish(p, lang) {
           lead: r.lead ?? null,
         }
       : null,
+    linkedin: p.linkedin ?? null,
     updatedAt: p.updatedAt,
   };
 }

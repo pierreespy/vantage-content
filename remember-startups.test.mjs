@@ -45,3 +45,11 @@ test('publication EN sans confiance', () => {
   assert.equal(en.lastRound.amount, '€20M');
   assert.equal(en.confidence, undefined);
 });
+
+test('linkedin : page entreprise seulement', () => {
+  const ok = sanitize(p({ linkedin: 'https://linkedin.com/company/bioniria', confidence: { ...C, linkedin: 0.9 } }));
+  assert.equal(ok.linkedin, 'https://www.linkedin.com/company/bioniria');
+  const bad = sanitize(p({ linkedin: 'https://www.linkedin.com/in/jean', confidence: { ...C, linkedin: 0.9 } }));
+  assert.equal(bad.linkedin, null);
+  assert.equal(sanitize(p({ linkedin: 'https://www.linkedin.com/company/x' })).linkedin, null);
+});

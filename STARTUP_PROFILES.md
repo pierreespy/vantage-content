@@ -37,7 +37,8 @@ node remember-startups.mjs --check "Société A" "Société B" ...
   "lastRound": { "round": "Série A", "roundEn": "Series A",
                  "amount": "20 M€", "amountEn": "€20M",
                  "date": "2026-12", "lead": "Sofinnova Partners" },
-  "confidence": { "country": 0.95, "founded": 0.8, "sector": 0.9, "stage": 0.9, "lastRound": 0.9 },
+  "linkedin": "https://www.linkedin.com/company/bioniria",   // page ENTREPRISE vérifiée, sinon null
+  "confidence": { "linkedin": 0.9, "country": 0.95, "founded": 0.8, "sector": 0.9, "stage": 0.9, "lastRound": 0.9 },
   "sources": [ "https://…" ]                            // pages réellement consultées
 } ] }
 ```
@@ -49,7 +50,9 @@ Règles :
 - La confiance n'est jamais affichée dans l'app ; elle ne sert qu'à filtrer.
 - Pour `KNOWN`, ne mets que les champs que l'article du jour change (les autres à null : une
   valeur connue n'est jamais effacée).
-- N'invente aucune URL.
+- N'invente aucune URL. LinkedIn : uniquement une page `linkedin.com/company/…` que tu as
+  trouvée et qui correspond bien à cette société (même nom, même pays, même activité) ;
+  jamais un profil de fondateur ni une URL devinée. Sinon `null`.
 
 ## 4. Fusionner et publier
 
