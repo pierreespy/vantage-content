@@ -196,6 +196,7 @@ export function publish(p, lang) {
               // Seul Bpifrance affiche son véhicule (Patient Autonome, Large Venture…).
               vehicle: x.fundId === 'bpifrance' ? x.vehicle ?? null : null,
               score: x.score,
+              invested: x.invested === true,
               why: (en ? x.whyEn : x.why) ?? null,
             })),
           ])

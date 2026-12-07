@@ -92,6 +92,7 @@ export function computeFit(profile, inputs, theses) {
       fund: fund.name,
       fundId: i.fund,
       vehicle: vehicle.name,
+      invested: i.invested === true,
       why: i.why ?? null,
       whyEn: i.whyEn ?? i.why ?? null,
     };

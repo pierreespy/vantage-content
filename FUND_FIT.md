@@ -61,6 +61,8 @@ Quand tu rédiges une fiche (`NEW`), une mise à jour (`KNOWN` avec fait nouveau
   "portfolio": 70,   // 0-100 : ressemble-t-elle à ses participations ? (cite-les dans peers)
   "peers": ["Société X", "Société Y"],
   "geo": 100,        // 0-100 : dans sa zone géographique ?
+  "invested": false, // true si ce gestionnaire a déjà investi dans la startup (tour public
+                     // sourcé) : l'app affiche « Déjà au capital »
   "why": "Thérapie numérique qui rend le patient acteur, proche de X et Y en portefeuille.",
   "whyEn": "Digital therapeutic empowering patients, close to X and Y in the portfolio." }
 ```

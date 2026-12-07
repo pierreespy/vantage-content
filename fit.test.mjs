@@ -51,3 +51,8 @@ test('aucune levée publique : traitée en pré-amorçage, donc trop tôt pour u
   assert.equal(f.today.length, 0);
   assert.equal(f.watch[0].fund, 'Karista');
 });
+
+test('déjà au capital : conservé avec la mention', () => {
+  const f = computeFit({ stage: 'Seed', evidence: 1 }, [{ ...inp('bpifrance', 'Patient Autonome', 90), invested: true }], theses);
+  assert.equal(f.today[0].invested, true);
+});
