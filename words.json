@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-07",
   "words": [
     {
+      "term": "Federated Learning",
+      "full": "Federated Learning",
+      "fr": "Apprentissage fédéré",
+      "field": "Données de santé",
+      "definition": "Une façon d'entraîner une IA sur les données de plusieurs hôpitaux sans jamais les rassembler : c'est le modèle qui voyage de site en site, les dossiers patients restent chez eux.",
+      "parts": [
+        {
+          "label": "Nœuds d'entraînement",
+          "role": "les hôpitaux ou laboratoires qui détiennent les données, entraînent le modèle chez eux et gardent la main sur leur gouvernance, avec la possibilité de retirer leur accès"
+        },
+        {
+          "label": "Serveur d'agrégation",
+          "role": "le chef d'orchestre : il distribue le modèle global et fusionne les mises à jour reçues (ou, en pair-à-pair, les sites s'échangent directement leurs mises à jour)"
+        },
+        {
+          "label": "Plan de calcul et traçabilité",
+          "role": "les règles du jeu : trajectoire du modèle entre partenaires, journal des accès et des paramètres d'entraînement, protections comme la confidentialité différentielle ou le chiffrement"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Distribuer",
+          "t": "Le serveur initialise un modèle global et l'envoie à chaque établissement participant."
+        },
+        {
+          "n": "2",
+          "h": "Entraîner sur place",
+          "t": "Chaque site entraîne le modèle sur ses propres données, puis ne renvoie que des paramètres ou gradients, avec le nombre d'exemples utilisés ; aucune donnée patient ne sort."
+        },
+        {
+          "n": "3",
+          "h": "Agréger et répéter",
+          "t": "Le serveur fait une moyenne pondérée des mises à jour (FedAvg) pour obtenir un nouveau modèle global, et le cycle recommence pendant un nombre défini de tours."
+        }
+      ],
+      "why": "L'apprentissage fédéré répond au premier frein de l'IA médicale : des données éparpillées dans des silos que la réglementation empêche de centraliser. La même logique « amener l'IA aux données » porte l'accord OneLondon-Reflection et les travaux d'IA causale fédérée publiés le 2 décembre, et donne de la valeur aux plateformes qui orchestrent ces réseaux entre hôpitaux et pharmas : chez Moorfields, Bitfount a fait passer le taux d'échec au screening d'un essai de 60 % à 14 %. Le risque, pour un VC, est technique et commercial : un modèle peut encore laisser fuiter des informations (inversion de modèle), les données hétérogènes d'un site à l'autre dégradent les performances, et les grands acteurs du cloud proposent leurs propres briques fédérées.",
+      "startups": [
+        {
+          "name": "Apheris",
+          "use": "Opère des réseaux de données fédérés pour la recherche pharmaceutique et clinique, dont un réseau hospitalier couvrant plus de 50 000 patients (dossiers et imagerie) ; depuis octobre 2026, ses réseaux peuvent tourner sur le cloud souverain T Cloud Public de T-Systems",
+          "place": "Berlin, Allemagne"
+        },
+        {
+          "name": "Bitfount",
+          "use": "Plateforme d'IA fédérée pour la recherche clinique qui envoie les algorithmes là où sont stockées les données (dossiers et imagerie) ; Series A de 8 M$ menée par Parkwalk Advisors en 2025, validée avec Moorfields Eye Hospital sur un essai DMLA sèche",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "Owkin",
+          "use": "Utilise l'apprentissage fédéré pour bâtir, avec des hôpitaux, des centres de recherche et des partenaires technologiques, des modèles prédictifs de traitement personnalisé du cancer sans que les données quittent leurs sites",
+          "place": "Paris, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "npj Digital Medicine (PMC)",
+          "title": "The future of digital health with federated learning",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7490367"
+        },
+        {
+          "publisher": "Deutsche Telekom",
+          "title": "Sovereign networking for medical research: Apheris and T-Systems make clinical data securely usable",
+          "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/apheris-und-t-systems-schuetzen-daten"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Bitfount raises $8M to unlock clinical research data with federated AI",
+          "url": "https://tech.eu/2025/07/23/bitfount-raises-8m-to-unlock-clinical-research-data-with-federated-ai/"
+        },
+        {
+          "publisher": "Owkin",
+          "title": "Federated Learning Explained | Owkin",
+          "url": "https://owkin.com/federated-learning"
+        }
+      ],
+      "date": "2026-12-07",
+      "dateLong": "7 déc. 2026"
+    },
+    {
       "term": "GWAS",
       "full": "Genome-Wide Association Study (étude d'association pangénomique)",
       "fr": "Étude d'association pangénomique",
@@ -7750,86 +7830,6 @@
       ],
       "date": "2026-10-28",
       "dateLong": "28 oct. 2026"
-    },
-    {
-      "term": "Federated Learning",
-      "full": "Federated Learning (apprentissage fédéré)",
-      "fr": "Apprentissage fédéré",
-      "field": "IA & données de santé",
-      "definition": "L'apprentissage fédéré entraîne un modèle d'IA sur des données qui restent dans chaque hôpital, en ne faisant circuler que le modèle et non les dossiers patients.",
-      "parts": [
-        {
-          "label": "Nœuds locaux",
-          "role": "les hôpitaux qui gardent leurs données"
-        },
-        {
-          "label": "Modèle partagé",
-          "role": "l'algorithme envoyé aux données"
-        },
-        {
-          "label": "Agrégation",
-          "role": "la fusion des apprentissages sans centraliser les données"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Envoi du modèle",
-          "t": "Un modèle initial est distribué aux sites participants."
-        },
-        {
-          "n": "2",
-          "h": "Entraînement local",
-          "t": "Chaque site l'entraîne sur ses propres données, qui ne quittent jamais l'établissement."
-        },
-        {
-          "n": "3",
-          "h": "Agrégation",
-          "t": "Seuls les paramètres appris sont renvoyés et combinés en un modèle amélioré."
-        }
-      ],
-      "why": "L'accès aux données de santé reste le goulot d'étranglement de l'IA clinique en Europe (RGPD, souveraineté). L'apprentissage fédéré permet de monétiser des données sans les déplacer : une thèse infrastructure, soutenue par des projets publics comme DESTINY.",
-      "startups": [
-        {
-          "name": "Owkin",
-          "use": "Envoie les algorithmes aux données des hôpitaux plutôt que l'inverse ; Sanofi a investi 180 M$ en fonds propres (2021).",
-          "place": "Paris, France"
-        },
-        {
-          "name": "Apheris",
-          "use": "Réseaux fédérés pour la recherche en sciences de la vie ; Series A de 8,25 M$ menée par OTB Ventures et eCAPITAL (janv. 2025), partenariat avec T-Systems (oct. 2026).",
-          "place": "Berlin, Allemagne"
-        },
-        {
-          "name": "PharosAI",
-          "use": "Modèles d'IA sur données tissulaires avec apprentissage fédéré dans le projet DESTINY d'Innovate UK.",
-          "place": "Royaume-Uni"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "HTN",
-          "title": "Barts Health and Guy's and St Thomas' funding for AI digital twins of human tissue",
-          "url": "https://htn.co.uk/2026/10/20/barts-health-and-guys-and-st-thomas-funding-for-ai-digital-twins-of-human-tissue/"
-        },
-        {
-          "publisher": "Deutsche Telekom",
-          "title": "Sovereign connectivity for medical research: Apheris and T-Systems enable the secure use of clinical data",
-          "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/apheris-and-t-systems-protect-data"
-        },
-        {
-          "publisher": "SiliconANGLE",
-          "title": "Apheris raises $8.25M for healthcare-focused federated AI platform",
-          "url": "https://siliconangle.com/2025/01/02/apheris-raises-8-25m-healthcare-focused-federated-ai-platform/"
-        },
-        {
-          "publisher": "Silicon Canals",
-          "title": "Owkin raises $159M from Sanofi",
-          "url": "https://siliconcanals.com/owkin-raises-159m-from-sanofi/"
-        }
-      ],
-      "date": "2026-10-27",
-      "dateLong": "27 oct. 2026"
     },
     {
       "term": "ADC",

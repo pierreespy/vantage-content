@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-07",
   "words": [
     {
+      "term": "Federated Learning",
+      "full": "Federated Learning",
+      "fr": "Federated learning",
+      "field": "Health data",
+      "definition": "A way to train an AI on data from several hospitals without ever pooling it: the model travels from site to site, while patient records stay where they are.",
+      "parts": [
+        {
+          "label": "Training nodes",
+          "role": "the hospitals or labs that hold the data, train the model on site and keep control of their governance, with the ability to revoke access"
+        },
+        {
+          "label": "Aggregation server",
+          "role": "the conductor: it distributes the global model and merges the updates it receives (or, in peer-to-peer setups, sites exchange their updates directly)"
+        },
+        {
+          "label": "Compute plan and traceability",
+          "role": "the rules of the game: the model's path between partners, logs of data access and training parameters, safeguards such as differential privacy or encryption"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Distribute",
+          "t": "The server initialises a global model and sends it to each participating institution."
+        },
+        {
+          "n": "2",
+          "h": "Train on site",
+          "t": "Each site trains the model on its own data, then sends back only parameters or gradients, along with the number of examples used; no patient data leaves."
+        },
+        {
+          "n": "3",
+          "h": "Aggregate and repeat",
+          "t": "The server takes a weighted average of the updates (FedAvg) to produce a new global model, and the cycle repeats for a set number of rounds."
+        }
+      ],
+      "why": "Federated learning tackles the main brake on medical AI: data scattered across silos that regulation prevents from being centralised. The same \"bring the AI to the data\" logic underpins the OneLondon-Reflection deal and the federated causal AI work published on December 2, and it creates value for platforms that orchestrate these networks between hospitals and pharma: at Moorfields, Bitfount cut a trial's screen failure rate from 60% to 14%. For a VC, the risk is both technical and commercial: a model can still leak information (model inversion), data heterogeneity from one site to the next degrades performance, and the big cloud players offer their own federated building blocks.",
+      "startups": [
+        {
+          "name": "Apheris",
+          "use": "Runs federated data networks for pharmaceutical and clinical research, including a hospital network covering more than 50,000 patients (records and imaging); since October 2026, its networks can run on T-Systems' sovereign T Cloud Public",
+          "place": "Berlin, Germany"
+        },
+        {
+          "name": "Bitfount",
+          "use": "Federated AI platform for clinical research that sends algorithms to where the data is stored (records and imaging); $8M Series A led by Parkwalk Advisors in 2025, validated with Moorfields Eye Hospital on a dry AMD trial",
+          "place": "London, United Kingdom"
+        },
+        {
+          "name": "Owkin",
+          "use": "Uses federated learning to build, with hospitals, research centres and tech partners, predictive models for personalised cancer treatment without the data leaving their sites",
+          "place": "Paris, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "npj Digital Medicine (PMC)",
+          "title": "The future of digital health with federated learning",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7490367"
+        },
+        {
+          "publisher": "Deutsche Telekom",
+          "title": "Sovereign networking for medical research: Apheris and T-Systems make clinical data securely usable",
+          "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/apheris-und-t-systems-schuetzen-daten"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Bitfount raises $8M to unlock clinical research data with federated AI",
+          "url": "https://tech.eu/2025/07/23/bitfount-raises-8m-to-unlock-clinical-research-data-with-federated-ai/"
+        },
+        {
+          "publisher": "Owkin",
+          "title": "Federated Learning Explained | Owkin",
+          "url": "https://owkin.com/federated-learning"
+        }
+      ],
+      "date": "2026-12-07",
+      "dateLong": "Dec 7, 2026"
+    },
+    {
       "term": "GWAS",
       "full": "Genome-Wide Association Study",
       "fr": "Genome-wide association study",
@@ -7750,86 +7830,6 @@
       ],
       "date": "2026-10-28",
       "dateLong": "Oct 28, 2026"
-    },
-    {
-      "term": "Federated Learning",
-      "full": "Federated Learning",
-      "fr": "Federated learning",
-      "field": "AI & health data",
-      "definition": "Federated learning trains an AI model on data that stays inside each hospital, circulating only the model and not the patient records.",
-      "parts": [
-        {
-          "label": "Local nodes",
-          "role": "the hospitals that keep their data"
-        },
-        {
-          "label": "Shared model",
-          "role": "the algorithm sent to the data"
-        },
-        {
-          "label": "Aggregation",
-          "role": "merging what was learned without centralising the data"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Model dispatch",
-          "t": "An initial model is distributed to participating sites."
-        },
-        {
-          "n": "2",
-          "h": "Local training",
-          "t": "Each site trains it on its own data, which never leaves the institution."
-        },
-        {
-          "n": "3",
-          "h": "Aggregation",
-          "t": "Only the learned parameters are sent back and combined into an improved model."
-        }
-      ],
-      "why": "Access to health data remains the bottleneck for clinical AI in Europe (GDPR, sovereignty). Federated learning lets data be monetised without moving it: an infrastructure thesis, backed by public projects like DESTINY.",
-      "startups": [
-        {
-          "name": "Owkin",
-          "use": "Sends algorithms to hospital data rather than the reverse; Sanofi invested $180M in equity (2021).",
-          "place": "Paris, France"
-        },
-        {
-          "name": "Apheris",
-          "use": "Federated networks for life-sciences research; $8.25M Series A led by OTB Ventures and eCAPITAL (Jan 2025), partnership with T-Systems (Oct 2026).",
-          "place": "Berlin, Germany"
-        },
-        {
-          "name": "PharosAI",
-          "use": "AI models on tissue data with federated learning in Innovate UK's DESTINY project.",
-          "place": "UK"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "HTN",
-          "title": "Barts Health and Guy's and St Thomas' funding for AI digital twins of human tissue",
-          "url": "https://htn.co.uk/2026/10/20/barts-health-and-guys-and-st-thomas-funding-for-ai-digital-twins-of-human-tissue/"
-        },
-        {
-          "publisher": "Deutsche Telekom",
-          "title": "Sovereign connectivity for medical research: Apheris and T-Systems enable the secure use of clinical data",
-          "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/apheris-and-t-systems-protect-data"
-        },
-        {
-          "publisher": "SiliconANGLE",
-          "title": "Apheris raises $8.25M for healthcare-focused federated AI platform",
-          "url": "https://siliconangle.com/2025/01/02/apheris-raises-8-25m-healthcare-focused-federated-ai-platform/"
-        },
-        {
-          "publisher": "Silicon Canals",
-          "title": "Owkin raises $159M from Sanofi",
-          "url": "https://siliconcanals.com/owkin-raises-159m-from-sanofi/"
-        }
-      ],
-      "date": "2026-10-27",
-      "dateLong": "Oct 27, 2026"
     },
     {
       "term": "ADC",
