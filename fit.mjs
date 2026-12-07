@@ -83,7 +83,9 @@ export function computeFit(profile, inputs, theses) {
     const T = clamp(i.thesis);
     const P = clamp(i.portfolio);
     const G = clamp(i.geo);
-    const st = stageFit(profile.stage, vehicle.stages);
+    // Aucune levée publique connue = tout début (pré-amorçage), pas « inconnu ».
+    const stage = profile.stage ?? (profile.lastRound ? null : 'preseed');
+    const st = stageFit(stage, vehicle.stages);
     const ev = evidenceFit(profile.evidence ?? null, vehicle.minEvidence ?? null);
     if (st.late) continue; // trop avancée pour ce véhicule : ni aujourd'hui ni à suivre
     const item = {

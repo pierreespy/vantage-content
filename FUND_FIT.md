@@ -35,8 +35,13 @@ node remember-funds.mjs funds-candidates.json && rm funds-candidates.json
 Si un gestionnaire n'a aucun véhicule santé confirmé, ne propose rien pour lui et signale-le
 dans le récap (Pierre décidera de le retirer de `funds/funds.json`).
 
+**`minEvidence` réaliste** : la plupart des fonds, même seed, n'entrent en MedTech qu'avec
+au moins un premier essai chez l'humain (1) ; mets 0 uniquement si le fonds affiche
+explicitement investir au stade préclinique (business angels, pré-amorçage). Dans le doute,
+mets 1 plutôt que 0.
+
 **Échelle de preuve (`evidence` / `minEvidence`)** :
-0 recherche / préclinique · 1 premier essai chez l'humain ou pilote clinique · 2 essai pivot
+0 recherche / préclinique (y compris tests sur fantômes, sur banc, sur animal) · 1 premier essai chez l'humain ou pilote clinique · 2 essai pivot
 ou résultats cliniques solides · 3 marquage CE / autorisation FDA · 4 commercialisé ou remboursé.
 
 ## B. Fit d'une startup (dans `STARTUP_PROFILES.md`)

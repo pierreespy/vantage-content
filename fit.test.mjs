@@ -44,3 +44,10 @@ test('fit ajouté à une fiche verrouillée qui n en a pas', () => {
   assert.equal(base.A.fit.today[0].fund, 'Bpifrance');
   assert.equal(base.A.updatedAt, '2026-12-01');
 });
+
+test('aucune levée publique : traitée en pré-amorçage, donc trop tôt pour un fonds seed', () => {
+  const t = { karista: { name: 'Karista', vehicles: [{ name: 'K', stages: ['seed', 'serie-a'], minEvidence: 1 }] } };
+  const f = computeFit({ stage: null, lastRound: null, evidence: 0 }, [inp('karista', 'K', 80)], t);
+  assert.equal(f.today.length, 0);
+  assert.equal(f.watch[0].fund, 'Karista');
+});

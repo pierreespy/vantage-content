@@ -50,6 +50,8 @@ Règles :
 - La confiance n'est jamais affichée dans l'app ; elle ne sert qu'à filtrer.
 - Pour `KNOWN`, ne mets que les champs que l'article du jour change (les autres à null : une
   valeur connue n'est jamais effacée).
+- Aucune levée publique trouvée : laisse `stage` et `lastRound` à null (affichés « Non
+  renseigné ») ; le Fit fonds traitera la société comme en pré-amorçage.
 - N'invente aucune URL. LinkedIn : uniquement une page `linkedin.com/company/…` que tu as
   trouvée et qui correspond bien à cette société (même nom, même pays, même activité) ;
   jamais un profil de fondateur ni une URL devinée. Sinon `null`.
