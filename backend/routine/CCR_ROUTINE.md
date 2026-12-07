@@ -85,6 +85,13 @@ fidèle du `title` (mêmes noms, montants au format anglais « €30M »). `ccr-
 Accumule tout dans **`candidates.json`** (startup → liste des NOUVEAUX items). Une startup
 sans rien de neuf : **omets-la** (ou `[]`). Jamais de remplissage inventé.
 
+## Étape 3bis : fiches des startups suivies
+
+Depuis la racine du dépôt (`cd ../..`), exécute `STARTUP_PROFILES.md` avec les noms de
+`backend/routine/union.json` : toute startup suivie qui n'a pas encore de fiche (`NEW`) en
+reçoit une. Les autres ne sont pas recherchées (la routine éditoriale les met à jour). Puis
+`cd backend/routine` pour la suite.
+
 ## Étape 4 — fusion (rétention) puis publication git
 
 **Fusion** déterministe (écrit le résultat à la racine du dépôt) :
@@ -103,7 +110,7 @@ vide). Il fixe `generatedAt` à aujourd'hui.
 
 ```bash
 cd ../..
-git add startup-news.json startup-news.en.json
+git add startup-news.json startup-news.en.json startups.json startups.en.json startups-db.json
 git commit -m "chore(news): refresh startup-news.json (<aujourd'hui>)"
 git push
 ```
@@ -119,7 +126,7 @@ node ccr-union.mjs > union.json
 # ... recherche web native par startup -> candidates.json ...
 node ccr-merge.mjs candidates.json ../../startup-news.json merged.json
 mv merged.json ../../startup-news.json && mv merged.en.json ../../startup-news.en.json
-cd ../.. && git add startup-news.json startup-news.en.json && git commit -m "chore(news): refresh startup-news.json (<date>)" && git push
+cd ../.. && git add startup-news.json startup-news.en.json startups.json startups.en.json startups-db.json && git commit -m "chore(news): refresh startup-news.json (<date>)" && git push
 ```
 
 Termine par un récap court : startups traitées, items ajoutés, commit publié (ou la raison si rien).

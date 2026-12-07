@@ -92,12 +92,15 @@ CONTEXTE D'EXÉCUTION
    Puis la version anglaise : `node remember-word.mjs edition.en.json words.en.json words.json`
    → même chose dans `words.en.json` (glossaire anglais ; les anciens termes jamais traduits
    y sont complétés depuis `words.json`).
+7ter. FICHES STARTUPS : exécute `STARTUP_PROFILES.md` pour les sociétés de `edition.json`
+   (fiche nouvelle pour chaque société inconnue, mise à jour seulement sur fait nouveau, jamais
+   deux fois en 30 j : le script le garantit).
 8. Génère le CODE D'ACCÈS DU JOUR (voir section CODE D'ACCÈS DU JOUR ci-dessous) :
    - choisis la passphrase du jour selon les règles de cette section ;
    - lance : node gen-access.mjs "<passphrase-du-jour>"
    - le script écrit access.json (hash salé UNIQUEMENT) et affiche le code en clair sur stdout.
      N'écris JAMAIS le code en clair dans un fichier et ne modifie pas access.json à la main.
-9. Publie : `git add edition.json edition.en.json recent-words.json recent-articles.json words.json words.en.json access.json`
+9. Publie : `git add edition.json edition.en.json recent-words.json recent-articles.json words.json words.en.json access.json startups.json startups.en.json startups-db.json`
    puis `git commit -m "Édition du <dateLong>"` puis `git push`.
    Vérifie que le push a réussi (réessaie une fois en cas d'échec réseau).
 9bis. ÉDITION BIOTECH (obligatoire, chaque jour) : lis `BIOTECH_PROMPT.md` et exécute-le à

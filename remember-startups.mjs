@@ -1,0 +1,214 @@
+#!/usr/bin/env node
+/**
+ * remember-startups.mjs : tient à jour la BASE DES FICHES STARTUPS (`startups.json` +
+ * `startups.en.json`), lue par l'app (fiche « i » du Journal et de Favoris, et répertoire
+ * « Ajouter un favori »).
+ *
+ * Deux modes :
+ *
+ *   node remember-startups.mjs --check "Nom A" "Nom B" ...
+ *     Dit, pour chaque nom, s'il faut chercher quelque chose (sans rien écrire) :
+ *       NEW      -> absente de la base : rédiger sa fiche complète ;
+ *       KNOWN    -> déjà fichée : ne chercher QUE si l'article du jour apporte un fait
+ *                   nouveau (stade différent, nouveau tour) ; affiche ce qui est stocké ;
+ *       LOCKED   -> fichée ou mise à jour il y a < 30 j : ne RIEN chercher.
+ *
+ *   node remember-startups.mjs <candidats.json> [startups.json]
+ *     Fusionne les fiches proposées par la routine. `candidats.json` :
+ *       { "profiles": [ Fiche, ... ] }
+ *     Fiche = {
+ *       name, country, countryEn, founded, sector, sectorEn, stage, stageEn,
+ *       lastRound: { round, roundEn, amount, amountEn, date: "AAAA-MM", lead } | null,
+ *       confidence: { country, founded, sector, stage, lastRound },   // 0..1, interne
+ *       sources: [ "https://..." ]
+ *     }
+ *
+ * Règles (garanties ici, pas laissées à l'IA) :
+ *   - Certitude : tout champ dont la confiance est < 0,7 (ou absente) est stocké à null,
+ *     l'app affiche alors « Non renseigné ». La confiance n'est jamais publiée.
+ *   - Barrière anti-répétition : une fiche existante n'est modifiée que si la proposition
+ *     apporte un FAIT NOUVEAU (stade différent, tour d'une autre date ou d'un autre montant,
+ *     ou champ inconnu enfin renseigné) ET si sa dernière mise à jour date d'au moins 30 j.
+ *     Une même levée relayée plusieurs jours de suite ne touche donc la fiche qu'une fois.
+ *   - Une valeur connue n'est jamais effacée par une valeur inconnue (null).
+ *   - Aucune rétention : la base grossit indéfiniment, dédup par nom (casse/accents ignorés).
+ */
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+
+export const MIN_CONFIDENCE = 0.7;
+export const LOCK_DAYS = 30;
+const FIELDS = ['country', 'founded', 'sector', 'stage', 'lastRound'];
+/** Champs traduits : `x` (FR) et `xEn` (EN) vont et viennent ensemble. */
+const PAIRED = { country: 'countryEn', sector: 'sectorEn', stage: 'stageEn' };
+
+export const fold = (s) =>
+  String(s ?? '')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .trim();
+
+const daysBetween = (a, b) => Math.floor((Date.parse(b) - Date.parse(a)) / 86400000);
+
+/** Applique le seuil de certitude : ce qui n'est pas sûr devient null. */
+export function sanitize(p) {
+  const conf = p.confidence || {};
+  const ok = (f) => typeof conf[f] === 'number' && conf[f] >= MIN_CONFIDENCE;
+  const str = (v) => (typeof v === 'string' && v.trim() ? v.trim() : null);
+  const out = { name: str(p.name) };
+  out.country = ok('country') ? str(p.country) : null;
+  out.countryEn = out.country ? str(p.countryEn) ?? out.country : null;
+  const year = Number(p.founded);
+  out.founded = ok('founded') && Number.isInteger(year) && year > 1900 && year < 2100 ? year : null;
+  out.sector = ok('sector') ? str(p.sector) : null;
+  out.sectorEn = out.sector ? str(p.sectorEn) ?? out.sector : null;
+  out.stage = ok('stage') ? str(p.stage) : null;
+  out.stageEn = out.stage ? str(p.stageEn) ?? out.stage : null;
+  const r = p.lastRound;
+  if (ok('lastRound') && r && typeof r === 'object' && (str(r.round) || str(r.amount))) {
+    out.lastRound = {
+      round: str(r.round),
+      roundEn: str(r.roundEn) ?? str(r.round),
+      amount: str(r.amount),
+      amountEn: str(r.amountEn) ?? str(r.amount),
+      date: /^\d{4}-\d{2}/.test(String(r.date ?? '')) ? String(r.date).slice(0, 7) : null,
+      lead: str(r.lead),
+    };
+  } else {
+    out.lastRound = null;
+  }
+  out.sources = Array.isArray(p.sources) ? p.sources.filter((u) => /^https?:\/\//.test(u)).slice(0, 4) : [];
+  return out;
+}
+
+/** Vrai si la proposition apporte quelque chose que la fiche n'a pas. */
+export function hasNewFact(cur, next) {
+  if (next.stage && fold(next.stage) !== fold(cur.stage)) return true;
+  const a = cur.lastRound;
+  const b = next.lastRound;
+  if (b) {
+    if (!a) return true;
+    if (b.date && b.date !== a.date) return true;
+    if (b.amount && fold(b.amount) !== fold(a.amount)) return true;
+  }
+  return FIELDS.some((f) => cur[f] == null && next[f] != null);
+}
+
+/** Fusionne `proposals` dans `base` (objet nom -> fiche). Renvoie { base, log }. */
+export function mergeProfiles(base, proposals, today) {
+  const index = new Map(Object.keys(base).map((k) => [fold(k), k]));
+  const log = [];
+  for (const raw of proposals) {
+    const next = sanitize(raw);
+    if (!next.name) continue;
+    const key = index.get(fold(next.name));
+    if (!key) {
+      base[next.name] = { ...next, createdAt: today, updatedAt: today };
+      index.set(fold(next.name), next.name);
+      log.push(`+ ${next.name} (nouvelle fiche)`);
+      continue;
+    }
+    const cur = base[key];
+    if (!hasNewFact(cur, next)) {
+      log.push(`= ${key} (rien de nouveau)`);
+      continue;
+    }
+    const age = daysBetween(cur.updatedAt || cur.createdAt || '1970-01-01', today);
+    if (age < LOCK_DAYS) {
+      log.push(`# ${key} (mise à jour il y a ${age} j, verrouillée ${LOCK_DAYS - age} j de plus)`);
+      continue;
+    }
+    const merged = { ...cur };
+    for (const f of FIELDS) {
+      if (next[f] == null) continue;
+      merged[f] = next[f];
+      if (PAIRED[f]) merged[PAIRED[f]] = next[PAIRED[f]];
+    }
+    merged.sources = [...new Set([...(next.sources || []), ...(cur.sources || [])])].slice(0, 4);
+    merged.updatedAt = today;
+    base[key] = merged;
+    log.push(`~ ${key} (fiche mise à jour)`);
+  }
+  return { base, log };
+}
+
+/** Statut d'un nom pour le mode --check. */
+export function status(base, name, today) {
+  const key = Object.keys(base).find((k) => fold(k) === fold(name));
+  if (!key) return { name, status: 'NEW' };
+  const cur = base[key];
+  const age = daysBetween(cur.updatedAt || cur.createdAt || '1970-01-01', today);
+  return {
+    name: key,
+    status: age < LOCK_DAYS ? 'LOCKED' : 'KNOWN',
+    stage: cur.stage,
+    lastRound: cur.lastRound,
+    updatedAt: cur.updatedAt,
+  };
+}
+
+/** Version publiée d'une fiche, dans une langue (sans confiance ni champs de l'autre langue). */
+export function publish(p, lang) {
+  const en = lang === 'en';
+  const r = p.lastRound;
+  return {
+    name: p.name,
+    country: (en ? p.countryEn : p.country) ?? null,
+    founded: p.founded ?? null,
+    sector: (en ? p.sectorEn : p.sector) ?? null,
+    stage: (en ? p.stageEn : p.stage) ?? null,
+    lastRound: r
+      ? {
+          round: (en ? r.roundEn : r.round) ?? null,
+          amount: (en ? r.amountEn : r.amount) ?? null,
+          date: r.date ?? null,
+          lead: r.lead ?? null,
+        }
+      : null,
+    updatedAt: p.updatedAt,
+  };
+}
+
+function readBase(path) {
+  if (!existsSync(path)) return {};
+  try {
+    const j = JSON.parse(readFileSync(path, 'utf8'));
+    return j && j.profiles && typeof j.profiles === 'object' ? j.profiles : {};
+  } catch {
+    return {};
+  }
+}
+
+/** La base de travail (avec confiance et EN) vit dans startups-db.json ; l'app lit les
+ *  versions publiées startups.json / startups.en.json. */
+function main() {
+  const today = new Date().toISOString().slice(0, 10);
+  const args = process.argv.slice(2);
+  const dbPath = 'startups-db.json';
+  if (args[0] === '--check') {
+    const base = readBase(dbPath);
+    for (const n of args.slice(1)) console.log(JSON.stringify(status(base, n, today)));
+    return;
+  }
+  const candPath = args[0];
+  const out = args[1] || 'startups.json';
+  if (!candPath) {
+    console.error('usage: node remember-startups.mjs --check <noms...> | <candidats.json> [startups.json]');
+    process.exit(1);
+  }
+  const cand = JSON.parse(readFileSync(candPath, 'utf8'));
+  const proposals = Array.isArray(cand?.profiles) ? cand.profiles : [];
+  const { base, log } = mergeProfiles(readBase(dbPath), proposals, today);
+  writeFileSync(dbPath, JSON.stringify({ generatedAt: today, profiles: base }, null, 2) + '\n');
+  for (const lang of ['fr', 'en']) {
+    const startups = Object.values(base)
+      .map((p) => publish(p, lang))
+      .sort((a, b) => a.name.localeCompare(b.name));
+    const path = lang === 'fr' ? out : out.replace(/\.json$/, '.en.json');
+    writeFileSync(path, JSON.stringify({ generatedAt: today, startups }, null, 2) + '\n');
+  }
+  log.forEach((l) => console.log(l));
+  console.log(`${Object.keys(base).length} fiche(s) dans la base.`);
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) main();

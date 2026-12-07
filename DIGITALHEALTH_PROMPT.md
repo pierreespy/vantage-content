@@ -62,7 +62,8 @@ Interdit : tout terme présent dans `recent-words-digitalhealth.json`, `recent-w
    `node remember-word.mjs edition-digitalhealth.json words.json`
    `node remember-word.mjs edition-digitalhealth.en.json words.en.json words.json`
    (le glossaire est commun aux trois thèmes).
-7. Publie : `git add edition-digitalhealth.json edition-digitalhealth.en.json recent-words-digitalhealth.json recent-articles-digitalhealth.json words.json words.en.json`
+6bis. Fiches startups : exécute `STARTUP_PROFILES.md` pour les sociétés de `edition-digitalhealth.json`.
+7. Publie : `git add edition-digitalhealth.json edition-digitalhealth.en.json recent-words-digitalhealth.json recent-articles-digitalhealth.json words.json words.en.json startups.json startups.en.json startups-db.json`
    puis `git commit -m "Édition Digital Health du <dateLong>"` et `git push` sur **main**
    (`git pull --rebase` si rejeté, une nouvelle tentative en cas d'échec réseau).
 8. Ajoute au récap final : mot du jour Digital Health et lead Digital Health retenus. **Pas**
