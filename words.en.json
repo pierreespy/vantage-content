@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "words": [
+    {
+      "term": "OPM-MEG",
+      "full": "Optically Pumped Magnetometer Magnetoencephalography",
+      "fr": "Optically pumped magnetometer magnetoencephalography",
+      "field": "Neuroimaging",
+      "definition": "A test that picks up the tiny magnetic fields produced by neuronal activity using quantum sensors that work at room temperature, placed in a helmet close to the scalp, instead of the liquid-helium-cooled sensors of conventional MEG.",
+      "parts": [
+        {
+          "label": "Optically pumped magnetometers",
+          "role": "gas cells (rubidium or helium-4) whose sensitivity to the brain's magnetic field is read by a laser"
+        },
+        {
+          "label": "Wearable helmet",
+          "role": "puts the sensors against the head, whatever its size, and follows the patient's movements"
+        },
+        {
+          "label": "Magnetic shielding",
+          "role": "a room or coils that cancel the Earth's field and ambient noise, billions of times stronger"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Setup",
+          "t": "The patient, adult or child, wears the sensor helmet in a shielded room and can move their head, which conventional MEG does not allow."
+        },
+        {
+          "n": "2",
+          "h": "Recording",
+          "t": "The sensors continuously measure the magnetic fields of neuronal currents, at rest or during a task, and pick up epileptic discharges, for instance."
+        },
+        {
+          "n": "3",
+          "h": "Localization",
+          "t": "Software reconstructs the source of activity on the patient's MRI to map an epileptic focus or functional areas before surgery."
+        }
+      ],
+      "why": "Conventional MEG costs millions, needs liquid helium and is ill-suited to children; OPM-MEG promises a cheaper system suited to pediatrics and epilepsy, and therefore a much larger installed base. The segment is still young and largely European (spin-offs from CEA or Nottingham), with entry tickets still early-stage and public support boosted by the EU's quantum agenda.",
+      "startups": [
+        {
+          "name": "Mag4Health",
+          "use": "CEA-Leti spin-off: OPM-MEG system with helium-4 sensors needing no thermal insulation, evaluated in the EPI-OPM study to locate epileptic foci",
+          "place": "Grenoble (France)"
+        },
+        {
+          "name": "Cerca Magnetics",
+          "use": "Joint venture of the University of Nottingham and Magnetic Shields: 'wearable' MEG scanner brought with Young Epilepsy into a children's epilepsy clinic",
+          "place": "Nottingham (UK)"
+        },
+        {
+          "name": "FieldLine",
+          "use": "HEDscan, a full-head OPM-MEG system with 128 'zero-field' sensors, validated against a conventional cryogenic MEG",
+          "place": "Boulder (USA)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "CEA",
+          "title": "Mag4Health, more affordable magnetoencephalography",
+          "url": "https://www.cea.fr/english/Pages/innovation/start-ups/mag4health.aspx"
+        },
+        {
+          "publisher": "PubMed Central",
+          "title": "An integrated full-head OPM-MEG system based on 128 zero-field sensors",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10303922"
+        }
+      ],
+      "date": "2026-12-07",
+      "dateLong": "Dec 7, 2026"
+    },
     {
       "term": "Virtual Ward",
       "full": "Virtual Ward (Hospital at Home)",

@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "words": [
+    {
+      "term": "OPM-MEG",
+      "full": "Optically Pumped Magnetometer Magnetoencephalography",
+      "fr": "Magnétoencéphalographie à magnétomètres à pompage optique",
+      "field": "Neuro-imagerie",
+      "definition": "Un examen qui capte les infimes champs magnétiques produits par l'activité des neurones grâce à des capteurs quantiques fonctionnant à température ambiante, posés dans un casque près du crâne, au lieu des capteurs refroidis à l'hélium liquide de la MEG classique.",
+      "parts": [
+        {
+          "label": "Magnétomètres à pompage optique",
+          "role": "cellules de gaz (rubidium ou hélium-4) dont un laser lit la sensibilité au champ magnétique cérébral"
+        },
+        {
+          "label": "Casque porté",
+          "role": "place les capteurs au contact de la tête, quelle que soit sa taille, et suit les mouvements du patient"
+        },
+        {
+          "label": "Blindage magnétique",
+          "role": "pièce ou bobines qui annulent le champ terrestre et le bruit ambiant, des milliards de fois plus forts"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Installation",
+          "t": "Le patient, adulte ou enfant, porte le casque de capteurs dans une pièce blindée ; il peut bouger la tête, ce que la MEG classique interdit."
+        },
+        {
+          "n": "2",
+          "h": "Enregistrement",
+          "t": "Les capteurs mesurent en continu les champs magnétiques des courants neuronaux, au repos ou pendant une tâche, et repèrent par exemple les décharges épileptiques."
+        },
+        {
+          "n": "3",
+          "h": "Localisation",
+          "t": "Un logiciel reconstruit la source de l'activité sur l'IRM du patient pour cartographier un foyer épileptique ou des zones fonctionnelles avant chirurgie."
+        }
+      ],
+      "why": "La MEG classique coûte plusieurs millions, exige de l'hélium liquide et convient mal aux enfants ; l'OPM-MEG promet un appareil moins cher, adapté à la pédiatrie et à l'épilepsie, et donc une base installée bien plus large. Le segment reste jeune et largement européen (spin-offs du CEA ou de Nottingham), avec des tickets d'entrée encore early-stage et un soutien public renforcé par l'agenda quantique de l'UE.",
+      "startups": [
+        {
+          "name": "Mag4Health",
+          "use": "Spin-off du CEA-Leti : système OPM-MEG à capteurs hélium-4 sans isolation thermique, évalué dans l'étude EPI-OPM pour localiser les foyers épileptiques",
+          "place": "Grenoble (France)"
+        },
+        {
+          "name": "Cerca Magnetics",
+          "use": "Coentreprise de l'Université de Nottingham et de Magnetic Shields : scanner MEG « portable » déployé avec Young Epilepsy dans une clinique de l'épilepsie de l'enfant",
+          "place": "Nottingham (Royaume-Uni)"
+        },
+        {
+          "name": "FieldLine",
+          "use": "HEDscan, système OPM-MEG tête entière à 128 capteurs « champ zéro », validé face à une MEG cryogénique classique",
+          "place": "Boulder (États-Unis)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "CEA",
+          "title": "Mag4Health, more affordable magnetoencephalography",
+          "url": "https://www.cea.fr/english/Pages/innovation/start-ups/mag4health.aspx"
+        },
+        {
+          "publisher": "PubMed Central",
+          "title": "An integrated full-head OPM-MEG system based on 128 zero-field sensors",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10303922"
+        }
+      ],
+      "date": "2026-12-07",
+      "dateLong": "7 déc. 2026"
+    },
     {
       "term": "Virtual Ward",
       "full": "Virtual Ward (Hospital at Home)",

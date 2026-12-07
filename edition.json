@@ -1,121 +1,184 @@
 {
-  "dateLong": "6 déc. 2026",
+  "dateLong": "7 déc. 2026",
   "ticker": [
-    { "company": "SLEEP CYCLE", "amount": "Étude ✓", "kind": "tech" },
-    { "company": "DIATIRO", "amount": "FDA", "kind": "reg" },
-    { "company": "CHRU DE TOURS", "amount": "1re en France", "kind": "tech" },
-    { "company": "UNDAE SCIENCE", "amount": "CHF 1.5M", "kind": "lev" },
-    { "company": "DELTAMED", "amount": "€10.25M", "kind": "mna" },
-    { "company": "ACCURAY", "amount": "1ers patients", "kind": "tech" }
+    {
+      "company": "XELTIS",
+      "amount": "Board",
+      "kind": "new"
+    },
+    {
+      "company": "MEDTRONIC",
+      "amount": "1ers implants",
+      "kind": "tech"
+    },
+    {
+      "company": "EUROBIO",
+      "amount": "OPR 25,30 €",
+      "kind": "mna"
+    },
+    {
+      "company": "MICROCITY",
+      "amount": "Labos BSL2",
+      "kind": "new"
+    },
+    {
+      "company": "FDA",
+      "amount": "Télé-chirurgie",
+      "kind": "reg"
+    },
+    {
+      "company": "NEURANOVA",
+      "amount": "$3.6M",
+      "kind": "lev"
+    }
   ],
   "lead": {
-    "kicker": "Validation clinique · Diagnostic du sommeil",
-    "title": "Sleep Cycle atteint tous ses objectifs dans son étude américaine de détection de l'apnée du sommeil par smartphone et prépare son dossier 510(k)",
-    "deck": "Annoncés le 2 décembre, les résultats portent sur 402 adultes suivis dans plusieurs centres du sommeil américains et comparés à une polygraphie à domicile : 92,1 % de sensibilité et 85,3 % de spécificité pour l'apnée modérée à sévère (IAH ≥ 15), tous les seuils fixés à l'avance étant franchis malgré un recrutement plus faible que prévu de patients sévères. Le suédois prépare une réunion de pré-soumission avec la FDA avant un 510(k), vise une certification classe IIa dans l'UE et un lancement d'Apnea Alert en Europe et au Royaume-Uni début 2027 : une application grand public qui tente de devenir un dispositif médical de dépistage, sans capteur porté.",
-    "company": "Sleep Cycle",
-    "sector": "Diagnostics",
-    "pillar": "innovation",
-    "signalType": "clinical_update",
-    "strength": 4,
-    "url": "https://www.tradingview.com/news/modular_finance:685381f764351:0-sleep-cycle-s-sleep-apnea-risk-detection-meets-all-pre-specified-targets-in-us-clinical-study-fda-submission-moves-forward/"
+    "kicker": "Gouvernance · Implants vasculaires",
+    "title": "Xeltis fait entrer au board Rupa Basu, qui a piloté la croissance commerciale d'OrganOx, pour accélérer le déploiement européen de son implant de dialyse aXess",
+    "deck": "Annoncée le 3 décembre, la nomination de cette vétérane de trente ans de medtech complète une série de recrutements commerciaux et cliniques (SVP stratégie globale et go-to-market, VP commercial, VP développement clinique) chez le néerlandais, dont le conduit aXess, marqué CE en avril 2026 et commercialisé depuis l'été en Allemagne, doit se transformer en vaisseau vivant chez le patient hémodialysé. Avec un essai pivot américain recruté à plus de 50 % et une désignation Breakthrough Device de la FDA, Xeltis assemble l'équipe de passage à l'échelle : un profil venu d'OrganOx, exemple récent de medtech européenne menée jusqu'à la sortie, est un signal à suivre avant une prochaine étape de financement.",
+    "company": "Xeltis",
+    "sector": "MedTech",
+    "pillar": "marche",
+    "signalType": "leadership_hire",
+    "strength": 2,
+    "url": "https://www.globenewswire.com/news-release/2026/12/03/3414499/0/en/xeltis-appoints-medtech-commercialization-veteran-rupa-basu-to-its-board.html"
   },
   "milestone": {
-    "company": "Diatiro",
-    "milestone": "Clearance FDA 510(k)",
-    "title": "Diatiro obtient la 510(k) de KidneyPod, premier dispositif autorisé par la FDA pour garder le rein du donneur au froid pendant la greffe",
-    "summary": "Annoncée le 2 décembre, la clearance porte sur un étui stérile à usage unique qui maintient le greffon entre 2 et 8 °C jusqu'à 60 minutes, le temps que le chirurgien raccorde les vaisseaux avant de rétablir la circulation, grâce à un matériau à changement de phase et une isolation haute performance, sans pompe, tubulure ni réfrigération active. Le dispositif, imaginé par le chirurgien transplanteur Keith Hansen, fondateur et CEO, avait reçu la désignation Breakthrough Device en mars 2022.",
-    "why": "La phase de suture vasculaire est le seul moment où le rein se réchauffe sans protection ; un produit simple et jetable qui le refroidit crée une catégorie nouvelle dans la transplantation, un domaine où l'innovation dispositif reste rare. Un comparable utile pour les medtechs européennes de la perfusion et de la préservation d'organes.",
-    "place": "San Francisco",
-    "sector": "MedTech",
-    "signalType": "regulatory_milestone",
-    "url": "https://www.prnewswire.com/news-releases/kidneypod-is-the-first-device-fda-cleared-to-keep-donor-kidneys-cold-during-transplant-surgery-302956195.html"
+    "company": "Medtronic",
+    "milestone": "Premiers implants",
+    "title": "L'hôpital de Cremone pose ses deux premières sondes de défibrillateur de 1,5 mm, la nouvelle génération de Medtronic marquée CE en février",
+    "summary": "Rapportés le 4 décembre, les deux implants ont été réalisés par l'équipe d'électrophysiologie du Dr Manuel Cerini chez des patients à risque de mort subite cardiaque ; le premier contrôle confirme le bon fonctionnement des deux systèmes. La sonde, d'un diamètre d'environ 1,5 mm (la pointe d'un crayon), est aussi autorisée aux États-Unis dès 12 ans, et l'hôpital se place parmi les premiers centres italiens à l'utiliser.",
+    "why": "La sonde reste le maillon faible du défibrillateur implantable (fractures, extractions difficiles) : en réduire le calibre ouvre la voie aux patients jeunes et aux veines étroites. La diffusion hospitalière post-CE de ce produit dessine le terrain concurrentiel des medtechs européennes de la rythmologie, des défibrillateurs sans sonde aux sondes de stimulation de conduction.",
+    "place": "Cremone (Italie)",
+    "sector": "Cardio",
+    "signalType": "clinical_update",
+    "url": "https://www.ilgiorno.it/cremona/cronaca/elettrocatetere-sottile-defibrillatore-impiantabile-f7b3abb6"
   },
   "brefsEurope": [
     {
-      "company": "CHRU de Tours",
-      "place": "Tours",
-      "sector": "MedTech",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "Première en France : le CHRU de Tours et la Fondation Rothschild posent le même jour l'implant cochléaire totalement invisible TICI Unico de MED-EL",
-      "summary": "Opérée le 4 décembre par les Pr David Bakhos et Emmanuel Lescanne, une patiente d'une trentaine d'années atteinte de surdité sévère à profonde a reçu l'implant dont micro, processeur et batterie rechargeable sont entièrement sous la peau, l'électrode étant insérée au robot. Disponible en Europe depuis septembre mais non remboursé par l'Assurance maladie, l'acte a été financé par plus de 50 000 € de mécènes (réseau Audilab, Generali, fonds de dotation du CHRU) : le verrou est désormais l'accès au remboursement.",
-      "url": "https://www.chu-tours.fr/actualites/liste-des-actualites/pour-la-premiere-fois-en-france-lequipe-chirurgicale-dorl-du-chru-de-tours-pose-un-implant-cochleaire-totalement-invisible-qui-doit-permettre-a-une-patiente-de-recouvrer-l/"
-    },
-    {
-      "company": "Undae Science",
-      "place": "Vaud (Suisse)",
+      "company": "Eurobio Scientific",
+      "place": "Île-de-France",
       "sector": "Diagnostics",
-      "pillar": "naissances",
-      "signalType": "funding_round",
-      "strength": 3,
-      "stage": "Seed",
-      "title": "Undae Science, spin-off de l'Université de Lausanne, boucle un seed sursouscrit de 1,5 M CHF pour son surmatelas qui diagnostique les troubles du sommeil",
-      "summary": "Annoncé le 4 décembre, le tour (objectif initial 1,1 M CHF) a été apporté à 100 % par des business angels, dont 250 000 CHF via la plateforme OOMNIUM. Noctae, un surmatelas à capteurs de pression, suit le patient chez lui sur plusieurs nuits au lieu d'une seule, pour aider le clinicien à évaluer la sévérité et l'efficacité du traitement ; la CEO et cofondatrice Shanaz Diessler prépare déjà le tour suivant.",
-      "url": "https://bioalps.org/undae-science-closes-its-seed-round-oversubscribed-at-chf-1-5-million/"
-    },
-    {
-      "company": "DeltaMed",
-      "place": "Friedberg (Allemagne)",
-      "sector": "Biomatériaux",
       "pillar": "financement",
       "signalType": "acquisition",
-      "strength": 5,
-      "title": "L'américain Pac-Dent boucle le rachat de DeltaMed, fabricant allemand de résines dentaires photopolymérisables, cédé 10,25 M€ par Prodways",
-      "summary": "Finalisée le 3 décembre après le feu vert des actionnaires de Prodways la veille, l'opération valorise environ six fois l'EBITDA courant d'environ 1,6 M€ annoncé en octobre. DeltaMed devient le centre européen de R&D et de production de Pac-Dent, qui assemble matériaux, imprimantes 3D (Ackuretta) et logiciel de flux numérique : un comparable de la consolidation de l'impression 3D dentaire.",
-      "url": "https://www.webdisclosure.com/press-release/prodways-group-completes-the-sale-of-its-materials-business-to-pac-dent-UWhswkWvkTO"
+      "strength": 3,
+      "title": "Eurobio Scientific : l'offre publique de retrait d'EB Development s'ouvre jusqu'au 18 décembre à 25,30 € par action avant la sortie de cote",
+      "summary": "Annoncée le 4 décembre, l'offre de l'actionnaire majoritaire, qui détient déjà plus de 90 % du capital et des droits de vote, sera suivie d'un retrait obligatoire, deux ans après une première tentative restée juste sous ce seuil. Un spécialiste français du diagnostic in vitro quitte Euronext Growth : un signal sur la faible valorisation boursière des petites valeurs de l'IVD et sur l'attrait des sorties par le non-coté.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415618/0/fr/eurobio-scientific-ouverture-de-l-offre-publique-de-retrait-jusqu-au-18-d%C3%A9cembre.html"
+    },
+    {
+      "company": "Microcity",
+      "place": "Neuchâtel (Suisse)",
+      "sector": "Diagnostics",
+      "pillar": "naissances",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Neuchâtel ouvre un hub medtech et healthtech avec laboratoires de biosécurité 1 et 2 ; la jeune pousse Metromol y emménage la première",
+      "summary": "Présenté le 4 décembre, le hub du réseau d'innovation cantonal Microcity réunit ingénierie et sciences de la vie avec laboratoires BSL1/BSL2, bureaux et espaces flexibles. Premier locataire, Metromol développe CryoMass, une spectrométrie de masse pour analyser de grosses biomolécules intactes : une offre d'infrastructure pensée pour retenir les start-up du diagnostic au stade du passage à l'échelle.",
+      "url": "https://www.startupticker.ch/en/news/where-to-scale-up-a-diagnostics-start-up-neuchatel-s-new-labs-are-open"
+    },
+    {
+      "company": "Commission européenne",
+      "place": "Bruxelles",
+      "sector": "Réglementaire",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Le projet de Quantum Act de la Commission prévoit un « grand défi » dédié à l'imagerie médicale quantique",
+      "summary": "Selon Medtech Insight (3 décembre), la proposition apporte financements et infrastructures aux technologies quantiques sans créer de nouvelle couche réglementaire, et lance un défi pour faire avancer l'imagerie médicale quantique. Une fenêtre de financement public à surveiller pour les capteurs à magnétomètres optiques (MEG, magnétocardiographie) où l'Europe compte plusieurs spin-offs.",
+      "url": "https://insights.citeline.com/medtech-insight/policy-and-regulation/eu/eu-quantum-act-will-avoid-regulation-and-promote-medical-imaging-tech-NO474GPUR5HHFNKMAAQLDAS7JQ/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Accuray",
-      "place": "Témara (Maroc)",
-      "sector": "MedTech",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "Une clinique marocaine traite les premiers patients au monde avec Helix, la radiothérapie hélicoïdale guidée par scanner et à bas coût d'Accuray",
-      "summary": "Annoncés le 3 décembre par la Clinique d'Oncologie Tarik Ibn Ziad (réseau Nova Vita), les trois premiers cas, un lymphome ORL, un cancer du sein et un sarcome du membre inférieur, inaugurent un système marqué CE en 2024 et conçu pour les marchés émergents, avec des temps d'irradiation annoncés dès deux minutes. Un signal sur la course à la radiothérapie abordable, distribuée au Maroc par T2S.",
-      "url": "https://www.prnewswire.com/news-releases/accuray-announces-moroccan-clinic-as-the-first-in-the-world-to-treat-cancer-patients-with-the-ct-guided-helical-radiation-delivery-system-accuray-helix-302957228.html"
+      "company": "FDA",
+      "place": "Washington",
+      "sector": "Réglementaire",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Atelier public de la FDA sur la télé-chirurgie robotisée : la cybersécurité devra être portée par les fabricants, pas par les petits hôpitaux",
+      "summary": "Lors de l'atelier du 3 décembre, Mike Kijewski (Medcrypt) a plaidé pour que les industriels ne comptent pas sur les hôpitaux ruraux, souvent sans équipe cyber, pour gérer correctifs et réseau ; aucun robot de chirurgie à distance n'est encore autorisé aux États-Unis. Un cadre en gestation qui pèsera sur les roboticiens européens visant le marché américain de la télé-chirurgie.",
+      "url": "https://insights.citeline.com/medtech-insight/device-area/surgery/robotic-surgery/fda-panel-weighs-cybersecurity-measures-for-remote-surgical-robots-GLJVG6ZKDFFCNO75TM34MT4FKI/"
     },
     {
-      "company": "Gestala",
-      "place": "Chine",
+      "company": "NeuraNova",
+      "place": "Los Angeles",
       "sector": "Neurotech",
       "pillar": "financement",
       "signalType": "funding_round",
       "strength": 3,
-      "title": "Le chinois Gestala lève environ 45 M$ pour une interface cerveau-machine non invasive à ultrasons, près de 900 M de yuans en moins d'un an",
-      "summary": "Mené par Hongruida Investment avec des fonds liés à JD, Shunxi Fund et Songqing Capital, ce Pre-Series A de plus de 300 M de yuans annoncé le 4 décembre suit deux tours d'amorçage en mars et juillet pour une société créée en janvier 2026. Cible prioritaire : la douleur chronique, avant l'insomnie et la rééducation post-AVC ; premier produit présenté en janvier 2027, sans autorisation à ce stade.",
-      "url": "https://dealroom.co/news/179015-china-s-gestala-raises-45m-for-ultrasound-brain-interface/"
+      "title": "NeuraNova boucle 3,6 M$ en note convertible, 20 % au-dessus de son objectif, après la 510(k) de son casque STEDI de surveillance cérébrale",
+      "summary": "Annoncé le 3 décembre, le tour (objectif 3 M$) réunit investisseurs existants, dirigeants et médecins ; il finance FLASH et PinPoint, deux produits non encore autorisés, et précède un tour en equity. STEDI, autorisé en juillet, mesure par bio-impédance l'asymétrie de répartition des fluides dans le crâne : un comparable pour les medtechs européennes du dépistage de l'AVC hors hôpital.",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-3-neuranova-closes-36-million-oversubscribed-financing-following-fda-clearance-accelerates-expansion-of-neurotechnology-platform"
     }
   ],
   "word": {
-    "term": "HSAT",
-    "full": "Home Sleep Apnea Test",
-    "fr": "Test d'apnée du sommeil à domicile (polygraphie ventilatoire)",
-    "field": "Diagnostic du sommeil",
-    "definition": "Un enregistrement simplifié que le patient réalise chez lui, dans son lit, pour mesurer sa respiration et son oxygénation pendant la nuit et diagnostiquer une apnée obstructive du sommeil sans passer une nuit au laboratoire.",
+    "term": "OPM-MEG",
+    "full": "Optically Pumped Magnetometer Magnetoencephalography",
+    "fr": "Magnétoencéphalographie à magnétomètres à pompage optique",
+    "field": "Neuro-imagerie",
+    "definition": "Un examen qui capte les infimes champs magnétiques produits par l'activité des neurones grâce à des capteurs quantiques fonctionnant à température ambiante, posés dans un casque près du crâne, au lieu des capteurs refroidis à l'hélium liquide de la MEG classique.",
     "parts": [
-      { "label": "Capteur de flux", "role": "pression nasale ou thermistance qui détecte les arrêts et baisses de la respiration" },
-      { "label": "Effort respiratoire", "role": "sangles thoraco-abdominales ou mouvements de la mâchoire pour distinguer apnée obstructive et centrale" },
-      { "label": "Oxymètre", "role": "mesure la saturation en oxygène et le pouls à chaque événement" }
+      {
+        "label": "Magnétomètres à pompage optique",
+        "role": "cellules de gaz (rubidium ou hélium-4) dont un laser lit la sensibilité au champ magnétique cérébral"
+      },
+      {
+        "label": "Casque porté",
+        "role": "place les capteurs au contact de la tête, quelle que soit sa taille, et suit les mouvements du patient"
+      },
+      {
+        "label": "Blindage magnétique",
+        "role": "pièce ou bobines qui annulent le champ terrestre et le bruit ambiant, des milliards de fois plus forts"
+      }
     ],
     "how": [
-      { "n": "1", "h": "Prescription", "t": "Un médecin prescrit le test à un adulte sans pathologie cardiorespiratoire lourde, somnolent et présentant des signes d'apnée modérée à sévère (ronflement, pauses respiratoires constatées, hypertension)." },
-      { "n": "2", "h": "Enregistrement", "t": "Le patient pose les capteurs chez lui et dort normalement ; il faut au moins quatre heures de données exploitables de flux et d'oxymétrie, sur une nuit ou plus." },
-      { "n": "3", "h": "Interprétation", "t": "Un algorithme puis un médecin calculent l'index d'apnées-hypopnées (au-delà de 15 par heure, l'apnée est modérée à sévère) ; si le test est négatif ou non concluant, une polysomnographie en laboratoire prend le relais." }
+      {
+        "n": "1",
+        "h": "Installation",
+        "t": "Le patient, adulte ou enfant, porte le casque de capteurs dans une pièce blindée ; il peut bouger la tête, ce que la MEG classique interdit."
+      },
+      {
+        "n": "2",
+        "h": "Enregistrement",
+        "t": "Les capteurs mesurent en continu les champs magnétiques des courants neuronaux, au repos ou pendant une tâche, et repèrent par exemple les décharges épileptiques."
+      },
+      {
+        "n": "3",
+        "h": "Localisation",
+        "t": "Un logiciel reconstruit la source de l'activité sur l'IRM du patient pour cartographier un foyer épileptique ou des zones fonctionnelles avant chirurgie."
+      }
     ],
-    "why": "Recommandé par l'American Academy of Sleep Medicine comme alternative à la polysomnographie chez l'adulte non compliqué, le test à domicile désengorge les laboratoires du sommeil, goulot du diagnostic. La valeur se déplace vers des capteurs plus discrets, multi-nuits et lus par IA, comme le Sunrise Air autorisé par la FDA en mai 2026, tandis que des applications comme Sleep Cycle tentent de descendre en amont vers le dépistage : la frontière entre dépistage et diagnostic, et le remboursement qui va avec, est le vrai terrain de jeu.",
+    "why": "La MEG classique coûte plusieurs millions, exige de l'hélium liquide et convient mal aux enfants ; l'OPM-MEG promet un appareil moins cher, adapté à la pédiatrie et à l'épilepsie, et donc une base installée bien plus large. Le segment reste jeune et largement européen (spin-offs du CEA ou de Nottingham), avec des tickets d'entrée encore early-stage et un soutien public renforcé par l'agenda quantique de l'UE.",
     "startups": [
-      { "name": "Sunrise", "use": "Capteur porté sur le menton qui enregistre les mouvements de la mâchoire ; sa version Sunrise Air, rechargeable et multi-nuits avec flux, oxymétrie et analyse du ronflement, a obtenu la 510(k) en mai 2026", "place": "Namur (Belgique)" },
-      { "name": "Acurable", "use": "AcuPebble SA100, petit capteur acoustique qui analyse les sons physiologiques pour un test d'apnée à domicile automatisé, autorisé par la FDA comme dispositif de classe II ; Series A d'environ 11 M€ menée par Kibo Ventures", "place": "Londres (Royaume-Uni)" },
-      { "name": "Undae Science", "use": "Surmatelas Noctae à capteurs de pression pour un suivi des troubles du sommeil à domicile sur plusieurs nuits ; seed de 1,5 M CHF bouclé en décembre 2026", "place": "Vaud (Suisse)" }
+      {
+        "name": "Mag4Health",
+        "use": "Spin-off du CEA-Leti : système OPM-MEG à capteurs hélium-4 sans isolation thermique, évalué dans l'étude EPI-OPM pour localiser les foyers épileptiques",
+        "place": "Grenoble (France)"
+      },
+      {
+        "name": "Cerca Magnetics",
+        "use": "Coentreprise de l'Université de Nottingham et de Magnetic Shields : scanner MEG « portable » déployé avec Young Epilepsy dans une clinique de l'épilepsie de l'enfant",
+        "place": "Nottingham (Royaume-Uni)"
+      },
+      {
+        "name": "FieldLine",
+        "use": "HEDscan, système OPM-MEG tête entière à 128 capteurs « champ zéro », validé face à une MEG cryogénique classique",
+        "place": "Boulder (États-Unis)"
+      }
     ],
     "sources": [
-      { "publisher": "Journal of Clinical Sleep Medicine (AASM)", "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/" },
-      { "publisher": "American Academy of Sleep Medicine", "title": "FDA clearance for Sunrise Air home sleep test", "url": "https://aasm.org/fda-clearance-for-sunrise-air-home-sleep-test/" },
-      { "publisher": "Acurable", "title": "Acurable receives US FDA clearance for its home sleep apnoea testing device AcuPebble SA100", "url": "https://acurable.com/en/blog/acupebble-sa100-FDA-clearance/" }
+      {
+        "publisher": "CEA",
+        "title": "Mag4Health, more affordable magnetoencephalography",
+        "url": "https://www.cea.fr/english/Pages/innovation/start-ups/mag4health.aspx"
+      },
+      {
+        "publisher": "PubMed Central",
+        "title": "An integrated full-head OPM-MEG system based on 128 zero-field sensors",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10303922"
+      }
     ]
   }
 }
