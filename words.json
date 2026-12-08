@@ -2,6 +2,81 @@
   "generatedAt": "2026-12-08",
   "words": [
     {
+      "term": "ATMP",
+      "full": "Advanced Therapy Medicinal Product",
+      "fr": "Médicament de thérapie innovante (MTI)",
+      "field": "Réglementaire & thérapies avancées",
+      "definition": "La catégorie européenne des médicaments fabriqués à partir de gènes, de cellules ou de tissus, qui suivent un circuit d'évaluation spécifique et sont obligatoirement autorisés au niveau de l'Union.",
+      "parts": [
+        {
+          "label": "Thérapie génique",
+          "role": "insérer un gène recombinant dans l'organisme pour produire un effet thérapeutique"
+        },
+        {
+          "label": "Thérapie cellulaire somatique",
+          "role": "administrer des cellules ou tissus manipulés, comme les CAR-T, pour soigner"
+        },
+        {
+          "label": "Ingénierie tissulaire",
+          "role": "utiliser des cellules ou tissus modifiés pour réparer, régénérer ou remplacer un tissu humain"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Classer",
+          "t": "Le Comité des thérapies innovantes (CAT) de l'EMA recommande si un produit relève ou non des ATMP, une étape qui fixe tout le parcours réglementaire."
+        },
+        {
+          "n": "2",
+          "h": "Évaluer",
+          "t": "Le CAT examine qualité, sécurité et efficacité et prépare un projet d'avis transmis au comité des médicaments humains (CHMP)."
+        },
+        {
+          "n": "3",
+          "h": "Autoriser",
+          "t": "Tous les ATMP passent par la procédure centralisée de l'EMA : une seule évaluation, une seule autorisation valable dans toute l'UE."
+        }
+      ],
+      "why": "Les thérapies avancées concentrent des promesses curatives, mais aussi une production complexe et coûteuse et un accès au marché négocié pays par pays : l'Écosse vient d'accepter la CAR-T d'Autolus sous réserve d'une remise confidentielle. Bruxelles, qui rappelle avoir déjà investi environ 700 M€ via Horizon Europe dans la R&D sur ces produits, monte une coalition pour accélérer l'accès des patients, la production et la création de start-up : pour un investisseur, la question clé reste la capacité à industrialiser et à se faire rembourser, plus que la science.",
+      "startups": [
+        {
+          "name": "CUTISS",
+          "use": "Spin-off de l'Université de Zurich : denovoSkin, peau bio-ingénierée cultivée à partir d'une biopsie du patient, en phase 3 dans les grands brûlés (20 centres, 8 pays de l'UE et Suisse) ; Series C de 57,9 M€ en 2025",
+          "place": "Zurich, Suisse"
+        },
+        {
+          "name": "VectorY Therapeutics",
+          "use": "Thérapie génique à anticorps « vectorisés » produits par les neurones eux-mêmes ; VTx-002 contre les agrégats TDP-43 dans la SLA (essai PIONEER-ALS élargi à 36 participants) ; 74,5 M€ levés en novembre 2026",
+          "place": "Amsterdam, Pays-Bas"
+        },
+        {
+          "name": "Quell Therapeutics",
+          "use": "Thérapie cellulaire CAR-Treg autologue : QEL-005 en phase 1/2 CHILL dans la polyarthrite rhumatoïde et la sclérodermie (Royaume-Uni, Allemagne, Espagne) ; QEL-001 en transplantation hépatique mis en attente de partenaire",
+          "place": "Londres, Royaume-Uni"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "European Medicines Agency",
+          "title": "Advanced therapy medicinal products: Overview",
+          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview"
+        },
+        {
+          "publisher": "Nordic Life Science",
+          "title": "EU launches coalition for advanced therapies",
+          "url": "https://nordiclifescience.org/eu-launches-coalition-for-advanced-therapies/"
+        },
+        {
+          "publisher": "Scottish Medicines Consortium",
+          "title": "obecabtagene autoleucel (Aucatzyl) Full SMC2917",
+          "url": "https://scottishmedicines.org.uk/medicines-advice/obecabtagene-autoleucel-aucatzyl-full-smc2917/"
+        }
+      ],
+      "date": "2026-12-08",
+      "dateLong": "8 déc. 2026"
+    },
+    {
       "term": "PFA",
       "full": "Pulsed Field Ablation",
       "fr": "Ablation par champ électrique pulsé",

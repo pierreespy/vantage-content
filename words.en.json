@@ -2,6 +2,81 @@
   "generatedAt": "2026-12-08",
   "words": [
     {
+      "term": "ATMP",
+      "full": "Advanced Therapy Medicinal Product",
+      "fr": "Advanced therapy medicinal product",
+      "field": "Regulatory & advanced therapies",
+      "definition": "The European category for medicines made from genes, cells or tissues, which follow a dedicated assessment pathway and must be authorised at EU level.",
+      "parts": [
+        {
+          "label": "Gene therapy",
+          "role": "inserting a recombinant gene into the body to produce a therapeutic effect"
+        },
+        {
+          "label": "Somatic cell therapy",
+          "role": "administering manipulated cells or tissues, such as CAR-Ts, to treat disease"
+        },
+        {
+          "label": "Tissue engineering",
+          "role": "using modified cells or tissues to repair, regenerate or replace human tissue"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Classify",
+          "t": "The EMA's Committee for Advanced Therapies (CAT) recommends whether a product qualifies as an ATMP, a step that sets its entire regulatory path."
+        },
+        {
+          "n": "2",
+          "h": "Assess",
+          "t": "The CAT reviews quality, safety and efficacy and prepares a draft opinion sent to the human medicines committee (CHMP)."
+        },
+        {
+          "n": "3",
+          "h": "Authorise",
+          "t": "All ATMPs go through the EMA's centralised procedure: a single assessment and a single authorisation valid across the EU."
+        }
+      ],
+      "why": "Advanced therapies carry curative promise, but also complex, costly manufacturing and market access negotiated country by country: Scotland has just accepted Autolus' CAR-T subject to a confidential discount. Brussels, which notes it has already invested about €700M through Horizon Europe in R&D on these products, is building a coalition to speed patient access, manufacturing and start-up creation: for an investor, the key question remains the ability to industrialise and get reimbursed, more than the science.",
+      "startups": [
+        {
+          "name": "CUTISS",
+          "use": "University of Zurich spin-off: denovoSkin, bioengineered skin grown from a patient biopsy, in Phase 3 for severe burns (20 centers, 8 EU countries and Switzerland); €57.9M Series C in 2025",
+          "place": "Zurich, Switzerland"
+        },
+        {
+          "name": "VectorY Therapeutics",
+          "use": "Gene therapy delivering 'vectorized' antibodies produced by neurons themselves; VTx-002 against TDP-43 aggregates in ALS (PIONEER-ALS trial expanded to 36 participants); €74.5M raised in November 2026",
+          "place": "Amsterdam, Netherlands"
+        },
+        {
+          "name": "Quell Therapeutics",
+          "use": "Autologous CAR-Treg cell therapy: QEL-005 in the Phase 1/2 CHILL trial in rheumatoid arthritis and systemic sclerosis (UK, Germany, Spain); liver-transplant program QEL-001 paused pending a partner",
+          "place": "London, United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "European Medicines Agency",
+          "title": "Advanced therapy medicinal products: Overview",
+          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview"
+        },
+        {
+          "publisher": "Nordic Life Science",
+          "title": "EU launches coalition for advanced therapies",
+          "url": "https://nordiclifescience.org/eu-launches-coalition-for-advanced-therapies/"
+        },
+        {
+          "publisher": "Scottish Medicines Consortium",
+          "title": "obecabtagene autoleucel (Aucatzyl) Full SMC2917",
+          "url": "https://scottishmedicines.org.uk/medicines-advice/obecabtagene-autoleucel-aucatzyl-full-smc2917/"
+        }
+      ],
+      "date": "2026-12-08",
+      "dateLong": "Dec 8, 2026"
+    },
+    {
       "term": "PFA",
       "full": "Pulsed Field Ablation",
       "fr": "Pulsed electric field ablation",
