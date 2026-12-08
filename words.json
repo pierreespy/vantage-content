@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-08",
   "words": [
     {
+      "term": "EEHRxF",
+      "full": "European Electronic Health Record Exchange Format",
+      "fr": "Format européen d'échange des dossiers de santé informatisés",
+      "field": "Interopérabilité",
+      "definition": "Le « format commun » que l'Espace européen des données de santé impose aux logiciels de dossier patient, pour qu'un résumé patient, une ordonnance ou un compte rendu puisse être lu par n'importe quel système, dans n'importe quel pays de l'UE.",
+      "parts": [
+        {
+          "label": "Catégories prioritaires",
+          "role": "cinq types de données couverts : résumé patient, prescription et dispensation électroniques, imagerie et comptes rendus, résultats de laboratoire et d'examens, comptes rendus de sortie d'hospitalisation"
+        },
+        {
+          "label": "Spécifications HL7 FHIR",
+          "role": "le langage technique : des profils européens bâtis sur FHIR (dont le résumé patient international, IPS) avec règles de validation lisibles par machine"
+        },
+        {
+          "label": "Composants logiciels harmonisés",
+          "role": "le contrôle qualité : chaque logiciel de DPI doit embarquer un composant d'interopérabilité européen et un composant de journalisation, testés dans un environnement de test national"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Spécifier",
+          "t": "La Commission fixe les spécifications techniques par actes d'exécution, à adopter d'ici au 26 mars 2027 ; les consultations sur le format et sur l'environnement de test sont ouvertes jusqu'aux 21 et 17 décembre 2026."
+        },
+        {
+          "n": "2",
+          "h": "Intégrer et tester",
+          "t": "Les éditeurs intègrent les deux composants harmonisés dans leurs systèmes et les font tester dans l'environnement mis en place par chaque État membre, avec un logiciel de support publié en open source par la Commission."
+        },
+        {
+          "n": "3",
+          "h": "Échanger",
+          "t": "Dès mars 2029 pour le résumé patient et l'e-prescription, puis mars 2031 pour l'imagerie, les résultats et les comptes rendus de sortie, les données circulent entre établissements et pays, et le patient peut les télécharger ou les partager."
+        }
+      ],
+      "why": "L'EEHRxF transforme l'interopérabilité d'option commerciale en obligation légale pour tous les éditeurs de DPI vendus dans l'UE, avec un calendrier connu (2027, 2029, 2031) : c'est une demande garantie pour les spécialistes des standards, des tests de conformité et de la conversion de données, comme le montre le rachat de Firely par Founda Health. Le risque, pour un VC, est le calendrier : spécifications encore en consultation, mise en œuvre très différente d'un pays à l'autre, et des petits éditeurs qui pourraient peiner à suivre, ce qui favorise la consolidation.",
+      "startups": [
+        {
+          "name": "UpHill",
+          "use": "Coordonne i2X, projet Digital Europe de 8 M€ (38 partenaires, 12 États membres) qui implémente et teste l'EEHRxF dans des systèmes cliniques ; sa plateforme d'orchestration des parcours de soins s'intègre aux dossiers patients hospitaliers",
+          "place": "Lisbonne, Portugal"
+        },
+        {
+          "name": "Sensotrend",
+          "use": "Partenaire du projet i2X ; a développé avec Kela un service permettant aux Finlandais de télécharger leurs données de santé du registre Kanta via une API FHIR, et convertit en ressources FHIR les données des capteurs de diabète",
+          "place": "Tampere, Finlande"
+        },
+        {
+          "name": "Founda Health",
+          "use": "Réseau d'échange de données de santé (environ 1 000 prestataires, 10+ marchés) qui rachète le spécialiste FHIR Firely en citant l'EHDS et les échanges transfrontaliers parmi ses moteurs",
+          "place": "Amsterdam, Pays-Bas"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Frontiers in Medicine",
+          "title": "Accelerating European electronic health record exchange format (EEHRxF) implementation across Europe: a policy perspective",
+          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1648170/abstract"
+        },
+        {
+          "publisher": "ICT&health",
+          "title": "EU consultatie over technische EHDS-specificaties",
+          "url": "https://www.icthealth.nl/nieuws/eu-consultatie-over-technische-ehds-specificaties"
+        },
+        {
+          "publisher": "i2X",
+          "title": "Partners · i2X",
+          "url": "https://i2xhealth.eu/partners/"
+        },
+        {
+          "publisher": "FHIR Finland",
+          "title": "FHIR Demo 2025: Sensotrend",
+          "url": "https://fhir.fi/en/demo2025/sensotrend/"
+        }
+      ],
+      "date": "2026-12-08",
+      "dateLong": "8 déc. 2026"
+    },
+    {
       "term": "ATMP",
       "full": "Advanced Therapy Medicinal Product",
       "fr": "Médicament de thérapie innovante (MTI)",

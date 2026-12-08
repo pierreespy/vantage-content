@@ -1,213 +1,233 @@
 {
-  "dateLong": "Dec 7, 2026",
+  "dateLong": "Dec 8, 2026",
   "ticker": [
-    {
-      "company": "ONELONDON",
-      "amount": "11M records",
-      "kind": "tech"
-    },
-    {
-      "company": "GGZ DELFLAND",
-      "amount": "-295 days",
-      "kind": "tech"
-    },
-    {
-      "company": "BETTR HEALTH",
-      "amount": "140 practices",
-      "kind": "tech"
-    },
-    {
-      "company": "QUERANO",
-      "amount": "FIT grant",
-      "kind": "new"
-    },
-    {
-      "company": "RESOLVD",
-      "amount": "$7M",
-      "kind": "lev"
-    },
-    {
-      "company": "NEW LANTERN",
-      "amount": "$55M",
-      "kind": "lev"
-    }
+    { "company": "FOUNDA HEALTH", "amount": "Buys Firely", "kind": "mna" },
+    { "company": "NYON", "amount": "£1.1M", "kind": "lev" },
+    { "company": "BRADFORD TEACHING", "amount": "-15% biopsies", "kind": "tech" },
+    { "company": "NORFOLK & SUFFOLK", "amount": "2,000 licences", "kind": "tech" },
+    { "company": "HOP'EN 2", "amount": "€103M", "kind": "reg" },
+    { "company": "ZURA HEALTH", "amount": "Founded", "kind": "new" }
   ],
   "lead": {
-    "kicker": "Partnership · Health data",
-    "title": "OneLondon hands US-based Reflection the AI search for patients eligible for clinical trials, across records covering more than 11 million patients",
-    "deck": "Announced on November 30, the deal starts at five London hospitals: Reflection's open-weight models run on NHS infrastructure, so patient data never leaves its systems, and read unstructured text such as clinic letters, where the eligibility criteria now checked by hand are buried; \"we're bringing the AI to the NHS infrastructure, not sending NHS data to AI companies,\" says Mark Kewley, executive director of OneLondon. The stake is recruitment: industry trial participation in the NHS fell to 17,618 patients in 2025/26, a fifth straight annual decline and 31% below 2022/23. For a VC, it validates the \"AI goes to the data\" model and opens a market for trial pre-screening, but also brings in a heavily funded competitor ($4.6B raised according to Dealroom); no evidence of faster recruitment has been published yet, and Reflection's ties to the Pentagon, the US Department of Energy and Nvidia could spark debate, as Palantir's have.",
-    "company": "OneLondon",
-    "sector": "Health data",
-    "pillar": "marche",
-    "signalType": "early_partnership",
-    "strength": 3,
-    "url": "https://dealroom.co/news/177098-nhs-london-taps-reflection-s-ai-to-mine-11m-records-for-trial-patients/"
+    "kicker": "Acquisition · Interoperability",
+    "title": "Amsterdam's Founda Health buys Firely, one of the initiators of the FHIR standard, right after EMH Partners took a majority stake in the company",
+    "deck": "Announced on December 7 (terms undisclosed), the deal brings together two complementary Dutch companies: Founda already connects around 1,000 healthcare providers in more than 10 markets, moving clinical data, documents and medical images between them, while Firely helps hospitals, governments, payers and vendors build and validate FHIR-based solutions, with an open-source .NET SDK downloaded more than 140 million times. The combined group has about 120 employees and 200 customers across Europe, India and North America; Erik Schilperoort becomes Group CEO and Martine Berden stays at the helm of Firely. The triggers are regulatory: the US CMS-0057-F rule (January 2027) on payer APIs, and the European Health Data Space (EHDS), which mandates a common exchange format. For a VC, it signals that interoperability, long seen as low-value plumbing, is becoming a strategic layer that private equity is consolidating: value is shifting to whoever controls the standard, just as AI demands structured data. The open question is whether a company with a majority fund owner will keep the neutrality that underpins Firely's reputation in the open-source community.",
+    "company": "Founda Health",
+    "stage": "Growth",
+    "sector": "Interoperability",
+    "pillar": "financement",
+    "signalType": "acquisition",
+    "strength": 5,
+    "url": "https://tech.eu/2026/12/07/founda-health-acquires-firely-to-advance-global-healthcare-interoperability/"
   },
   "milestone": {
-    "company": "GGZ Delfland",
-    "milestone": "Interim evaluation",
-    "title": "GGZ Delfland cuts mental health care episodes by 295 days on average with \"Poli 2.0\", combining short intensive care, digital tools and a new patient record",
-    "summary": "After just over six months of piloting in Delft, a patient receives on average 26 hours of treatment over 187 days, versus 35 hours over 479 days at the regular clinic; the wait after triage has dropped from 22 to about 9 months, 78% of completed treatments show progress on the set goal and clinicians spend 45 to 55% less time on admin. The model relies on short intensive treatment, a shared caseload, network intake and digital support (virtual reality, VR-EMDR), with a new patient record, Discovery; it will be extended to a second clinic, in Schiedam.",
-    "why": "Dutch mental health care is saturated: a quantified result that more than halves waiting times without extra staff makes the case for digital therapy and documentation tools embedded in a redesigned pathway rather than sold on their own. Caveats: an internal evaluation with no control group, and capacity planning still partly manual, which GGZ Delfland wants to standardize and automate before any scale-up.",
-    "place": "Delft",
-    "sector": "Mental health",
+    "company": "Bradford Teaching Hospitals NHS Foundation Trust",
+    "milestone": "Real-world results",
+    "title": "In Bradford, skin-lesion AI has assessed more than 1,319 patients and cut biopsies by about 15%, while AI-assisted clinical coding adds 5.3% coding depth",
+    "summary": "Live since April 2026, the trust's Skin AI platform has assessed more than 1,319 patients, with a 36% discharge rate, around 15% fewer biopsies and 99.5% reliability versus 98.5% for clinicians, who still review the images of every patient the system discharges. On the admin side, coding summaries from the ThalamAI small language model, rolled out in August for discharges, raised inpatient coding depth by 5.3%; a productivity analysis is due by the end of the 2026/27 financial year.",
+    "why": "This is the kind of real-world evidence NHS buyers want before scaling: fewer biopsies and dermatology appointments on one side, more complete (and therefore better-funded) coding on the other. Caveat: it is an internal board report with no control group, and systematic human review still limits the time saved.",
+    "place": "Bradford",
+    "sector": "Clinical AI",
     "signalType": "clinical_update",
-    "url": "https://www.skipr.nl/nieuws/295-dagen-minder-zorg-bij-poli-2-0-van-ggz-delfland/"
+    "url": "https://htn.co.uk/2026/12/07/bradford-teaching-on-ai-for-clinical-coding-and-assessing-skin-lesions-epr-developments-cyber/"
   },
   "deal": {
-    "company": "Resolvd",
-    "amount": "$7M",
-    "round": "Seed",
-    "thesis": "The US startup raises a $7M seed led by Flare Capital Partners, with Morningside Ventures, Rock Health Capital and Anne Wojcicki, after a $1.6M pre-seed in 2025; its \"AI workers\" reconcile invoices, contracts and orders across the hospital supply chain, chase suppliers and check contracts, working from existing financial, supply chain and clinical systems (Emory Healthcare is cited as a partner). The thesis: US hospitals spent more than $420B on supplies and drugs in 2025, a savings pool where agentic AI monetizes faster than at the bedside; the risk lies in executives' wariness of \"autonomous AI\" without measurable gains and in integrating into highly fragmented workflows.",
+    "company": "Nyon",
+    "amount": "£1.1M",
+    "round": "Funding round (type undisclosed)",
+    "thesis": "Founded in Leeds by Brendan Fatchett, who has already built and sold two digital companies, Nyon raises £1.1M from NPIF II – Mercia Equity Finance (Mercia Ventures, Northern Powerhouse Investment Fund II) and a private investor to automate NHS procurement with AI, giving hospital buyers a full view of suppliers, including small firms and start-ups. The thesis: public healthcare purchasing is a bottleneck for innovation adoption and a pool of savings where AI can be monetised without clinical validation; the risk lies in long NHS sales cycles and the lack, so far, of a named customer.",
     "sector": "Hospital software",
-    "url": "https://dealroom.co/news/178571-resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/"
+    "url": "https://dealroom.co/news/179637-leeds-founder-raises-1-1m-for-ai-powered-nhs-procurement-platform/"
   },
   "brefsEurope": [
     {
-      "company": "Bettr Health",
-      "place": "Apeldoorn",
-      "sector": "Hospital software",
+      "company": "CHU de Bordeaux",
+      "place": "Bordeaux",
+      "sector": "Health cybersecurity",
       "pillar": "marche",
-      "signalType": "early_partnership",
+      "signalType": "regulatory_milestone",
       "strength": 3,
-      "title": "GP organisation HOOG signs a framework agreement with Bettr Health to open its Bettr Finance claims platform to more than 140 practices",
-      "summary": "Affiliated practices in Apeldoorn, Zutphen and the Oost-Achterhoek can use it for their insurance claims; the platform connects to MediKIT, the new regional GP information system, and is meant to spot billing discrepancies earlier while giving practices better insight into their finances. Practices remain free to claim on their own or to buy additional services.",
-      "url": "https://www.icthealth.nl/nieuws/hix-voor-ghz-digipunt-scheemda-duurzame-handschoenen-en-meer"
+      "title": "Bordeaux University Hospital confirms data from its electronic patient record was published on the dark web, with nearly four million people potentially affected",
+      "summary": "The intrusion, detected on November 23 through a vulnerability in unnamed third-party software, led to the exfiltration of about 30 GB (including 2 GB from the patient record): medical data, civil status, contact details and social security numbers; ANSSI and CNIL have been notified and a complaint filed. Supplier risk is becoming hospitals' blind spot, and an argument for software dependency management tools.",
+      "url": "https://dsih.fr/articles/6495/cyberattaque-du-chu-de-bordeaux-pres-de-quatre-millions-de-personnes-concernees-par-une-fuite-de-donnees"
     },
     {
-      "company": "Querano",
-      "place": "Vaud",
+      "company": "Ministère de la Santé",
+      "place": "Paris",
       "sector": "Regulatory",
-      "pillar": "naissances",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "The French government launches a working group to speed up the migration of digital health services to trusted cloud (SecNumCloud)",
+      "summary": "Announced on December 7 by Stéphanie Rist and Anne Le Hénanff, it is co-led by the Collectif santé numérique (founded by Alan, Doctolib, Implicity, Lifen and Resilience Care) and the industry committee for trusted software and digital solutions, and is due to say by spring 2027 which services should migrate first. No new general migration obligation is created at this stage, but the roadmap will weigh on hosting choices.",
+      "url": "https://dsih.fr/articles/6497/cloud-de-confiance-en-sante-letat-veut-accelerer-la-migration-des-services-numeriques"
+    },
+    {
+      "company": "DGOS",
+      "place": "Paris",
+      "sector": "Regulatory",
+      "pillar": "marche",
       "signalType": "grant_award",
       "strength": 3,
-      "title": "Querano, which predicts approval and reimbursement decisions for new medicines, wins a Digital Grant from Vaud's FIT foundation",
-      "summary": "The young company draws on a database of more than 180,000 regulatory documents covering over 40 authorities; the CHF 20,000 is meant to turn its trial version into a commercial product, improve forecast accuracy, support pilots and finish setting up the company. It is the only health startup among the four FIT winners announced on December 4.",
-      "url": "https://startupticker.ch/en/news/nativeai-nevertwice-querano-and-pilae-awarded-fit-digital-grants"
+      "title": "France's last 2026 hospital funding circular earmarks about €103M for the HOP'EN 2 hospital digitisation programme",
+      "summary": "Published in the official bulletin on December 7, it pays €61.3M to hospitals that met the HospiConnect milestone (secure identification and access to the shared medical record from the patient record) and €41.4M to projects selected by regional health agencies on four priorities: digital maturity catch-up, easing emergency departments, health product logistics and working-time management. Earmarked money that opens up markets for software vendors in these four segments.",
+      "url": "https://dsih.fr/articles/6494/hopen-2-103-millions-deuros-pour-quelles-priorites-numeriques-a-lhopital"
     },
     {
-      "company": "Beatrixziekenhuis",
-      "place": "Gorinchem",
-      "sector": "Telehealth",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 2,
-      "title": "Beatrixziekenhuis launches home monitoring for patients with Graves' disease, a first in the Netherlands according to the hospital",
-      "summary": "Since December 1, patients fill in questionnaires and share their blood test results through the Patient Journey app; the Rivas group's digital team adjusts the treatment dose remotely and brings in a doctor via chat when needed. The hospital sees about 90 new patients a year, out of some 90,000 patients nationwide.",
-      "url": "https://www.skipr.nl/nieuws/beatrixziekenhuis-start-thuismeten-voor-patienten-met-de-ziekte-van-graves/"
+      "company": "Commission européenne",
+      "place": "Brussels",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "EHDS: the Commission is consulting until December 21 on the European health record exchange format and the testing environment for EHR software",
+      "summary": "Two consultations are open (testing environment, until December 17; EEHRxF format, until December 21) and a third, on EHR system specifications, is expected in December; the implementing acts must be adopted by March 26, 2027. Vendors will have to embed two harmonised software components, tested in a national environment.",
+      "url": "https://www.icthealth.nl/nieuws/eu-consultatie-over-technische-ehds-specificaties"
     },
     {
-      "company": "Medinet Minds",
-      "place": "United Kingdom",
+      "company": "Norfolk and Suffolk NHS Foundation Trust",
+      "place": "Norwich",
       "sector": "Clinical AI",
       "pillar": "innovation",
       "signalType": "clinical_update",
       "strength": 2,
-      "title": "Medinet Minds puts the time saved per appointment with the Heidi AI scribe at 25% or more, roughly 30 minutes on a two-hour assessment",
-      "summary": "The mental health provider, which has used Heidi since it was set up about a year and a half ago, has more than 350 active clinicians and around 200 appointments a day; it receives weekly summaries of appointment durations. Contract terms are not disclosed and the gain is an internal estimate.",
-      "url": "https://healthcaretoday.com/article/heidi-saves-our-clinicians-admin-time-so-they-can-focus-on-the-patient"
+      "title": "Norfolk and Suffolk's mental health trust extends ambient voice technology to a sixth wave of services and procures 1,000 more licences",
+      "summary": "1,067 staff have been trained, 823 licences allocated and 587 users are active; some clinicians report up to 50% less admin time. Phase six targets community learning disability services, ahead of a move to a new patient record planned for 2027.",
+      "url": "https://htn.co.uk/2026/12/07/norfolk-and-suffolk-nhs-2027-epr-go-live-and-avt-adoption/"
     },
     {
-      "company": "Constructor University",
-      "place": "Bremen",
-      "sector": "Health data",
+      "company": "Doodler",
+      "place": "Netherlands",
+      "sector": "Mental health",
       "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "The Doodler app turns mental health patients' care information into drawings and will be integrated into the Medendo speech-based reporting software",
+      "summary": "From a consultation transcript, a record entry or a questionnaire, it produces in about thirty seconds an illustration of the situation, goals and care path; in pilots at GGz Centraal and Karakter, nine in ten patients preferred consultations with a drawing. Integration with Medendo is planned for Q1 2027.",
+      "url": "https://www.skipr.nl/nieuws/nieuwe-app-maakt-tekening-van-zorginformatie-voor-ggz-clienten/"
+    },
+    {
+      "company": "Zura Health",
+      "place": "Munich",
+      "sector": "Femtech",
+      "pillar": "naissances",
+      "signalType": "company_incorporation",
+      "strength": 2,
+      "title": "Munich newcomer Zura Health launches Zuri, an AI health companion for women",
+      "summary": "Founded by Amir Zahiri, Mahsa Iraniara and Saswat Swain, the start-up analyses nutrition, sleep, training and menstrual cycle data to offer personalised training and nutrition plans. No funding has been disclosed: one to watch in a very crowded femtech segment.",
+      "url": "https://www.deutsche-startups.de/2026/12/07/5-neue-startups-square8-zura-health-tilly-technology-donnadesk-quint/"
+    },
+    {
+      "company": "Roland Berger",
+      "place": "Germany",
+      "sector": "Hospital software",
+      "pillar": "marche",
       "signalType": "publication_preprint",
       "strength": 2,
-      "title": "Constructor University and the University of Genoa publish a federated causal AI method that identifies cause-and-effect relationships without sharing raw data",
-      "summary": "Each organisation analyses its data locally and shares only structured summaries, which a central system then combines; giving more weight to the most consistent sources clearly improves results when most data is severely compromised (Expert Systems with Applications, open-source framework). The authors acknowledge that validation on real-world data is needed and that the approach does not remove every privacy risk.",
-      "url": "https://www.icthealth.org/news/causal-ai-enables-research-without-sharing-raw-data"
+      "title": "Hospital IT Monitor 2026: 60% of German hospitals expect AI to have a strong impact, yet 93% lack an integrated AI strategy",
+      "summary": "According to Roland Berger's survey of nearly 600 executives and IT leaders, only 12% have embedded AI in several workflows; the main barriers are a lack of skills (77%) and data exchange between systems (73%). The most anticipated uses are writing physician and discharge letters (90%) and diagnostic support (73%).",
+      "url": "https://e-health-com.de/details-news/krankenhaus-it-monitor-2026-ki-in-deutschen-krankenhaeusern-hohe-erwartungen-wenig-routine/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "New Lantern",
-      "place": "United States",
-      "sector": "Clinical AI",
+      "company": "ParetoHealth",
+      "place": "Philadelphia",
+      "sector": "Health insurance",
       "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 4,
-      "stage": "Series B",
-      "title": "New Lantern raises a $55M Series B led by Bessemer Venture Partners for its AI-native radiology workspace",
-      "summary": "The software replaces the PACS viewer, the worklist and dictation with a single tool: AI \"residents\" prepare the work, the report largely drafts itself from the radiologist's actions and is cross-checked against the images, with fully autonomous reads as the long-term goal. Founded in 2021 by Shiva Suri, the company claims hundreds of radiologist users, without published metrics.",
-      "url": "https://www.bvp.com/news/partnering-with-new-lantern-to-solve-radiology-s-capacity-problem"
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "TPG and CPP Investments take a majority stake in ParetoHealth, valued at about $6.5B according to Bloomberg",
+      "summary": "Using a captive insurance model, the company pools the self-funded health benefits of more than 4,000 small and midsize employers (1.3 million covered lives, $8.4B in healthcare spend managed); Warburg Pincus stays invested and Great Hill Partners comes in, with closing expected in Q1 2027. A valuation comparable for B2B health insurtech.",
+      "url": "https://dealroom.co/news/179713-tpg-cpp-investments-buy-majority-of-paretohealth-in-reported-6-5b-deal/"
+    },
+    {
+      "company": "États américains",
+      "place": "United States",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "With no federal framework, US states are writing their own health AI rules, especially in mental health",
+      "summary": "Illinois bans AI for therapy, Nevada (AB 406) bans AI posing as a mental health provider, New York bans therapist chatbots for minors, and Washington requires a reminder every three hours (hourly for minors) that users are not talking to a human. A patchwork that raises the bar for European mental health start-ups entering the US.",
+      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/"
     }
   ],
   "word": {
-    "term": "Federated Learning",
-    "full": "Federated Learning",
-    "fr": "Federated learning",
-    "field": "Health data",
-    "definition": "A way to train an AI on data from several hospitals without ever pooling it: the model travels from site to site, while patient records stay where they are.",
+    "term": "EEHRxF",
+    "full": "European Electronic Health Record Exchange Format",
+    "fr": "European electronic health record exchange format",
+    "field": "Interoperability",
+    "definition": "The common format that the European Health Data Space imposes on patient record software, so that a patient summary, a prescription or a report can be read by any system, in any EU country.",
     "parts": [
       {
-        "label": "Training nodes",
-        "role": "the hospitals or labs that hold the data, train the model on site and keep control of their governance, with the ability to revoke access"
+        "label": "Priority categories",
+        "role": "five data types covered: patient summary, electronic prescription and dispensation, medical imaging and reports, laboratory and test results, hospital discharge reports"
       },
       {
-        "label": "Aggregation server",
-        "role": "the conductor: it distributes the global model and merges the updates it receives (or, in peer-to-peer setups, sites exchange their updates directly)"
+        "label": "HL7 FHIR specifications",
+        "role": "the technical language: European profiles built on FHIR (including the International Patient Summary, IPS) with machine-readable validation rules"
       },
       {
-        "label": "Compute plan and traceability",
-        "role": "the rules of the game: the model's path between partners, logs of data access and training parameters, safeguards such as differential privacy or encryption"
+        "label": "Harmonised software components",
+        "role": "the quality check: every EHR system must embed a European interoperability component and a logging component, tested in a national testing environment"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Distribute",
-        "t": "The server initialises a global model and sends it to each participating institution."
+        "h": "Specify",
+        "t": "The Commission sets the technical specifications through implementing acts, due by March 26, 2027; consultations on the format and the testing environment are open until December 21 and 17, 2026."
       },
       {
         "n": "2",
-        "h": "Train on site",
-        "t": "Each site trains the model on its own data, then sends back only parameters or gradients, along with the number of examples used; no patient data leaves."
+        "h": "Integrate and test",
+        "t": "Vendors embed the two harmonised components in their systems and have them tested in the environment set up by each Member State, supported by software the Commission releases as open source."
       },
       {
         "n": "3",
-        "h": "Aggregate and repeat",
-        "t": "The server takes a weighted average of the updates (FedAvg) to produce a new global model, and the cycle repeats for a set number of rounds."
+        "h": "Exchange",
+        "t": "From March 2029 for patient summaries and e-prescriptions, then March 2031 for imaging, results and discharge reports, data flows between providers and countries, and patients can download or share it."
       }
     ],
-    "why": "Federated learning tackles the main brake on medical AI: data scattered across silos that regulation prevents from being centralised. The same \"bring the AI to the data\" logic underpins the OneLondon-Reflection deal and the federated causal AI work published on December 2, and it creates value for platforms that orchestrate these networks between hospitals and pharma: at Moorfields, Bitfount cut a trial's screen failure rate from 60% to 14%. For a VC, the risk is both technical and commercial: a model can still leak information (model inversion), data heterogeneity from one site to the next degrades performance, and the big cloud players offer their own federated building blocks.",
+    "why": "The EEHRxF turns interoperability from a commercial option into a legal obligation for every EHR vendor selling in the EU, on a known timeline (2027, 2029, 2031): guaranteed demand for specialists in standards, conformance testing and data conversion, as Founda Health's purchase of Firely shows. The VC risk is timing: specifications are still under consultation, implementation varies widely between countries, and smaller vendors may struggle to keep up, which favours consolidation.",
     "startups": [
       {
-        "name": "Apheris",
-        "use": "Runs federated data networks for pharmaceutical and clinical research, including a hospital network covering more than 50,000 patients (records and imaging); since October 2026, its networks can run on T-Systems' sovereign T Cloud Public",
-        "place": "Berlin, Germany"
+        "name": "UpHill",
+        "use": "Coordinates i2X, an €8M Digital Europe project (38 partners, 12 Member States) implementing and testing the EEHRxF in clinical systems; its care-pathway orchestration platform integrates with hospital patient records",
+        "place": "Lisbon, Portugal"
       },
       {
-        "name": "Bitfount",
-        "use": "Federated AI platform for clinical research that sends algorithms to where the data is stored (records and imaging); $8M Series A led by Parkwalk Advisors in 2025, validated with Moorfields Eye Hospital on a dry AMD trial",
-        "place": "London, United Kingdom"
+        "name": "Sensotrend",
+        "use": "i2X partner; built with Kela a service letting Finns download their health data from the Kanta repository via a FHIR API, and converts diabetes device data into FHIR resources",
+        "place": "Tampere, Finland"
       },
       {
-        "name": "Owkin",
-        "use": "Uses federated learning to build, with hospitals, research centres and tech partners, predictive models for personalised cancer treatment without the data leaving their sites",
-        "place": "Paris, France"
+        "name": "Founda Health",
+        "use": "Health data exchange network (about 1,000 providers, 10+ markets) buying FHIR specialist Firely, citing the EHDS and cross-border exchange among its drivers",
+        "place": "Amsterdam, Netherlands"
       }
     ],
     "sources": [
       {
-        "publisher": "npj Digital Medicine (PMC)",
-        "title": "The future of digital health with federated learning",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7490367"
+        "publisher": "Frontiers in Medicine",
+        "title": "Accelerating European electronic health record exchange format (EEHRxF) implementation across Europe: a policy perspective",
+        "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1648170/abstract"
       },
       {
-        "publisher": "Deutsche Telekom",
-        "title": "Sovereign networking for medical research: Apheris and T-Systems make clinical data securely usable",
-        "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/apheris-und-t-systems-schuetzen-daten"
+        "publisher": "ICT&health",
+        "title": "EU consultatie over technische EHDS-specificaties",
+        "url": "https://www.icthealth.nl/nieuws/eu-consultatie-over-technische-ehds-specificaties"
       },
       {
-        "publisher": "Tech.eu",
-        "title": "Bitfount raises $8M to unlock clinical research data with federated AI",
-        "url": "https://tech.eu/2025/07/23/bitfount-raises-8m-to-unlock-clinical-research-data-with-federated-ai/"
+        "publisher": "i2X",
+        "title": "Partners · i2X",
+        "url": "https://i2xhealth.eu/partners/"
       },
       {
-        "publisher": "Owkin",
-        "title": "Federated Learning Explained | Owkin",
-        "url": "https://owkin.com/federated-learning"
+        "publisher": "FHIR Finland",
+        "title": "FHIR Demo 2025: Sensotrend",
+        "url": "https://fhir.fi/en/demo2025/sensotrend/"
       }
     ]
   }
