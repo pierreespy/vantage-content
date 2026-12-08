@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "words": [
+    {
+      "term": "PFA",
+      "full": "Pulsed Field Ablation",
+      "fr": "Ablation par champ électrique pulsé",
+      "field": "Électrophysiologie cardiaque",
+      "definition": "Une technique qui traite les troubles du rythme cardiaque, comme la fibrillation atriale, en détruisant les cellules responsables par de brèves impulsions électriques à haute tension plutôt que par la chaleur ou le froid.",
+      "parts": [
+        {
+          "label": "Générateur",
+          "role": "produit des impulsions électriques très courtes à haute tension, calibrées pour limiter l'échauffement"
+        },
+        {
+          "label": "Cathéter",
+          "role": "amène le champ électrique contre la paroi du cœur ; il peut être en panier, ballon, circulaire ou à pointe focale"
+        },
+        {
+          "label": "Cartographie et signal",
+          "role": "localise les zones à traiter et vérifie ensuite que les veines pulmonaires sont bien isolées"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Positionnement",
+          "t": "Le cathéter est guidé par voie veineuse jusqu'à l'oreillette gauche, autour des veines pulmonaires d'où partent souvent les signaux anormaux."
+        },
+        {
+          "n": "2",
+          "h": "Électroporation",
+          "t": "Les impulsions ouvrent des pores dans la membrane des cellules cardiaques ; celles qui ne se referment pas meurent (électroporation irréversible), sans brûler ni geler le tissu."
+        },
+        {
+          "n": "3",
+          "h": "Contrôle",
+          "t": "Les cellules cardiaques ayant un seuil plus bas que l'œsophage ou le nerf phrénique, ces structures voisines sont relativement épargnées ; le médecin vérifie ensuite l'isolement électrique."
+        }
+      ],
+      "why": "Dans l'essai randomisé ADVENT, la PFA a fait jeu égal avec la radiofréquence et la cryoablation, avec des procédures plus courtes, et le registre MANIFEST-17K (17 642 patients) n'a rapporté aucune fistule œsophagienne : la technique s'est imposée en quelques années et les grands groupes (Boston Scientific, Medtronic, Abbott, J&J) s'y livrent une course. Pour un VC, la valeur se déplace vers les nouvelles formes de cathéters, les indications ventriculaires et les logiciels de signal et de suivi des lésions, où des jeunes sociétés lèvent encore.",
+      "startups": [
+        {
+          "name": "CathVision",
+          "use": "Enregistreur électrophysiologique ECGenius (FDA, CE) et module PFAnalyzer, en développement, dédié aux procédures d'ablation par champ pulsé ; 14 M€ levés en décembre 2026",
+          "place": "Copenhague (Danemark)"
+        },
+        {
+          "name": "Kardium",
+          "use": "Système Globe : cathéter sphérique à 122 électrodes qui cartographie le cœur et délivre la PFA, approuvé par la FDA en 2025 ; usine en extension à Vancouver",
+          "place": "Colombie-Britannique (Canada)"
+        },
+        {
+          "name": "Field Medical",
+          "use": "Cathéter focal FieldForce à contact mesuré pour la PFA des tachycardies ventriculaires, désigné Breakthrough Device par la FDA ; données à 12 mois en fibrillation atriale en 2026",
+          "place": "États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "PubMed Central",
+          "title": "Pulsed Field Ablation: A Review of Preclinical and Clinical Studies",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12024434/"
+        },
+        {
+          "publisher": "MedTech Dive",
+          "title": "J&J nets FDA approval for speedier PFA treatment",
+          "url": "https://www.medtechdive.com/news/jj-nets-fda-approval-for-speedier-pfa-treatment/875871/"
+        },
+        {
+          "publisher": "MedTech Dive",
+          "title": "Kardium receives $31M investment from Canada for manufacturing expansion",
+          "url": "https://medtechdive.com/news/kardium-receives-31m-investment-from-canada-for-manufacturing-expansion/829140"
+        }
+      ],
+      "date": "2026-12-08",
+      "dateLong": "8 déc. 2026"
+    },
     {
       "term": "Federated Learning",
       "full": "Federated Learning",
@@ -8131,86 +8206,6 @@
           "publisher": "Cellectis (SEC)",
           "title": "Cellectis S.A. Form 6-K 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/0001627281/000117184326003280/exh_991.htm"
-        }
-      ],
-      "date": "2026-10-25",
-      "dateLong": "25 oct. 2026"
-    },
-    {
-      "term": "PFA",
-      "full": "Pulsed Field Ablation",
-      "fr": "Ablation par champ pulsé",
-      "field": "Électrophysiologie cardiaque",
-      "definition": "Technique d'ablation cardiaque qui détruit les cellules à l'origine d'une arythmie par de brèves impulsions électriques de haute tension, plutôt que par la chaleur ou le froid.",
-      "parts": [
-        {
-          "label": "Générateur",
-          "role": "délivre les impulsions électriques ultra-brèves"
-        },
-        {
-          "label": "Cathéter",
-          "role": "amène les électrodes au contact du tissu cardiaque"
-        },
-        {
-          "label": "Cartographie",
-          "role": "repère les zones à traiter (veines pulmonaires)"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Cartographie",
-          "t": "Le cathéter est guidé dans l'oreillette et repère les veines pulmonaires, source fréquente de la fibrillation atriale."
-        },
-        {
-          "n": "2",
-          "h": "Impulsions",
-          "t": "Un champ électrique pulsé ouvre de façon irréversible les membranes des cellules myocardiques ciblées."
-        },
-        {
-          "n": "3",
-          "h": "Isolation",
-          "t": "Le tissu traité ne conduit plus le courant : l'arythmie est coupée de ses déclencheurs."
-        }
-      ],
-      "why": "Plus sélective sur le myocarde que la radiofréquence ou la cryoablation, la PFA est devenue le terrain de course des majors (Boston Scientific, J&J, Abbott, Medtronic) : la fenêtre d'entrée des start-ups se resserre, d'où l'intérêt des catheters différenciés (cartographie intégrée, focalisation).",
-      "startups": [
-        {
-          "name": "Argá Medtech",
-          "use": "Système de PFA ; Series B de 54 M€ en fév. 2024, menée par Advent Life Sciences et Earlybird Health",
-          "place": "Suisse"
-        },
-        {
-          "name": "Kardium",
-          "use": "Cathéter de PFA déjà commercialisé selon la presse spécialisée ; a levé 104 M$ de capital-risque",
-          "place": "Canada"
-        },
-        {
-          "name": "Field Medical",
-          "use": "Series A de 40 M$ pour deux études pilotes de sa technologie de PFA, dont une en fibrillation atriale",
-          "place": "États-Unis"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "Johnson & Johnson",
-          "title": "Johnson & Johnson advances pulsed field ablation portfolio with the launch of VARIPULSE Pro in Europe",
-          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-advances-pulsed-field-ablation-portfolio-with-the-launch-of-varipulse-pro-in-europe"
-        },
-        {
-          "publisher": "GlobeNewswire",
-          "title": "Pulsed Field Ablation Innovator Argá Medtech Announces €54 Million Oversubscribed Series B Capital Raise",
-          "url": "https://www.globenewswire.com/news-release/2024/02/27/2836180/0/en/pulsed-field-ablation-innovator-arg%c3%a1-medtech-announces-54-million-oversubscribed-series-b-capital-raise.html"
-        },
-        {
-          "publisher": "Fierce Biotech",
-          "title": "The next generation of pulsed field ablation takes the stage at HRS annual meeting",
-          "url": "https://www.fiercebiotech.com/medtech/next-generation-pulsed-field-ablation-takes-stage-hrs-annual-meeting"
-        },
-        {
-          "publisher": "EP Europace",
-          "title": "Contemporary pulsed field ablation workflows in Europe: the FARAWAY registry",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13301830/"
         }
       ],
       "date": "2026-10-25",

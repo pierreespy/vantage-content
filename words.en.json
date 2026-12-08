@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "words": [
+    {
+      "term": "PFA",
+      "full": "Pulsed Field Ablation",
+      "fr": "Pulsed electric field ablation",
+      "field": "Cardiac electrophysiology",
+      "definition": "A technique that treats heart rhythm disorders such as atrial fibrillation by destroying the culprit cells with brief, high-voltage electrical pulses rather than with heat or cold.",
+      "parts": [
+        {
+          "label": "Generator",
+          "role": "produces very short, high-voltage electrical pulses, calibrated to limit heating"
+        },
+        {
+          "label": "Catheter",
+          "role": "delivers the electric field against the heart wall; it can be a basket, balloon, circular or focal-tip design"
+        },
+        {
+          "label": "Mapping and signal",
+          "role": "locates the areas to treat, then checks that the pulmonary veins are properly isolated"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Positioning",
+          "t": "The catheter is guided through a vein to the left atrium, around the pulmonary veins where abnormal signals often originate."
+        },
+        {
+          "n": "2",
+          "h": "Electroporation",
+          "t": "The pulses open pores in heart cell membranes; cells that cannot reseal die (irreversible electroporation), without burning or freezing the tissue."
+        },
+        {
+          "n": "3",
+          "h": "Check",
+          "t": "Because heart cells have a lower threshold than the esophagus or phrenic nerve, these neighboring structures are relatively spared; the physician then confirms electrical isolation."
+        }
+      ],
+      "why": "In the randomized ADVENT trial, PFA matched radiofrequency and cryoablation with shorter procedures, and the MANIFEST-17K registry (17,642 patients) reported no esophageal fistulas: the technique took over in a few years and the majors (Boston Scientific, Medtronic, Abbott, J&J) are racing on it. For a VC, value is shifting to new catheter shapes, ventricular indications and signal and lesion-assessment software, where young companies are still raising.",
+      "startups": [
+        {
+          "name": "CathVision",
+          "use": "ECGenius electrophysiology recording system (FDA, CE) and an in-development PFAnalyzer module dedicated to pulsed field ablation procedures; raised €14M in December 2026",
+          "place": "Copenhagen (Denmark)"
+        },
+        {
+          "name": "Kardium",
+          "use": "Globe system: a spherical 122-electrode catheter that maps the heart and delivers PFA, FDA-approved in 2025; manufacturing expansion underway in Vancouver",
+          "place": "British Columbia (Canada)"
+        },
+        {
+          "name": "Field Medical",
+          "use": "FieldForce contact-force focal catheter for PFA of ventricular tachycardia, granted FDA Breakthrough Device designation; 12-month atrial fibrillation data in 2026",
+          "place": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "PubMed Central",
+          "title": "Pulsed Field Ablation: A Review of Preclinical and Clinical Studies",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12024434/"
+        },
+        {
+          "publisher": "MedTech Dive",
+          "title": "J&J nets FDA approval for speedier PFA treatment",
+          "url": "https://www.medtechdive.com/news/jj-nets-fda-approval-for-speedier-pfa-treatment/875871/"
+        },
+        {
+          "publisher": "MedTech Dive",
+          "title": "Kardium receives $31M investment from Canada for manufacturing expansion",
+          "url": "https://medtechdive.com/news/kardium-receives-31m-investment-from-canada-for-manufacturing-expansion/829140"
+        }
+      ],
+      "date": "2026-12-08",
+      "dateLong": "Dec 8, 2026"
+    },
     {
       "term": "Federated Learning",
       "full": "Federated Learning",
@@ -8131,86 +8206,6 @@
           "publisher": "Cellectis (SEC)",
           "title": "Cellectis S.A. Form 6-K 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/0001627281/000117184326003280/exh_991.htm"
-        }
-      ],
-      "date": "2026-10-25",
-      "dateLong": "Oct 25, 2026"
-    },
-    {
-      "term": "PFA",
-      "full": "Pulsed Field Ablation",
-      "fr": "Pulsed field ablation",
-      "field": "Cardiac electrophysiology",
-      "definition": "A cardiac ablation technique that destroys the cells behind an arrhythmia with brief high-voltage electrical pulses, rather than heat or cold.",
-      "parts": [
-        {
-          "label": "Generator",
-          "role": "delivers the ultra-short electrical pulses"
-        },
-        {
-          "label": "Catheter",
-          "role": "brings the electrodes into contact with heart tissue"
-        },
-        {
-          "label": "Mapping",
-          "role": "locates the areas to treat (pulmonary veins)"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Mapping",
-          "t": "The catheter is guided into the atrium and locates the pulmonary veins, a frequent source of atrial fibrillation."
-        },
-        {
-          "n": "2",
-          "h": "Pulses",
-          "t": "A pulsed electric field irreversibly opens the membranes of the targeted heart-muscle cells."
-        },
-        {
-          "n": "3",
-          "h": "Isolation",
-          "t": "The treated tissue no longer conducts current: the arrhythmia is cut off from its triggers."
-        }
-      ],
-      "why": "More selective for heart muscle than radiofrequency or cryoablation, PFA has become the racetrack of the majors (Boston Scientific, J&J, Abbott, Medtronic): the entry window for start-ups is narrowing, hence the appeal of differentiated catheters (integrated mapping, focal designs).",
-      "startups": [
-        {
-          "name": "Argá Medtech",
-          "use": "PFA system; €54M Series B in Feb 2024, led by Advent Life Sciences and Earlybird Health",
-          "place": "Switzerland"
-        },
-        {
-          "name": "Kardium",
-          "use": "PFA catheter already commercialized according to the trade press; has raised $104M in venture capital",
-          "place": "Canada"
-        },
-        {
-          "name": "Field Medical",
-          "use": "$40M Series A for two pilot studies of its PFA technology, including one in atrial fibrillation",
-          "place": "United States"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "Johnson & Johnson",
-          "title": "Johnson & Johnson advances pulsed field ablation portfolio with the launch of VARIPULSE Pro in Europe",
-          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-advances-pulsed-field-ablation-portfolio-with-the-launch-of-varipulse-pro-in-europe"
-        },
-        {
-          "publisher": "GlobeNewswire",
-          "title": "Pulsed Field Ablation Innovator Argá Medtech Announces €54 Million Oversubscribed Series B Capital Raise",
-          "url": "https://www.globenewswire.com/news-release/2024/02/27/2836180/0/en/pulsed-field-ablation-innovator-arg%c3%a1-medtech-announces-54-million-oversubscribed-series-b-capital-raise.html"
-        },
-        {
-          "publisher": "Fierce Biotech",
-          "title": "The next generation of pulsed field ablation takes the stage at HRS annual meeting",
-          "url": "https://www.fiercebiotech.com/medtech/next-generation-pulsed-field-ablation-takes-stage-hrs-annual-meeting"
-        },
-        {
-          "publisher": "EP Europace",
-          "title": "Contemporary pulsed field ablation workflows in Europe: the FARAWAY registry",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13301830/"
         }
       ],
       "date": "2026-10-25",
