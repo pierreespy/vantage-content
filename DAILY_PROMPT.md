@@ -182,9 +182,16 @@ D. Attribution des champs = conséquence du filtre, PAS de la taille du titre :
    - `deal` (décrypté) = LA transaction MedTech du jour dont la THÈSE est la plus riche (levée ou
      M&A). OPTIONNEL : omets la clé si aucune opération MedTech notable.
    - `ticker` (6) = mouvements MÉLANGÉS : `tech`, `reg`, `new`, `lev`, `mna` — au plus 3 lev/mna.
-   - `brefsEurope` (jusqu'à 8) = le meilleur du flux restant, rangé par `pillar`, couvrant au
+   - `brefsEurope` (jusqu'à 10) = le meilleur du flux restant, rangé par `pillar`, couvrant au
      moins 3 des 4 rubriques, au plus ~1/3 en "financement". `brefsIntl` (≤3) = hors Europe,
      seulement ce qui pèse sur la MedTech européenne. QUALITÉ > QUANTITÉ, jamais de remplissage.
+   - FOCUS FRANCE (décision de Pierre, décembre 2026) : la France est le marché suivi en
+     priorité. Chaque brève porte `country` (code ISO : "FR", "DE", "CH"…) ; l'app affiche les
+     brèves `"FR"` dans une section « France » en tête du Journal. Vise 3 à 4 brèves françaises
+     dans `brefsEurope` (sources : Maddyness, Les Echos, Business Immo Santé, DM Experts, French
+     Tech, Bpifrance, HAS, ANSM, communiqués des pôles Medicen / Lyonbiopôle / Eurobiomed), en
+     plus des autres pays, sans jamais remplir avec une brève tiède. À intérêt égal, préfère
+     une société française pour le `lead`, la `milestone` et le `deal`.
 
 E. AUTO-CONTRÔLE avant d'écrire. Pour CHAQUE item retenu, tu dois pouvoir répondre en une ligne :
    (a) Qui (société, labo, autorité, investisseur) ? (b) Quel fait précis (étape, essai,
@@ -235,7 +242,7 @@ RÈGLES ÉDITORIALES
 - deal : « le deal du jour décrypté » (round = type d'opération) — optionnel.
 - stage (sur lead, milestone et chaque brève, quand le round est connu) : un de
   "Pre-seed","Seed","Series A","Series B","Series C","Growth","IPO".
-- brefsEurope : JUSQU'À 8, par rubrique. brefsIntl : JUSQU'À 3. Pas de remplissage.
+- brefsEurope : JUSQU'À 10 (dont 3-4 françaises, `country: "FR"`), par rubrique. brefsIntl : JUSQU'À 3. Pas de remplissage.
 
 MOT DU JOUR (word)
 - UN terme MEDTECH (technologie de dispositif, chirurgie/robotique, diagnostic/imagerie,
@@ -303,7 +310,7 @@ SCHÉMA de edition.json (mêmes clés, mêmes types — JSON strict, parseable t
     "url": "https://media-source.com/article-precis"
   },
   "brefsEurope": [
-    { "company": "Nom exact", "place": "Ville", "sector": "MedTech", "pillar": "marche",
+    { "company": "Nom exact", "place": "Ville", "country": "FR", "sector": "MedTech", "pillar": "marche",
       "signalType": "reimbursement", "strength": 5,
       "title": "Société obtient la prise en charge PECAN de son dispositif",
       "summary": "1-2 phrases : le fait précis + ce que ça déclenche.",
@@ -357,7 +364,7 @@ SIGNAUX — `signalType` (sur lead + chaque brève) et `strength` (entier 1–5)
   "Biomatériaux", "Cardio", "Digital Health"… ; "Fonds" / "Réglementaire" pour un investisseur ou un
   régulateur (l'app les exclut du répertoire de startups).
 
-Comptes attendus : brefsEurope ≤ 8, brefsIntl ≤ 3 (maximum, pas un minimum), ticker = 6,
+Comptes attendus : brefsEurope ≤ 10 (3-4 avec `country: "FR"`), chaque brève avec `country`, brefsIntl ≤ 3 (maximum, pas un minimum), ticker = 6,
 milestone présent, deal optionnel,
 word.parts = 3, word.how = 3, word.startups = 3 à 4, word.sources = 2 à 4.
 

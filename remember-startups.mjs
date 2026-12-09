@@ -35,7 +35,7 @@
  *   - Aucune rétention : la base grossit indéfiniment, dédup par nom (casse/accents ignorés).
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { computeFit, EVIDENCE_MAX } from './fit.mjs';
+import { computeFit, EVIDENCE_MAX, FIT_VERSION } from './fit.mjs';
 
 export const MIN_CONFIDENCE = 0.7;
 export const LOCK_DAYS = 30;
@@ -104,7 +104,22 @@ export function hasNewFact(cur, next) {
 }
 
 /** Fusionne `proposals` dans `base` (objet nom -> fiche). Renvoie { base, log }. */
-export function mergeProfiles(base, proposals, today, theses = {}) {
+/** Fit absent ou calculé par une ancienne version de fit.mjs. */
+export const needsFit = (p) => !p.fit || p.fitVersion !== FIT_VERSION;
+
+/** Recalcule le fit des fiches qui gardent leurs fitInputs (après rafraîchissement des
+ *  thèses ou changement de version), sans rien demander à l'IA. */
+export function refit(base, today, theses, opts = {}) {
+  let n = 0;
+  for (const [k, p] of Object.entries(base)) {
+    if (!Array.isArray(p.fitInputs)) continue;
+    base[k] = { ...p, fit: computeFit(p, p.fitInputs, theses, { today, ...opts }), fitAt: today, fitVersion: FIT_VERSION };
+    n++;
+  }
+  return n;
+}
+
+export function mergeProfiles(base, proposals, today, theses = {}, opts = {}) {
   const index = new Map(Object.keys(base).map((k) => [fold(k), k]));
   const log = [];
   for (const raw of proposals) {
@@ -113,7 +128,9 @@ export function mergeProfiles(base, proposals, today, theses = {}) {
     const key = index.get(fold(next.name));
     const { fitInputs, ...fields } = next;
     const withFit = (p) =>
-      fitInputs ? { ...p, fit: computeFit(p, fitInputs, theses), fitAt: today } : p;
+      fitInputs
+        ? { ...p, fitInputs, fit: computeFit(p, fitInputs, theses, { today, ...opts }), fitAt: today, fitVersion: FIT_VERSION }
+        : p;
     if (!key) {
       base[next.name] = withFit({ ...fields, createdAt: today, updatedAt: today });
       index.set(fold(next.name), next.name);
@@ -123,7 +140,7 @@ export function mergeProfiles(base, proposals, today, theses = {}) {
     const cur = base[key];
     // Fit fonds manquant (fiche créée avant que les thèses existent) : on le complète
     // sans toucher au reste de la fiche, hors barrière des 30 j.
-    if (!cur.fit && fitInputs && !hasNewFact(cur, fields)) {
+    if (needsFit(cur) && fitInputs && !hasNewFact(cur, fields)) {
       base[key] = withFit(cur);
       log.push(`f ${key} (fit fonds ajouté)`);
       continue;
@@ -134,7 +151,7 @@ export function mergeProfiles(base, proposals, today, theses = {}) {
     }
     const age = daysBetween(cur.updatedAt || cur.createdAt || '1970-01-01', today);
     if (age < LOCK_DAYS) {
-      if (!cur.fit && fitInputs) base[key] = withFit(cur);
+      if (needsFit(cur) && fitInputs) base[key] = withFit(cur);
       log.push(`# ${key} (mise à jour il y a ${age} j, verrouillée ${LOCK_DAYS - age} j de plus)`);
       continue;
     }
@@ -164,7 +181,7 @@ export function status(base, name, today) {
     stage: cur.stage,
     lastRound: cur.lastRound,
     updatedAt: cur.updatedAt,
-    fit: cur.fit ? 'ok' : 'missing',
+    fit: !cur.fit ? 'missing' : needsFit(cur) ? 'stale' : 'ok',
   };
 }
 
@@ -197,6 +214,7 @@ export function publish(p, lang) {
               vehicle: x.fundId === 'bpifrance' ? x.vehicle ?? null : null,
               score: x.score,
               invested: x.invested === true,
+              competitors: Array.isArray(x.competitors) ? x.competitors : [],
               why: (en ? x.whyEn : x.why) ?? null,
             })),
           ])
@@ -227,21 +245,41 @@ function main() {
     for (const n of args.slice(1)) console.log(JSON.stringify(status(base, n, today)));
     return;
   }
-  const candPath = args[0];
-  const out = args[1] || 'startups.json';
-  if (!candPath) {
-    console.error('usage: node remember-startups.mjs --check <noms...> | <candidats.json> [startups.json]');
-    process.exit(1);
-  }
-  const cand = JSON.parse(readFileSync(candPath, 'utf8'));
-  const proposals = Array.isArray(cand?.profiles) ? cand.profiles : [];
   let theses = {};
   try {
     theses = JSON.parse(readFileSync('funds/theses.json', 'utf8')).theses || {};
   } catch {
     // pas encore de thèses : les fiches sont écrites sans Fit fonds
   }
-  const { base, log } = mergeProfiles(readBase(dbPath), proposals, today, theses);
+  let kinds = {};
+  try {
+    const f = JSON.parse(readFileSync('funds/funds.json', 'utf8')).funds || [];
+    kinds = Object.fromEntries(f.map((x) => [x.id, x.kind]));
+  } catch {
+    // sans funds.json : critère « fonds spécialiste » neutre
+  }
+  const opts = { kinds };
+  if (args[0] === '--refit') {
+    const base = readBase(dbPath);
+    console.log(`${refit(base, today, theses, opts)} fit(s) recalculé(s).`);
+    return write(base);
+  }
+  const candPath = args[0];
+  const out = args[1] || 'startups.json';
+  if (!candPath || candPath.startsWith('--')) {
+    console.error('usage: node remember-startups.mjs --check <noms...> | --refit | <candidats.json> [startups.json]');
+    process.exit(1);
+  }
+  const cand = JSON.parse(readFileSync(candPath, 'utf8'));
+  const proposals = Array.isArray(cand?.profiles) ? cand.profiles : [];
+  const { base, log } = mergeProfiles(readBase(dbPath), proposals, today, theses, opts);
+  log.forEach((l) => console.log(l));
+  write(base, out);
+}
+
+function write(base, out = 'startups.json') {
+  const today = new Date().toISOString().slice(0, 10);
+  const dbPath = 'startups-db.json';
   writeFileSync(dbPath, JSON.stringify({ generatedAt: today, profiles: base }, null, 2) + '\n');
   for (const lang of ['fr', 'en']) {
     const startups = Object.values(base)
@@ -250,7 +288,6 @@ function main() {
     const path = lang === 'fr' ? out : out.replace(/\.json$/, '.en.json');
     writeFileSync(path, JSON.stringify({ generatedAt: today, startups }, null, 2) + '\n');
   }
-  log.forEach((l) => console.log(l));
   console.log(`${Object.keys(base).length} fiche(s) dans la base.`);
 }
 

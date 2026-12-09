@@ -59,7 +59,7 @@ Règles :
 ## 3bis. Fit fonds
 
 Ajoute `evidence` et `fitInputs` comme décrit dans `FUND_FIT.md` (partie B), y compris
-pour toute société dont `--check` renvoie `"fit":"missing"`.
+pour toute société dont `--check` renvoie `"fit":"missing"` ou `"fit":"stale"`.
 
 ## 4. Fusionner et publier
 

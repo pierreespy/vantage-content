@@ -56,3 +56,36 @@ test('déjà au capital : conservé avec la mention', () => {
   const f = computeFit({ stage: 'Seed', evidence: 1 }, [{ ...inp('bpifrance', 'Patient Autonome', 90), invested: true }], theses);
   assert.equal(f.today[0].invested, true);
 });
+
+test('v2 : concurrent direct au portefeuille fait baisser le score', async () => {
+  const th = {
+    a: { name: 'A', portfolio: ['Rival', 'Autre'], vehicles: [{ name: 'V', stages: ['seed', 'serie-a'], minEvidence: 1, geo: ['France'] }] },
+    b: { name: 'B', portfolio: ['Autre'], vehicles: [{ name: 'V', stages: ['seed', 'serie-a'], minEvidence: 1, geo: ['France'] }] },
+  };
+  const c = { technology: 90, indication: 90, portfolioSimilarity: 80 };
+  const p = { name: 'Moi', stage: 'Seed', evidence: 1, country: 'France' };
+  const f = computeFit(p, [
+    { fund: 'a', vehicle: 'V', criteria: c, competitors: [{ name: 'Rival', overlap: 'direct' }, { name: 'Inventé' }] },
+    { fund: 'b', vehicle: 'V', criteria: c },
+  ], th);
+  assert.deepEqual(f.today.map((x) => x.fund), ['B', 'A']);
+  assert.deepEqual(f.today[1].competitors, ['Rival']); // « Inventé » absent du portefeuille : ignoré
+  assert.equal(f.today[0].score - f.today[1].score, 12);
+});
+
+test('v2 : un portefeuille pléthorique est décoté', () => {
+  const port = (n) => Array.from({ length: n }, (_, i) => `S${i}`);
+  const v = [{ name: 'V', stages: ['seed'], minEvidence: 0 }];
+  const th = { geant: { name: 'Géant', portfolio: port(80), vehicles: v }, niche: { name: 'Niche', portfolio: port(10), vehicles: v } };
+  const c = { technology: 80, portfolioSimilarity: 80, synergies: 80 };
+  const f = computeFit({ name: 'X', stage: 'Seed', evidence: 1 }, [
+    { fund: 'geant', criteria: c }, { fund: 'niche', criteria: c }], th);
+  assert.deepEqual(f.today.map((x) => x.fund), ['Niche', 'Géant']);
+});
+
+test('v2 : jusqu à 10 fonds', () => {
+  const th = Object.fromEntries(Array.from({ length: 12 }, (_, i) => [`f${i}`, { name: `F${i}`, vehicles: [{ name: 'V', stages: ['seed'] }] }]));
+  const f = computeFit({ name: 'X', stage: 'Seed', evidence: 2 },
+    Object.keys(th).map((k, i) => ({ fund: k, criteria: { technology: 60 + i } })), th);
+  assert.equal(f.today.length, 10);
+});

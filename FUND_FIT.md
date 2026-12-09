@@ -30,6 +30,7 @@ communiqués récents :
 
 ```bash
 node remember-funds.mjs funds-candidates.json && rm funds-candidates.json
+node remember-startups.mjs --refit   # recalcule les fits avec les thèses à jour
 ```
 
 Si un gestionnaire n'a aucun véhicule santé confirmé, ne propose rien pour lui et signale-le
@@ -50,26 +51,57 @@ Autonome ») ; pour tous les autres gestionnaires, seul le nom s'affiche.
 ## B. Fit d'une startup (dans `STARTUP_PROFILES.md`)
 
 Quand tu rédiges une fiche (`NEW`), une mise à jour (`KNOWN` avec fait nouveau) ou quand
-`--check` indique `"fit":"missing"`, ajoute à la proposition :
+`--check` indique `"fit":"missing"` ou `"fit":"stale"` (calculé par une ancienne version),
+ajoute à la proposition :
 - `evidence` (0-4, échelle ci-dessus) + sa confiance dans `confidence.evidence` ;
-- `fitInputs` : pour les ~8 gestionnaires de `funds/theses.json` les plus plausibles (lis-le),
-  un objet par véhicule pertinent :
+- `fitInputs` : pour **chaque gestionnaire de `funds/theses.json`** dont un véhicule actif
+  n'est pas manifestement hors sujet (vise au moins 12 gestionnaires : l'app affiche un top
+  10), un objet par véhicule pertinent. Lis le `portfolio` de chaque gestionnaire avant de noter.
 
 ```jsonc
 { "fund": "bpifrance", "vehicle": "Patient Autonome",
-  "thesis": 90,      // 0-100 : la startup colle-t-elle à la thèse/techno du véhicule ?
-  "portfolio": 70,   // 0-100 : ressemble-t-elle à ses participations ? (cite-les dans peers)
+  "criteria": {               // 15 critères notés 0-100 ; 50 = neutre / inconnu
+    "technology": 90,         // techno / modalité au cœur de la thèse du véhicule
+    "indication": 80,         // aire thérapeutique visée par le véhicule
+    "clinicalNeed": 70,       // besoin médical non couvert, tel que le fonds le valorise
+    "businessModel": 60,      // modèle (hôpital, remboursement, SaaS, licence) cohérent
+    "regulatoryPath": 70,     // voie réglementaire que le fonds sait accompagner
+    "marketSize": 60,         // marché à l'échelle des multiples visés
+    "aiData": 50,             // composante IA / données, si la thèse la recherche
+    "impact": 80,             // mission / accès aux soins, si le fonds l'affiche
+    "scalability": 60,        // passage à l'échelle, international
+    "portfolioSimilarity": 70,// ressemblance avec ses participations (cite-les dans peers)
+    "synergies": 60,          // complémentarité avec des participations, sans concurrence
+    "coInvestors": 50,        // actionnaires actuels = co-investisseurs habituels du fonds
+    "exitPath": 50,           // acquéreurs habituels des sorties du fonds
+    "team": 60,               // profil fondateurs (spin-off, serial) que le fonds soutient
+    "ecosystem": 70           // pôle, incubateur, CHU ou labo partenaire du fonds
+  },
+  "competitors": [            // participations du gestionnaire qui concurrencent la startup
+    { "name": "Société Z", "overlap": "direct" },   // même produit / même indication
+    { "name": "Société W", "overlap": "adjacent" }  // même indication, autre approche
+  ],
   "peers": ["Société X", "Société Y"],
-  "geo": 100,        // 0-100 : dans sa zone géographique ?
   "invested": false, // true si ce gestionnaire a déjà investi dans la startup (tour public
                      // sourcé) : l'app affiche « Déjà au capital »
   "why": "Thérapie numérique qui rend le patient acteur, proche de X et Y en portefeuille.",
   "whyEn": "Digital therapeutic empowering patients, close to X and Y in the portfolio." }
 ```
 
-Règles : note honnêtement, sans tenir compte du stade ni des preuves (le script s'en
-charge : il classe en « Aujourd'hui » si le véhicule peut investir maintenant, en « À suivre »
-si c'est trop tôt, et écarte les véhicules pour qui la startup est trop avancée). `peers`
-doivent venir du `portfolio` du gestionnaire. Une phrase `why` factuelle, sans superlatif.
-Pour un `"fit":"missing"` seul (fiche `LOCKED` ou sans fait nouveau), propose uniquement
-`name`, `evidence`, `confidence.evidence` et `fitInputs`.
+Règles : note honnêtement, sans tenir compte du stade, des preuves, du ticket, du pays ni de
+la taille du fonds (le script les calcule : 10 critères objectifs, voir l'en-tête de
+`fit.mjs`). `peers` et `competitors` doivent venir mot pour mot du `portfolio` du
+gestionnaire (un nom absent est ignoré). **Concurrents** : cherche-les vraiment, c'est ce qui
+départage les grands fonds ; chaque concurrent direct retire 12 points, adjacent 5 (plafond
+30) : une techno jamais entrée au portefeuille doit l'emporter. Ne note pas
+`portfolioSimilarity` haut juste parce que le portefeuille est grand : le script décote déjà
+les portefeuilles de plus de 20 sociétés. Une phrase `why` factuelle, sans superlatif ; si un
+concurrent est en portefeuille, nomme-le dans `why`.
+Pour un `"fit":"missing"` ou `"stale"` seul (fiche `LOCKED` ou sans fait nouveau), propose
+uniquement `name`, `evidence`, `confidence.evidence` et `fitInputs`.
+
+Après un rafraîchissement des thèses (partie A), recalcule les fits sans rien rechercher :
+
+```bash
+node remember-startups.mjs --refit
+```
