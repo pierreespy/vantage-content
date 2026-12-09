@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-09",
   "words": [
     {
+      "term": "Bioprinting",
+      "full": "3D Bioprinting",
+      "fr": "3D bioprinting",
+      "field": "Regenerative medicine & tissue engineering",
+      "definition": "Layer-by-layer 3D printing of living cells embedded in a \"bioink\" (a hydrogel) to build tissues with a controlled architecture, meant for implantation or for use as test models.",
+      "parts": [
+        {
+          "label": "Bioink",
+          "role": "the hydrogel that encapsulates the cells and governs both structural stability and cell survival"
+        },
+        {
+          "label": "Cells",
+          "role": "the living material, often taken from the patient to avoid rejection"
+        },
+        {
+          "label": "Printing technique",
+          "role": "extrusion, inkjet or laser, which deposits the bioink following a digital design"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Design",
+          "t": "Imaging (CT, MRI) of the defect is used to design the tissue's internal and external architecture in CAD, then the materials, cells and molecules of the bioink are selected."
+        },
+        {
+          "n": "2",
+          "h": "Print",
+          "t": "The bioink is deposited layer by layer; extrusion is the most widely used but the most stressful for cells, while laser is gentler but costly and harder to scale."
+        },
+        {
+          "n": "3",
+          "h": "Mature",
+          "t": "The tissue is cultured (sometimes in a bioreactor) before implantation; without vascularization its core runs short of oxygen and dies, which is the main bottleneck."
+        }
+      ],
+      "why": "Long confined to lab models, bioprinting is moving into therapeutics: autologous implants for reconstruction (Cellbricks), endocrine tissues for diabetes (Aspect Biosystems, a Novo Nordisk partner; FluidForm Bio). For a VC, the proof points that matter are vascularization in large animals and reproducible GMP manufacturing: these are advanced therapies with a heavy regulatory path, but still valued at seed or Series A stage in Europe.",
+      "startups": [
+        {
+          "name": "Cellbricks Therapeutics",
+          "use": "Fat-tissue implants bioprinted from the patient's own cells (CBX-101) for breast reconstruction; IND targeted for mid-2028",
+          "place": "Berlin, Germany"
+        },
+        {
+          "name": "Aspect Biosystems",
+          "use": "Bioprinted tissue therapeutics for diabetes, obesity and liver disease; $115M Series B led by Dimension, collaboration with Novo Nordisk",
+          "place": "Vancouver, Canada"
+        },
+        {
+          "name": "FluidForm Bio",
+          "use": "Collagen-based FRESH bioprinting; implantable subcutaneous islet program for type 1 diabetes",
+          "place": "Waltham, USA"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Materials (Basel) / PMC",
+          "title": "An Introduction to 3D Bioprinting: Possibilities, Challenges and Future Aspects",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6266989/"
+        },
+        {
+          "publisher": "European Biotechnology Magazine",
+          "title": "Cellbricks secures €7M more as printed tissue implants show blood flow in animal study",
+          "url": "https://european-biotechnology.com/latest-news/cellbricks-secures-e7m-more-as-printed-tissue-implants-show-blood-flow-in-animal-study/"
+        },
+        {
+          "publisher": "Aspect Biosystems (press release)",
+          "title": "Aspect Biosystems raises US$115 million Series B financing to advance bioprinted tissue therapeutics",
+          "url": "https://www.silicon.co.uk/press-release/aspect-biosystems-raises-us115-million-series-b-financing-to-advance-bioprinted-tissue-therapeutics"
+        },
+        {
+          "publisher": "FluidForm Bio (press release)",
+          "title": "FluidForm Bio Announces Advance in Bioprinted Tissue Therapies with Landmark Publication in Science Advances",
+          "url": "https://natlawreview.com/press-releases/fluidform-biotm-announces-advance-bioprinted-tissue-therapies-landmark"
+        }
+      ],
+      "date": "2026-12-09",
+      "dateLong": "Dec 9, 2026"
+    },
+    {
       "term": "Telecare",
       "full": "Telecare (Technology-Enabled Care)",
       "fr": "Telecare (personal alarms and home sensors)",

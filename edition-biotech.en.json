@@ -1,144 +1,115 @@
 {
-  "dateLong": "Dec 8, 2026",
+  "dateLong": "Dec 9, 2026",
   "ticker": [
-    { "company": "COULTREON", "amount": "Ph2 1st patient", "kind": "tech" },
-    { "company": "OPTERION", "amount": "Ph2a CTA", "kind": "reg" },
-    { "company": "GENFIT", "amount": "Ph2a started", "kind": "tech" },
-    { "company": "AUTOLUS", "amount": "SMC ✓", "kind": "reg" },
-    { "company": "BIOVERSYS", "amount": "DSMB ✓", "kind": "tech" },
-    { "company": "NECTIN", "amount": "$30M", "kind": "lev" }
+    { "company": "CELLBRICKS", "amount": "€7M", "kind": "lev" },
+    { "company": "NEUMIRNA", "amount": "Publication", "kind": "tech" },
+    { "company": "GENSIGHT", "amount": "FDA ✓", "kind": "reg" },
+    { "company": "DYNATRIX", "amount": "Leibniz Award", "kind": "new" },
+    { "company": "OCULIS", "amount": "$50M", "kind": "lev" },
+    { "company": "IMMUNIC", "amount": "Ph3 ✗", "kind": "tech" }
   ],
   "lead": {
-    "kicker": "Phase 2 · Immunology",
-    "title": "Coultreon, the Leuven biotech built on a Galapagos asset, doses first patients in Phase 2 of COL-5671, its oral SIK3 inhibitor for psoriasis",
-    "deck": "Announced on December 7, the randomized, double-blind trial (NCT07914231) aims to enroll about 100 adults with moderate-to-severe plaque psoriasis across three dosing regimens and placebo for 12 weeks, with PASI 75 (a 75% improvement in skin lesions) as the primary endpoint; in Phase 1 in healthy volunteers, the molecule produced potent and sustained TNFα inhibition at doses as low as 15 mg. It is the first efficacy test for a company that raised a $125M Series A in April led by Sofinnova Investments with Forbion and Novo Holdings: a pill that approaches the effect of injectable biologics would change the commercial equation in psoriasis and then ulcerative colitis, and the readout expected in 2027 will shape its next financing.",
-    "company": "Coultreon Biopharma",
-    "stage": "Series A",
-    "sector": "Immunology",
+    "kicker": "Preclinical · Regenerative medicine",
+    "title": "Cellbricks raises another €7M after bioprinted tissue implants show blood flow in large animals",
+    "deck": "The Berlin biotech, spun out of TU Berlin in 2016, announced on December 8 roughly €7M in additional funding, split between equity (including Hesse's public investor BMH) and non-dilutive grants, bringing its total funding to about €25M. In a large-animal pilot study, its fat-tissue implants, bioprinted from the recipient's own cells harvested by liposuction, survived, matured into fat cells and showed blood flow reaching the core on MRI at six weeks, with no inflammatory reaction. The target is breast reconstruction after lumpectomy (CBX-101), with a Phase 1/2a under discussion with the FDA, an IND planned for mid-2028 and a Series A in 2027: the entry window for investors.",
+    "company": "Cellbricks Therapeutics",
+    "stage": "Seed",
+    "sector": "Cell therapy",
     "pillar": "innovation",
-    "signalType": "clinical_update",
+    "signalType": "funding_round",
     "strength": 3,
-    "url": "https://www.biospace.com/press-releases/coultreon-biopharma-announces-dosing-of-first-participants-in-phase-2-clinical-trial-of-col-5671-in-psoriasis"
+    "url": "https://european-biotechnology.com/latest-news/cellbricks-secures-e7m-more-as-printed-tissue-implants-show-blood-flow-in-animal-study/"
   },
   "milestone": {
-    "company": "Opterion Health",
-    "milestone": "Phase 1 ✓ + CTA",
-    "title": "Opterion Health presents positive Phase 1 data in peritoneal dialysis and files its trial application for the Phase 2a GLOW study",
-    "summary": "The biotech from Muttenz, near Basel, is developing OPT101, a peritoneal dialysis solution whose osmotic agent is not glucose, in three strengths for short and long dwells. Presented on December 7 at the CVCT 2026 forum in Washington, the SPARC study in patients with moderate-to-severe chronic kidney disease showed no serious adverse events or treatment discontinuations, with clinically meaningful net ultrafiltration and sodium removal at every strength; the company has filed its Clinical Trial Application (CTA) for GLOW, which will test whether OPT101 can replace every dwell of the standard regimen.",
-    "why": "If GLOW confirms that OPT101 can handle every dwell on its own, the product would move from a one-off solution to a complete peritoneal dialysis regimen, widening its potential market. Funded so far through small rounds (an €8.4M bridge in 2021, CHF 6.5M in 2023), the company now has human proof and a filed Phase 2a: the typical profile ahead of a larger round.",
-    "place": "Muttenz",
-    "sector": "Nephrology",
-    "signalType": "regulatory_milestone",
-    "url": "https://www.biospace.com/press-releases/opterion-health-ag-presents-positive-phase-1-results-for-opt101-at-cvct-2026-as-program-advances-into-phase-2a"
+    "company": "Neumirna Therapeutics",
+    "milestone": "Publication",
+    "title": "Neumirna publishes preclinical data on NMT.001, its anti-miR-134 for drug-resistant epilepsy, in Molecular Therapy",
+    "summary": "The Copenhagen biotech is developing NMT.001, an antisense oligonucleotide that blocks microRNA-134, which drives neuronal hyperexcitability. In mice, a single dose cut seizure frequency by 89% on average, with 67% of animals seizure-free at two months and an effect that persisted after the drug stopped engaging its target (55 days); in non-human primates it remained active in the brain for at least six months.",
+    "why": "The data, generated with FutureNeuro and RCSI in Dublin, point to an effect on the disease process rather than just on seizures, in an indication where up to a third of patients do not respond to anti-seizure drugs. Backed by a €20M Series A (2025) and up to €12.5M from the EIC Accelerator, the company is targeting first-in-human trials in 2027.",
+    "place": "Copenhagen",
+    "sector": "RNA",
+    "signalType": "publication_preprint",
+    "url": "https://pharmatimes.com/news/single-dose-rna-therapy-shows-durable-seizure-reduction/"
+  },
+  "deal": {
+    "company": "Oculis",
+    "amount": "$50M",
+    "round": "Direct placement (ATM)",
+    "thesis": "Specialist investor TCGX (Chen Yu) is buying 5.4 million shares at $9.25, a slight premium to market but less than half what investors paid a year ago ($20.25): a bet on the Swiss biotech's pivot to neuro-ophthalmology after the DIAMOND failure, with privosegtor in optic neuritis, NAION and acute multiple sclerosis relapses (IND cleared in November). The proceeds fund the pivotal programs into 2030.",
+    "sector": "Neuroscience",
+    "url": "https://european-biotechnology.com/latest-news/oculis-raises-50-million-from-tcgx-to-fund-its-push-into-neurology/"
   },
   "brefsEurope": [
-    {
-      "company": "GENFIT",
-      "place": "Loos",
-      "sector": "Oncology",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "GENFIT starts Phase 2a of GNS561 plus trametinib in KRAS-mutated cholangiocarcinoma after durable Phase 1b responses",
-      "summary": "On December 7, the Lille-area company reported two confirmed partial responses maintained through Week 24 (up to 70% tumor shrinkage) and a 52.6% disease control rate in pretreated patients, and dosed the first patient in Phase 2a (about 50 patients, four countries, primary endpoint: objective response rate). GNS561 blocks PPT1 and thus autophagy, and the combination aims to hit both that survival pathway and the MAPK pathway; interim data are expected in the second half of 2027.",
-      "url": "https://6ix.com/news/genfit-positive-data-from-phase-1b-study-of-gns561-in-cholangiocarcinoma-support-launch-of-phase-2a-1"
-    },
-    {
-      "company": "BioVersys",
-      "place": "Basel",
-      "sector": "Anti-infectives",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 2,
-      "title": "Antimicrobial resistance: monitoring board lets BioVersys continue its pivotal Phase 3 of BV100 against Acinetobacter unchanged",
-      "summary": "After a first review of unblinded safety data (patients enrolled through end-October), the DSMB recommended continuing RIV-TARGET as is, the company said on December 7. The trial targets about 300 patients with hospital-acquired or ventilator-associated pneumonia caused by carbapenem-resistant Acinetobacter baumannii at around 100 sites in some 15 countries, with 28-day all-cause mortality as the primary endpoint versus colistin plus high-dose ampicillin-sulbactam.",
-      "url": "https://pharmatimes.com/news/dsmb-backs-continuation-of-bv100-b-phase-3-trial/"
-    },
-    {
-      "company": "Autolus Therapeutics",
-      "place": "London",
-      "sector": "Cell therapy",
-      "pillar": "marche",
-      "signalType": "reimbursement",
-      "strength": 4,
-      "title": "Scotland accepts Autolus' CAR-T Aucatzyl for adults with relapsed B-cell acute lymphoblastic leukaemia",
-      "summary": "The Scottish Medicines Consortium published positive advice on December 7, issued under its orphan medicine process, for obecabtagene autoleucel in adults aged 18 and over with relapsed or refractory B-ALL, conditional on a confidential discount arrangement (Patient Access Scheme). Following NICE's backing for England and Wales, the British CAR-T now covers the whole UK, a useful test of the economics of autologous cell therapies in Europe.",
-      "url": "https://scottishmedicines.org.uk/medicines-advice/obecabtagene-autoleucel-aucatzyl-full-smc2917/"
-    },
-    {
-      "company": "Commission européenne",
-      "place": "Brussels",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "Brussels opens applications for its European coalition on advanced therapies (genes, cells, tissues)",
-      "summary": "The call for expressions of interest, open since December 2 and closing January 31, 2027, targets national and regional authorities, bioclusters, health investors, companies and foundations; each unpaid member must commit to at least one action. Its seven stated objectives include faster patient access, more manufacturing capacity in the EU, more start-ups and SMEs, and more multi-country trials.",
-      "url": "https://nordiclifescience.org/eu-launches-coalition-for-advanced-therapies/"
-    },
-    {
-      "company": "Oxford-Harrington Rare Disease Centre",
-      "place": "Oxford",
-      "sector": "Fund",
-      "pillar": "naissances",
-      "signalType": "grant_award",
-      "strength": 3,
-      "title": "Rare diseases: the Oxford-Harrington Rare Disease Centre funds ten academic projects, including those of Bart De Strooper (UCL) and Angela Russell (Oxford)",
-      "summary": "Announced on December 7, each scholar receives $100,000 (£100,000 in the UK), drug and business development support, and the possibility of milestone-based funding of up to $1M. On the European side, De Strooper targets familial Alzheimer's linked to PSEN1 mutations and Russell aims to degrade a gene activator in T-cell acute lymphoblastic leukemia: two projects to watch as future company creations.",
-      "url": "https://www.prnewswire.com/news-releases/oxford-harrington-rare-disease-centre-announces-2026-scholars-advancing-promising-treatments-302959219.html"
-    }
+    { "company": "PulseSight Therapeutics", "place": "Paris", "sector": "Gene therapy", "pillar": "financement",
+      "signalType": "grant_award", "strength": 3, "stage": "Series A",
+      "title": "PulseSight wins €2.04M from France 2030 for the Phase 2 of its non-viral gene therapy for geographic atrophy",
+      "summary": "The non-dilutive grant comes from the \"Biotherapies and Bioproduction of Innovative Therapies\" call run by Bpifrance and will fund the Phase 2 of PST-611, a plasmid encoding human transferrin delivered by electro-transfection into the ciliary muscle to restore iron balance in the retina, as well as final optimization of the delivery device. Phase 1 showed safety and tolerability; backers include Pureos Bioventures, ND Capital and Korea Investment Partners.",
+      "url": "https://www.biospace.com/press-releases/pulsesight-announces-eur-2-04-million-funding-from-french-government-to-advance-pst-611-clinical-studies-and-complete-development-of-its-innovative-electro-transfection-ocular-delivery-technology" },
+    { "company": "AIS Biotech", "place": "Grenoble", "sector": "Infectious diseases", "pillar": "naissances",
+      "signalType": "grant_award", "strength": 3,
+      "title": "AIS Biotech, a Grenoble startup founded in 2023, receives €2M from France 2030 for its GlycoFlu anti-flu nasal spray",
+      "summary": "Selected under the \"emerging infectious diseases\" call run by Bpifrance, the company led by Aurélie Juhem develops sugar-based decoys that trap viruses; GlycoFlu has shown preclinical efficacy against several flu strains, including avian H5N1. The grant funds industrialization and the batches needed for regulatory toxicology and then clinical trials.",
+      "url": "https://www.lyoncapitale.fr/actualite/isere-lentreprise-grenobloise-ais-biotech-laureate-de-france-2030" },
+    { "company": "DyNAtrix", "place": "Dresden", "sector": "Research tools", "pillar": "naissances",
+      "signalType": "grant_award", "strength": 3,
+      "title": "DyNAtrix, a spin-off project from Leibniz-IPF Dresden, wins the 2027 Leibniz Start-up Award with an animal-free DNA matrix",
+      "summary": "The €50,000 prize rewards a fully synthetic 3D culture platform for organoids whose interchangeable DNA building blocks let users tune elasticity: an alternative to animal-derived Matrigel. The team includes Krishna Gupta (future CEO), Elisha Krieg (scientific strategy), Yu-Hsuan Peng and Syuan-Ku Hsiao.",
+      "url": "http://www.bionity.com/en/news/1190510/2027-leibniz-start-up-award-a-modular-system-for-cell-research.html" },
+    { "company": "GenSight Biologics", "place": "Paris", "sector": "Gene therapy", "pillar": "marche",
+      "signalType": "regulatory_milestone", "strength": 3,
+      "title": "GenSight gets positive FDA feedback on its LUMEVOQ comparability plan, a prerequisite for the Phase 3 RECOVER trial",
+      "summary": "The FDA endorsed, with detailed guidance, the plan meant to show that the new GMP batch of its gene therapy made at Catalent is comparable to earlier batches; the work should be completed in Q2 2027. A Type D meeting on December 15 will refine the RECOVER design, with the trial start still targeted for the second half of 2027.",
+      "url": "https://www.biospace.com/press-releases/gensight-biologics-provides-december-2026-business-updates" },
+    { "company": "Immunic", "place": "Gräfelfing", "sector": "Neuroscience", "pillar": "innovation",
+      "signalType": "clinical_update", "strength": 4,
+      "title": "Immunic drops vidofludimus in relapsing MS after both ENSURE Phase 3 trials fail; shares plunge over 80%",
+      "summary": "Across more than 2,200 patients, the reduction in relapse risk (12% and 13%) was not significant, and the Phase 2 CALLIPER trial in primary progressive MS also missed its primary endpoint. With $132M in cash, the German-American biotech is reviewing its strategy, including the future of PROTECT-MS and its Nurr1 platform: a comparable on the risk of large MS trials.",
+      "url": "https://european-biotechnology.com/latest-news/immunic-shares-plunge-over-80-after-two-pivotal-ms-trials-fail/" },
+    { "company": "InnoMedica", "place": "Zug", "sector": "Neuroscience", "pillar": "financement",
+      "signalType": "funding_round", "strength": 2,
+      "title": "InnoMedica raises CHF 4.69M from 238 shareholders ahead of the LIBRA trial of Talineuren in Parkinson's disease",
+      "summary": "The Zug biotech pairs the GM1 ganglioside with its liposomal nanoparticles to carry it across the blood-brain barrier and target disease progression. Supplementary documents have been filed with Swissmedic and clinical batch production began on November 30 in Marly, with a first patient targeted for January 2027, subject to approval.",
+      "url": "https://startupticker.ch/en/news/innomedica-raises-chf-4-69-million-ahead-of-talineuren-clinical-trial" }
   ],
   "brefsIntl": [
-    {
-      "company": "Nectin Therapeutics",
-      "place": "Jerusalem",
-      "sector": "Oncology",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 4,
-      "stage": "Series B",
-      "title": "Nectin Therapeutics raises $30M Series B for its anti-PVR (CD155) antibody and a future ADC on the same target",
-      "summary": "The round announced on December 7, with no named lead, brings together new international investors and existing backers. It will fund the Phase 2 of NTX1088 with pembrolizumab in non-small cell lung and gastroesophageal junction cancers (35% objective response rate in Phase 1 in PVR-positive patients) and the clinical entry in Q1 2027 of NTX8090, an ADC with a masked exatecan payload: a comparable for European immuno-oncology biotechs.",
-      "url": "https://www.biospace.com/press-releases/nectin-therapeutics-announces-30-million-series-b-financing-to-advance-its-pvr-cd155-targeted-pipeline"
-    },
-    {
-      "company": "Enquyst Technologies",
-      "place": "Lowell",
-      "sector": "Bioprocessing",
-      "pillar": "financement",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Sartorius Stedim Biotech takes up to a $13M stake in Enquyst, which aims to replace chromatography in purification",
-      "summary": "The French bioprocessing equipment leader announced on December 7 a minority stake and an expanded collaboration with this US company founded in 2017. Its Isoelectric Point Purification (IPP) platform, born from a Gates Foundation-funded program, separates molecules in continuous flow by charge and size without resins: a signal of how large European suppliers are buying process innovation.",
-      "url": "https://www.prnewswire.com/news-releases/sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-purification-technology-302959102.html"
-    }
+    { "company": "Epana", "place": "San Francisco", "sector": "Immunology", "pillar": "financement",
+      "signalType": "funding_round", "strength": 4,
+      "title": "Epana emerges from stealth with $118M for precision autoimmune medicines, with Eli Lilly in the round",
+      "summary": "The oversubscribed round is led by Dimension Capital, Perceptive Advisors and Hummingbird Ventures, with BVF Partners and Eli Lilly; the company builds on GAIA, a foundation model of human immunity trained on thousands of patient samples spanning more than 120 diseases. A comparable for European AI platforms in immunology.",
+      "url": "https://www.epana.bio/news/epana-launches-with-118-million" },
+    { "company": "Chai Discovery", "place": "San Francisco", "sector": "AI drug discovery", "pillar": "marche",
+      "signalType": "early_partnership", "strength": 3,
+      "title": "Chai Discovery signs with Gilead to deploy its Chai-3 molecular design model across early research",
+      "summary": "After a successful wet-lab evaluation, Gilead will apply Chai's platform across its early R&D programs; financial terms were not disclosed. Chai reports high-affinity binders, some picomolar, designed against a broad range of targets: a direct comparable for European AI protein design players.",
+      "url": "https://www.biospace.com/press-releases/chai-discovery-announces-partnership-with-gilead-to-bring-ai-enabled-drug-design-across-its-research-portfolio" }
   ],
   "word": {
-    "term": "ATMP",
-    "full": "Advanced Therapy Medicinal Product",
-    "fr": "Advanced therapy medicinal product",
-    "field": "Regulatory & advanced therapies",
-    "definition": "The European category for medicines made from genes, cells or tissues, which follow a dedicated assessment pathway and must be authorised at EU level.",
+    "term": "Bioprinting",
+    "full": "3D Bioprinting",
+    "fr": "3D bioprinting",
+    "field": "Regenerative medicine & tissue engineering",
+    "definition": "Layer-by-layer 3D printing of living cells embedded in a \"bioink\" (a hydrogel) to build tissues with a controlled architecture, meant for implantation or for use as test models.",
     "parts": [
-      { "label": "Gene therapy", "role": "inserting a recombinant gene into the body to produce a therapeutic effect" },
-      { "label": "Somatic cell therapy", "role": "administering manipulated cells or tissues, such as CAR-Ts, to treat disease" },
-      { "label": "Tissue engineering", "role": "using modified cells or tissues to repair, regenerate or replace human tissue" }
+      { "label": "Bioink", "role": "the hydrogel that encapsulates the cells and governs both structural stability and cell survival" },
+      { "label": "Cells", "role": "the living material, often taken from the patient to avoid rejection" },
+      { "label": "Printing technique", "role": "extrusion, inkjet or laser, which deposits the bioink following a digital design" }
     ],
     "how": [
-      { "n": "1", "h": "Classify", "t": "The EMA's Committee for Advanced Therapies (CAT) recommends whether a product qualifies as an ATMP, a step that sets its entire regulatory path." },
-      { "n": "2", "h": "Assess", "t": "The CAT reviews quality, safety and efficacy and prepares a draft opinion sent to the human medicines committee (CHMP)." },
-      { "n": "3", "h": "Authorise", "t": "All ATMPs go through the EMA's centralised procedure: a single assessment and a single authorisation valid across the EU." }
+      { "n": "1", "h": "Design", "t": "Imaging (CT, MRI) of the defect is used to design the tissue's internal and external architecture in CAD, then the materials, cells and molecules of the bioink are selected." },
+      { "n": "2", "h": "Print", "t": "The bioink is deposited layer by layer; extrusion is the most widely used but the most stressful for cells, while laser is gentler but costly and harder to scale." },
+      { "n": "3", "h": "Mature", "t": "The tissue is cultured (sometimes in a bioreactor) before implantation; without vascularization its core runs short of oxygen and dies, which is the main bottleneck." }
     ],
-    "why": "Advanced therapies carry curative promise, but also complex, costly manufacturing and market access negotiated country by country: Scotland has just accepted Autolus' CAR-T subject to a confidential discount. Brussels, which notes it has already invested about €700M through Horizon Europe in R&D on these products, is building a coalition to speed patient access, manufacturing and start-up creation: for an investor, the key question remains the ability to industrialise and get reimbursed, more than the science.",
+    "why": "Long confined to lab models, bioprinting is moving into therapeutics: autologous implants for reconstruction (Cellbricks), endocrine tissues for diabetes (Aspect Biosystems, a Novo Nordisk partner; FluidForm Bio). For a VC, the proof points that matter are vascularization in large animals and reproducible GMP manufacturing: these are advanced therapies with a heavy regulatory path, but still valued at seed or Series A stage in Europe.",
     "startups": [
-      { "name": "CUTISS", "use": "University of Zurich spin-off: denovoSkin, bioengineered skin grown from a patient biopsy, in Phase 3 for severe burns (20 centers, 8 EU countries and Switzerland); €57.9M Series C in 2025", "place": "Zurich, Switzerland" },
-      { "name": "VectorY Therapeutics", "use": "Gene therapy delivering 'vectorized' antibodies produced by neurons themselves; VTx-002 against TDP-43 aggregates in ALS (PIONEER-ALS trial expanded to 36 participants); €74.5M raised in November 2026", "place": "Amsterdam, Netherlands" },
-      { "name": "Quell Therapeutics", "use": "Autologous CAR-Treg cell therapy: QEL-005 in the Phase 1/2 CHILL trial in rheumatoid arthritis and systemic sclerosis (UK, Germany, Spain); liver-transplant program QEL-001 paused pending a partner", "place": "London, United Kingdom" }
+      { "name": "Cellbricks Therapeutics", "use": "Fat-tissue implants bioprinted from the patient's own cells (CBX-101) for breast reconstruction; IND targeted for mid-2028", "place": "Berlin, Germany" },
+      { "name": "Aspect Biosystems", "use": "Bioprinted tissue therapeutics for diabetes, obesity and liver disease; $115M Series B led by Dimension, collaboration with Novo Nordisk", "place": "Vancouver, Canada" },
+      { "name": "FluidForm Bio", "use": "Collagen-based FRESH bioprinting; implantable subcutaneous islet program for type 1 diabetes", "place": "Waltham, USA" }
     ],
     "sources": [
-      { "publisher": "European Medicines Agency", "title": "Advanced therapy medicinal products: Overview", "url": "https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview" },
-      { "publisher": "Nordic Life Science", "title": "EU launches coalition for advanced therapies", "url": "https://nordiclifescience.org/eu-launches-coalition-for-advanced-therapies/" },
-      { "publisher": "Scottish Medicines Consortium", "title": "obecabtagene autoleucel (Aucatzyl) Full SMC2917", "url": "https://scottishmedicines.org.uk/medicines-advice/obecabtagene-autoleucel-aucatzyl-full-smc2917/" }
+      { "publisher": "Materials (Basel) / PMC", "title": "An Introduction to 3D Bioprinting: Possibilities, Challenges and Future Aspects", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6266989/" },
+      { "publisher": "European Biotechnology Magazine", "title": "Cellbricks secures €7M more as printed tissue implants show blood flow in animal study", "url": "https://european-biotechnology.com/latest-news/cellbricks-secures-e7m-more-as-printed-tissue-implants-show-blood-flow-in-animal-study/" },
+      { "publisher": "Aspect Biosystems (press release)", "title": "Aspect Biosystems raises US$115 million Series B financing to advance bioprinted tissue therapeutics", "url": "https://www.silicon.co.uk/press-release/aspect-biosystems-raises-us115-million-series-b-financing-to-advance-bioprinted-tissue-therapeutics" },
+      { "publisher": "FluidForm Bio (press release)", "title": "FluidForm Bio Announces Advance in Bioprinted Tissue Therapies with Landmark Publication in Science Advances", "url": "https://natlawreview.com/press-releases/fluidform-biotm-announces-advance-bioprinted-tissue-therapies-landmark" }
     ]
   }
 }
