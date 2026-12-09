@@ -40,6 +40,9 @@ dans le récap (Pierre décidera de le retirer de `funds/funds.json`).
 (ex. `"5-15 M€"`). L'app classe une startup « À suivre » quand le ticket minimum du fonds
 dépasse la moitié du tour qu'elle peut lever à son stade (ex. une startup en seed, tour
 ≈ 2-3 M€, est trop jeune pour un fonds qui met 5 M€ minimum : c'est un ticket de Série A/B).
+Un ticket suivi de `(estimation)` a été déduit (décembre 2026) de la taille du fonds, du nombre
+de participations visé et du portefeuille. Garde-le tel quel au rafraîchissement, sauf si une
+source publique donne la vraie fourchette : remplace-le alors (sans la mention).
 
 **`minEvidence` réaliste** : la plupart des fonds, même seed, n'entrent en MedTech qu'avec
 au moins un premier essai chez l'humain (1) ; mets 0 uniquement si le fonds affiche

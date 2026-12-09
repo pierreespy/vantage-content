@@ -65,6 +65,11 @@ export function mergeTheses(db, list, candidates, today) {
       log.push(`! ${f.name} (aucun véhicule santé confirmé, non écrit)`);
       continue;
     }
+    // Un ticket déjà connu (vrai ou estimé) n'est jamais effacé par un rafraîchissement
+    // qui n'en trouve pas : on garde l'ancien pour le véhicule du même nom.
+    for (const v of t.vehicles) {
+      if (!v.ticket) v.ticket = cur?.vehicles?.find((o) => o.name === v.name)?.ticket ?? null;
+    }
     db[f.id] = { id: f.id, name: f.name, ...t, updatedAt: today };
     log.push(`${cur ? '~' : '+'} ${f.name} (${t.vehicles.length} véhicule(s))`);
   }

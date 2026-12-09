@@ -104,3 +104,10 @@ test('v3 : ticket trop gros pour le stade', () => {
   assert.equal(r.today.length, 0);
   assert.equal(r.watch.length, 1);
 });
+
+test('remember-funds : un rafraîchissement sans ticket garde le ticket estimé', async () => {
+  const { mergeTheses } = await import('./remember-funds.mjs');
+  const db = { f: { id: 'f', name: 'F', updatedAt: '2026-01-01', vehicles: [{ name: 'V', ticket: '1-5 M€ (estimation)' }] } };
+  mergeTheses(db, [{ id: 'f', name: 'F' }], [{ id: 'f', vehicles: [{ name: 'V', stages: ['seed'] }] }], '2026-12-09');
+  assert.equal(db.f.vehicles[0].ticket, '1-5 M€ (estimation)');
+});
