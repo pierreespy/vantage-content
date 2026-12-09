@@ -1,6 +1,85 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "words": [
+    {
+      "term": "FGS",
+      "full": "Fluorescence-Guided Surgery",
+      "fr": "Chirurgie guidée par fluorescence",
+      "field": "Chirurgie oncologique & imagerie peropératoire",
+      "definition": "Une technique où l'on fait briller la tumeur pendant l'opération, grâce à un agent fluorescent et une lumière adaptée, pour que le chirurgien voie ce qu'il doit retirer et ce qu'il doit laisser.",
+      "parts": [
+        {
+          "label": "Agent fluorescent",
+          "role": "s'accumule dans la tumeur : 5-ALA, transformé en protoporphyrine IX dans les cellules cancéreuses, ou anticorps couplé à un colorant"
+        },
+        {
+          "label": "Source lumineuse",
+          "role": "excite l'agent, par exemple en lumière bleue pour le 5-ALA ou en proche infrarouge"
+        },
+        {
+          "label": "Détecteur",
+          "role": "microscope, caméra ou capteur placé dans l'aspirateur qui rend la fluorescence visible ou audible"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Administration",
+          "t": "Le patient reçoit l'agent avant l'opération, par la bouche ou en injection, quelques heures avant."
+        },
+        {
+          "n": "2",
+          "h": "Accumulation",
+          "t": "L'agent se concentre dans le tissu tumoral bien plus que dans le tissu sain voisin."
+        },
+        {
+          "n": "3",
+          "h": "Résection guidée",
+          "t": "Sous lumière d'excitation, la tumeur apparaît en couleur ; le chirurgien retire ce qui brille et vérifie les marges."
+        }
+      ],
+      "why": "Retirer toute la tumeur, sans toucher au tissu sain, conditionne la survie et évite les réopérations : dans les gliomes, le 5-ALA a presque doublé le taux de résection complète dans un essai randomisé. La valeur se déplace vers des agents plus spécifiques et des détecteurs simples, intégrés aux instruments existants ; les modèles diffèrent (dispositif seul ou combinaison agent + appareil, plus longue à autoriser).",
+      "startups": [
+        {
+          "name": "Marginum",
+          "use": "Capteur HIVEN qui détecte la fluorescence du 5-ALA dans le tissu aspiré pendant la chirurgie des gliomes ; marqué CE, distribué par Integra au Royaume-Uni et en Irlande",
+          "place": "Kuopio (Finlande)"
+        },
+        {
+          "name": "SurgiMab",
+          "use": "Anticorps fluorescent SGM-101 ciblant l'antigène CEA pour éclairer les tumeurs colorectales pendant l'opération ; essai de phase 3 terminé début 2025",
+          "place": "Montpellier (France)"
+        },
+        {
+          "name": "Lumicell",
+          "use": "Agent LUMISIGHT et système d'imagerie autorisés par la FDA en 2024 pour repérer le cancer résiduel dans la cavité après tumorectomie du sein"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cancers (PMC)",
+          "title": "Fluorescence-Guided Surgery in the Surgical Treatment of Gliomas: Past, Present and Future",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8304525/"
+        },
+        {
+          "publisher": "FDA",
+          "title": "Lumicell Direct Visualization System (DVS) – P230014",
+          "url": "https://www.fda.gov/medical-devices/recently-approved-devices/lumicell-direct-visualization-system-dvs-p230014"
+        },
+        {
+          "publisher": "Medical Device Network",
+          "title": "Marginum and Integra LifeSciences enter UK-Ireland distribution agreement",
+          "url": "https://www.medicaldevice-network.com/news/marginum-and-integra-lifesciences-enter-uk-ireland-distribution-agreement/"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "SurgiMab advances SGM-101, a novel fluorescent tumor-specific antibody, into pivotal Phase 3 clinical trial",
+          "url": "https://www.biospace.com/surgimab-advances-sgm-101-a-novel-fluorescent-tumor-specific-antibody-into-pivotal-phase-3-clinical-trial-to-improve-surgical-outcomes-in-colorectal-cancer-patients"
+        }
+      ],
+      "date": "2026-12-09",
+      "dateLong": "9 déc. 2026"
+    },
     {
       "term": "EEHRxF",
       "full": "European Electronic Health Record Exchange Format",

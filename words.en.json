@@ -1,6 +1,85 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "words": [
+    {
+      "term": "FGS",
+      "full": "Fluorescence-Guided Surgery",
+      "fr": "Fluorescence-guided surgery",
+      "field": "Surgical oncology & intraoperative imaging",
+      "definition": "A technique that makes the tumour glow during the operation, using a fluorescent agent and a suitable light, so the surgeon can see what to remove and what to leave.",
+      "parts": [
+        {
+          "label": "Fluorescent agent",
+          "role": "builds up in the tumour: 5-ALA, converted to protoporphyrin IX in cancer cells, or an antibody coupled to a dye"
+        },
+        {
+          "label": "Light source",
+          "role": "excites the agent, for instance blue light for 5-ALA or near-infrared"
+        },
+        {
+          "label": "Detector",
+          "role": "microscope, camera or sensor placed in the aspirator that makes fluorescence visible or audible"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Administration",
+          "t": "The patient receives the agent before surgery, orally or by injection, a few hours ahead."
+        },
+        {
+          "n": "2",
+          "h": "Accumulation",
+          "t": "The agent concentrates in tumour tissue far more than in nearby healthy tissue."
+        },
+        {
+          "n": "3",
+          "h": "Guided resection",
+          "t": "Under excitation light the tumour shows up in colour; the surgeon removes what glows and checks the margins."
+        }
+      ],
+      "why": "Removing all of the tumour without harming healthy tissue drives survival and avoids repeat surgery: in gliomas, 5-ALA nearly doubled the rate of complete resection in a randomised trial. Value is shifting to more specific agents and simple detectors built into existing instruments; business models differ (device alone, or agent-plus-device combination, which takes longer to approve).",
+      "startups": [
+        {
+          "name": "Marginum",
+          "use": "HIVEN sensor that detects 5-ALA fluorescence in aspirated tissue during glioma surgery; CE-marked, distributed by Integra in the UK and Ireland",
+          "place": "Kuopio (Finland)"
+        },
+        {
+          "name": "SurgiMab",
+          "use": "Fluorescent antibody SGM-101 targeting the CEA antigen to light up colorectal tumours during surgery; Phase 3 trial completed in early 2025",
+          "place": "Montpellier (France)"
+        },
+        {
+          "name": "Lumicell",
+          "use": "LUMISIGHT agent and imaging system approved by the FDA in 2024 to find residual cancer in the cavity after breast lumpectomy"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cancers (PMC)",
+          "title": "Fluorescence-Guided Surgery in the Surgical Treatment of Gliomas: Past, Present and Future",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8304525/"
+        },
+        {
+          "publisher": "FDA",
+          "title": "Lumicell Direct Visualization System (DVS) – P230014",
+          "url": "https://www.fda.gov/medical-devices/recently-approved-devices/lumicell-direct-visualization-system-dvs-p230014"
+        },
+        {
+          "publisher": "Medical Device Network",
+          "title": "Marginum and Integra LifeSciences enter UK-Ireland distribution agreement",
+          "url": "https://www.medicaldevice-network.com/news/marginum-and-integra-lifesciences-enter-uk-ireland-distribution-agreement/"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "SurgiMab advances SGM-101, a novel fluorescent tumor-specific antibody, into pivotal Phase 3 clinical trial",
+          "url": "https://www.biospace.com/surgimab-advances-sgm-101-a-novel-fluorescent-tumor-specific-antibody-into-pivotal-phase-3-clinical-trial-to-improve-surgical-outcomes-in-colorectal-cancer-patients"
+        }
+      ],
+      "date": "2026-12-09",
+      "dateLong": "Dec 9, 2026"
+    },
     {
       "term": "EEHRxF",
       "full": "European Electronic Health Record Exchange Format",
