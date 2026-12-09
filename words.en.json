@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-09",
   "words": [
     {
+      "term": "Telecare",
+      "full": "Telecare (Technology-Enabled Care)",
+      "fr": "Telecare (personal alarms and home sensors)",
+      "field": "Ageing in place",
+      "definition": "A set of personal alarms and home sensors for vulnerable people that, in case of a fall, prolonged inactivity or danger (smoke, gas, flood), automatically alert a relative or a 24/7 monitoring centre.",
+      "parts": [
+        {
+          "label": "Trigger",
+          "role": "the button: pendant, watch or wristband with an SOS button, often with automatic fall detection"
+        },
+        {
+          "label": "Home sensors",
+          "role": "the eyes: bed, door, motion, smoke or gas sensors, or AI-analysed cameras and lamps"
+        },
+        {
+          "label": "Monitoring centre",
+          "role": "the response: operators available 24/7 who talk to the person, then call a relative, the doctor or emergency services"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Detect",
+          "t": "The person presses their button, or a sensor picks up a fall, an unusual exit or prolonged immobility on its own."
+        },
+        {
+          "n": "2",
+          "h": "Transmit",
+          "t": "The home unit, connected to the mobile network, sends the alert to the monitoring centre and opens a two-way voice call through a loudspeaker."
+        },
+        {
+          "n": "3",
+          "h": "Respond",
+          "t": "The operator assesses the situation with the person, using their record (conditions, contacts), and triggers the right response: relative, doctor or emergency services."
+        }
+      ],
+      "why": "With an ageing population and a shortage of carers, telecare is shifting from a simple alarm button to medical remote monitoring: wristbands measuring heart rate and oxygen, AI fall detection with no action needed from the patient. Value is moving to platforms that connect these signals to clinicians, hence consolidation such as SiDLY's purchase of Comarch Telemedicine; for a VC, the key remains the payer (local authorities, insurers, national reimbursement), which varies widely across European countries.",
+      "startups": [
+        {
+          "name": "SiDLY",
+          "use": "Medical wristband with an SOS button and fall detection linked to a telecare centre; has just bought Comarch Telemedicine (more than 15,000 users).",
+          "place": "Warsaw, Poland"
+        },
+        {
+          "name": "Nobi",
+          "use": "Smart lamp that detects and prevents falls using optical sensors and AI, then alerts carers; €35M Series B co-led by Angelini Ventures and Nexus NeuroTech Ventures.",
+          "place": "Antwerp, Belgium"
+        },
+        {
+          "name": "Kepler Vision Technologies",
+          "use": "University of Amsterdam spin-off whose \"Kepler Night Nurse\" software uses computer vision to analyse residents' posture and alert staff to falls or distress; backed by ROM InWest.",
+          "place": "Amsterdam, Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Which?",
+          "title": "Telecare services explained - Which?",
+          "url": "https://www.which.co.uk/later-life-care/home-care/technology-to-keep-you-safe/telecare-an4ul6z1bvnl"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Telecare",
+          "url": "https://en.wikipedia.org/wiki/Telecare"
+        },
+        {
+          "publisher": "Dealroom News",
+          "title": "SiDLY buys Comarch's telemedicine arm, targets 1M patients",
+          "url": "https://dealroom.co/news/180034-sidly-buys-comarch-s-telemedicine-arm-targets-1m-patients/"
+        },
+        {
+          "publisher": "Xtalks",
+          "title": "Nobi Raises $37M in Series B Funding for AI-Driven Fall Detection Technology",
+          "url": "https://xtalks.com/nobi-raises-37m-in-series-b-funding-for-ai-driven-fall-detection-technology-4079/"
+        }
+      ],
+      "date": "2026-12-09",
+      "dateLong": "Dec 9, 2026"
+    },
+    {
       "term": "FGS",
       "full": "Fluorescence-Guided Surgery",
       "fr": "Fluorescence-guided surgery",

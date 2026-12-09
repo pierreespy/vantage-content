@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-09",
   "words": [
     {
+      "term": "Telecare",
+      "full": "Telecare (Technology-Enabled Care)",
+      "fr": "Téléassistance",
+      "field": "Maintien à domicile",
+      "definition": "Un ensemble d'alarmes personnelles et de capteurs installés chez une personne fragile qui, en cas de chute, d'inactivité prolongée ou de danger (fumée, gaz, inondation), préviennent automatiquement un proche ou une centrale d'écoute ouverte 24 h/24.",
+      "parts": [
+        {
+          "label": "Déclencheur",
+          "role": "le bouton : pendentif, montre ou bracelet à bouton SOS, souvent avec détection automatique de chute"
+        },
+        {
+          "label": "Capteurs du domicile",
+          "role": "les yeux : capteurs de lit, de porte, de mouvement, de fumée ou de gaz, ou caméras et lampes analysées par IA"
+        },
+        {
+          "label": "Centrale d'écoute",
+          "role": "la réponse : des opérateurs joignables 24 h/24 qui parlent à la personne, puis appellent un proche, le médecin ou les secours"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Détecter",
+          "t": "La personne appuie sur son bouton, ou un capteur repère seul une chute, une sortie inhabituelle ou une immobilité prolongée."
+        },
+        {
+          "n": "2",
+          "h": "Transmettre",
+          "t": "Le boîtier du domicile, relié au réseau mobile, envoie l'alerte à la centrale et ouvre une communication vocale bidirectionnelle par haut-parleur."
+        },
+        {
+          "n": "3",
+          "h": "Répondre",
+          "t": "L'opérateur évalue la situation avec la personne, qui dispose de sa fiche (pathologies, contacts), et déclenche l'intervention adaptée : proche, médecin ou secours."
+        }
+      ],
+      "why": "Avec le vieillissement de la population et le manque de soignants, la téléassistance glisse du simple bouton d'alarme vers la télésurveillance médicale : bracelets mesurant fréquence cardiaque et oxygène, détection de chute par IA sans geste du patient. La valeur se déplace vers les plateformes qui relient ces signaux aux soignants, d'où des consolidations comme le rachat de Comarch Telemedicine par SiDLY ; pour un VC, la clé reste le payeur (collectivités, assureurs, remboursement national), très inégal d'un pays européen à l'autre.",
+      "startups": [
+        {
+          "name": "SiDLY",
+          "use": "Bracelet médical à bouton SOS et détection de chute relié à une centrale de téléassistance ; vient de racheter Comarch Telemedicine (plus de 15 000 utilisateurs).",
+          "place": "Varsovie, Pologne"
+        },
+        {
+          "name": "Nobi",
+          "use": "Lampe intelligente qui détecte et prévient les chutes par capteurs optiques et IA, puis alerte les soignants ; Series B de 35 M€ co-menée par Angelini Ventures et Nexus NeuroTech Ventures.",
+          "place": "Anvers, Belgique"
+        },
+        {
+          "name": "Kepler Vision Technologies",
+          "use": "Spin-off de l'Université d'Amsterdam dont le logiciel « Kepler Night Nurse » analyse par vision artificielle la posture des résidents pour alerter en cas de chute ou de détresse ; financée par ROM InWest.",
+          "place": "Amsterdam, Pays-Bas"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Which?",
+          "title": "Telecare services explained - Which?",
+          "url": "https://www.which.co.uk/later-life-care/home-care/technology-to-keep-you-safe/telecare-an4ul6z1bvnl"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Telecare",
+          "url": "https://en.wikipedia.org/wiki/Telecare"
+        },
+        {
+          "publisher": "Dealroom News",
+          "title": "SiDLY buys Comarch's telemedicine arm, targets 1M patients",
+          "url": "https://dealroom.co/news/180034-sidly-buys-comarch-s-telemedicine-arm-targets-1m-patients/"
+        },
+        {
+          "publisher": "Xtalks",
+          "title": "Nobi Raises $37M in Series B Funding for AI-Driven Fall Detection Technology",
+          "url": "https://xtalks.com/nobi-raises-37m-in-series-b-funding-for-ai-driven-fall-detection-technology-4079/"
+        }
+      ],
+      "date": "2026-12-09",
+      "dateLong": "9 déc. 2026"
+    },
+    {
       "term": "FGS",
       "full": "Fluorescence-Guided Surgery",
       "fr": "Chirurgie guidée par fluorescence",

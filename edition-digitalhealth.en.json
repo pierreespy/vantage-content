@@ -1,234 +1,119 @@
 {
-  "dateLong": "Dec 8, 2026",
+  "dateLong": "Dec 9, 2026",
   "ticker": [
-    { "company": "FOUNDA HEALTH", "amount": "Buys Firely", "kind": "mna" },
-    { "company": "NYON", "amount": "£1.1M", "kind": "lev" },
-    { "company": "BRADFORD TEACHING", "amount": "-15% biopsies", "kind": "tech" },
-    { "company": "NORFOLK & SUFFOLK", "amount": "2,000 licences", "kind": "tech" },
-    { "company": "HOP'EN 2", "amount": "€103M", "kind": "reg" },
-    { "company": "ZURA HEALTH", "amount": "Founded", "kind": "new" }
+    { "company": "SIDLY", "amount": "Buys Comarch unit", "kind": "mna" },
+    { "company": "OPMED", "amount": "$30M", "kind": "lev" },
+    { "company": "NIJ SMELLINGHE", "amount": "1st hospital", "kind": "tech" },
+    { "company": "NHS ENGLAND", "amount": "AVT", "kind": "reg" },
+    { "company": "SIMHEART", "amount": "Founded", "kind": "new" },
+    { "company": "LUSCII", "amount": "BP telemonitoring", "kind": "tech" }
   ],
   "lead": {
-    "kicker": "Acquisition · Interoperability",
-    "title": "Amsterdam's Founda Health buys Firely, one of the initiators of the FHIR standard, right after EMH Partners took a majority stake in the company",
-    "deck": "Announced on December 7 (terms undisclosed), the deal brings together two complementary Dutch companies: Founda already connects around 1,000 healthcare providers in more than 10 markets, moving clinical data, documents and medical images between them, while Firely helps hospitals, governments, payers and vendors build and validate FHIR-based solutions, with an open-source .NET SDK downloaded more than 140 million times. The combined group has about 120 employees and 200 customers across Europe, India and North America; Erik Schilperoort becomes Group CEO and Martine Berden stays at the helm of Firely. The triggers are regulatory: the US CMS-0057-F rule (January 2027) on payer APIs, and the European Health Data Space (EHDS), which mandates a common exchange format. For a VC, it signals that interoperability, long seen as low-value plumbing, is becoming a strategic layer that private equity is consolidating: value is shifting to whoever controls the standard, just as AI demands structured data. The open question is whether a company with a majority fund owner will keep the neutrality that underpins Firely's reputation in the open-source community.",
-    "company": "Founda Health",
-    "stage": "Growth",
-    "sector": "Interoperability",
+    "kicker": "Acquisition · Telecare",
+    "title": "Warsaw-based SiDLY buys Comarch Telemedicine and targets one million telecare patients across Europe",
+    "deck": "Signed on December 7 for an undisclosed sum, the deal gives SiDLY, founded in Warsaw in 2014 by Edyta Kocyk and Michał Pizon and known for its medical wristband with an SOS button and fall detection, the technology, contracts and Kraków-based team of the telemedicine business that IT group Comarch spun off in 2025: a remote monitoring platform used by more than 15,000 people, deployed in Poland, Italy and Belgium, and the backbone of Lesser Poland's regional \"Tele-Anioł\" programme. The business will be rebranded SiDLY, which is aiming for one million patients monitored in Europe. For a VC, it is a rare move: a young Central European company consolidating by buying the health unit of a large tech group, just as senior telecare shifts from a simple alarm button to medical remote monitoring; the open question is how it will fund the scale-up, with its CEO saying she is open to investors \"but not at any price\".",
+    "company": "SiDLY",
+    "sector": "Telehealth",
     "pillar": "financement",
     "signalType": "acquisition",
     "strength": 5,
-    "url": "https://tech.eu/2026/12/07/founda-health-acquires-firely-to-advance-global-healthcare-interoperability/"
+    "url": "https://xyz.pl/sidly-przejmuje-comarch-telemedicine-chce-objac-teleopieka-milion-pacjentow/"
   },
   "milestone": {
-    "company": "Bradford Teaching Hospitals NHS Foundation Trust",
-    "milestone": "Real-world results",
-    "title": "In Bradford, skin-lesion AI has assessed more than 1,319 patients and cut biopsies by about 15%, while AI-assisted clinical coding adds 5.3% coding depth",
-    "summary": "Live since April 2026, the trust's Skin AI platform has assessed more than 1,319 patients, with a 36% discharge rate, around 15% fewer biopsies and 99.5% reliability versus 98.5% for clinicians, who still review the images of every patient the system discharges. On the admin side, coding summaries from the ThalamAI small language model, rolled out in August for discharges, raised inpatient coding depth by 5.3%; a productivity analysis is due by the end of the 2026/27 financial year.",
-    "why": "This is the kind of real-world evidence NHS buyers want before scaling: fewer biopsies and dermatology appointments on one side, more complete (and therefore better-funded) coding on the other. Caveat: it is an internal board report with no control group, and systematic human review still limits the time saved.",
-    "place": "Bradford",
+    "company": "Nij Smellinghe",
+    "milestone": "Hospital first",
+    "title": "Nij Smellinghe becomes the first hospital to predict patient discharge dates with the \"VOD Ondersteuner\" AI model",
+    "summary": "Since December, the Frisian hospital has estimated the expected discharge date (VOD) of inpatients with an AI model built on general medical data and average length of stay by patient group; nurses now set that date, separate from the \"medically ready\" date set by the physician. The model was developed by the Expertisecentrum Zorgalgoritmen (EZA), set up by the Dutch general hospitals' association SAZ, with Nij Smellinghe's involvement.",
+    "why": "Bed and discharge management is one of the few hospital AI use cases that translates directly into capacity; the fact that it comes from a centre shared between hospitals rather than a vendor shows Dutch providers prefer to co-develop their algorithms, competition that patient-flow startups need to factor in.",
+    "place": "Drachten",
     "sector": "Clinical AI",
     "signalType": "clinical_update",
-    "url": "https://htn.co.uk/2026/12/07/bradford-teaching-on-ai-for-clinical-coding-and-assessing-skin-lesions-epr-developments-cyber/"
+    "url": "https://www.icthealth.nl/nieuws/nij-smellinghe-voorspelt-ontslagdatum-met-ai"
   },
   "deal": {
-    "company": "Nyon",
-    "amount": "£1.1M",
-    "round": "Funding round (type undisclosed)",
-    "thesis": "Founded in Leeds by Brendan Fatchett, who has already built and sold two digital companies, Nyon raises £1.1M from NPIF II – Mercia Equity Finance (Mercia Ventures, Northern Powerhouse Investment Fund II) and a private investor to automate NHS procurement with AI, giving hospital buyers a full view of suppliers, including small firms and start-ups. The thesis: public healthcare purchasing is a bottleneck for innovation adoption and a pool of savings where AI can be monetised without clinical validation; the risk lies in long NHS sales cycles and the lack, so far, of a named customer.",
+    "company": "Opmed",
+    "amount": "$30M",
+    "round": "Series B",
+    "thesis": "Boston-based Opmed raises a $30M Series B led by Viola Growth (with Grove Ventures, NFX and LeumiTech 77 Fund among others), bringing total funding to $45M, for its AI that schedules operating rooms and staff, deployed with Mayo Clinic and claiming 96% accuracy in daily schedule prediction. The thesis: hospital capacity optimisation sells on immediate ROI (freed-up rooms, shorter waits) without clinical validation; the company is also targeting Europe, where it will run into local patient-flow players.",
     "sector": "Hospital software",
-    "url": "https://dealroom.co/news/179637-leeds-founder-raises-1-1m-for-ai-powered-nhs-procurement-platform/"
+    "url": "https://hitconsultant.net/2026/12/08/opmed-secures-30m-series-b-ai-powered-execution-healthcare-operations/"
   },
   "brefsEurope": [
-    {
-      "company": "CHU de Bordeaux",
-      "place": "Bordeaux",
-      "sector": "Health cybersecurity",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "Bordeaux University Hospital confirms data from its electronic patient record was published on the dark web, with nearly four million people potentially affected",
-      "summary": "The intrusion, detected on November 23 through a vulnerability in unnamed third-party software, led to the exfiltration of about 30 GB (including 2 GB from the patient record): medical data, civil status, contact details and social security numbers; ANSSI and CNIL have been notified and a complaint filed. Supplier risk is becoming hospitals' blind spot, and an argument for software dependency management tools.",
-      "url": "https://dsih.fr/articles/6495/cyberattaque-du-chu-de-bordeaux-pres-de-quatre-millions-de-personnes-concernees-par-une-fuite-de-donnees"
-    },
-    {
-      "company": "Ministère de la Santé",
-      "place": "Paris",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "The French government launches a working group to speed up the migration of digital health services to trusted cloud (SecNumCloud)",
-      "summary": "Announced on December 7 by Stéphanie Rist and Anne Le Hénanff, it is co-led by the Collectif santé numérique (founded by Alan, Doctolib, Implicity, Lifen and Resilience Care) and the industry committee for trusted software and digital solutions, and is due to say by spring 2027 which services should migrate first. No new general migration obligation is created at this stage, but the roadmap will weigh on hosting choices.",
-      "url": "https://dsih.fr/articles/6497/cloud-de-confiance-en-sante-letat-veut-accelerer-la-migration-des-services-numeriques"
-    },
-    {
-      "company": "DGOS",
-      "place": "Paris",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "grant_award",
-      "strength": 3,
-      "title": "France's last 2026 hospital funding circular earmarks about €103M for the HOP'EN 2 hospital digitisation programme",
-      "summary": "Published in the official bulletin on December 7, it pays €61.3M to hospitals that met the HospiConnect milestone (secure identification and access to the shared medical record from the patient record) and €41.4M to projects selected by regional health agencies on four priorities: digital maturity catch-up, easing emergency departments, health product logistics and working-time management. Earmarked money that opens up markets for software vendors in these four segments.",
-      "url": "https://dsih.fr/articles/6494/hopen-2-103-millions-deuros-pour-quelles-priorites-numeriques-a-lhopital"
-    },
-    {
-      "company": "Commission européenne",
-      "place": "Brussels",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "EHDS: the Commission is consulting until December 21 on the European health record exchange format and the testing environment for EHR software",
-      "summary": "Two consultations are open (testing environment, until December 17; EEHRxF format, until December 21) and a third, on EHR system specifications, is expected in December; the implementing acts must be adopted by March 26, 2027. Vendors will have to embed two harmonised software components, tested in a national environment.",
-      "url": "https://www.icthealth.nl/nieuws/eu-consultatie-over-technische-ehds-specificaties"
-    },
-    {
-      "company": "Norfolk and Suffolk NHS Foundation Trust",
-      "place": "Norwich",
-      "sector": "Clinical AI",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 2,
-      "title": "Norfolk and Suffolk's mental health trust extends ambient voice technology to a sixth wave of services and procures 1,000 more licences",
-      "summary": "1,067 staff have been trained, 823 licences allocated and 587 users are active; some clinicians report up to 50% less admin time. Phase six targets community learning disability services, ahead of a move to a new patient record planned for 2027.",
-      "url": "https://htn.co.uk/2026/12/07/norfolk-and-suffolk-nhs-2027-epr-go-live-and-avt-adoption/"
-    },
-    {
-      "company": "Doodler",
-      "place": "Netherlands",
-      "sector": "Mental health",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "The Doodler app turns mental health patients' care information into drawings and will be integrated into the Medendo speech-based reporting software",
-      "summary": "From a consultation transcript, a record entry or a questionnaire, it produces in about thirty seconds an illustration of the situation, goals and care path; in pilots at GGz Centraal and Karakter, nine in ten patients preferred consultations with a drawing. Integration with Medendo is planned for Q1 2027.",
-      "url": "https://www.skipr.nl/nieuws/nieuwe-app-maakt-tekening-van-zorginformatie-voor-ggz-clienten/"
-    },
-    {
-      "company": "Zura Health",
-      "place": "Munich",
-      "sector": "Femtech",
-      "pillar": "naissances",
-      "signalType": "company_incorporation",
-      "strength": 2,
-      "title": "Munich newcomer Zura Health launches Zuri, an AI health companion for women",
-      "summary": "Founded by Amir Zahiri, Mahsa Iraniara and Saswat Swain, the start-up analyses nutrition, sleep, training and menstrual cycle data to offer personalised training and nutrition plans. No funding has been disclosed: one to watch in a very crowded femtech segment.",
-      "url": "https://www.deutsche-startups.de/2026/12/07/5-neue-startups-square8-zura-health-tilly-technology-donnadesk-quint/"
-    },
-    {
-      "company": "Roland Berger",
-      "place": "Germany",
-      "sector": "Hospital software",
-      "pillar": "marche",
-      "signalType": "publication_preprint",
-      "strength": 2,
-      "title": "Hospital IT Monitor 2026: 60% of German hospitals expect AI to have a strong impact, yet 93% lack an integrated AI strategy",
-      "summary": "According to Roland Berger's survey of nearly 600 executives and IT leaders, only 12% have embedded AI in several workflows; the main barriers are a lack of skills (77%) and data exchange between systems (73%). The most anticipated uses are writing physician and discharge letters (90%) and diagnostic support (73%).",
-      "url": "https://e-health-com.de/details-news/krankenhaus-it-monitor-2026-ki-in-deutschen-krankenhaeusern-hohe-erwartungen-wenig-routine/"
-    }
+    { "company": "NHS England", "place": "London", "sector": "Regulatory", "pillar": "marche",
+      "signalType": "regulatory_milestone", "strength": 3,
+      "title": "NHS England asks suppliers to help shape its long-term ambient voice technology (AVT) strategy",
+      "summary": "The preliminary market engagement, published on Find a Tender with a supplier survey, runs until January 15, 2027; meanwhile Digital Health and Care Wales has scrapped its £10M AVT procurement because too few bidders met the conditions of participation. The signal: public buyers are tightening requirements before rolling out AI scribes at scale.",
+      "url": "https://htn.co.uk/2026/12/08/nhse-launches-preliminary-market-engagement-to-shape-future-of-avt/" },
+    { "company": "IMImobile Europe", "place": "Manchester", "sector": "Digital Health", "pillar": "marche",
+      "signalType": "early_partnership", "strength": 3,
+      "title": "Manchester University NHS FT awards IMImobile a £400k contract for messaging and a patient engagement portal",
+      "summary": "Awarded through the national patient communications framework, the contract runs from December 2026 to September 2027 and supports the expansion of the trust's Hive EPR towards a single record covering more than 150 services in Manchester and Trafford.",
+      "url": "https://htn.co.uk/2026/12/08/manchester-university-nhs-contracts-400k-for-patient-engagement-portal/" },
+    { "company": "Idox", "place": "Liverpool", "sector": "Hospital software", "pillar": "marche",
+      "signalType": "early_partnership", "strength": 3,
+      "title": "Liverpool University Hospitals awards Idox a £678,938 contract for its sexual health EPR",
+      "summary": "The contract covers the software, support and continuity of existing clinical workflows, records management, reporting and interfaces: an example of a specialty EPR surviving alongside large hospital-wide EPRs.",
+      "url": "https://htn.co.uk/2026/12/07/liverpool-university-hospitals-awards-contract-for-sexual-health-epr/" },
+    { "company": "Careful", "place": "Dudley", "sector": "Hospital software", "pillar": "innovation",
+      "signalType": "early_partnership", "strength": 2,
+      "title": "The Dudley Group pilots the Careful platform to replace non-urgent bleeps with secure clinical messaging",
+      "summary": "The pilot starts with the deteriorating patient team and the B3 vascular ward: secure messaging, task management, workload visibility and an audit trail of communications.",
+      "url": "https://htn.co.uk/2026/12/08/the-dudley-group-nhs-launches-modern-clinical-communications-pilot/" },
+    { "company": "Luscii", "place": "Hardenberg", "sector": "Remote monitoring", "pillar": "innovation",
+      "signalType": "early_partnership", "strength": 2,
+      "title": "Saxenburgh extends Luscii's home monitoring app to high blood pressure",
+      "summary": "Cardiovascular risk management patients measure their blood pressure at home three times a day, three days a week, through the \"Thuismeten\" app already used since 2025 for COPD, heart failure and gestational diabetes; a first evaluation is planned for Q1 2027.",
+      "url": "https://www.icthealth.nl/nieuws/thuismonitoring-voor-patienten-met-hoge-bloeddruk-bij-saxenburgh" },
+    { "company": "Sectra", "place": "Portsmouth", "sector": "Imaging", "pillar": "innovation",
+      "signalType": "early_partnership", "strength": 2,
+      "title": "Portsmouth Hospitals and Sectra share neonatal intensive care point-of-care scans through the regional imaging system",
+      "summary": "Babies in intensive care at Queen Alexandra Hospital are the first to benefit: their point-of-care ultrasound images now flow into the Sectra imaging system shared by five trusts in the region.",
+      "url": "https://healthtechdigital.com/intensive-care-babies-first-to-benefit-from-new-way-of-sharing-point-of-care-scans/" },
+    { "company": "CERT Santé", "place": "Paris", "sector": "Regulatory", "pillar": "marche",
+      "signalType": "publication_preprint", "strength": 2,
+      "title": "France's CERT Santé warns of critical flaws in health software and slow vendor patches",
+      "summary": "According to the French digital health agency's survey, 74% of facilities faced vendors that were slow to fix flaws or refused to, and four major vendors had vulnerabilities tracked for over a year; CERT Santé handled 400 malicious incidents in 2025 (+22%). The Cyber Resilience Act's reporting obligations have applied since September 2026.",
+      "url": "https://buzz-esante.fr/logiciels-de-sante-le-cert-alerte-sur-des-failles-critiques-et-des-correctifs-qui-tardent/" },
+    { "company": "simHEART", "place": "Oberammergau", "sector": "Digital Health", "pillar": "naissances",
+      "signalType": "company_incorporation", "strength": 3,
+      "title": "simHEART founded to build simulated patient monitor software for emergency medicine training",
+      "summary": "Founded by Johannes Krammer and Kamil Beranek, the Bavarian startup simulates vital signs, ECG traces, arrhythmias and procedures such as defibrillation and cardioversion for simulation exercises.",
+      "url": "https://www.deutsche-startups.de/2026/12/08/5-neue-startups-kontier-ohoya-instadesk-simheart-polytender/" }
   ],
   "brefsIntl": [
-    {
-      "company": "ParetoHealth",
-      "place": "Philadelphia",
-      "sector": "Health insurance",
-      "pillar": "financement",
-      "signalType": "acquisition",
-      "strength": 5,
-      "title": "TPG and CPP Investments take a majority stake in ParetoHealth, valued at about $6.5B according to Bloomberg",
-      "summary": "Using a captive insurance model, the company pools the self-funded health benefits of more than 4,000 small and midsize employers (1.3 million covered lives, $8.4B in healthcare spend managed); Warburg Pincus stays invested and Great Hill Partners comes in, with closing expected in Q1 2027. A valuation comparable for B2B health insurtech.",
-      "url": "https://dealroom.co/news/179713-tpg-cpp-investments-buy-majority-of-paretohealth-in-reported-6-5b-deal/"
-    },
-    {
-      "company": "États américains",
-      "place": "United States",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "With no federal framework, US states are writing their own health AI rules, especially in mental health",
-      "summary": "Illinois bans AI for therapy, Nevada (AB 406) bans AI posing as a mental health provider, New York bans therapist chatbots for minors, and Washington requires a reminder every three hours (hourly for minors) that users are not talking to a human. A patchwork that raises the bar for European mental health start-ups entering the US.",
-      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/"
-    }
+    { "company": "Abridge", "place": "Pittsburgh", "sector": "Clinical AI", "pillar": "innovation",
+      "signalType": "early_partnership", "strength": 2,
+      "title": "Abridge adds voice dictation and its clinical Q&A assistant to its ambient scribe on the desktop",
+      "summary": "The new desktop experience supports Nuance PowerMic and Philips SpeechMike dictation microphones, Citrix virtual desktops and cited answers drawn from the chart and the literature; WVU Medicine and Duke Health are consolidating their tools on it. The ambient scribe is becoming a full voice platform, a model European players will have to follow.",
+      "url": "https://hitconsultant.net/2026/12/08/abridge-launches-desktop-experience-dictation-abridge-assistant-clinical-workflows/" }
   ],
   "word": {
-    "term": "EEHRxF",
-    "full": "European Electronic Health Record Exchange Format",
-    "fr": "European electronic health record exchange format",
-    "field": "Interoperability",
-    "definition": "The common format that the European Health Data Space imposes on patient record software, so that a patient summary, a prescription or a report can be read by any system, in any EU country.",
+    "term": "Telecare",
+    "full": "Telecare (Technology-Enabled Care)",
+    "fr": "Telecare (personal alarms and home sensors)",
+    "field": "Ageing in place",
+    "definition": "A set of personal alarms and home sensors for vulnerable people that, in case of a fall, prolonged inactivity or danger (smoke, gas, flood), automatically alert a relative or a 24/7 monitoring centre.",
     "parts": [
-      {
-        "label": "Priority categories",
-        "role": "five data types covered: patient summary, electronic prescription and dispensation, medical imaging and reports, laboratory and test results, hospital discharge reports"
-      },
-      {
-        "label": "HL7 FHIR specifications",
-        "role": "the technical language: European profiles built on FHIR (including the International Patient Summary, IPS) with machine-readable validation rules"
-      },
-      {
-        "label": "Harmonised software components",
-        "role": "the quality check: every EHR system must embed a European interoperability component and a logging component, tested in a national testing environment"
-      }
+      { "label": "Trigger", "role": "the button: pendant, watch or wristband with an SOS button, often with automatic fall detection" },
+      { "label": "Home sensors", "role": "the eyes: bed, door, motion, smoke or gas sensors, or AI-analysed cameras and lamps" },
+      { "label": "Monitoring centre", "role": "the response: operators available 24/7 who talk to the person, then call a relative, the doctor or emergency services" }
     ],
     "how": [
-      {
-        "n": "1",
-        "h": "Specify",
-        "t": "The Commission sets the technical specifications through implementing acts, due by March 26, 2027; consultations on the format and the testing environment are open until December 21 and 17, 2026."
-      },
-      {
-        "n": "2",
-        "h": "Integrate and test",
-        "t": "Vendors embed the two harmonised components in their systems and have them tested in the environment set up by each Member State, supported by software the Commission releases as open source."
-      },
-      {
-        "n": "3",
-        "h": "Exchange",
-        "t": "From March 2029 for patient summaries and e-prescriptions, then March 2031 for imaging, results and discharge reports, data flows between providers and countries, and patients can download or share it."
-      }
+      { "n": "1", "h": "Detect", "t": "The person presses their button, or a sensor picks up a fall, an unusual exit or prolonged immobility on its own." },
+      { "n": "2", "h": "Transmit", "t": "The home unit, connected to the mobile network, sends the alert to the monitoring centre and opens a two-way voice call through a loudspeaker." },
+      { "n": "3", "h": "Respond", "t": "The operator assesses the situation with the person, using their record (conditions, contacts), and triggers the right response: relative, doctor or emergency services." }
     ],
-    "why": "The EEHRxF turns interoperability from a commercial option into a legal obligation for every EHR vendor selling in the EU, on a known timeline (2027, 2029, 2031): guaranteed demand for specialists in standards, conformance testing and data conversion, as Founda Health's purchase of Firely shows. The VC risk is timing: specifications are still under consultation, implementation varies widely between countries, and smaller vendors may struggle to keep up, which favours consolidation.",
+    "why": "With an ageing population and a shortage of carers, telecare is shifting from a simple alarm button to medical remote monitoring: wristbands measuring heart rate and oxygen, AI fall detection with no action needed from the patient. Value is moving to platforms that connect these signals to clinicians, hence consolidation such as SiDLY's purchase of Comarch Telemedicine; for a VC, the key remains the payer (local authorities, insurers, national reimbursement), which varies widely across European countries.",
     "startups": [
-      {
-        "name": "UpHill",
-        "use": "Coordinates i2X, an €8M Digital Europe project (38 partners, 12 Member States) implementing and testing the EEHRxF in clinical systems; its care-pathway orchestration platform integrates with hospital patient records",
-        "place": "Lisbon, Portugal"
-      },
-      {
-        "name": "Sensotrend",
-        "use": "i2X partner; built with Kela a service letting Finns download their health data from the Kanta repository via a FHIR API, and converts diabetes device data into FHIR resources",
-        "place": "Tampere, Finland"
-      },
-      {
-        "name": "Founda Health",
-        "use": "Health data exchange network (about 1,000 providers, 10+ markets) buying FHIR specialist Firely, citing the EHDS and cross-border exchange among its drivers",
-        "place": "Amsterdam, Netherlands"
-      }
+      { "name": "SiDLY", "use": "Medical wristband with an SOS button and fall detection linked to a telecare centre; has just bought Comarch Telemedicine (more than 15,000 users).", "place": "Warsaw, Poland" },
+      { "name": "Nobi", "use": "Smart lamp that detects and prevents falls using optical sensors and AI, then alerts carers; €35M Series B co-led by Angelini Ventures and Nexus NeuroTech Ventures.", "place": "Antwerp, Belgium" },
+      { "name": "Kepler Vision Technologies", "use": "University of Amsterdam spin-off whose \"Kepler Night Nurse\" software uses computer vision to analyse residents' posture and alert staff to falls or distress; backed by ROM InWest.", "place": "Amsterdam, Netherlands" }
     ],
     "sources": [
-      {
-        "publisher": "Frontiers in Medicine",
-        "title": "Accelerating European electronic health record exchange format (EEHRxF) implementation across Europe: a policy perspective",
-        "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1648170/abstract"
-      },
-      {
-        "publisher": "ICT&health",
-        "title": "EU consultatie over technische EHDS-specificaties",
-        "url": "https://www.icthealth.nl/nieuws/eu-consultatie-over-technische-ehds-specificaties"
-      },
-      {
-        "publisher": "i2X",
-        "title": "Partners · i2X",
-        "url": "https://i2xhealth.eu/partners/"
-      },
-      {
-        "publisher": "FHIR Finland",
-        "title": "FHIR Demo 2025: Sensotrend",
-        "url": "https://fhir.fi/en/demo2025/sensotrend/"
-      }
+      { "publisher": "Which?", "title": "Telecare services explained - Which?", "url": "https://www.which.co.uk/later-life-care/home-care/technology-to-keep-you-safe/telecare-an4ul6z1bvnl" },
+      { "publisher": "Wikipedia", "title": "Telecare", "url": "https://en.wikipedia.org/wiki/Telecare" },
+      { "publisher": "Dealroom News", "title": "SiDLY buys Comarch's telemedicine arm, targets 1M patients", "url": "https://dealroom.co/news/180034-sidly-buys-comarch-s-telemedicine-arm-targets-1m-patients/" },
+      { "publisher": "Xtalks", "title": "Nobi Raises $37M in Series B Funding for AI-Driven Fall Detection Technology", "url": "https://xtalks.com/nobi-raises-37m-in-series-b-funding-for-ai-driven-fall-detection-technology-4079/" }
     ]
   }
 }
