@@ -16,12 +16,17 @@
  * ressemble à tout : c'est ce qui faisait remonter toujours les mêmes géants.
  *
  * « Aujourd'hui » : le véhicule peut investir maintenant (stade et preuves au niveau).
- * « À suivre »    : trop tôt pour le véhicule (stade ou preuves en dessous), bonne thèse :
+ * « À suivre »    : trop tôt pour le véhicule (stade, preuves ou taille de tour en dessous),
+ *                   bonne thèse :
  *                   même calcul sans le bloc « Stade & preuves ».
+ *   « Trop tôt » par le ticket (v3) : si le ticket MINIMUM du véhicule dépasse la moitié du
+ *   tour que la startup peut lever à son stade (dernier tour connu, ou taille typique du
+ *   stade), le fonds ne peut pas encore y entrer. Ex. : startup en seed (tour ≈ 2-3 M€),
+ *   fonds à tickets 5-15 M€ (des tickets de Série A/B) → « À suivre », pas « Aujourd'hui ».
  * Un même gestionnaire n'apparaît qu'une fois par liste (son meilleur véhicule), top 10.
  */
 
-export const FIT_VERSION = 2;
+export const FIT_VERSION = 3;
 
 /** Échelle des stades : 0 pré-amorçage … 6 coté. */
 export const STAGES = ['preseed', 'seed', 'serie-a', 'serie-b', 'serie-c', 'growth', 'listed'];
@@ -142,6 +147,24 @@ export function ticketFit(lastRoundAmount, vehicleTicket) {
   if (hi >= next * 0.1 && lo <= next * 0.5) return 100;
   const gap = hi < next * 0.1 ? (next * 0.1) / hi : lo / (next * 0.5);
   return gap <= 2 ? 60 : gap <= 4 ? 30 : 0;
+}
+
+/** Taille typique d'un tour par stade, en M€ (index de STAGES). */
+export const TYPICAL_ROUND = [0.5, 2, 10, 30, 60, 150, 300];
+
+/**
+ * Ticket trop gros pour le stade : le ticket minimum du véhicule dépasse la moitié du tour
+ * de la startup (le plus grand entre son dernier tour connu et la taille typique de son
+ * stade). Sans ticket connu, ou sans stade ni dernier tour, on ne conclut pas (false).
+ */
+export function ticketEarly(stage, lastRoundAmount, vehicleTicket) {
+  const tk = amounts(vehicleTicket);
+  if (!tk.length) return false;
+  const s = stageIndex(stage);
+  const r = amounts(lastRoundAmount);
+  const refs = [...(r.length ? [Math.max(...r)] : []), ...(s != null ? [TYPICAL_ROUND[s]] : [])];
+  if (!refs.length) return false;
+  return Math.min(...tk) > Math.max(...refs) * 0.5;
 }
 
 /** Levée < 18 mois : 100 ; < 36 : 60 ; plus ancienne : 30 ; inconnue : 50. */
@@ -270,7 +293,8 @@ export function computeFit(profile, inputs, theses, opts = {}) {
     const { penalty, competitors } = invested
       ? { penalty: 0, competitors: [] }
       : competitorPenalty(i.competitors, fund.portfolio, profile.name);
-    const early = st.early || ev.early;
+    const tkEarly = ticketEarly(stage, profile.lastRound?.amount, vehicle.ticket);
+    const early = st.early || ev.early || tkEarly;
     const keys = Object.keys(W).filter((k) => !(early && STAGE_BLOCK.includes(k)));
     const total = keys.reduce((n, k) => n + W[k], 0);
     const raw = keys.reduce((n, k) => n + W[k] * s[k], 0) / total;

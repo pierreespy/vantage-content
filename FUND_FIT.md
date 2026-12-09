@@ -36,6 +36,11 @@ node remember-startups.mjs --refit   # recalcule les fits avec les thèses à jo
 Si un gestionnaire n'a aucun véhicule santé confirmé, ne propose rien pour lui et signale-le
 dans le récap (Pierre décidera de le retirer de `funds/funds.json`).
 
+**`ticket` indispensable** (fit v3) : renseigne toujours la fourchette de ticket du véhicule
+(ex. `"5-15 M€"`). L'app classe une startup « À suivre » quand le ticket minimum du fonds
+dépasse la moitié du tour qu'elle peut lever à son stade (ex. une startup en seed, tour
+≈ 2-3 M€, est trop jeune pour un fonds qui met 5 M€ minimum : c'est un ticket de Série A/B).
+
 **`minEvidence` réaliste** : la plupart des fonds, même seed, n'entrent en MedTech qu'avec
 au moins un premier essai chez l'humain (1) ; mets 0 uniquement si le fonds affiche
 explicitement investir au stade préclinique (business angels, pré-amorçage). Dans le doute,

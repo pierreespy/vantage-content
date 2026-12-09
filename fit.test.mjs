@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { computeFit, stageIndex } from './fit.mjs';
+import { computeFit, stageIndex, ticketEarly } from './fit.mjs';
 import { mergeProfiles } from './remember-startups.mjs';
 
 const theses = {
@@ -88,4 +88,19 @@ test('v2 : jusqu à 10 fonds', () => {
   const f = computeFit({ name: 'X', stage: 'Seed', evidence: 2 },
     Object.keys(th).map((k, i) => ({ fund: k, criteria: { technology: 60 + i } })), th);
   assert.equal(f.today.length, 10);
+});
+
+test('v3 : ticket trop gros pour le stade', () => {
+  // seed à 2 M€, fonds à tickets 5-15 M€ : trop tôt
+  assert.equal(ticketEarly('Seed', '2 M€', '5-15 M€'), true);
+  // seed sans montant connu : taille typique 2 M€, même verdict
+  assert.equal(ticketEarly('Amorçage', null, '5-15 M€'), true);
+  // Série A à 12 M€ : un ticket de 5 M€ passe
+  assert.equal(ticketEarly('Série A', '12 M€', '5-15 M€'), false);
+  // ticket inconnu : on ne conclut pas
+  assert.equal(ticketEarly('Seed', '2 M€', null), false);
+  const th = { big: { name: 'Big Fund', vehicles: [{ name: 'BF I', stages: ['seed', 'serie-b'], ticket: '5-15 M€', minEvidence: 0 }] } };
+  const r = computeFit({ name: 'X', stage: 'Seed', evidence: 2, lastRound: { amount: '2 M€' } }, [inp('big', 'BF I', 90)], th);
+  assert.equal(r.today.length, 0);
+  assert.equal(r.watch.length, 1);
 });
