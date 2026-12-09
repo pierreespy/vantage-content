@@ -185,13 +185,22 @@ D. Attribution des champs = conséquence du filtre, PAS de la taille du titre :
    - `brefsEurope` (jusqu'à 10) = le meilleur du flux restant, rangé par `pillar`, couvrant au
      moins 3 des 4 rubriques, au plus ~1/3 en "financement". `brefsIntl` (≤3) = hors Europe,
      seulement ce qui pèse sur la MedTech européenne. QUALITÉ > QUANTITÉ, jamais de remplissage.
-   - FOCUS FRANCE (décision de Pierre, décembre 2026) : la France est le marché suivi en
-     priorité. Chaque brève porte `country` (code ISO : "FR", "DE", "CH"…) ; l'app affiche les
-     brèves `"FR"` dans une section « France » en tête du Journal. Vise 3 à 4 brèves françaises
-     dans `brefsEurope` (sources : Maddyness, Les Echos, Business Immo Santé, DM Experts, French
-     Tech, Bpifrance, HAS, ANSM, communiqués des pôles Medicen / Lyonbiopôle / Eurobiomed), en
-     plus des autres pays, sans jamais remplir avec une brève tiède. À intérêt égal, préfère
-     une société française pour le `lead`, la `milestone` et le `deal`.
+   - FOCUS FRANCE (décision de Pierre, décembre 2026, renforcée le 9 décembre) : la France
+     est le cœur du journal, le reste de l'Europe un complément. Chaque brève porte `country`
+     (code ISO : "FR", "DE", "CH"…) ; l'app affiche les brèves `"FR"` dans une section
+     « France » en tête du Journal.
+     · `brefsEurope` : vise 6 à 7 brèves françaises et 3 à 4 du reste de l'Europe (seulement
+       les plus fortes : grosse levée, marquage CE/FDA majeur, M&A, essai pivot).
+     · `lead`, `milestone` et `deal` : une société française PAR DÉFAUT ; ne prends un acteur
+       européen que si l'actualité française du jour est nettement plus faible.
+     · Ticker : au moins 4 entrées françaises sur 6.
+     · Cherche activement la France, pas seulement dans les wires anglophones : Maddyness,
+       Les Echos, L'Usine Nouvelle, Business Immo Santé, DM Experts, TICsanté, Hospimedia,
+       What's up doc, French Tech, Bpifrance, HAS (avis CNEDiMTS, forfait innovation, PECAN),
+       ANSM, communiqués des pôles Medicen / Lyonbiopôle / Eurobiomed / Alsace BioValley /
+       Atlanpole Biotherapies, des CHU et des SATT, i-Lab, French Tech 2030.
+     · Toujours QUALITÉ > QUANTITÉ : s'il n'y a que 4 brèves françaises solides, n'en mets que
+       4, jamais de brève tiède pour tenir le quota.
 
 E. AUTO-CONTRÔLE avant d'écrire. Pour CHAQUE item retenu, tu dois pouvoir répondre en une ligne :
    (a) Qui (société, labo, autorité, investisseur) ? (b) Quel fait précis (étape, essai,
@@ -242,7 +251,7 @@ RÈGLES ÉDITORIALES
 - deal : « le deal du jour décrypté » (round = type d'opération) — optionnel.
 - stage (sur lead, milestone et chaque brève, quand le round est connu) : un de
   "Pre-seed","Seed","Series A","Series B","Series C","Growth","IPO".
-- brefsEurope : JUSQU'À 10 (dont 3-4 françaises, `country: "FR"`), par rubrique. brefsIntl : JUSQU'À 3. Pas de remplissage.
+- brefsEurope : JUSQU'À 10 (viser 6-7 françaises `country: "FR"` + 3-4 reste de l'Europe), par rubrique. brefsIntl : JUSQU'À 3. Pas de remplissage.
 
 MOT DU JOUR (word)
 - UN terme MEDTECH (technologie de dispositif, chirurgie/robotique, diagnostic/imagerie,
@@ -364,7 +373,7 @@ SIGNAUX — `signalType` (sur lead + chaque brève) et `strength` (entier 1–5)
   "Biomatériaux", "Cardio", "Digital Health"… ; "Fonds" / "Réglementaire" pour un investisseur ou un
   régulateur (l'app les exclut du répertoire de startups).
 
-Comptes attendus : brefsEurope ≤ 10 (3-4 avec `country: "FR"`), chaque brève avec `country`, brefsIntl ≤ 3 (maximum, pas un minimum), ticker = 6,
+Comptes attendus : brefsEurope ≤ 10 (viser 6-7 avec `country: "FR"`, 3-4 autres pays européens), chaque brève avec `country`, brefsIntl ≤ 3 (maximum, pas un minimum), ticker = 6,
 milestone présent, deal optionnel,
 word.parts = 3, word.how = 3, word.startups = 3 à 4, word.sources = 2 à 4.
 

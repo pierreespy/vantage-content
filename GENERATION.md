@@ -131,8 +131,11 @@ mémo d'investissement). Règles, dans l'ordre :
      plutôt que gravé en dur. À remplir dès que le round est connu.
    - **Focus France** (décision de Pierre, décembre 2026) : champ `country` (code ISO) sur
      chaque brève ; les brèves `"FR"` de `brefsEurope` forment la section « France » en tête du
-     Journal (repli sur `place` pour les anciennes éditions). Viser 3-4 brèves françaises par
-     édition, dans chaque thème (MedTech, biotech, santé numérique), sans remplissage.
+     Journal (repli sur `place` pour les anciennes éditions). **Renforcé le 9 décembre 2026** :
+     gros focus France, un peu du reste de l'Europe. Viser 6-7 brèves françaises et 3-4 du
+     reste de l'Europe, une société française par défaut pour la une, l'avancée et le deal, et
+     au moins 4 entrées françaises sur 6 au ticker, dans chaque thème (MedTech, biotech, santé
+     numérique), sans remplissage (détail dans `DAILY_PROMPT.md`).
    - **Volume de brèves** (décision de Pierre, juillet 2026 — **remplace** le quota 5/3
      précédent) : **JUSQU'À 3 dans `brefsEurope` et JUSQU'À 3 dans `brefsIntl`** — un
      **maximum, pas un minimum**. QUALITÉ > QUANTITÉ : mieux vaut 1–2 signaux forts que 3
