@@ -2,6 +2,81 @@
   "generatedAt": "2026-12-10",
   "words": [
     {
+      "term": "Shadow AI",
+      "full": "Shadow AI",
+      "fr": "Unsanctioned AI",
+      "field": "Health AI governance",
+      "definition": "Clinicians' use of consumer AI tools (ChatGPT, Gemini…) without their organisation's approval or oversight, sometimes entering patient data into them.",
+      "parts": [
+        {
+          "label": "Consumer tool",
+          "role": "the unvalidated model"
+        },
+        {
+          "label": "Patient data",
+          "role": "what leaves the organisation"
+        },
+        {
+          "label": "No traceability",
+          "role": "the clinical and legal risk"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Workaround",
+          "t": "With no tool provided, a clinician asks a clinical question or has a record summarised in a consumer chatbot."
+        },
+        {
+          "n": "2",
+          "h": "Exposure",
+          "t": "The data entered leaves the organisation's perimeter without a contract or compliant hosting, and the answer is neither logged nor tied to a model version."
+        },
+        {
+          "n": "3",
+          "h": "Replacement",
+          "t": "The organisation responds by deploying a sanctioned assistant, ideally certified as a medical device and built into the patient record, removing the need for workarounds."
+        }
+      ],
+      "why": "Shadow AI is the best demand signal: when 86% of French healthcare managers say they use AI at work, banning it no longer works and hospitals must buy a safe alternative. That is the market for certified European clinical assistants (Class IIb, sovereign hosting, EHR integration), as shown by Freiburg University Hospital with Prof. Valmed and Docaposte Santé with PulseLife.",
+      "startups": [
+        {
+          "name": "PulseLife",
+          "use": "Class IIb-certified decision support assistant, on sovereign HDS hosting and built into Docaposte Santé's Maincare IC EHR",
+          "place": "Lyon, France"
+        },
+        {
+          "name": "Prof. Valmed",
+          "use": "Class IIb-certified decision support LLM, deployed at Freiburg University Hospital to replace unsanctioned use of consumer chatbots",
+          "place": "Langen, Germany"
+        },
+        {
+          "name": "Tandem Health",
+          "use": "AI assistant for clinicians offering \"Sovereign Health\": its open-source models hosted on Scaleway's European cloud",
+          "place": "Stockholm, Sweden"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "IBM",
+          "title": "What Is Shadow AI? | IBM",
+          "url": "https://www.ibm.com/think/topics/shadow-ai"
+        },
+        {
+          "publisher": "EUobserver",
+          "title": "Stressed doctors and swamped hospitals secretly using AI amid confusing EU rules, report finds",
+          "url": "https://euobserver.com/251126/stressed-doctors-and-swamped-hospitals-secretly-using-ai-amid-confusing-eu-rules-report-finds/"
+        },
+        {
+          "publisher": "E-HEALTH-COM",
+          "title": "» Wir wollen ein besseres Angebot machen «",
+          "url": "https://www.e-health-com.de/details-news/wir-wollen-ein-besseres-angebot-machen/"
+        }
+      ],
+      "date": "2026-12-10",
+      "dateLong": "Dec 10, 2026"
+    },
+    {
       "term": "Dual AAV",
       "full": "Dual adeno-associated virus vectors",
       "fr": "Dual AAV vectors",

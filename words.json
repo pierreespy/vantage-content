@@ -2,6 +2,81 @@
   "generatedAt": "2026-12-10",
   "words": [
     {
+      "term": "Shadow AI",
+      "full": "Shadow AI (IA fantôme)",
+      "fr": "IA fantôme",
+      "field": "Gouvernance de l'IA en santé",
+      "definition": "L'usage par des soignants d'outils d'IA grand public (ChatGPT, Gemini…) sans validation ni encadrement de leur établissement, parfois en y saisissant des données de patients.",
+      "parts": [
+        {
+          "label": "Outil grand public",
+          "role": "le modèle non validé"
+        },
+        {
+          "label": "Données patient",
+          "role": "ce qui sort de l'établissement"
+        },
+        {
+          "label": "Absence de traçabilité",
+          "role": "le risque clinique et juridique"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Contournement",
+          "t": "Faute d'outil fourni, un soignant pose une question clinique ou fait résumer un dossier dans un chatbot grand public."
+        },
+        {
+          "n": "2",
+          "h": "Exposition",
+          "t": "Les données saisies quittent le périmètre de l'établissement sans cadre contractuel ni hébergement conforme, et la réponse n'est ni tracée ni rattachée à une version du modèle."
+        },
+        {
+          "n": "3",
+          "h": "Substitution",
+          "t": "L'établissement répond en déployant un assistant encadré, idéalement certifié dispositif médical et intégré au dossier patient, qui supprime le besoin de contourner."
+        }
+      ],
+      "why": "L'IA fantôme est le meilleur indicateur de demande : quand 86 % des cadres de santé français déclarent utiliser l'IA au travail, interdire ne suffit plus et les hôpitaux doivent acheter une alternative sûre. C'est le marché des assistants cliniques certifiés européens (classe IIb, hébergement souverain, intégration au DPI), comme l'illustrent le CHU de Fribourg avec Prof. Valmed et Docaposte Santé avec PulseLife.",
+      "startups": [
+        {
+          "name": "PulseLife",
+          "use": "Assistant d'aide à la décision certifié classe IIb, hébergé en HDS souverain et intégré au DPI Maincare IC de Docaposte Santé",
+          "place": "Lyon, France"
+        },
+        {
+          "name": "Prof. Valmed",
+          "use": "LLM d'aide à la décision certifié classe IIb, déployé au CHU de Fribourg pour remplacer l'usage non encadré des chatbots grand public",
+          "place": "Langen, Allemagne"
+        },
+        {
+          "name": "Tandem Health",
+          "use": "Assistant IA pour cliniciens proposant « Sovereign Health » : ses modèles open source hébergés sur le cloud européen de Scaleway",
+          "place": "Stockholm, Suède"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "IBM",
+          "title": "What Is Shadow AI? | IBM",
+          "url": "https://www.ibm.com/think/topics/shadow-ai"
+        },
+        {
+          "publisher": "EUobserver",
+          "title": "Stressed doctors and swamped hospitals secretly using AI amid confusing EU rules, report finds",
+          "url": "https://euobserver.com/251126/stressed-doctors-and-swamped-hospitals-secretly-using-ai-amid-confusing-eu-rules-report-finds/"
+        },
+        {
+          "publisher": "E-HEALTH-COM",
+          "title": "» Wir wollen ein besseres Angebot machen «",
+          "url": "https://www.e-health-com.de/details-news/wir-wollen-ein-besseres-angebot-machen/"
+        }
+      ],
+      "date": "2026-12-10",
+      "dateLong": "10 déc. 2026"
+    },
+    {
       "term": "Dual AAV",
       "full": "Dual adeno-associated virus vectors",
       "fr": "Double vecteur AAV",
