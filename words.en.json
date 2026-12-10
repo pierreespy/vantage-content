@@ -1,6 +1,91 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "words": [
+    {
+      "term": "Myoelectric Prosthesis",
+      "full": "Myoelectric Prosthesis",
+      "fr": "Prosthesis controlled by the muscles' electrical signals",
+      "field": "Neurotech & prosthetics",
+      "definition": "A prosthesis, often a hand or arm, that picks up the small electrical activity of the remaining muscles when the person \"thinks\" a movement, and turns it into commands for the artificial hand's motors.",
+      "parts": [
+        {
+          "label": "Electrodes",
+          "role": "pick up the electromyographic (EMG) signal, on the skin surface or, more recently, implanted in the muscle"
+        },
+        {
+          "label": "Decoder",
+          "role": "filters the signal, extracts its features and recognizes the intended gesture (pattern recognition)"
+        },
+        {
+          "label": "Motorized hand",
+          "role": "executes the commanded grip, opening or wrist rotation"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Contraction",
+          "t": "The person contracts residual-limb muscles as if moving the lost hand; these muscles produce an EMG signal."
+        },
+        {
+          "n": "2",
+          "h": "Classification",
+          "t": "The signal is cleaned, then an algorithm recognizes the pattern matching a specific gesture, after a training phase with the user."
+        },
+        {
+          "n": "3",
+          "h": "Execution",
+          "t": "The controller sends the command to the motors; quality depends on electrode placement, muscle fatigue and crosstalk between muscles."
+        }
+      ],
+      "why": "Bionic hands are advancing faster than the way they are controlled: surface electrodes read only 3 or 4 sites, and many users abandon their prosthesis. Value is shifting toward implanted interfaces (intramuscular electrodes, nerve-muscle connections) that give a richer, more stable signal; prosthetics makers such as Ottobock are investing early, outlining natural industrial exits for startups in the segment.",
+      "startups": [
+        {
+          "name": "Blue Arbor Technologies",
+          "use": "RESTORE system of electrodes implanted in muscle and in nerve-muscle connections, in a feasibility study at MedUni Vienna with Ottobock",
+          "place": "Ann Arbor (United States)"
+        },
+        {
+          "name": "Phantom Neuro",
+          "use": "Under-the-skin implanted interface that reads muscle signals to control the prosthesis; Breakthrough Device designation, $19M Series A led by Ottobock",
+          "place": "Austin (United States)"
+        },
+        {
+          "name": "Open Bionics",
+          "use": "3D-printed myoelectric bionic arms Hero PRO and Hero RGD, launched in 2025",
+          "place": "Bristol (United Kingdom)"
+        },
+        {
+          "name": "COVVI",
+          "use": "Nexus myoelectric bionic hand, with gestures that can be added remotely",
+          "place": "Leeds (United Kingdom)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sensors (PMC)",
+          "title": "Real-Time EMG Based Pattern Recognition Control for Hand Prostheses: A Review on Existing Methods, Challenges and Future Implementation",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6832440/"
+        },
+        {
+          "publisher": "PR Newswire (Ottobock)",
+          "title": "Implanted electrodes are set to open new avenues in prosthetic control",
+          "url": "https://www.prnewswire.com/news-releases/implanted-electrodes-are-set-to-open-new-avenues-in-prosthetic-control-302961607.html"
+        },
+        {
+          "publisher": "MassDevice",
+          "title": "Phantom Neuro raises $19M Series A for neural interface",
+          "url": "https://www.massdevice.com/phantom-neuro-raises-19m-series-a-for-neural-interface/"
+        },
+        {
+          "publisher": "Open Bionics",
+          "title": "Open Bionics Sets New Benchmark with Launch of Hero RGD and Hero PRO",
+          "url": "https://openbionics.com/open-bionics-sets-new-benchmark-with-launch-of-hero-rgd-and-hero-pro/"
+        }
+      ],
+      "date": "2026-12-10",
+      "dateLong": "Dec 10, 2026"
+    },
     {
       "term": "Bioprinting",
       "full": "3D Bioprinting",
