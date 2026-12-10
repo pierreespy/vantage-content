@@ -2,6 +2,91 @@
   "generatedAt": "2026-12-10",
   "words": [
     {
+      "term": "Dual AAV",
+      "full": "Dual adeno-associated virus vectors",
+      "fr": "Dual AAV vectors",
+      "field": "Gene therapy",
+      "definition": "A technique that splits a gene too large to fit inside a single AAV virus (whose capacity is about 5 kb) into two halves, each carried by its own vector, with the cell then stitching the pieces back together to produce the full-length protein.",
+      "parts": [
+        {
+          "label": "5′ vector",
+          "role": "carries the first half of the gene, with the promoter and a junction signal"
+        },
+        {
+          "label": "3′ vector",
+          "role": "carries the second half and the matching junction signal"
+        },
+        {
+          "label": "Reassembly mechanism",
+          "role": "the step that joins the two halves inside the cell: DNA recombination, RNA splicing, or an intein acting on the protein"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Split",
+          "t": "The therapeutic gene (6 to 7 kb for MYO7A or ABCA4) is divided into two cassettes small enough for AAV, with either an overlapping sequence, splicing signals, or half an intein at the ends."
+        },
+        {
+          "n": "2",
+          "h": "Co-infect",
+          "t": "Both vectors are injected together into the target tissue (under the retina, into the cochlea, into muscle); a single cell must receive both for reconstitution to happen."
+        },
+        {
+          "n": "3",
+          "h": "Reassemble",
+          "t": "Inside the cell the AAV genomes concatemerise, then splicing or homologous recombination rebuilds the full-length RNA; the protein-based variant uses an intein that welds the two half-proteins together after translation."
+        }
+      ],
+      "why": "AAV's 5 kb ceiling had so far ruled out diseases with large genes that are otherwise well characterised — Usher, Stargardt, OTOF-related deafness, dysferlinopathies. The first positive clinical data move this technical bottleneck from a preclinical bet to a financeable asset: for an investor it is a platform reusable indication after indication, with orphan diseases, short trials on functional endpoints and documented pharma interest.",
+      "startups": [
+        {
+          "name": "AAVantgarde Bio",
+          "use": "Dual-AAV recombination for MYO7A (Usher 1B): clinical proof of concept announced on 9 December 2026 in 12 patients; a second programme, AAVB-039, targets ABCA4 (Stargardt)",
+          "place": "Milan, Italy"
+        },
+        {
+          "name": "SpliceBio",
+          "use": "Dual AAV8 vectors with protein splicing (intein) to rebuild ABCA4: SB-007 in the Phase 1/2 ASTRA trial in Stargardt disease, dose-expansion part started in 2026",
+          "place": "Barcelona, Spain"
+        },
+        {
+          "name": "Sensorion",
+          "use": "SENS-501, dual AAV vectors carrying the two halves of the OTOF gene, in the Phase 1/2 Audiogene trial in profoundly deaf children aged 6 to 31 months (Necker hospital, AUDINNOVE consortium)",
+          "place": "Montpellier, France"
+        },
+        {
+          "name": "Kinea Bio",
+          "use": "KNA-155, a split-intein dual-AAV therapy for the dysferlin gene (LGMD R2): preclinical data published in Science Translational Medicine in October 2026, IND-enabling work funded by the Jain Foundation",
+          "place": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EMBO Molecular Medicine",
+          "title": "Effective delivery of large genes to the retina by dual AAV vectors",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3927955/"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "AAVantgarde Reports Clinical PoC for Dual-AAV Gene Therapy AAVB-081 in Usher Syndrome Type 1B",
+          "url": "https://www.biospace.com/press-releases/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years"
+        },
+        {
+          "publisher": "SpliceBio",
+          "title": "SpliceBio Initiates Dose-Expansion Portion of Phase 1/2 ASTRA Clinical Trial for SB-007",
+          "url": "https://splice.bio/splicebio-initiates-dose-expansion-portion-of-phase-1-2-astra-for-sb-007/"
+        },
+        {
+          "publisher": "Institut Pasteur",
+          "title": "Audiogene: first clinical trial in France of a gene therapy to treat hearing loss in children",
+          "url": "https://www.pasteur.fr/en/press-area/press-documents/audiogene-first-clinical-trial-france-gene-therapy-treat-hearing-loss-children"
+        }
+      ],
+      "date": "2026-12-10",
+      "dateLong": "Dec 10, 2026"
+    },
+    {
       "term": "Myoelectric Prosthesis",
       "full": "Myoelectric Prosthesis",
       "fr": "Prosthesis controlled by the muscles' electrical signals",

@@ -1,115 +1,249 @@
 {
-  "dateLong": "Dec 9, 2026",
+  "dateLong": "Dec 10, 2026",
   "ticker": [
-    { "company": "CELLBRICKS", "amount": "€7M", "kind": "lev" },
-    { "company": "NEUMIRNA", "amount": "Publication", "kind": "tech" },
-    { "company": "GENSIGHT", "amount": "FDA ✓", "kind": "reg" },
-    { "company": "DYNATRIX", "amount": "Leibniz Award", "kind": "new" },
-    { "company": "OCULIS", "amount": "$50M", "kind": "lev" },
-    { "company": "IMMUNIC", "amount": "Ph3 ✗", "kind": "tech" }
+    {
+      "company": "INVENTIVA",
+      "amount": "Ph3 delayed",
+      "kind": "tech"
+    },
+    {
+      "company": "IPSEN",
+      "amount": "Ph3 ✓",
+      "kind": "tech"
+    },
+    {
+      "company": "SANOFI",
+      "amount": "61 projects",
+      "kind": "tech"
+    },
+    {
+      "company": "TRANSGENE",
+      "amount": "Ph2 H1 2027",
+      "kind": "tech"
+    },
+    {
+      "company": "AAVANTGARDE",
+      "amount": "PoC ✓",
+      "kind": "tech"
+    },
+    {
+      "company": "ENARA BIO",
+      "amount": "$117M",
+      "kind": "lev"
+    }
   ],
   "lead": {
-    "kicker": "Preclinical · Regenerative medicine",
-    "title": "Cellbricks raises another €7M after bioprinted tissue implants show blood flow in large animals",
-    "deck": "The Berlin biotech, spun out of TU Berlin in 2016, announced on December 8 roughly €7M in additional funding, split between equity (including Hesse's public investor BMH) and non-dilutive grants, bringing its total funding to about €25M. In a large-animal pilot study, its fat-tissue implants, bioprinted from the recipient's own cells harvested by liposuction, survived, matured into fat cells and showed blood flow reaching the core on MRI at six weeks, with no inflammatory reaction. The target is breast reconstruction after lumpectomy (CBX-101), with a Phase 1/2a under discussion with the FDA, an IND planned for mid-2028 and a Series A in 2027: the entry window for investors.",
-    "company": "Cellbricks Therapeutics",
-    "stage": "Seed",
-    "sector": "Cell therapy",
+    "kicker": "Clinical proof of concept · Gene therapy",
+    "title": "AAVantgarde delivers clinical proof of concept for its dual-AAV gene therapy in Usher syndrome type 1B",
+    "deck": "The Milan-based biotech, a spin-off of TIGEM (Fondazione Telethon), presented LUCE-1 data on 9 December: in this Phase 1/2 trial of AAVB-081 in 15 adults with retinitis pigmentosa caused by MYO7A mutations, 7 of the 12 patients in the low- and mid-dose groups gained at least 5 letters of best-corrected visual acuity and 4 gained at least 10 letters, sustained for up to two years, with no serious adverse events and no dose-limiting toxicity. It is the first human evidence that a gene too large for a single AAV vector can be delivered to the retina by splitting it in two, opening up a whole class of genetic diseases so far out of reach (Stargardt, other forms of Usher).",
+    "company": "AAVantgarde Bio",
+    "stage": "Series A",
+    "sector": "Gene therapy",
     "pillar": "innovation",
-    "signalType": "funding_round",
-    "strength": 3,
-    "url": "https://european-biotechnology.com/latest-news/cellbricks-secures-e7m-more-as-printed-tissue-implants-show-blood-flow-in-animal-study/"
+    "signalType": "clinical_update",
+    "strength": 4,
+    "url": "https://www.biospace.com/press-releases/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years"
   },
   "milestone": {
-    "company": "Neumirna Therapeutics",
-    "milestone": "Publication",
-    "title": "Neumirna publishes preclinical data on NMT.001, its anti-miR-134 for drug-resistant epilepsy, in Molecular Therapy",
-    "summary": "The Copenhagen biotech is developing NMT.001, an antisense oligonucleotide that blocks microRNA-134, which drives neuronal hyperexcitability. In mice, a single dose cut seizure frequency by 89% on average, with 67% of animals seizure-free at two months and an effect that persisted after the drug stopped engaging its target (55 days); in non-human primates it remained active in the brain for at least six months.",
-    "why": "The data, generated with FutureNeuro and RCSI in Dublin, point to an effect on the disease process rather than just on seizures, in an indication where up to a third of patients do not respond to anti-seizure drugs. Backed by a €20M Series A (2025) and up to €12.5M from the EIC Accelerator, the company is targeting first-in-human trials in 2027.",
-    "place": "Copenhagen",
-    "sector": "RNA",
-    "signalType": "publication_preprint",
-    "url": "https://pharmatimes.com/news/single-dose-rna-therapy-shows-durable-seizure-reduction/"
+    "company": "Mosaic Therapeutics",
+    "milestone": "FDA IND",
+    "title": "Mosaic Therapeutics wins FDA clearance to test its MDM2 antagonist ASTX295 in myelofibrosis",
+    "summary": "The Wellcome Sanger Institute spin-off (Cambridge) received IND clearance on 9 December for a Phase 1b combining ASTX295, an oral MDM2 antagonist that reactivates the p53 tumour suppressor, with ruxolitinib in TP53 wild-type myelofibrosis patients with a suboptimal response to ruxolitinib alone; enrolment is due to start in the first half of 2027. The molecule, in-licensed from Astex in 2025, has already been tested in more than 100 patients with advanced solid tumours.",
+    "why": "Its short half-life, designed to activate p53 in pulses, aims to sidestep the blood toxicity that held back other MDM2 inhibitors. For a company backed by Syncona and Cambridge Innovation Capital (a $28M Series A in 2023), moving an in-licensed asset into a US combination trial is exactly the kind of catalyst that precedes a new round.",
+    "place": "Cambridge",
+    "sector": "Oncology",
+    "signalType": "regulatory_milestone",
+    "url": "https://www.biospace.com/press-releases/mosaic-therapeutics-announces-fda-ind-clearance-for-astx295-a-highly-differentiated-mdm2-antagonist-in-myelofibrosis"
   },
   "deal": {
-    "company": "Oculis",
-    "amount": "$50M",
-    "round": "Direct placement (ATM)",
-    "thesis": "Specialist investor TCGX (Chen Yu) is buying 5.4 million shares at $9.25, a slight premium to market but less than half what investors paid a year ago ($20.25): a bet on the Swiss biotech's pivot to neuro-ophthalmology after the DIAMOND failure, with privosegtor in optic neuritis, NAION and acute multiple sclerosis relapses (IND cleared in November). The proceeds fund the pivotal programs into 2030.",
-    "sector": "Neuroscience",
-    "url": "https://european-biotechnology.com/latest-news/oculis-raises-50-million-from-tcgx-to-fund-its-push-into-neurology/"
+    "company": "Enara Bio",
+    "amount": "$117M",
+    "round": "Series C",
+    "thesis": "The Oxford biotech is raising $117M (€108M), more than the roughly $75M it had raised in total until now, in a round co-led by two newcomers, Novartis Venture Fund and Schroders Capital, with British Business Bank, Angelini Ventures, KB Investment and LG Technology Ventures, alongside RA Capital, Samsara, Pfizer Ventures, M Ventures and SV Health. The bet: the \"dark genome\", those non-coding regions where Enara finds antigens specific to tumours; its bispecific T-cell engager ENA101 targets DARKFOX, a peptide encoded by an alternative open reading frame within the FOXM1 gene, with an IND filed this quarter and a first patient in early 2027 (squamous lung, triple-negative breast and head and neck cancers), in HLA-A*03:01-positive patients only.",
+    "sector": "Oncology",
+    "url": "https://www.biospace.com/press-releases/enara-bio-announces-117-million-series-c-financing-to-advance-first-in-class-darkfox-targeting-bispecific-t-cell-engager-into-clinical-development"
   },
   "brefsEurope": [
-    { "company": "PulseSight Therapeutics", "place": "Paris", "sector": "Gene therapy", "pillar": "financement",
-      "signalType": "grant_award", "strength": 3, "stage": "Series A",
-      "title": "PulseSight wins €2.04M from France 2030 for the Phase 2 of its non-viral gene therapy for geographic atrophy",
-      "summary": "The non-dilutive grant comes from the \"Biotherapies and Bioproduction of Innovative Therapies\" call run by Bpifrance and will fund the Phase 2 of PST-611, a plasmid encoding human transferrin delivered by electro-transfection into the ciliary muscle to restore iron balance in the retina, as well as final optimization of the delivery device. Phase 1 showed safety and tolerability; backers include Pureos Bioventures, ND Capital and Korea Investment Partners.",
-      "url": "https://www.biospace.com/press-releases/pulsesight-announces-eur-2-04-million-funding-from-french-government-to-advance-pst-611-clinical-studies-and-complete-development-of-its-innovative-electro-transfection-ocular-delivery-technology" },
-    { "company": "AIS Biotech", "place": "Grenoble", "sector": "Infectious diseases", "pillar": "naissances",
-      "signalType": "grant_award", "strength": 3,
-      "title": "AIS Biotech, a Grenoble startup founded in 2023, receives €2M from France 2030 for its GlycoFlu anti-flu nasal spray",
-      "summary": "Selected under the \"emerging infectious diseases\" call run by Bpifrance, the company led by Aurélie Juhem develops sugar-based decoys that trap viruses; GlycoFlu has shown preclinical efficacy against several flu strains, including avian H5N1. The grant funds industrialization and the batches needed for regulatory toxicology and then clinical trials.",
-      "url": "https://www.lyoncapitale.fr/actualite/isere-lentreprise-grenobloise-ais-biotech-laureate-de-france-2030" },
-    { "company": "DyNAtrix", "place": "Dresden", "sector": "Research tools", "pillar": "naissances",
-      "signalType": "grant_award", "strength": 3,
-      "title": "DyNAtrix, a spin-off project from Leibniz-IPF Dresden, wins the 2027 Leibniz Start-up Award with an animal-free DNA matrix",
-      "summary": "The €50,000 prize rewards a fully synthetic 3D culture platform for organoids whose interchangeable DNA building blocks let users tune elasticity: an alternative to animal-derived Matrigel. The team includes Krishna Gupta (future CEO), Elisha Krieg (scientific strategy), Yu-Hsuan Peng and Syuan-Ku Hsiao.",
-      "url": "http://www.bionity.com/en/news/1190510/2027-leibniz-start-up-award-a-modular-system-for-cell-research.html" },
-    { "company": "GenSight Biologics", "place": "Paris", "sector": "Gene therapy", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 3,
-      "title": "GenSight gets positive FDA feedback on its LUMEVOQ comparability plan, a prerequisite for the Phase 3 RECOVER trial",
-      "summary": "The FDA endorsed, with detailed guidance, the plan meant to show that the new GMP batch of its gene therapy made at Catalent is comparable to earlier batches; the work should be completed in Q2 2027. A Type D meeting on December 15 will refine the RECOVER design, with the trial start still targeted for the second half of 2027.",
-      "url": "https://www.biospace.com/press-releases/gensight-biologics-provides-december-2026-business-updates" },
-    { "company": "Immunic", "place": "Gräfelfing", "sector": "Neuroscience", "pillar": "innovation",
-      "signalType": "clinical_update", "strength": 4,
-      "title": "Immunic drops vidofludimus in relapsing MS after both ENSURE Phase 3 trials fail; shares plunge over 80%",
-      "summary": "Across more than 2,200 patients, the reduction in relapse risk (12% and 13%) was not significant, and the Phase 2 CALLIPER trial in primary progressive MS also missed its primary endpoint. With $132M in cash, the German-American biotech is reviewing its strategy, including the future of PROTECT-MS and its Nurr1 platform: a comparable on the risk of large MS trials.",
-      "url": "https://european-biotechnology.com/latest-news/immunic-shares-plunge-over-80-after-two-pivotal-ms-trials-fail/" },
-    { "company": "InnoMedica", "place": "Zug", "sector": "Neuroscience", "pillar": "financement",
-      "signalType": "funding_round", "strength": 2,
-      "title": "InnoMedica raises CHF 4.69M from 238 shareholders ahead of the LIBRA trial of Talineuren in Parkinson's disease",
-      "summary": "The Zug biotech pairs the GM1 ganglioside with its liposomal nanoparticles to carry it across the blood-brain barrier and target disease progression. Supplementary documents have been filed with Swissmedic and clinical batch production began on November 30 in Marly, with a first patient targeted for January 2027, subject to approval.",
-      "url": "https://startupticker.ch/en/news/innomedica-raises-chf-4-69-million-ahead-of-talineuren-clinical-trial" }
+    {
+      "company": "Inventiva",
+      "place": "Daix",
+      "country": "FR",
+      "sector": "Hepatology",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 3,
+      "title": "Inventiva delays its Phase 3 results for lanifibranor in MASH as biopsy reads are judged uninterpretable",
+      "summary": "The Burgundy-based biotech said late on 8 December that the liver histology reads from NATiV3 (1,009 F2/F3 patients treated for 72 weeks) \"cannot be reliably interpreted\"; it will consult the FDA, under lanifibranor's Breakthrough Therapy designation, on a re-read of the slides and will only give a new timeline in the first quarter of 2027. The ADR fell 82.5% in pre-market trading on 9 December; cash funds operations through the end of June 2027, while one warrant tranche is conditional on positive results before 15 June 2027.",
+      "url": "https://www.biospace.com/press-releases/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash"
+    },
+    {
+      "company": "Ipsen",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Neuroscience",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 4,
+      "title": "Ipsen details the Phase 3 BEOND trials of Dysport in migraine: a clear win in chronic, a narrower one in episodic",
+      "summary": "In chronic migraine (C-BEOND), both botulinum toxin doses cut monthly migraine days by 2.1 and 2.5 more than placebo at 24 weeks; in the episodic form (E-BEOND), only the 424-unit dose met the primary endpoint (p=0.04) while the 255-unit dose failed, a more nuanced result than July's announcement. Filings are under way, with decisions expected in the second half of 2027; the data will be presented at the European Headache Congress in Berlin on 12 December.",
+      "url": "https://www.stocktitan.net/news/IPSEY/late-breaking-phase-iii-beond-data-at-ehc-demonstrate-dysport-6cwtlyfj8a1c.html"
+    },
+    {
+      "company": "Sanofi",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Immunology",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Sanofi narrows R&D to immunology, rare diseases and vaccines and targets 50% external innovation",
+      "summary": "On 9 December the group laid out a strategy that concentrates about 80% of pipeline investment on three areas, cuts the clinical portfolio from 77 to 61 projects in 2026, shifts resources from late-stage programmes toward early research and AI, and sets a 50/50 split between internal and external innovation, with renewed focus on China. The Regeneron alliance expands to four early immunology programmes; the debt-financed Insmed acquisition should close in the first half of 2027: a more active licence buyer for European biotechs.",
+      "url": "https://www.biospace.com/press-releases/press-release-sanofi-announces-focused-strategy-to-deliver-profitable-long-term-growth"
+    },
+    {
+      "company": "Transgene",
+      "place": "Strasbourg",
+      "country": "FR",
+      "sector": "Vaccines",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Transgene pushes the first Phase 2 immunogenicity data for its individualised vaccine TG4050 to H1 2027",
+      "summary": "The Alsace biotech is analysing T-cell responses against the targeted neoantigens in treated patients and in the control arm of the randomised part of its trial in resected head and neck cancer, with exploratory tumour profiling; the data, initially expected in the second half of 2026, will be presented at an international congress in the first half of 2027. The primary endpoint, two-year disease-free survival, remains slated for the first quarter of 2028.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417960/0/en/transgene-is-conducting-the-preliminary-immunogenicity-analysis-from-the-randomized-phase-2-trial-of-tg4050-for-presentation-in-h1-2027.html"
+    },
+    {
+      "company": "Néovacs",
+      "place": "Suresnes",
+      "country": "FR",
+      "sector": "Neuroscience",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 4,
+      "title": "PXT3003, Néovacs' ex-Pharnext asset, wins the world's first marketing approval in Charcot-Marie-Tooth type 1A, in China",
+      "summary": "China's NMPA approved the product, originally developed by Pharnext and commercialised in Greater China by Tasly through a joint venture, on the basis of a Chinese Phase 3 published in iScience; it is the first drug approved in this rare inherited neuropathy. Néovacs, which in August transferred the intellectual property outside China to a US biopharma for variable compensation over seven years potentially worth more than €25M, sees the value of those assets validated by a regulator.",
+      "url": "https://www.financialcontent.com/article/actus-2026-12-8-neovacs-une-autorisation-de-mise-sur-le-march-en-chine-renforce-la-valeur-des-actifs-de-novacs"
+    },
+    {
+      "company": "Medincell",
+      "place": "Montpellier",
+      "country": "FR",
+      "sector": "Biotech",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "Medincell crosses into royalty territory: €7.1M collected over the half-year (+68%) and a second product launched in the US",
+      "summary": "In half-year accounts published on 9 December (April-September 2026), the Montpellier-area company reported €7.1M of royalties against €4.2M a year earlier, driven by UZEDY® ($225M of US sales over nine months for Teva, which raised its full-year guidance to $290-310M), on revenue down to €10.1M and a net loss narrowed to €14.4M. WELTRUZA™ (injectable olanzapine), approved by the FDA on 8 October and launched by Teva, triggers a $4M milestone; cash stands at €73.9M after a €41.8M non-dilutive refinancing.",
+      "url": "https://www.webdisclosure.fr/press-release/medincell-epa-medcl-informations-privilegiees-communique-sur-comptes-resultats-9A4cE2ronGZ"
+    },
+    {
+      "company": "Pheno Therapeutics",
+      "place": "Edinburgh",
+      "country": "GB",
+      "sector": "Neuroscience",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 4,
+      "stage": "Series A",
+      "title": "Pheno Therapeutics closes a first $24M tranche of Series A to repair myelin in multiple sclerosis",
+      "summary": "The University of Edinburgh spin-off, co-founded by Advent Life Sciences, gathered £18M from LifeArc Ventures and Advent in a round that remains open: enough to complete the healthy-volunteer Phase 1 of PTD802, an oral GPR17 antagonist licensed from UCB (FDA IND cleared in June 2026), with first data in the second half of 2027, and the IND-enabling studies of PTD939 in ALS. The full Series A is meant to fund a proof-of-concept study in acute optic neuritis.",
+      "url": "https://european-biotechnology.com/latest-news/pheno-raises-24m-as-race-to-develop-myelin-repair-drugs-gathers-pace/"
+    },
+    {
+      "company": "TME Pharma",
+      "place": "Berlin",
+      "country": "DE",
+      "sector": "Oncology",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Japan's TMS incorporates Glorna Therapeutics to restart TME Pharma's NOX-A12 in glioblastoma",
+      "summary": "A key step in the exclusivity agreement signed on 29 October ahead of a licence, the subsidiary is now incorporated and TME Pharma (Euronext Growth Paris) has received a €150,000 exclusivity payment. NOX-A12 (olaptesed pegol), tested in the GLORIA trial in newly diagnosed glioblastoma, holds an FDA Fast Track designation and a randomised Phase 2 design cleared by both the FDA and Germany's BfArM.",
+      "url": "https://www.biospace.com/press-releases/tms-co-ltd-establishes-glorna-therapeutics-as-next-step-towards-nox-a12-restart"
+    }
   ],
-  "brefsIntl": [
-    { "company": "Epana", "place": "San Francisco", "sector": "Immunology", "pillar": "financement",
-      "signalType": "funding_round", "strength": 4,
-      "title": "Epana emerges from stealth with $118M for precision autoimmune medicines, with Eli Lilly in the round",
-      "summary": "The oversubscribed round is led by Dimension Capital, Perceptive Advisors and Hummingbird Ventures, with BVF Partners and Eli Lilly; the company builds on GAIA, a foundation model of human immunity trained on thousands of patient samples spanning more than 120 diseases. A comparable for European AI platforms in immunology.",
-      "url": "https://www.epana.bio/news/epana-launches-with-118-million" },
-    { "company": "Chai Discovery", "place": "San Francisco", "sector": "AI drug discovery", "pillar": "marche",
-      "signalType": "early_partnership", "strength": 3,
-      "title": "Chai Discovery signs with Gilead to deploy its Chai-3 molecular design model across early research",
-      "summary": "After a successful wet-lab evaluation, Gilead will apply Chai's platform across its early R&D programs; financial terms were not disclosed. Chai reports high-affinity binders, some picomolar, designed against a broad range of targets: a direct comparable for European AI protein design players.",
-      "url": "https://www.biospace.com/press-releases/chai-discovery-announces-partnership-with-gilead-to-bring-ai-enabled-drug-design-across-its-research-portfolio" }
-  ],
+  "brefsIntl": [],
   "word": {
-    "term": "Bioprinting",
-    "full": "3D Bioprinting",
-    "fr": "3D bioprinting",
-    "field": "Regenerative medicine & tissue engineering",
-    "definition": "Layer-by-layer 3D printing of living cells embedded in a \"bioink\" (a hydrogel) to build tissues with a controlled architecture, meant for implantation or for use as test models.",
+    "term": "Dual AAV",
+    "full": "Dual adeno-associated virus vectors",
+    "fr": "Dual AAV vectors",
+    "field": "Gene therapy",
+    "definition": "A technique that splits a gene too large to fit inside a single AAV virus (whose capacity is about 5 kb) into two halves, each carried by its own vector, with the cell then stitching the pieces back together to produce the full-length protein.",
     "parts": [
-      { "label": "Bioink", "role": "the hydrogel that encapsulates the cells and governs both structural stability and cell survival" },
-      { "label": "Cells", "role": "the living material, often taken from the patient to avoid rejection" },
-      { "label": "Printing technique", "role": "extrusion, inkjet or laser, which deposits the bioink following a digital design" }
+      {
+        "label": "5′ vector",
+        "role": "carries the first half of the gene, with the promoter and a junction signal"
+      },
+      {
+        "label": "3′ vector",
+        "role": "carries the second half and the matching junction signal"
+      },
+      {
+        "label": "Reassembly mechanism",
+        "role": "the step that joins the two halves inside the cell: DNA recombination, RNA splicing, or an intein acting on the protein"
+      }
     ],
     "how": [
-      { "n": "1", "h": "Design", "t": "Imaging (CT, MRI) of the defect is used to design the tissue's internal and external architecture in CAD, then the materials, cells and molecules of the bioink are selected." },
-      { "n": "2", "h": "Print", "t": "The bioink is deposited layer by layer; extrusion is the most widely used but the most stressful for cells, while laser is gentler but costly and harder to scale." },
-      { "n": "3", "h": "Mature", "t": "The tissue is cultured (sometimes in a bioreactor) before implantation; without vascularization its core runs short of oxygen and dies, which is the main bottleneck." }
+      {
+        "n": "1",
+        "h": "Split",
+        "t": "The therapeutic gene (6 to 7 kb for MYO7A or ABCA4) is divided into two cassettes small enough for AAV, with either an overlapping sequence, splicing signals, or half an intein at the ends."
+      },
+      {
+        "n": "2",
+        "h": "Co-infect",
+        "t": "Both vectors are injected together into the target tissue (under the retina, into the cochlea, into muscle); a single cell must receive both for reconstitution to happen."
+      },
+      {
+        "n": "3",
+        "h": "Reassemble",
+        "t": "Inside the cell the AAV genomes concatemerise, then splicing or homologous recombination rebuilds the full-length RNA; the protein-based variant uses an intein that welds the two half-proteins together after translation."
+      }
     ],
-    "why": "Long confined to lab models, bioprinting is moving into therapeutics: autologous implants for reconstruction (Cellbricks), endocrine tissues for diabetes (Aspect Biosystems, a Novo Nordisk partner; FluidForm Bio). For a VC, the proof points that matter are vascularization in large animals and reproducible GMP manufacturing: these are advanced therapies with a heavy regulatory path, but still valued at seed or Series A stage in Europe.",
+    "why": "AAV's 5 kb ceiling had so far ruled out diseases with large genes that are otherwise well characterised — Usher, Stargardt, OTOF-related deafness, dysferlinopathies. The first positive clinical data move this technical bottleneck from a preclinical bet to a financeable asset: for an investor it is a platform reusable indication after indication, with orphan diseases, short trials on functional endpoints and documented pharma interest.",
     "startups": [
-      { "name": "Cellbricks Therapeutics", "use": "Fat-tissue implants bioprinted from the patient's own cells (CBX-101) for breast reconstruction; IND targeted for mid-2028", "place": "Berlin, Germany" },
-      { "name": "Aspect Biosystems", "use": "Bioprinted tissue therapeutics for diabetes, obesity and liver disease; $115M Series B led by Dimension, collaboration with Novo Nordisk", "place": "Vancouver, Canada" },
-      { "name": "FluidForm Bio", "use": "Collagen-based FRESH bioprinting; implantable subcutaneous islet program for type 1 diabetes", "place": "Waltham, USA" }
+      {
+        "name": "AAVantgarde Bio",
+        "use": "Dual-AAV recombination for MYO7A (Usher 1B): clinical proof of concept announced on 9 December 2026 in 12 patients; a second programme, AAVB-039, targets ABCA4 (Stargardt)",
+        "place": "Milan, Italy"
+      },
+      {
+        "name": "SpliceBio",
+        "use": "Dual AAV8 vectors with protein splicing (intein) to rebuild ABCA4: SB-007 in the Phase 1/2 ASTRA trial in Stargardt disease, dose-expansion part started in 2026",
+        "place": "Barcelona, Spain"
+      },
+      {
+        "name": "Sensorion",
+        "use": "SENS-501, dual AAV vectors carrying the two halves of the OTOF gene, in the Phase 1/2 Audiogene trial in profoundly deaf children aged 6 to 31 months (Necker hospital, AUDINNOVE consortium)",
+        "place": "Montpellier, France"
+      },
+      {
+        "name": "Kinea Bio",
+        "use": "KNA-155, a split-intein dual-AAV therapy for the dysferlin gene (LGMD R2): preclinical data published in Science Translational Medicine in October 2026, IND-enabling work funded by the Jain Foundation",
+        "place": "United States"
+      }
     ],
     "sources": [
-      { "publisher": "Materials (Basel) / PMC", "title": "An Introduction to 3D Bioprinting: Possibilities, Challenges and Future Aspects", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6266989/" },
-      { "publisher": "European Biotechnology Magazine", "title": "Cellbricks secures €7M more as printed tissue implants show blood flow in animal study", "url": "https://european-biotechnology.com/latest-news/cellbricks-secures-e7m-more-as-printed-tissue-implants-show-blood-flow-in-animal-study/" },
-      { "publisher": "Aspect Biosystems (press release)", "title": "Aspect Biosystems raises US$115 million Series B financing to advance bioprinted tissue therapeutics", "url": "https://www.silicon.co.uk/press-release/aspect-biosystems-raises-us115-million-series-b-financing-to-advance-bioprinted-tissue-therapeutics" },
-      { "publisher": "FluidForm Bio (press release)", "title": "FluidForm Bio Announces Advance in Bioprinted Tissue Therapies with Landmark Publication in Science Advances", "url": "https://natlawreview.com/press-releases/fluidform-biotm-announces-advance-bioprinted-tissue-therapies-landmark" }
+      {
+        "publisher": "EMBO Molecular Medicine",
+        "title": "Effective delivery of large genes to the retina by dual AAV vectors",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3927955/"
+      },
+      {
+        "publisher": "BioSpace",
+        "title": "AAVantgarde Reports Clinical PoC for Dual-AAV Gene Therapy AAVB-081 in Usher Syndrome Type 1B",
+        "url": "https://www.biospace.com/press-releases/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years"
+      },
+      {
+        "publisher": "SpliceBio",
+        "title": "SpliceBio Initiates Dose-Expansion Portion of Phase 1/2 ASTRA Clinical Trial for SB-007",
+        "url": "https://splice.bio/splicebio-initiates-dose-expansion-portion-of-phase-1-2-astra-for-sb-007/"
+      },
+      {
+        "publisher": "Institut Pasteur",
+        "title": "Audiogene: first clinical trial in France of a gene therapy to treat hearing loss in children",
+        "url": "https://www.pasteur.fr/en/press-area/press-documents/audiogene-first-clinical-trial-france-gene-therapy-treat-hearing-loss-children"
+      }
     ]
   }
 }

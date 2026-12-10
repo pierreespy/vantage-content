@@ -5400,6 +5400,2301 @@
       },
       "fitAt": "2026-12-10",
       "fitVersion": 3
+    },
+    "AAVantgarde Bio": {
+      "name": "AAVantgarde Bio",
+      "country": "Italie",
+      "countryEn": "Italy",
+      "founded": 2021,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Série B",
+      "stageEn": "Series B",
+      "lastRound": {
+        "round": "Série B",
+        "roundEn": "Series B",
+        "amount": "122 M€",
+        "amountEn": "€122M",
+        "date": "2025-11",
+        "lead": "Schroders Capital"
+      },
+      "linkedin": null,
+      "evidence": 1,
+      "sources": [
+        "https://www.biospace.com/press-releases/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years",
+        "https://www.labiotech.eu/trends-news/aavantgarde-series-b/",
+        "https://forbion.com/news-insights/news/forbion-co-leads-61-million-series-a-financing-in-aavantgarde-to-advance-two-therapeutic-programs-into-the-clinic",
+        "https://www.biopharmadive.com/news/aavantgarde-gene-therapy-startup-dual-aav/652247/"
+      ],
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "fitInputs": [
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Capital XI",
+          "criteria": {
+            "technology": 95,
+            "indication": 90,
+            "clinicalNeed": 85,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 60,
+            "aiData": 30,
+            "impact": 85,
+            "scalability": 60,
+            "portfolioSimilarity": 90,
+            "synergies": 80,
+            "coInvestors": 70,
+            "exitPath": 70,
+            "team": 85,
+            "ecosystem": 90
+          },
+          "competitors": [
+            {
+              "name": "Genespire",
+              "overlap": "adjacent"
+            },
+            {
+              "name": "GenSight Biologics",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "GenSight Biologics",
+            "Sensorion",
+            "Genespire"
+          ],
+          "invested": true,
+          "why": "Sofinnova a amorcé la société via son fonds Telethon et détient déjà Genespire et GenSight Biologics en thérapie génique oculaire.",
+          "whyEn": "Sofinnova seeded the company through its Telethon fund and already holds Genespire and GenSight Biologics in ocular gene therapy."
+        },
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Crossover II",
+          "criteria": {
+            "technology": 90,
+            "indication": 85,
+            "clinicalNeed": 85,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 60,
+            "aiData": 30,
+            "impact": 80,
+            "scalability": 60,
+            "portfolioSimilarity": 85,
+            "synergies": 75,
+            "coInvestors": 70,
+            "exitPath": 70,
+            "team": 80,
+            "ecosystem": 80
+          },
+          "competitors": [
+            {
+              "name": "Genespire",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "GenSight Biologics",
+            "Sensorion"
+          ],
+          "invested": true,
+          "why": "Véhicule late-stage du même gestionnaire, déjà au capital, pour accompagner la preuve de concept vers un essai pivot.",
+          "whyEn": "Late-stage vehicle of the same manager, already a shareholder, to take the proof of concept toward a pivotal trial."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Biofund IV",
+          "criteria": {
+            "technology": 90,
+            "indication": 85,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 80,
+            "marketSize": 55,
+            "aiData": 30,
+            "impact": 85,
+            "scalability": 55,
+            "portfolioSimilarity": 85,
+            "synergies": 70,
+            "coInvestors": 60,
+            "exitPath": 65,
+            "team": 80,
+            "ecosystem": 70
+          },
+          "competitors": [
+            {
+              "name": "Coave Therapeutics",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "Coave Therapeutics",
+            "Corlieve Therapeutics",
+            "Nuevocor"
+          ],
+          "invested": false,
+          "why": "Kurma détient Coave Therapeutics, concurrent direct en thérapie génique de la rétine.",
+          "whyEn": "Kurma holds Coave Therapeutics, a direct competitor in retinal gene therapy."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Growth Opportunities",
+          "criteria": {
+            "technology": 85,
+            "indication": 85,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 80,
+            "marketSize": 55,
+            "aiData": 30,
+            "impact": 80,
+            "scalability": 55,
+            "portfolioSimilarity": 80,
+            "synergies": 65,
+            "coInvestors": 60,
+            "exitPath": 65,
+            "team": 80,
+            "ecosystem": 70
+          },
+          "competitors": [
+            {
+              "name": "Coave Therapeutics",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "Coave Therapeutics",
+            "Nuevocor"
+          ],
+          "invested": false,
+          "why": "Même gestionnaire, véhicule plus tardif ; le chevauchement avec Coave Therapeutics reste le point de friction.",
+          "whyEn": "Same manager, later-stage vehicle; the overlap with Coave Therapeutics remains the sticking point."
+        },
+        {
+          "fund": "andera-partners",
+          "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+          "criteria": {
+            "technology": 85,
+            "indication": 80,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 80,
+            "marketSize": 55,
+            "aiData": 30,
+            "impact": 80,
+            "scalability": 55,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 60,
+            "exitPath": 70,
+            "team": 80,
+            "ecosystem": 60
+          },
+          "competitors": [
+            {
+              "name": "EG 427",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "EG 427"
+          ],
+          "invested": false,
+          "why": "Andera a financé EG 427, autre thérapie génique vectorisée, et investit à ce stade clinique précoce.",
+          "whyEn": "Andera backed EG 427, another vectorised gene therapy, and invests at this early clinical stage."
+        },
+        {
+          "fund": "jeito-capital",
+          "vehicle": "Jeito II",
+          "criteria": {
+            "technology": 85,
+            "indication": 90,
+            "clinicalNeed": 85,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 55,
+            "aiData": 30,
+            "impact": 85,
+            "scalability": 60,
+            "portfolioSimilarity": 80,
+            "synergies": 70,
+            "coInvestors": 60,
+            "exitPath": 70,
+            "team": 80,
+            "ecosystem": 60
+          },
+          "competitors": [
+            {
+              "name": "Sparing Vision",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "Sparing Vision",
+            "EyeBio"
+          ],
+          "invested": false,
+          "why": "Jeito détient Sparing Vision, concurrent direct sur les dystrophies rétiniennes héréditaires.",
+          "whyEn": "Jeito holds Sparing Vision, a direct competitor in inherited retinal dystrophies."
+        },
+        {
+          "fund": "advent-france-biotechnology",
+          "vehicle": "AdBio Fund III",
+          "criteria": {
+            "technology": 85,
+            "indication": 85,
+            "clinicalNeed": 85,
+            "businessModel": 60,
+            "regulatoryPath": 75,
+            "marketSize": 50,
+            "aiData": 30,
+            "impact": 85,
+            "scalability": 50,
+            "portfolioSimilarity": 75,
+            "synergies": 65,
+            "coInvestors": 55,
+            "exitPath": 60,
+            "team": 85,
+            "ecosystem": 70
+          },
+          "competitors": [
+            {
+              "name": "SparingVision",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "SparingVision",
+            "Kiji Therapeutics",
+            "Ribonexus"
+          ],
+          "invested": false,
+          "why": "Fonds de spin-off académiques, mais SparingVision est déjà positionné sur la rétine héréditaire.",
+          "whyEn": "A fund for academic spin-offs, but SparingVision already covers inherited retinal disease."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "InnoBio 3",
+          "criteria": {
+            "technology": 80,
+            "indication": 85,
+            "clinicalNeed": 85,
+            "businessModel": 60,
+            "regulatoryPath": 75,
+            "marketSize": 50,
+            "aiData": 30,
+            "impact": 85,
+            "scalability": 50,
+            "portfolioSimilarity": 85,
+            "synergies": 65,
+            "coInvestors": 55,
+            "exitPath": 60,
+            "team": 75,
+            "ecosystem": 40
+          },
+          "competitors": [
+            {
+              "name": "GenSight Biologics",
+              "overlap": "direct"
+            },
+            {
+              "name": "SparingVision",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "GenSight Biologics",
+            "Sensorion",
+            "SparingVision"
+          ],
+          "invested": false,
+          "why": "Portefeuille déjà dense en thérapie génique oculaire française (GenSight Biologics, SparingVision) et société italienne.",
+          "whyEn": "A portfolio already dense in French ocular gene therapy (GenSight Biologics, SparingVision), and an Italian company."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "Large Venture",
+          "criteria": {
+            "technology": 75,
+            "indication": 80,
+            "clinicalNeed": 85,
+            "businessModel": 60,
+            "regulatoryPath": 75,
+            "marketSize": 50,
+            "aiData": 30,
+            "impact": 80,
+            "scalability": 50,
+            "portfolioSimilarity": 80,
+            "synergies": 60,
+            "coInvestors": 55,
+            "exitPath": 60,
+            "team": 75,
+            "ecosystem": 35
+          },
+          "competitors": [
+            {
+              "name": "GenSight Biologics",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "GenSight Biologics",
+            "Sensorion"
+          ],
+          "invested": false,
+          "why": "Véhicule tardif centré sur la France, alors que GenSight Biologics couvre déjà la thérapie génique de la rétine.",
+          "whyEn": "A later-stage, France-centred vehicle, while GenSight Biologics already covers retinal gene therapy."
+        },
+        {
+          "fund": "truffle-capital",
+          "vehicle": "Truffle Medeor",
+          "criteria": {
+            "technology": 70,
+            "indication": 70,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 70,
+            "marketSize": 50,
+            "aiData": 30,
+            "impact": 75,
+            "scalability": 50,
+            "portfolioSimilarity": 50,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "SpikImm",
+            "Evexta Bio"
+          ],
+          "invested": false,
+          "why": "Aucune thérapie génique au portefeuille, mais un véhicule plutôt orienté MedTech et stades plus tardifs.",
+          "whyEn": "No gene therapy in the portfolio, but a vehicle tilted toward MedTech and later stages."
+        },
+        {
+          "fund": "seventure-partners",
+          "vehicle": "Health for Life Capital III",
+          "criteria": {
+            "technology": 60,
+            "indication": 65,
+            "clinicalNeed": 80,
+            "businessModel": 55,
+            "regulatoryPath": 65,
+            "marketSize": 50,
+            "aiData": 30,
+            "impact": 75,
+            "scalability": 50,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Pixium",
+            "Dopavision"
+          ],
+          "invested": false,
+          "why": "Thèse centrée microbiome et nutrition, loin de la thérapie génique vectorisée.",
+          "whyEn": "A thesis centred on microbiome and nutrition, far from vectorised gene therapy."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Health",
+          "criteria": {
+            "technology": 70,
+            "indication": 70,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 70,
+            "marketSize": 55,
+            "aiData": 30,
+            "impact": 75,
+            "scalability": 65,
+            "portfolioSimilarity": 55,
+            "synergies": 55,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 70,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Kojin Therapeutics"
+          ],
+          "invested": false,
+          "why": "Le véhicule couvre les thérapies avancées mais le portefeuille santé est surtout MedTech et outils.",
+          "whyEn": "The vehicle covers advanced therapies but its health portfolio is mostly MedTech and tools."
+        },
+        {
+          "fund": "elaia",
+          "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+          "criteria": {
+            "technology": 70,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 55,
+            "regulatoryPath": 65,
+            "marketSize": 50,
+            "aiData": 35,
+            "impact": 80,
+            "scalability": 50,
+            "portfolioSimilarity": 55,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 75,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Biophta",
+            "Azalea Vision"
+          ],
+          "invested": false,
+          "why": "Deux participations en ophtalmologie (Biophta, Azalea Vision), mais un véhicule d'amorçage alors que la société est en série B.",
+          "whyEn": "Two ophthalmology holdings (Biophta, Azalea Vision), but a seed vehicle while the company is at Series B."
+        },
+        {
+          "fund": "turenne-groupe",
+          "vehicle": "Next Health Capital",
+          "criteria": {
+            "technology": 60,
+            "indication": 65,
+            "clinicalNeed": 80,
+            "businessModel": 55,
+            "regulatoryPath": 65,
+            "marketSize": 50,
+            "aiData": 30,
+            "impact": 75,
+            "scalability": 55,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 40,
+            "exitPath": 55,
+            "team": 65,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [
+            "Ventuno Biotech"
+          ],
+          "invested": false,
+          "why": "Véhicule biopharma français de stade tardif, sans actif de thérapie génique au portefeuille.",
+          "whyEn": "A later-stage French biopharma vehicle with no gene therapy asset in its portfolio."
+        }
+      ],
+      "fit": {
+        "today": [
+          {
+            "fund": "Andera Partners",
+            "fundId": "andera-partners",
+            "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+            "score": 76,
+            "invested": false,
+            "competitors": [
+              "EG 427"
+            ],
+            "penalty": 5,
+            "why": "Andera a financé EG 427, autre thérapie génique vectorisée, et investit à ce stade clinique précoce.",
+            "whyEn": "Andera backed EG 427, another vectorised gene therapy, and invests at this early clinical stage."
+          },
+          {
+            "fund": "Truffle Capital",
+            "fundId": "truffle-capital",
+            "vehicle": "Truffle Medeor",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Aucune thérapie génique au portefeuille, mais un véhicule plutôt orienté MedTech et stades plus tardifs.",
+            "whyEn": "No gene therapy in the portfolio, but a vehicle tilted toward MedTech and later stages."
+          },
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Health",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Le véhicule couvre les thérapies avancées mais le portefeuille santé est surtout MedTech et outils.",
+            "whyEn": "The vehicle covers advanced therapies but its health portfolio is mostly MedTech and tools."
+          },
+          {
+            "fund": "Seventure Partners",
+            "fundId": "seventure-partners",
+            "vehicle": "Health for Life Capital III",
+            "score": 69,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Thèse centrée microbiome et nutrition, loin de la thérapie génique vectorisée.",
+            "whyEn": "A thesis centred on microbiome and nutrition, far from vectorised gene therapy."
+          },
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "InnoBio 3",
+            "score": 49,
+            "invested": false,
+            "competitors": [
+              "GenSight Biologics",
+              "SparingVision"
+            ],
+            "penalty": 24,
+            "why": "Portefeuille déjà dense en thérapie génique oculaire française (GenSight Biologics, SparingVision) et société italienne.",
+            "whyEn": "A portfolio already dense in French ocular gene therapy (GenSight Biologics, SparingVision), and an Italian company."
+          }
+        ],
+        "watch": [
+          {
+            "fund": "Sofinnova Partners",
+            "fundId": "sofinnova-partners",
+            "vehicle": "Sofinnova Crossover II",
+            "score": 76,
+            "invested": true,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule late-stage du même gestionnaire, déjà au capital, pour accompagner la preuve de concept vers un essai pivot.",
+            "whyEn": "Late-stage vehicle of the same manager, already a shareholder, to take the proof of concept toward a pivotal trial."
+          },
+          {
+            "fund": "Jeito Capital",
+            "fundId": "jeito-capital",
+            "vehicle": "Jeito II",
+            "score": 66,
+            "invested": false,
+            "competitors": [
+              "Sparing Vision"
+            ],
+            "penalty": 12,
+            "why": "Jeito détient Sparing Vision, concurrent direct sur les dystrophies rétiniennes héréditaires.",
+            "whyEn": "Jeito holds Sparing Vision, a direct competitor in inherited retinal dystrophies."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Growth Opportunities",
+            "score": 60,
+            "invested": false,
+            "competitors": [
+              "Coave Therapeutics"
+            ],
+            "penalty": 12,
+            "why": "Même gestionnaire, véhicule plus tardif ; le chevauchement avec Coave Therapeutics reste le point de friction.",
+            "whyEn": "Same manager, later-stage vehicle; the overlap with Coave Therapeutics remains the sticking point."
+          },
+          {
+            "fund": "Turenne Groupe",
+            "fundId": "turenne-groupe",
+            "vehicle": "Next Health Capital",
+            "score": 59,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule biopharma français de stade tardif, sans actif de thérapie génique au portefeuille.",
+            "whyEn": "A later-stage French biopharma vehicle with no gene therapy asset in its portfolio."
+          }
+        ]
+      },
+      "fitAt": "2026-12-10",
+      "fitVersion": 3
+    },
+    "Mosaic Therapeutics": {
+      "name": "Mosaic Therapeutics",
+      "country": "Royaume-Uni",
+      "countryEn": "United Kingdom",
+      "founded": 2020,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Série A",
+      "stageEn": "Series A",
+      "lastRound": {
+        "round": "Série A",
+        "roundEn": "Series A",
+        "amount": "28 M$",
+        "amountEn": "$28M",
+        "date": "2023-04",
+        "lead": "Syncona"
+      },
+      "linkedin": null,
+      "evidence": 1,
+      "sources": [
+        "https://www.biospace.com/press-releases/mosaic-therapeutics-announces-fda-ind-clearance-for-astx295-a-highly-differentiated-mdm2-antagonist-in-myelofibrosis",
+        "https://www.sanger.ac.uk/news_item/sanger-spin-out-mosaic-therapeutics-shows-strength-of-institutes-cancer-research/",
+        "https://www.cambridgenetwork.co.uk/news/mosaic-therapeutics-closes-28m-series-funding-and-appoints-brian-gladsden-ceo"
+      ],
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "fitInputs": [
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Capital XI",
+          "criteria": {
+            "technology": 75,
+            "indication": 80,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 70,
+            "aiData": 60,
+            "impact": 60,
+            "scalability": 65,
+            "portfolioSimilarity": 65,
+            "synergies": 60,
+            "coInvestors": 55,
+            "exitPath": 75,
+            "team": 80,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Asceneuron",
+            "Mozart Therapeutics"
+          ],
+          "invested": false,
+          "why": "Petites molécules propriétaires issues d'un institut académique, un profil que Sofinnova finance régulièrement.",
+          "whyEn": "Proprietary small molecules out of an academic institute, a profile Sofinnova funds regularly."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Biofund IV",
+          "criteria": {
+            "technology": 75,
+            "indication": 80,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 70,
+            "aiData": 60,
+            "impact": 60,
+            "scalability": 65,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 55,
+            "exitPath": 70,
+            "team": 80,
+            "ecosystem": 60
+          },
+          "competitors": [
+            {
+              "name": "STEP Pharma",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "STEP Pharma",
+            "Shorla Oncology",
+            "Tacalyx"
+          ],
+          "invested": false,
+          "why": "STEP Pharma, également sur des inhibiteurs oncologiques de précision, occupe un terrain voisin.",
+          "whyEn": "STEP Pharma, also in precision oncology inhibitors, occupies neighbouring ground."
+        },
+        {
+          "fund": "andera-partners",
+          "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+          "criteria": {
+            "technology": 75,
+            "indication": 85,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 70,
+            "aiData": 55,
+            "impact": 60,
+            "scalability": 65,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 60,
+            "exitPath": 75,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Targed",
+            "AgoMab",
+            "Nouscom"
+          ],
+          "invested": false,
+          "why": "Fonds de série A/B à l'aise sur les actifs oncologiques cliniques, avec Targed et Nouscom au portefeuille.",
+          "whyEn": "A Series A/B fund comfortable with clinical oncology assets, with Targed and Nouscom in the portfolio."
+        },
+        {
+          "fund": "jeito-capital",
+          "vehicle": "Jeito II",
+          "criteria": {
+            "technology": 70,
+            "indication": 85,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 70,
+            "aiData": 50,
+            "impact": 60,
+            "scalability": 65,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 55,
+            "exitPath": 75,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Odyssey Therapeutics",
+            "Callio Therapeutics",
+            "Adcendo"
+          ],
+          "invested": false,
+          "why": "Thèse de montée en puissance clinique en oncologie, cohérente avec le passage en phase 1b combinée.",
+          "whyEn": "A thesis of clinical acceleration in oncology, consistent with the move into a combination Phase 1b."
+        },
+        {
+          "fund": "advent-france-biotechnology",
+          "vehicle": "AdBio Fund III",
+          "criteria": {
+            "technology": 70,
+            "indication": 80,
+            "clinicalNeed": 75,
+            "businessModel": 60,
+            "regulatoryPath": 70,
+            "marketSize": 65,
+            "aiData": 55,
+            "impact": 60,
+            "scalability": 55,
+            "portfolioSimilarity": 65,
+            "synergies": 60,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 85,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Alderaan Biotechnology",
+            "Yukin Therapeutics",
+            "Urania Therapeutics"
+          ],
+          "invested": false,
+          "why": "Spécialiste des spin-off de laboratoires, mais sur des tours plus précoces que la série A déjà bouclée.",
+          "whyEn": "A specialist in laboratory spin-offs, but at rounds earlier than the Series A already closed."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "InnoBio 3",
+          "criteria": {
+            "technology": 70,
+            "indication": 80,
+            "clinicalNeed": 75,
+            "businessModel": 65,
+            "regulatoryPath": 75,
+            "marketSize": 65,
+            "aiData": 55,
+            "impact": 60,
+            "scalability": 60,
+            "portfolioSimilarity": 65,
+            "synergies": 55,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 75,
+            "ecosystem": 30
+          },
+          "competitors": [],
+          "peers": [
+            "Amolyt Pharma",
+            "Poxel"
+          ],
+          "invested": false,
+          "why": "Véhicule biotech ciblant la France et l'Europe, sans ancrage français pour cette société de Cambridge.",
+          "whyEn": "A biotech vehicle targeting France and Europe, with no French anchor for this Cambridge company."
+        },
+        {
+          "fund": "truffle-capital",
+          "vehicle": "Truffle Medeor",
+          "criteria": {
+            "technology": 60,
+            "indication": 75,
+            "clinicalNeed": 75,
+            "businessModel": 60,
+            "regulatoryPath": 70,
+            "marketSize": 65,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 55,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [
+            "Carvolix",
+            "Abivax"
+          ],
+          "invested": false,
+          "why": "Portefeuille surtout MedTech et quelques biotechs cliniques, sans programme p53 ou MDM2.",
+          "whyEn": "A portfolio mostly MedTech plus a few clinical biotechs, with no p53 or MDM2 programme."
+        },
+        {
+          "fund": "seventure-partners",
+          "vehicle": "Health for Life Capital III",
+          "criteria": {
+            "technology": 55,
+            "indication": 70,
+            "clinicalNeed": 75,
+            "businessModel": 55,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 55,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Galecto Biotech",
+            "Kainova Therapeutics"
+          ],
+          "invested": false,
+          "why": "Thèse microbiome et nutrition, éloignée d'un inhibiteur oral de MDM2.",
+          "whyEn": "A microbiome and nutrition thesis, remote from an oral MDM2 inhibitor."
+        },
+        {
+          "fund": "omnes-capital",
+          "vehicle": "Omnes Real Tech 2",
+          "criteria": {
+            "technology": 65,
+            "indication": 70,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 70,
+            "impact": 55,
+            "scalability": 60,
+            "portfolioSimilarity": 55,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 75,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Iktos",
+            "SeqOne Genomics"
+          ],
+          "invested": false,
+          "why": "Le véhicule privilégie la TechBio et les plateformes logicielles plutôt que les actifs cliniques.",
+          "whyEn": "The vehicle favours TechBio and software platforms over clinical assets."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Health",
+          "criteria": {
+            "technology": 65,
+            "indication": 75,
+            "clinicalNeed": 70,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 70,
+            "aiData": 55,
+            "impact": 55,
+            "scalability": 70,
+            "portfolioSimilarity": 55,
+            "synergies": 55,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 75,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Kojin Therapeutics",
+            "Initiate"
+          ],
+          "invested": false,
+          "why": "Fonds international mais orienté outils, diagnostic et santé numérique côté portefeuille.",
+          "whyEn": "An international fund, yet tilted toward tools, diagnostics and digital health in its portfolio."
+        },
+        {
+          "fund": "turenne-groupe",
+          "vehicle": "Next Health Capital",
+          "criteria": {
+            "technology": 55,
+            "indication": 70,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 55,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 40,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [
+            "Ventuno Biotech"
+          ],
+          "invested": false,
+          "why": "Véhicule français de stade B/C, sans actif oncologique clinique comparable au portefeuille.",
+          "whyEn": "A French Series B/C vehicle with no comparable clinical oncology asset in its portfolio."
+        },
+        {
+          "fund": "eurazeo",
+          "vehicle": "Nov Santé Actions Non Cotées",
+          "criteria": {
+            "technology": 50,
+            "indication": 65,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 60,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 40,
+            "exitPath": 55,
+            "team": 65,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [
+            "Oncodesign Services"
+          ],
+          "invested": false,
+          "why": "Véhicule de croissance centré France, avec Oncodesign Services comme seule proximité oncologique.",
+          "whyEn": "A France-focused growth vehicle, with Oncodesign Services as its only oncology proximity."
+        },
+        {
+          "fund": "karista",
+          "vehicle": "Karista Fund V",
+          "criteria": {
+            "technology": 60,
+            "indication": 70,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 55,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Nanobiotix",
+            "Endodiag"
+          ],
+          "invested": false,
+          "why": "Véhicule seed à série B couvrant la biotech, mais un portefeuille surtout MedTech et santé numérique.",
+          "whyEn": "A seed-to-Series-B vehicle covering biotech, but a portfolio mostly MedTech and digital health."
+        }
+      ],
+      "fit": {
+        "today": [
+          {
+            "fund": "Sofinnova Partners",
+            "fundId": "sofinnova-partners",
+            "vehicle": "Sofinnova Capital XI",
+            "score": 75,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Petites molécules propriétaires issues d'un institut académique, un profil que Sofinnova finance régulièrement.",
+            "whyEn": "Proprietary small molecules out of an academic institute, a profile Sofinnova funds regularly."
+          },
+          {
+            "fund": "Advent France Biotechnology",
+            "fundId": "advent-france-biotechnology",
+            "vehicle": "AdBio Fund III",
+            "score": 75,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Spécialiste des spin-off de laboratoires, mais sur des tours plus précoces que la série A déjà bouclée.",
+            "whyEn": "A specialist in laboratory spin-offs, but at rounds earlier than the Series A already closed."
+          },
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "InnoBio 3",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule biotech ciblant la France et l'Europe, sans ancrage français pour cette société de Cambridge.",
+            "whyEn": "A biotech vehicle targeting France and Europe, with no French anchor for this Cambridge company."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Biofund IV",
+            "score": 71,
+            "invested": false,
+            "competitors": [
+              "STEP Pharma"
+            ],
+            "penalty": 5,
+            "why": "STEP Pharma, également sur des inhibiteurs oncologiques de précision, occupe un terrain voisin.",
+            "whyEn": "STEP Pharma, also in precision oncology inhibitors, occupies neighbouring ground."
+          },
+          {
+            "fund": "Seventure Partners",
+            "fundId": "seventure-partners",
+            "vehicle": "Health for Life Capital III",
+            "score": 70,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Thèse microbiome et nutrition, éloignée d'un inhibiteur oral de MDM2.",
+            "whyEn": "A microbiome and nutrition thesis, remote from an oral MDM2 inhibitor."
+          },
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Health",
+            "score": 70,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Fonds international mais orienté outils, diagnostic et santé numérique côté portefeuille.",
+            "whyEn": "An international fund, yet tilted toward tools, diagnostics and digital health in its portfolio."
+          },
+          {
+            "fund": "Karista",
+            "fundId": "karista",
+            "vehicle": "Karista Fund V",
+            "score": 70,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule seed à série B couvrant la biotech, mais un portefeuille surtout MedTech et santé numérique.",
+            "whyEn": "A seed-to-Series-B vehicle covering biotech, but a portfolio mostly MedTech and digital health."
+          }
+        ],
+        "watch": [
+          {
+            "fund": "Jeito Capital",
+            "fundId": "jeito-capital",
+            "vehicle": "Jeito II",
+            "score": 75,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Thèse de montée en puissance clinique en oncologie, cohérente avec le passage en phase 1b combinée.",
+            "whyEn": "A thesis of clinical acceleration in oncology, consistent with the move into a combination Phase 1b."
+          },
+          {
+            "fund": "Andera Partners",
+            "fundId": "andera-partners",
+            "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+            "score": 74,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Fonds de série A/B à l'aise sur les actifs oncologiques cliniques, avec Targed et Nouscom au portefeuille.",
+            "whyEn": "A Series A/B fund comfortable with clinical oncology assets, with Targed and Nouscom in the portfolio."
+          },
+          {
+            "fund": "Truffle Capital",
+            "fundId": "truffle-capital",
+            "vehicle": "Truffle Medeor",
+            "score": 67,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Portefeuille surtout MedTech et quelques biotechs cliniques, sans programme p53 ou MDM2.",
+            "whyEn": "A portfolio mostly MedTech plus a few clinical biotechs, with no p53 or MDM2 programme."
+          },
+          {
+            "fund": "Omnes Capital",
+            "fundId": "omnes-capital",
+            "vehicle": "Omnes Real Tech 2",
+            "score": 64,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Le véhicule privilégie la TechBio et les plateformes logicielles plutôt que les actifs cliniques.",
+            "whyEn": "The vehicle favours TechBio and software platforms over clinical assets."
+          },
+          {
+            "fund": "Turenne Groupe",
+            "fundId": "turenne-groupe",
+            "vehicle": "Next Health Capital",
+            "score": 59,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule français de stade B/C, sans actif oncologique clinique comparable au portefeuille.",
+            "whyEn": "A French Series B/C vehicle with no comparable clinical oncology asset in its portfolio."
+          },
+          {
+            "fund": "Eurazeo",
+            "fundId": "eurazeo",
+            "vehicle": "Nov Santé Actions Non Cotées",
+            "score": 55,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule de croissance centré France, avec Oncodesign Services comme seule proximité oncologique.",
+            "whyEn": "A France-focused growth vehicle, with Oncodesign Services as its only oncology proximity."
+          }
+        ]
+      },
+      "fitAt": "2026-12-10",
+      "fitVersion": 3
+    },
+    "Enara Bio": {
+      "name": "Enara Bio",
+      "country": "Royaume-Uni",
+      "countryEn": "United Kingdom",
+      "founded": 2016,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Série C",
+      "stageEn": "Series C",
+      "lastRound": {
+        "round": "Série C",
+        "roundEn": "Series C",
+        "amount": "117 M$",
+        "amountEn": "$117M",
+        "date": "2026-12",
+        "lead": "Novartis Venture Fund"
+      },
+      "linkedin": null,
+      "evidence": 0,
+      "sources": [
+        "https://www.biospace.com/press-releases/enara-bio-announces-117-million-series-c-financing-to-advance-first-in-class-darkfox-targeting-bispecific-t-cell-engager-into-clinical-development",
+        "https://european-biotechnology.com/latest-news/enara-bio-raises-117m-to-test-dark-genome-target-in-patients/",
+        "https://www.crick.ac.uk/news/2024-10-03_crick-spinout-raises-325-million-to-progress-immunotherapies-targeting-dark-antigens"
+      ],
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "fitInputs": [
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Capital XI",
+          "criteria": {
+            "technology": 85,
+            "indication": 85,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 70,
+            "marketSize": 80,
+            "aiData": 60,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 55,
+            "exitPath": 80,
+            "team": 80,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Innate Pharma",
+            "Mozart Therapeutics",
+            "Hookipa Pharma"
+          ],
+          "invested": false,
+          "why": "Immuno-oncologie propriétaire, proche d'Innate Pharma et Mozart Therapeutics en portefeuille, mais le tour est déjà de série C.",
+          "whyEn": "Proprietary immuno-oncology, close to portfolio names Innate Pharma and Mozart Therapeutics, though the round is already a Series C."
+        },
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Crossover II",
+          "criteria": {
+            "technology": 85,
+            "indication": 85,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 70,
+            "marketSize": 80,
+            "aiData": 60,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 60,
+            "exitPath": 80,
+            "team": 80,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Innate Pharma",
+            "Hookipa Pharma"
+          ],
+          "invested": false,
+          "why": "Véhicule late-stage adapté à un passage en clinique financé, dans une aire déjà couverte par Innate Pharma.",
+          "whyEn": "A late-stage vehicle suited to a funded clinical entry, in an area already covered by Innate Pharma."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Biofund IV",
+          "criteria": {
+            "technology": 85,
+            "indication": 85,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 70,
+            "marketSize": 80,
+            "aiData": 60,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 80,
+            "synergies": 70,
+            "coInvestors": 55,
+            "exitPath": 75,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [
+            {
+              "name": "Tacalyx",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "ImCheck",
+            "Tacalyx",
+            "Flamingo Therapeutics"
+          ],
+          "invested": false,
+          "why": "Kurma détient Tacalyx, également sur des antigènes tumoraux peu exploités, et ImCheck en immuno-oncologie.",
+          "whyEn": "Kurma holds Tacalyx, also working on under-exploited tumour antigens, and ImCheck in immuno-oncology."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Growth Opportunities",
+          "criteria": {
+            "technology": 85,
+            "indication": 85,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 70,
+            "marketSize": 80,
+            "aiData": 60,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 80,
+            "synergies": 70,
+            "coInvestors": 60,
+            "exitPath": 75,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [
+            {
+              "name": "Tacalyx",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "ImCheck",
+            "Adcytherix"
+          ],
+          "invested": false,
+          "why": "Véhicule de stade C du même gestionnaire, cohérent avec le tour, malgré la proximité de Tacalyx.",
+          "whyEn": "The same manager's Series C vehicle, consistent with the round, despite the proximity of Tacalyx."
+        },
+        {
+          "fund": "andera-partners",
+          "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+          "criteria": {
+            "technology": 90,
+            "indication": 85,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 70,
+            "marketSize": 80,
+            "aiData": 60,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 85,
+            "synergies": 70,
+            "coInvestors": 60,
+            "exitPath": 80,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [
+            {
+              "name": "GreyWolf Therapeutics",
+              "overlap": "direct"
+            },
+            {
+              "name": "T-Knife",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "GreyWolf Therapeutics",
+            "T-Knife",
+            "Crescendo Biologics",
+            "Nouscom"
+          ],
+          "invested": false,
+          "why": "Andera finance déjà GreyWolf Therapeutics, qui travaille aussi sur des antigènes tumoraux présentés par le HLA.",
+          "whyEn": "Andera already backs GreyWolf Therapeutics, which also works on HLA-presented tumour antigens."
+        },
+        {
+          "fund": "jeito-capital",
+          "vehicle": "Jeito II",
+          "criteria": {
+            "technology": 85,
+            "indication": 85,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 80,
+            "aiData": 55,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 85,
+            "synergies": 70,
+            "coInvestors": 60,
+            "exitPath": 80,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [
+            {
+              "name": "CDR-Life",
+              "overlap": "direct"
+            },
+            {
+              "name": "Neogene Therapeutics",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "Neogene Therapeutics",
+            "CDR-Life",
+            "Callio Therapeutics"
+          ],
+          "invested": false,
+          "why": "CDR-Life, au portefeuille de Jeito, développe aussi des engageurs de lymphocytes T contre des antigènes présentés par le HLA.",
+          "whyEn": "CDR-Life, in Jeito's portfolio, also develops T-cell engagers against HLA-presented antigens."
+        },
+        {
+          "fund": "advent-france-biotechnology",
+          "vehicle": "AdBio Fund III",
+          "criteria": {
+            "technology": 80,
+            "indication": 85,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 75,
+            "aiData": 55,
+            "impact": 60,
+            "scalability": 60,
+            "portfolioSimilarity": 75,
+            "synergies": 65,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 85,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Alderaan Biotechnology",
+            "Yukin Therapeutics",
+            "Tridek-One"
+          ],
+          "invested": false,
+          "why": "Fonds d'amorçage à série A, en décalage avec une série C de 117 M$.",
+          "whyEn": "A pre-seed-to-Series-A fund, out of step with a $117M Series C."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "InnoBio 3",
+          "criteria": {
+            "technology": 75,
+            "indication": 85,
+            "clinicalNeed": 80,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 75,
+            "aiData": 55,
+            "impact": 60,
+            "scalability": 65,
+            "portfolioSimilarity": 70,
+            "synergies": 60,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 75,
+            "ecosystem": 30
+          },
+          "competitors": [],
+          "peers": [
+            "ImCheck Therapeutics",
+            "Emergence Therapeutics"
+          ],
+          "invested": false,
+          "why": "Véhicule français A/B, alors que la société est britannique et déjà en série C.",
+          "whyEn": "A French Series A/B vehicle, while the company is British and already at Series C."
+        },
+        {
+          "fund": "truffle-capital",
+          "vehicle": "Truffle Medeor",
+          "criteria": {
+            "technology": 65,
+            "indication": 80,
+            "clinicalNeed": 75,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 75,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 60,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 70,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [
+            "Carvolix",
+            "Abivax"
+          ],
+          "invested": false,
+          "why": "Véhicule B/C mais portefeuille sans engageur de lymphocytes T ni plateforme d'antigènes.",
+          "whyEn": "A Series B/C vehicle, but a portfolio with no T-cell engager or antigen platform."
+        },
+        {
+          "fund": "seventure-partners",
+          "vehicle": "Health for Life Capital III",
+          "criteria": {
+            "technology": 55,
+            "indication": 75,
+            "clinicalNeed": 75,
+            "businessModel": 55,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 60,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 70,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Ervimmune",
+            "Kainova Therapeutics",
+            "Tubulis"
+          ],
+          "invested": false,
+          "why": "Quelques actifs immuno-oncologiques (Ervimmune, Tubulis) mais une thèse dominée par le microbiome.",
+          "whyEn": "A few immuno-oncology assets (Ervimmune, Tubulis) but a thesis dominated by the microbiome."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Health",
+          "criteria": {
+            "technology": 65,
+            "indication": 80,
+            "clinicalNeed": 75,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 80,
+            "aiData": 55,
+            "impact": 55,
+            "scalability": 75,
+            "portfolioSimilarity": 55,
+            "synergies": 55,
+            "coInvestors": 50,
+            "exitPath": 70,
+            "team": 75,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Kojin Therapeutics"
+          ],
+          "invested": false,
+          "why": "Fonds transatlantique et asiatique sur les thérapies avancées, avec peu d'immuno-oncologie au portefeuille.",
+          "whyEn": "A transatlantic and Asian fund covering advanced therapies, with little immuno-oncology in its portfolio."
+        },
+        {
+          "fund": "turenne-groupe",
+          "vehicle": "Next Health Capital",
+          "criteria": {
+            "technology": 55,
+            "indication": 75,
+            "clinicalNeed": 75,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 60,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 40,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [
+            "Ventuno Biotech"
+          ],
+          "invested": false,
+          "why": "Véhicule biopharma français, sans actif comparable en immuno-oncologie et hors géographie prioritaire.",
+          "whyEn": "A French biopharma vehicle, with no comparable immuno-oncology asset and outside its priority geography."
+        },
+        {
+          "fund": "eurazeo",
+          "vehicle": "Nov Santé Actions Non Cotées",
+          "criteria": {
+            "technology": 50,
+            "indication": 70,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 65,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 40,
+            "exitPath": 60,
+            "team": 65,
+            "ecosystem": 30
+          },
+          "competitors": [],
+          "peers": [
+            "Oncodesign Services"
+          ],
+          "invested": false,
+          "why": "Véhicule de croissance France/Europe, orienté services et industrie plutôt que découverte d'antigènes.",
+          "whyEn": "A France/Europe growth vehicle, geared to services and industry rather than antigen discovery."
+        }
+      ],
+      "fit": {
+        "today": [],
+        "watch": [
+          {
+            "fund": "Sofinnova Partners",
+            "fundId": "sofinnova-partners",
+            "vehicle": "Sofinnova Crossover II",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule late-stage adapté à un passage en clinique financé, dans une aire déjà couverte par Innate Pharma.",
+            "whyEn": "A late-stage vehicle suited to a funded clinical entry, in an area already covered by Innate Pharma."
+          },
+          {
+            "fund": "Truffle Capital",
+            "fundId": "truffle-capital",
+            "vehicle": "Truffle Medeor",
+            "score": 68,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule B/C mais portefeuille sans engageur de lymphocytes T ni plateforme d'antigènes.",
+            "whyEn": "A Series B/C vehicle, but a portfolio with no T-cell engager or antigen platform."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Growth Opportunities",
+            "score": 67,
+            "invested": false,
+            "competitors": [
+              "Tacalyx"
+            ],
+            "penalty": 5,
+            "why": "Véhicule de stade C du même gestionnaire, cohérent avec le tour, malgré la proximité de Tacalyx.",
+            "whyEn": "The same manager's Series C vehicle, consistent with the round, despite the proximity of Tacalyx."
+          },
+          {
+            "fund": "Seventure Partners",
+            "fundId": "seventure-partners",
+            "vehicle": "Health for Life Capital III",
+            "score": 64,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Quelques actifs immuno-oncologiques (Ervimmune, Tubulis) mais une thèse dominée par le microbiome.",
+            "whyEn": "A few immuno-oncology assets (Ervimmune, Tubulis) but a thesis dominated by the microbiome."
+          },
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Health",
+            "score": 64,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Fonds transatlantique et asiatique sur les thérapies avancées, avec peu d'immuno-oncologie au portefeuille.",
+            "whyEn": "A transatlantic and Asian fund covering advanced therapies, with little immuno-oncology in its portfolio."
+          },
+          {
+            "fund": "Jeito Capital",
+            "fundId": "jeito-capital",
+            "vehicle": "Jeito II",
+            "score": 62,
+            "invested": false,
+            "competitors": [
+              "CDR-Life",
+              "Neogene Therapeutics"
+            ],
+            "penalty": 17,
+            "why": "CDR-Life, au portefeuille de Jeito, développe aussi des engageurs de lymphocytes T contre des antigènes présentés par le HLA.",
+            "whyEn": "CDR-Life, in Jeito's portfolio, also develops T-cell engagers against HLA-presented antigens."
+          },
+          {
+            "fund": "Andera Partners",
+            "fundId": "andera-partners",
+            "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+            "score": 60,
+            "invested": false,
+            "competitors": [
+              "GreyWolf Therapeutics",
+              "T-Knife"
+            ],
+            "penalty": 17,
+            "why": "Andera finance déjà GreyWolf Therapeutics, qui travaille aussi sur des antigènes tumoraux présentés par le HLA.",
+            "whyEn": "Andera already backs GreyWolf Therapeutics, which also works on HLA-presented tumour antigens."
+          },
+          {
+            "fund": "Turenne Groupe",
+            "fundId": "turenne-groupe",
+            "vehicle": "Next Health Capital",
+            "score": 60,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule biopharma français, sans actif comparable en immuno-oncologie et hors géographie prioritaire.",
+            "whyEn": "A French biopharma vehicle, with no comparable immuno-oncology asset and outside its priority geography."
+          },
+          {
+            "fund": "Eurazeo",
+            "fundId": "eurazeo",
+            "vehicle": "Nov Santé Actions Non Cotées",
+            "score": 56,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule de croissance France/Europe, orienté services et industrie plutôt que découverte d'antigènes.",
+            "whyEn": "A France/Europe growth vehicle, geared to services and industry rather than antigen discovery."
+          }
+        ]
+      },
+      "fitAt": "2026-12-10",
+      "fitVersion": 3
+    },
+    "Pheno Therapeutics": {
+      "name": "Pheno Therapeutics",
+      "country": "Royaume-Uni",
+      "countryEn": "United Kingdom",
+      "founded": 2019,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Série A",
+      "stageEn": "Series A",
+      "lastRound": {
+        "round": "Série A",
+        "roundEn": "Series A",
+        "amount": "24 M$",
+        "amountEn": "$24M",
+        "date": "2026-12",
+        "lead": null
+      },
+      "linkedin": null,
+      "evidence": 1,
+      "sources": [
+        "https://european-biotechnology.com/latest-news/pheno-raises-24m-as-race-to-develop-myelin-repair-drugs-gathers-pace/",
+        "https://www.ed.ac.uk/news/staff/2020/university-professors-launch-spin-out-to-reverse-e",
+        "https://edinburgh-innovations.ed.ac.uk/news/spinout-pheno-therapeutics-gets-fda-clearance-for-ms-clinical-trials"
+      ],
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "fitInputs": [
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Capital XI",
+          "criteria": {
+            "technology": 80,
+            "indication": 85,
+            "clinicalNeed": 85,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 80,
+            "aiData": 50,
+            "impact": 70,
+            "scalability": 70,
+            "portfolioSimilarity": 80,
+            "synergies": 70,
+            "coInvestors": 55,
+            "exitPath": 75,
+            "team": 85,
+            "ecosystem": 65
+          },
+          "competitors": [
+            {
+              "name": "Muna Therapeutics",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "Asceneuron",
+            "Noema Pharma",
+            "Muna Therapeutics"
+          ],
+          "invested": false,
+          "why": "Trois actifs neuro au portefeuille (Asceneuron, Noema Pharma, Muna Therapeutics), dont Muna sur des cibles de neuroprotection voisines.",
+          "whyEn": "Three neuro assets in the portfolio (Asceneuron, Noema Pharma, Muna Therapeutics), with Muna on neighbouring neuroprotection targets."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Biofund IV",
+          "criteria": {
+            "technology": 80,
+            "indication": 85,
+            "clinicalNeed": 85,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 80,
+            "aiData": 50,
+            "impact": 70,
+            "scalability": 70,
+            "portfolioSimilarity": 80,
+            "synergies": 70,
+            "coInvestors": 55,
+            "exitPath": 70,
+            "team": 85,
+            "ecosystem": 65
+          },
+          "competitors": [
+            {
+              "name": "Synendos Therapeutics",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "Elkedonia",
+            "Synendos Therapeutics",
+            "Mémo Tx"
+          ],
+          "invested": false,
+          "why": "Kurma finance plusieurs petites molécules du système nerveux central (Elkedonia, Synendos Therapeutics) et investit dès la série A.",
+          "whyEn": "Kurma funds several central nervous system small molecules (Elkedonia, Synendos Therapeutics) and invests from Series A."
+        },
+        {
+          "fund": "jeito-capital",
+          "vehicle": "Jeito II",
+          "criteria": {
+            "technology": 75,
+            "indication": 85,
+            "clinicalNeed": 85,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 80,
+            "aiData": 50,
+            "impact": 70,
+            "scalability": 70,
+            "portfolioSimilarity": 85,
+            "synergies": 70,
+            "coInvestors": 55,
+            "exitPath": 75,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [
+            {
+              "name": "Augustine Therapeutics",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "Noema Pharma",
+            "Augustine Therapeutics",
+            "NMD Pharma"
+          ],
+          "invested": false,
+          "why": "Jeito détient Augustine Therapeutics et NMD Pharma, sur des maladies neuromusculaires et neurodégénératives voisines.",
+          "whyEn": "Jeito holds Augustine Therapeutics and NMD Pharma, in neighbouring neuromuscular and neurodegenerative diseases."
+        },
+        {
+          "fund": "andera-partners",
+          "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+          "criteria": {
+            "technology": 75,
+            "indication": 80,
+            "clinicalNeed": 85,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 80,
+            "aiData": 50,
+            "impact": 65,
+            "scalability": 70,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 55,
+            "exitPath": 75,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Vivoryon",
+            "Inotrem"
+          ],
+          "invested": false,
+          "why": "Fonds de série A/B à l'aise sur les petites molécules cliniques, avec Vivoryon en neurologie.",
+          "whyEn": "A Series A/B fund comfortable with clinical small molecules, with Vivoryon in neurology."
+        },
+        {
+          "fund": "advent-france-biotechnology",
+          "vehicle": "AdBio Fund III",
+          "criteria": {
+            "technology": 80,
+            "indication": 80,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 75,
+            "aiData": 50,
+            "impact": 70,
+            "scalability": 60,
+            "portfolioSimilarity": 75,
+            "synergies": 65,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 90,
+            "ecosystem": 70
+          },
+          "competitors": [],
+          "peers": [
+            "Cephagenix",
+            "Thabor Therapeutics",
+            "Augustine Therapeutics"
+          ],
+          "invested": false,
+          "why": "Fonds dédié aux spin-off académiques, avec Cephagenix et Thabor Therapeutics sur des cibles du système nerveux.",
+          "whyEn": "A fund dedicated to academic spin-offs, with Cephagenix and Thabor Therapeutics on nervous-system targets."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "InnoBio 3",
+          "criteria": {
+            "technology": 75,
+            "indication": 80,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 75,
+            "aiData": 50,
+            "impact": 70,
+            "scalability": 60,
+            "portfolioSimilarity": 80,
+            "synergies": 65,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 80,
+            "ecosystem": 30
+          },
+          "competitors": [
+            {
+              "name": "MedDay Pharmaceuticals",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "Aelis Farma",
+            "Brainever",
+            "MedDay Pharmaceuticals"
+          ],
+          "invested": false,
+          "why": "MedDay Pharmaceuticals, au portefeuille, visait déjà la sclérose en plaques par une petite molécule, et la société est écossaise.",
+          "whyEn": "MedDay Pharmaceuticals, in the portfolio, already targeted multiple sclerosis with a small molecule, and the company is Scottish."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "Large Venture",
+          "criteria": {
+            "technology": 70,
+            "indication": 75,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 75,
+            "aiData": 50,
+            "impact": 65,
+            "scalability": 60,
+            "portfolioSimilarity": 75,
+            "synergies": 60,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 75,
+            "ecosystem": 25
+          },
+          "competitors": [
+            {
+              "name": "MedDay Pharmaceuticals",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "Aelis Farma",
+            "MedDay Pharmaceuticals"
+          ],
+          "invested": false,
+          "why": "Véhicule tardif réservé à la France, avec MedDay Pharmaceuticals déjà positionné sur la sclérose en plaques.",
+          "whyEn": "A later-stage, France-only vehicle, with MedDay Pharmaceuticals already positioned in multiple sclerosis."
+        },
+        {
+          "fund": "truffle-capital",
+          "vehicle": "Truffle Medeor",
+          "criteria": {
+            "technology": 60,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 70,
+            "marketSize": 75,
+            "aiData": 45,
+            "impact": 60,
+            "scalability": 60,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 70,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [
+            "PK MED",
+            "Abivax"
+          ],
+          "invested": false,
+          "why": "Véhicule de série B et au-delà, sans programme de remyélinisation au portefeuille.",
+          "whyEn": "A Series B-and-beyond vehicle, with no remyelination programme in its portfolio."
+        },
+        {
+          "fund": "seventure-partners",
+          "vehicle": "Health for Life Capital III",
+          "criteria": {
+            "technology": 55,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 55,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 45,
+            "impact": 60,
+            "scalability": 60,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Dopavision",
+            "Siolta Therapeutics"
+          ],
+          "invested": false,
+          "why": "Thèse microbiome et nutrition, avec Dopavision comme seule proximité neuro.",
+          "whyEn": "A microbiome and nutrition thesis, with Dopavision as its only neuro proximity."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Health",
+          "criteria": {
+            "technology": 60,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 80,
+            "aiData": 50,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 75,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Kojin Therapeutics"
+          ],
+          "invested": false,
+          "why": "Véhicule international sur les thérapies avancées, sans actif neurologique clinique au portefeuille.",
+          "whyEn": "An international advanced-therapies vehicle, with no clinical neurology asset in its portfolio."
+        },
+        {
+          "fund": "newfund",
+          "vehicle": "HEKA",
+          "criteria": {
+            "technology": 60,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 55,
+            "regulatoryPath": 60,
+            "marketSize": 70,
+            "aiData": 55,
+            "impact": 65,
+            "scalability": 60,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 75,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Inside Therapeutics",
+            "Reev"
+          ],
+          "invested": false,
+          "why": "Le véhicule couvre la neurotech mais surtout des dispositifs et des plateformes, pas des petites molécules cliniques.",
+          "whyEn": "The vehicle covers neurotech but mostly devices and platforms, not clinical small molecules."
+        },
+        {
+          "fund": "turenne-groupe",
+          "vehicle": "Next Health Capital",
+          "criteria": {
+            "technology": 55,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 45,
+            "impact": 60,
+            "scalability": 60,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 40,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [
+            "Ventuno Biotech"
+          ],
+          "invested": false,
+          "why": "Véhicule français de stade B/C, hors géographie et sans comparable neurologique.",
+          "whyEn": "A French Series B/C vehicle, outside the geography and with no neurology comparable."
+        },
+        {
+          "fund": "elaia",
+          "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+          "criteria": {
+            "technology": 65,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 55,
+            "regulatoryPath": 60,
+            "marketSize": 70,
+            "aiData": 50,
+            "impact": 65,
+            "scalability": 55,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 80,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Mablink",
+            "hema.to"
+          ],
+          "invested": false,
+          "why": "Fonds d'amorçage deeptech, en amont du stade clinique atteint par la société.",
+          "whyEn": "A deeptech seed fund, upstream of the clinical stage the company has reached."
+        }
+      ],
+      "fit": {
+        "today": [
+          {
+            "fund": "Advent France Biotechnology",
+            "fundId": "advent-france-biotechnology",
+            "vehicle": "AdBio Fund III",
+            "score": 82,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Fonds dédié aux spin-off académiques, avec Cephagenix et Thabor Therapeutics sur des cibles du système nerveux.",
+            "whyEn": "A fund dedicated to academic spin-offs, with Cephagenix and Thabor Therapeutics on nervous-system targets."
+          },
+          {
+            "fund": "Sofinnova Partners",
+            "fundId": "sofinnova-partners",
+            "vehicle": "Sofinnova Capital XI",
+            "score": 75,
+            "invested": false,
+            "competitors": [
+              "Muna Therapeutics"
+            ],
+            "penalty": 5,
+            "why": "Trois actifs neuro au portefeuille (Asceneuron, Noema Pharma, Muna Therapeutics), dont Muna sur des cibles de neuroprotection voisines.",
+            "whyEn": "Three neuro assets in the portfolio (Asceneuron, Noema Pharma, Muna Therapeutics), with Muna on neighbouring neuroprotection targets."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Biofund IV",
+            "score": 75,
+            "invested": false,
+            "competitors": [
+              "Synendos Therapeutics"
+            ],
+            "penalty": 5,
+            "why": "Kurma finance plusieurs petites molécules du système nerveux central (Elkedonia, Synendos Therapeutics) et investit dès la série A.",
+            "whyEn": "Kurma funds several central nervous system small molecules (Elkedonia, Synendos Therapeutics) and invests from Series A."
+          },
+          {
+            "fund": "Seventure Partners",
+            "fundId": "seventure-partners",
+            "vehicle": "Health for Life Capital III",
+            "score": 73,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Thèse microbiome et nutrition, avec Dopavision comme seule proximité neuro.",
+            "whyEn": "A microbiome and nutrition thesis, with Dopavision as its only neuro proximity."
+          },
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Health",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule international sur les thérapies avancées, sans actif neurologique clinique au portefeuille.",
+            "whyEn": "An international advanced-therapies vehicle, with no clinical neurology asset in its portfolio."
+          },
+          {
+            "fund": "Newfund",
+            "fundId": "newfund",
+            "vehicle": "HEKA",
+            "score": 69,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Le véhicule couvre la neurotech mais surtout des dispositifs et des plateformes, pas des petites molécules cliniques.",
+            "whyEn": "The vehicle covers neurotech but mostly devices and platforms, not clinical small molecules."
+          },
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "InnoBio 3",
+            "score": 64,
+            "invested": false,
+            "competitors": [
+              "MedDay Pharmaceuticals"
+            ],
+            "penalty": 12,
+            "why": "MedDay Pharmaceuticals, au portefeuille, visait déjà la sclérose en plaques par une petite molécule, et la société est écossaise.",
+            "whyEn": "MedDay Pharmaceuticals, in the portfolio, already targeted multiple sclerosis with a small molecule, and the company is Scottish."
+          }
+        ],
+        "watch": [
+          {
+            "fund": "Andera Partners",
+            "fundId": "andera-partners",
+            "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+            "score": 74,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Fonds de série A/B à l'aise sur les petites molécules cliniques, avec Vivoryon en neurologie.",
+            "whyEn": "A Series A/B fund comfortable with clinical small molecules, with Vivoryon in neurology."
+          },
+          {
+            "fund": "Jeito Capital",
+            "fundId": "jeito-capital",
+            "vehicle": "Jeito II",
+            "score": 73,
+            "invested": false,
+            "competitors": [
+              "Augustine Therapeutics"
+            ],
+            "penalty": 5,
+            "why": "Jeito détient Augustine Therapeutics et NMD Pharma, sur des maladies neuromusculaires et neurodégénératives voisines.",
+            "whyEn": "Jeito holds Augustine Therapeutics and NMD Pharma, in neighbouring neuromuscular and neurodegenerative diseases."
+          },
+          {
+            "fund": "Truffle Capital",
+            "fundId": "truffle-capital",
+            "vehicle": "Truffle Medeor",
+            "score": 68,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule de série B et au-delà, sans programme de remyélinisation au portefeuille.",
+            "whyEn": "A Series B-and-beyond vehicle, with no remyelination programme in its portfolio."
+          },
+          {
+            "fund": "Turenne Groupe",
+            "fundId": "turenne-groupe",
+            "vehicle": "Next Health Capital",
+            "score": 61,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Véhicule français de stade B/C, hors géographie et sans comparable neurologique.",
+            "whyEn": "A French Series B/C vehicle, outside the geography and with no neurology comparable."
+          }
+        ]
+      },
+      "fitAt": "2026-12-10",
+      "fitVersion": 3
     }
   }
 }

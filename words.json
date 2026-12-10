@@ -2,6 +2,91 @@
   "generatedAt": "2026-12-10",
   "words": [
     {
+      "term": "Dual AAV",
+      "full": "Dual adeno-associated virus vectors",
+      "fr": "Double vecteur AAV",
+      "field": "Thérapie génique",
+      "definition": "Une technique qui coupe un gène trop gros pour tenir dans un seul virus AAV (environ 5 kb de capacité) en deux moitiés, chacune transportée par son propre vecteur, la cellule recollant ensuite les morceaux pour produire la protéine complète.",
+      "parts": [
+        {
+          "label": "Vecteur 5′",
+          "role": "porte la première moitié du gène, avec le promoteur et un signal de jonction"
+        },
+        {
+          "label": "Vecteur 3′",
+          "role": "porte la seconde moitié et le signal complémentaire de jonction"
+        },
+        {
+          "label": "Mécanisme de recollage",
+          "role": "l'étape qui réunit les deux moitiés dans la cellule : recombinaison de l'ADN, épissage de l'ARN ou intéine sur la protéine"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Couper",
+          "t": "Le gène thérapeutique (6 à 7 kb pour MYO7A ou ABCA4) est scindé en deux cassettes de taille compatible avec l'AAV, avec aux extrémités soit une séquence chevauchante, soit des signaux d'épissage, soit une moitié d'intéine."
+        },
+        {
+          "n": "2",
+          "h": "Co-infecter",
+          "t": "Les deux vecteurs sont injectés ensemble dans le tissu cible (sous la rétine, dans la cochlée, dans le muscle) ; il faut qu'une même cellule reçoive les deux pour que la reconstitution opère."
+        },
+        {
+          "n": "3",
+          "h": "Recoller",
+          "t": "Dans la cellule, les génomes AAV se concatémérisent puis l'épissage ou la recombinaison homologue reconstitue l'ARN complet ; la variante protéique utilise une intéine qui soude les deux demi-protéines après traduction."
+        }
+      ],
+      "why": "Le plafond de 5 kb de l'AAV excluait jusqu'ici des maladies à gros gènes pourtant bien caractérisées — Usher, Stargardt, surdités à mutation OTOF, dysferlinopathies. Les premières données cliniques positives font passer ce verrou technique du statut de pari préclinique à celui d'actif valorisable : pour un investisseur, c'est une plateforme réutilisable indication après indication, avec des maladies orphelines, des essais courts sur critères fonctionnels et un intérêt pharma documenté.",
+      "startups": [
+        {
+          "name": "AAVantgarde Bio",
+          "use": "Double vecteur AAV par recombinaison pour MYO7A (Usher 1B) : preuve de concept clinique annoncée le 9 décembre 2026 sur 12 patients ; second programme AAVB-039 sur ABCA4 (Stargardt)",
+          "place": "Milan, Italie"
+        },
+        {
+          "name": "SpliceBio",
+          "use": "Double vecteur AAV8 à épissage de protéine (intéine) pour reconstituer ABCA4 : SB-007 en phase 1/2 ASTRA dans la maladie de Stargardt, partie d'expansion de dose lancée en 2026",
+          "place": "Barcelone, Espagne"
+        },
+        {
+          "name": "Sensorion",
+          "use": "SENS-501, double vecteur AAV portant les deux moitiés du gène OTOF, en phase 1/2 Audiogene chez des enfants de 6 à 31 mois sourds profonds (hôpital Necker, consortium AUDINNOVE)",
+          "place": "Montpellier, France"
+        },
+        {
+          "name": "Kinea Bio",
+          "use": "KNA-155, double vecteur AAV à intéine scindée pour le gène de la dysferline (LGMD R2) : données précliniques publiées dans Science Translational Medicine en octobre 2026, travaux réglementaires pré-IND financés par la Jain Foundation",
+          "place": "États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EMBO Molecular Medicine",
+          "title": "Effective delivery of large genes to the retina by dual AAV vectors",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3927955/"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "AAVantgarde Reports Clinical PoC for Dual-AAV Gene Therapy AAVB-081 in Usher Syndrome Type 1B",
+          "url": "https://www.biospace.com/press-releases/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years"
+        },
+        {
+          "publisher": "SpliceBio",
+          "title": "SpliceBio Initiates Dose-Expansion Portion of Phase 1/2 ASTRA Clinical Trial for SB-007",
+          "url": "https://splice.bio/splicebio-initiates-dose-expansion-portion-of-phase-1-2-astra-for-sb-007/"
+        },
+        {
+          "publisher": "Institut Pasteur",
+          "title": "Audiogene: first clinical trial in France of a gene therapy to treat hearing loss in children",
+          "url": "https://www.pasteur.fr/en/press-area/press-documents/audiogene-first-clinical-trial-france-gene-therapy-treat-hearing-loss-children"
+        }
+      ],
+      "date": "2026-12-10",
+      "dateLong": "10 déc. 2026"
+    },
+    {
       "term": "Myoelectric Prosthesis",
       "full": "Myoelectric Prosthesis (prothèse myoélectrique)",
       "fr": "Prothèse pilotée par les signaux électriques des muscles",
