@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "words": [
+    {
+      "term": "SDS",
+      "full": "Surgical Data Science",
+      "fr": "Surgical data science",
+      "field": "Surgical AI",
+      "definition": "A discipline that captures, organises and analyses data from a procedure (video, device signals, patient outcomes) to make surgery safer and more effective.",
+      "parts": [
+        {
+          "label": "Capture",
+          "role": "record OR video and signals"
+        },
+        {
+          "label": "AI models",
+          "role": "recognise phases, actions and risks"
+        },
+        {
+          "label": "Clinical feedback",
+          "role": "alert in real time or debrief after surgery"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Recording",
+          "t": "The laparoscope or robot camera and OR equipment generate a data stream during the procedure."
+        },
+        {
+          "n": "2",
+          "h": "Analysis",
+          "t": "Computer vision models trained on thousands of procedures identify steps, instruments and anatomical landmarks (e.g. the 'Critical View of Safety' in cholecystectomy)."
+        },
+        {
+          "n": "3",
+          "h": "Output",
+          "t": "The software alerts the team in real time or produces a structured report for quality, training and research."
+        }
+      ],
+      "why": "The operating room remains one of the least data-driven places in the hospital, even though every robot and laparoscope already films everything. SDS start-ups turn that stream into software medical devices or quality tools: recurring revenue, little hardware, and strategic interest from robot and endoscope makers (Cosmo just led Scialytics' round).",
+      "startups": [
+        {
+          "name": "Scialytics",
+          "use": "IHU Strasbourg spin-off: AI on surgical video to make cholecystectomy safer; ~€5M raised in December 2026",
+          "place": "Strasbourg, France"
+        },
+        {
+          "name": "Theator",
+          "use": "'Surgical intelligence' platform turning laparoscopic and robotic video into data and operative reports, integrated with Epic and Oracle Health",
+          "place": "USA / Israel"
+        },
+        {
+          "name": "Aimbient",
+          "use": "Formerly Surgical Safety Technologies: automatic capture of every procedure and 25+ AI models for quality, safety and training",
+          "place": "Toronto / New York"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "arXiv (Maier-Hein et al.)",
+          "title": "Surgical Data Science: Enabling Next-Generation Surgery",
+          "url": "https://arxiv.org/abs/1701.06482v1"
+        },
+        {
+          "publisher": "arXiv (Maier-Hein et al.)",
+          "title": "Surgical Data Science -- from Concepts toward Clinical Translation",
+          "url": "https://arxiv.org/pdf/2011.02284"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Scialytics lands €5M to advance AI-assisted surgery",
+          "url": "https://tech.eu/2026/12/10/scialytics-lands-eur5m-to-advance-ai-assisted-surgery"
+        },
+        {
+          "publisher": "Theator",
+          "title": "Theator — Surgical Intelligence Platform",
+          "url": "https://theator.io/"
+        }
+      ],
+      "date": "2026-12-11",
+      "dateLong": "Dec 11, 2026"
+    },
     {
       "term": "Shadow AI",
       "full": "Shadow AI",
