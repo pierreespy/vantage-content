@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-11",
   "words": [
     {
+      "term": "NLRP3",
+      "full": "NOD-, LRR- and pyrin domain-containing protein 3 (NLRP3 inflammasome)",
+      "fr": "NLRP3 inflammasome",
+      "field": "Immunology / inflammation",
+      "definition": "A danger sensor inside immune cells that, when it detects a threat (uric acid crystals, metabolic stress…), assembles into a complex called the inflammasome and triggers production of the inflammatory molecules IL-1β and IL-18: NLRP3 inhibitors aim to switch off this alarm at the source, with a simple pill.",
+      "parts": [
+        {
+          "label": "NLRP3 sensor",
+          "role": "detects the danger signal and triggers inflammasome assembly"
+        },
+        {
+          "label": "Caspase-1",
+          "role": "the enzyme activated by the inflammasome, which cleaves the inflammatory precursors"
+        },
+        {
+          "label": "IL-1β and IL-18",
+          "role": "the cytokines released, which spread inflammation through the tissue"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Priming",
+          "t": "A first pro-inflammatory signal prompts the cell (often a macrophage) to make the inactive precursor of IL-1β."
+        },
+        {
+          "n": "2",
+          "h": "Activation",
+          "t": "A second signal, such as urate crystals in gout, activates NLRP3, which assembles into the inflammasome and converts pro-caspase-1 into active caspase-1; the kinase NEK7 takes part in this assembly, hence the target chosen by Halia."
+        },
+        {
+          "n": "3",
+          "h": "Release",
+          "t": "Caspase-1 cuts pro-IL-1β (and pro-IL-18) into mature cytokines that sustain inflammation; an oral NLRP3 inhibitor blocks the chain upstream, before IL-1β is even produced."
+        }
+      ],
+      "why": "IL-1 is a validated target (Kiniksa's injectable blocker Arcalyst is on the market), but NLRP3 promises the same effect in a tablet, with molecules able to enter the brain for Parkinson's or Alzheimer's and a huge cardiovascular target: residual inflammation. On December 10, two deals priced the class on the same day, BMS buying Halia for $1.8B and Kiniksa taking AC Immune's portfolio for up to CHF 697M: the class is moving from bet to asset market, where still-independent biotechs have bargaining power.",
+      "startups": [
+        {
+          "name": "NodThera",
+          "use": "Ruvonoflast (formerly NT-0796), an oral, brain-penetrant NLRP3 inhibitor in Phase 2 cardiometabolic trials (RESOLVE-1 and -2), with a Phase 3 planned for H1 2027; backers include Sofinnova Partners, Novo Holdings and Sanofi Ventures",
+          "place": "Boston (R&D in the UK)"
+        },
+        {
+          "name": "Olatec Therapeutics",
+          "use": "Dapansutrile (OLT1177), a selective oral NLRP3 inhibitor, in a ~300-patient Phase 2/3 trial in gout flares and, since March 2026, in the Phase 2 DAPA-PD trial in Parkinson's disease at the University of Cambridge (funded by Cure Parkinson's and the Van Andel Institute)",
+          "place": "United States"
+        },
+        {
+          "name": "Ventus Therapeutics",
+          "use": "VENT-02, an oral brain-penetrant NLRP3 inhibitor, entered Phase 2a in Parkinson's disease (first patient dosed in March 2025)",
+          "place": "United States / Canada"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "The Lancet Rheumatology (PMC)",
+          "title": "Dapansutrile, an oral selective NLRP3 inflammasome inhibitor, for treatment of gout flares: an open-label, dose-adaptive, proof-of-concept, phase 2a trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7523621/"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "BMS brings 'new blood' to Reblozyl franchise with $1.8B Halia acquisition",
+          "url": "https://www.biospace.com/business/bms-brings-new-blood-to-reblozyl-franchise-with-1-8b-halia-acquisition"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "Kiniksa bets up to $750M for AC Immune's oral NLRP3 inhibitors",
+          "url": "https://www.biospace.com/deals/kiniksa-bets-up-to-750m-for-ac-immunes-oral-nlrp3-inhibitors"
+        },
+        {
+          "publisher": "Ventus Therapeutics",
+          "title": "Ventus Therapeutics Announces First Patient Dosed in Phase 2a Clinical Trial Evaluating VENT-02, an Oral Brain Penetrant NLRP3 Inhibitor in Parkinson's Disease",
+          "url": "https://ventustx.com/ventus-therapeutics-announces-first-patient-dosed-in-phase-2a-clinical-trial-evaluating-vent-02-an-oral-brain-penetrant-nlrp3-inhibitor-in-parkinsons-disease/"
+        }
+      ],
+      "date": "2026-12-11",
+      "dateLong": "Dec 11, 2026"
+    },
+    {
       "term": "SDS",
       "full": "Surgical Data Science",
       "fr": "Surgical data science",

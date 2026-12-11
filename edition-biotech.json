@@ -1,249 +1,158 @@
 {
-  "dateLong": "10 déc. 2026",
+  "dateLong": "11 déc. 2026",
   "ticker": [
-    {
-      "company": "INVENTIVA",
-      "amount": "Ph3 reportée",
-      "kind": "tech"
-    },
-    {
-      "company": "IPSEN",
-      "amount": "Ph3 ✓",
-      "kind": "tech"
-    },
-    {
-      "company": "SANOFI",
-      "amount": "61 projets",
-      "kind": "tech"
-    },
-    {
-      "company": "TRANSGENE",
-      "amount": "Ph2 S1 2027",
-      "kind": "tech"
-    },
-    {
-      "company": "AAVANTGARDE",
-      "amount": "PoC ✓",
-      "kind": "tech"
-    },
-    {
-      "company": "ENARA BIO",
-      "amount": "117 M$",
-      "kind": "lev"
-    }
+    { "company": "INSTITUT CHARCOT", "amount": "13 projets", "kind": "new" },
+    { "company": "INSTITUT CURIE", "amount": "35 start-up", "kind": "new" },
+    { "company": "PENTRIX BIO", "amount": "Spin-off", "kind": "new" },
+    { "company": "AC IMMUNE", "amount": "CHF 48M", "kind": "mna" },
+    { "company": "SOBI", "amount": "$100M", "kind": "mna" },
+    { "company": "NEWRON", "amount": "Ph3 T1 2027", "kind": "tech" }
   ],
   "lead": {
-    "kicker": "Preuve de concept clinique · Thérapie génique",
-    "title": "AAVantgarde obtient la preuve de concept clinique de sa thérapie génique à double vecteur AAV dans le syndrome de Usher 1B",
-    "deck": "La biotech milanaise, spin-off du TIGEM (Fondazione Telethon), a présenté le 9 décembre les données de LUCE-1, essai de phase 1/2 d'AAVB-081 chez 15 adultes atteints de rétinite pigmentaire liée à des mutations du gène MYO7A : parmi les 12 patients des doses basse et moyenne, 7 gagnent au moins 5 lettres d'acuité visuelle corrigée et 4 au moins 10 lettres, un bénéfice maintenu jusqu'à deux ans, sans événement indésirable grave ni toxicité limitant la dose. C'est la première preuve chez l'homme qu'on peut livrer à la rétine un gène trop gros pour un seul vecteur AAV en le coupant en deux, ce qui ouvre la voie à toute une classe de maladies génétiques jusqu'ici hors de portée (Stargardt, autres formes d'Usher).",
-    "company": "AAVantgarde Bio",
-    "stage": "Series A",
-    "sector": "Thérapie génique",
-    "pillar": "innovation",
-    "signalType": "clinical_update",
-    "strength": 4,
-    "url": "https://www.biospace.com/press-releases/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years"
+    "kicker": "Spin-off clinique · Oncologie",
+    "title": "Molecular Partners essaime Pentrix Bio pour relancer MP0533, son engageur de lymphocytes T tétra-spécifique dans la leucémie aiguë myéloïde",
+    "deck": "Recentrée depuis octobre sur la radiothérapie, la biotech zurichoise a annoncé le 10 décembre la création de Pentrix Bio, filiale qu'elle détient à 65 % (plus des royalties) et financée par un groupe d'investisseurs mené par le fonds suisse Creadd Ventures, sous la direction de Dominik Höchli : la société reprend MP0533, une DARPin qui recrute les lymphocytes T contre trois antigènes de la LAM (CD33, CD123, CD70), testée en phase 1/2a chez 67 patients en rechute ou réfractaires avec un profil de sécurité acceptable et des réponses durables, données présentées en poster à l'ASH. Pentrix veut viser la maladie résiduelle après traitement standard dans un essai de preuve de concept baptisé ADAPT : un actif clinique logé dans une structure neuve et indépendante, c'est précisément le type de dossier qu'un fonds peut accompagner dès le prochain tour.",
+    "company": "Pentrix Bio",
+    "sector": "Oncologie",
+    "pillar": "naissances",
+    "signalType": "company_incorporation",
+    "strength": 3,
+    "url": "https://startupticker.ch/en/news/following-its-decision-to-focus-on-radiotherapy-molecular-partners-launches-a-spin-off"
   },
   "milestone": {
-    "company": "Mosaic Therapeutics",
-    "milestone": "IND FDA",
-    "title": "Mosaic Therapeutics obtient le feu vert de la FDA pour tester son antagoniste de MDM2 ASTX295 dans la myélofibrose",
-    "summary": "La spin-off du Wellcome Sanger Institute (Cambridge) a reçu le 9 décembre l'autorisation d'IND pour une phase 1b associant ASTX295, un antagoniste oral de MDM2 qui réactive le suppresseur de tumeur p53, au ruxolitinib chez des patients myélofibrotiques à p53 non muté et mal répondeurs au ruxolitinib seul ; le recrutement doit démarrer au premier semestre 2027. La molécule, licenciée auprès d'Astex en 2025, a déjà été testée chez plus de 100 patients atteints de tumeurs solides.",
-    "why": "Sa demi-vie courte, pensée pour activer p53 par impulsions, vise à contourner la toxicité sanguine qui a freiné les autres inhibiteurs de MDM2. Pour une société soutenue par Syncona et Cambridge Innovation Capital (Series A de 28 M$ en 2023), passer d'un actif licencié à un essai combiné aux États-Unis est le type de catalyseur qui précède un nouveau tour.",
-    "place": "Cambridge",
-    "sector": "Oncologie",
-    "signalType": "regulatory_milestone",
-    "url": "https://www.biospace.com/press-releases/mosaic-therapeutics-announces-fda-ind-clearance-for-astx295-a-highly-differentiated-mdm2-antagonist-in-myelofibrosis"
+    "company": "Newron Pharmaceuticals",
+    "milestone": "Calendrier de phase 3",
+    "title": "Newron fixe à 2027 trois lectures pivots de l'événamide dans la schizophrénie résistante",
+    "summary": "La biotech lombarde a précisé le 10 décembre que l'essai de phase 3 ENIGMA-TRS 1 (618 patients randomisés dans 19 pays, événamide 15 ou 30 mg deux fois par jour contre placebo, en ajout d'un antipsychotique dont la clozapine) donnera ses résultats à 12 semaines au premier trimestre 2027, puis à 26 semaines au deuxième ; le second essai, ENIGMA-TRS 2 (au moins 400 patients), lira au troisième trimestre 2027. La suspension clinique imposée par la FDA reste en vigueur sur les centres américains, où aucun patient n'a été traité.",
+    "why": "L'événamide, modulateur du glutamate « first-in-class », vise les patients qui ne répondent pas aux antipsychotiques, y compris la clozapine, dernier recours actuel : un besoin sans alternative. Le dossier se jouera en Europe, en Asie et en Amérique latine avant les États-Unis, ce qui fait de 2027 une année binaire pour la valorisation de la société.",
+    "place": "Bresso (Milan)",
+    "sector": "Neurosciences",
+    "signalType": "clinical_update",
+    "url": "https://www.biospace.com/press-releases/newron-pharmaceuticals-anticipates-three-pivotal-phase-3-data-readouts-in-2027-for-evenamide-in-treatment-resistant-schizophrenia"
   },
   "deal": {
-    "company": "Enara Bio",
-    "amount": "117 M$",
-    "round": "Series C",
-    "thesis": "La biotech d'Oxford lève 117 M$ (108 M€), soit plus que tout ce qu'elle avait levé jusque-là (~75 M$), dans un tour co-mené par deux nouveaux venus, Novartis Venture Fund et Schroders Capital, avec British Business Bank, Angelini Ventures, KB Investment et LG Technology Ventures, aux côtés de RA Capital, Samsara, Pfizer Ventures, M Ventures et SV Health. Le pari : le « génome noir », ces régions non codantes où Enara trouve des antigènes propres aux tumeurs ; son engageur de lymphocytes T bispécifique ENA101 vise DARKFOX, un peptide issu d'un cadre de lecture alternatif du gène FOXM1, avec un IND déposé ce trimestre et un premier patient début 2027 (cancers du poumon épidermoïdes, sein triple négatif, ORL), chez les seuls patients porteurs du HLA-A*03:01.",
-    "sector": "Oncologie",
-    "url": "https://www.biospace.com/press-releases/enara-bio-announces-117-million-series-c-financing-to-advance-first-in-class-darkfox-targeting-bispecific-t-cell-engager-into-clinical-development"
+    "company": "AC Immune",
+    "amount": "CHF 48M upfront (jusqu'à CHF 697M)",
+    "round": "Licence",
+    "thesis": "La biotech lausannoise cède à l'américain Kiniksa les droits mondiaux, toutes indications, de son portefeuille d'inhibiteurs oraux de NLRP3, dont KPL-630 (ex-ACI-19764) qui a montré en phase 1 une inhibition dose-dépendante de l'IL-1β, une bonne pénétration cérébrale et une demi-vie compatible avec une prise par jour : 48 M CHF d'upfront (65 % de sa trésorerie de fin septembre), 10,5 M CHF de jalons proches, jusqu'à 638,5 M CHF de jalons et des royalties jusqu'à 10 %. Kiniksa, qui vend déjà le bloqueur d'IL-1 Arcalyst, vise d'abord une indication cardiovasculaire ; AC Immune se recentre sur ses programmes alpha-synucléine dans Parkinson, dont le vaccin ACI-7104 en phase 2. Le même jour, BMS rachetait Halia pour 1,8 Md$ sur la même voie : l'inflammasome devient une classe disputée.",
+    "sector": "Immunologie",
+    "url": "https://european-biotechnology.com/latest-news/ac-immune-hands-nlrp3-portfolio-to-kiniksa-for-up-to-chf-697m-as-it-prioritizes-parkinsons-development/"
   },
   "brefsEurope": [
     {
-      "company": "Inventiva",
-      "place": "Daix",
-      "country": "FR",
-      "sector": "Hépatologie",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "Inventiva reporte les résultats de phase 3 de lanifibranor dans la MASH : les lectures de biopsies sont jugées ininterprétables",
-      "summary": "La biotech bourguignonne a annoncé le 8 décembre au soir que les lectures histologiques des biopsies hépatiques de NATiV3 (1 009 patients F2/F3 traités 72 semaines) « ne peuvent pas être interprétées de manière fiable » ; elle va consulter la FDA, au titre de la désignation Breakthrough Therapy, sur une relecture des lames et ne donnera un nouveau calendrier qu'au premier trimestre 2027. L'ADR a perdu 82,5 % en préouverture le 9 décembre ; la trésorerie couvre les opérations jusqu'à fin juin 2027, alors qu'une tranche de BSA est conditionnée à des résultats positifs avant le 15 juin 2027.",
-      "url": "https://www.biospace.com/press-releases/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash"
-    },
-    {
-      "company": "Ipsen",
+      "company": "Institut Charcot",
       "place": "Paris",
       "country": "FR",
       "sector": "Neurosciences",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 4,
-      "title": "Ipsen détaille les phases 3 BEOND de Dysport dans la migraine : victoire nette en chronique, plus étroite en épisodique",
-      "summary": "Dans la migraine chronique (C-BEOND), les deux doses de toxine botulique réduisent de 2,1 et 2,5 jours par mois de plus que le placebo à 24 semaines ; dans la forme épisodique (E-BEOND), seule la dose de 424 unités atteint le critère principal (p = 0,04), la dose de 255 unités échoue, un résultat plus nuancé que l'annonce de juillet. Les dossiers sont en cours de dépôt, décisions attendues au second semestre 2027 ; présentation au European Headache Congress de Berlin le 12 décembre.",
-      "url": "https://www.stocktitan.net/news/IPSEY/late-breaking-phase-iii-beond-data-at-ehc-demonstrate-dysport-6cwtlyfj8a1c.html"
+      "pillar": "naissances",
+      "signalType": "leadership_hire",
+      "strength": 2,
+      "title": "L'Institut Charcot se dote d'une équipe opérationnelle pour amener de nouveaux traitements de la SLA en clinique d'ici 2028",
+      "summary": "Cofondé par l'ARSLA et l'Institut Imagine, l'institut a présenté le 9 décembre son équipe, menée par Franck Gallardo (fondateur de la biotech NeoVirTech) avec Goulven Thézé (ex-Sanofi, Bayer, Unicancer) et Marguerite Jamet : 13 projets (8 internes, 5 externes) sur les biomarqueurs, les SLA génétiques et sporadiques, trois plateformes (IA sur données, modèles de maladie, panel de patients) et une gestion « à la manière d'un fonds », avec jalons et go/no-go. Objectif : de premiers essais chez l'homme d'ici 2028, en s'appuyant sur les centres SLA de Lille, Strasbourg, Bordeaux et Montpellier et en ouvrant ses actifs au co-développement et à la licence.",
+      "url": "https://www.biospace.com/press-releases/institut-charcot-unveils-operational-team-to-accelerate-clinical-entry-for-new-als-therapies"
+    },
+    {
+      "company": "Institut Curie",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Oncologie",
+      "pillar": "naissances",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "L'Institut Curie fête dix ans d'innovation et cherche à bâtir un « continuum de financement » pour ses start-up",
+      "summary": "Le 9 décembre, l'institut a dressé son bilan : 35 start-up créées depuis 2002, qui ont levé au total 2,3 Md€, plus de 3 000 contrats industriels et plus de 100 produits et services mis sur le marché. Face à des ressources qui se réduisent et à une concurrence internationale accrue, Cécile Campagne, directrice de la valorisation et des partenariats industriels, explore « plusieurs pistes complémentaires » pour financer ses projets de l'invention jusqu'à la création de société, un vivier de spin-off à suivre pour les fonds d'amorçage.",
+      "url": "https://biotech-finances.com/en/articles/new-strategy-identity-change-innovation-institut-curie-fa396e42"
     },
     {
       "company": "Sanofi",
       "place": "Paris",
       "country": "FR",
-      "sector": "Immunologie",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Sanofi resserre sa R&D sur l'immunologie, les maladies rares et les vaccins et vise 50 % d'innovation externe",
-      "summary": "Le groupe a présenté le 9 décembre une stratégie qui concentre environ 80 % de l'investissement pipeline sur trois aires, ramène le portefeuille clinique de 77 à 61 projets en 2026, déplace des moyens de programmes tardifs vers la recherche amont et l'IA, et fixe un objectif de 50/50 entre innovation interne et externe, avec un accent renouvelé sur la Chine. L'alliance avec Regeneron s'élargit à quatre programmes d'immunologie précoces ; le rachat d'Insmed, financé par dette, doit se conclure au premier semestre 2027 : un acheteur de licences plus actif pour les biotechs européennes.",
-      "url": "https://www.biospace.com/press-releases/press-release-sanofi-announces-focused-strategy-to-deliver-profitable-long-term-growth"
-    },
-    {
-      "company": "Transgene",
-      "place": "Strasbourg",
-      "country": "FR",
-      "sector": "Vaccins",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 2,
-      "title": "Transgene repousse au premier semestre 2027 les premières données immunologiques de phase 2 de son vaccin individualisé TG4050",
-      "summary": "La biotech alsacienne analyse les réponses lymphocytaires T contre les néoantigènes ciblés chez les patients traités et le groupe contrôle de la partie randomisée de l'essai dans les cancers ORL opérés, avec un profilage tumoral exploratoire ; ces données, initialement attendues au second semestre 2026, seront présentées dans un congrès international au premier semestre 2027. Le critère principal, la survie sans maladie à deux ans, reste prévu au premier trimestre 2028.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417960/0/en/transgene-is-conducting-the-preliminary-immunogenicity-analysis-from-the-randomized-phase-2-trial-of-tg4050-for-presentation-in-h1-2027.html"
-    },
-    {
-      "company": "Néovacs",
-      "place": "Suresnes",
-      "country": "FR",
-      "sector": "Neurosciences",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 4,
-      "title": "PXT3003, l'actif ex-Pharnext de Néovacs, obtient en Chine la première AMM au monde dans la maladie de Charcot-Marie-Tooth de type 1A",
-      "summary": "L'autorité chinoise NMPA a autorisé le produit, développé à l'origine par Pharnext et commercialisé en Grande Chine par le laboratoire Tasly via une coentreprise, sur la base d'une phase 3 chinoise publiée dans iScience ; c'est le premier médicament approuvé dans cette neuropathie héréditaire rare. Néovacs, qui a cédé en août la propriété intellectuelle hors Chine à une biopharma américaine pour une rémunération variable sur sept ans pouvant dépasser 25 M€, voit la valeur de ces actifs validée par un régulateur.",
-      "url": "https://www.financialcontent.com/article/actus-2026-12-8-neovacs-une-autorisation-de-mise-sur-le-march-en-chine-renforce-la-valeur-des-actifs-de-novacs"
-    },
-    {
-      "company": "Medincell",
-      "place": "Montpellier",
-      "country": "FR",
       "sector": "Biotech",
       "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "Medincell passe le cap des royalties : 7,1 M€ encaissés au semestre (+68 %) et un second produit lancé aux États-Unis",
-      "summary": "Dans ses comptes semestriels publiés le 9 décembre (avril-septembre 2026), la société héraultaise affiche 7,1 M€ de royalties contre 4,2 M€ un an plus tôt, portées par UZEDY® (225 M$ de ventes américaines sur neuf mois pour Teva, qui relève sa prévision annuelle à 290-310 M$), pour un chiffre d'affaires en baisse à 10,1 M€ et une perte nette ramenée à 14,4 M€. WELTRUZA™ (olanzapine injectable), approuvé par la FDA le 8 octobre et lancé par Teva, déclenche un jalon de 4 M$ ; la trésorerie atteint 73,9 M€ après un refinancement non dilutif de 41,8 M€.",
-      "url": "https://www.webdisclosure.fr/press-release/medincell-epa-medcl-informations-privilegiees-communique-sur-comptes-resultats-9A4cE2ronGZ"
+      "signalType": "leadership_hire",
+      "strength": 2,
+      "title": "Sanofi va revoir l'implantation mondiale de sa R&D, dont le gros des équipes est en France et en Allemagne",
+      "summary": "Au lendemain de sa nouvelle stratégie, le groupe a indiqué le 10 décembre qu'il examinait son empreinte géographique pour créer « une maison pour les chasseurs de médicaments », en cherchant les talents « là où ils sont » (Boston, Chine), sans annoncer de suppressions de postes à ce stade ; un comité scientifique consultatif appuiera désormais les décisions go/no-go. Le directeur de la R&D, Paulo Fontoura, reconnaît un risque de départs en neurologie et en oncologie, aires abandonnées : autant de chercheurs expérimentés susceptibles de rejoindre ou de fonder des biotechs françaises.",
+      "url": "https://www.biospace.com/business/sanofi-to-examine-global-footprint-in-r-d-revamp-building-home-for-drug-hunters"
     },
     {
-      "company": "Pheno Therapeutics",
-      "place": "Édimbourg",
-      "country": "GB",
-      "sector": "Neurosciences",
+      "company": "Sobi",
+      "place": "Stockholm",
+      "country": "SE",
+      "sector": "ARN",
       "pillar": "financement",
-      "signalType": "funding_round",
+      "signalType": "early_partnership",
       "strength": 4,
-      "stage": "Series A",
-      "title": "Pheno Therapeutics boucle une première tranche de 24 M$ de Series A pour réparer la myéline dans la sclérose en plaques",
-      "summary": "La spin-off de l'Université d'Édimbourg, cofondée par Advent Life Sciences, réunit 18 M£ auprès de LifeArc Ventures et Advent, tour toujours ouvert : de quoi finir la phase 1 chez le volontaire sain de PTD802, antagoniste oral de GPR17 licencié auprès d'UCB (IND FDA obtenu en juin 2026), avec de premières données au second semestre 2027, et les études précliniques réglementaires de PTD939 dans la SLA. Le tour complet doit financer une preuve de concept dans la névrite optique aiguë.",
-      "url": "https://european-biotechnology.com/latest-news/pheno-raises-24m-as-race-to-develop-myelin-repair-drugs-gathers-pace/"
+      "title": "Sobi paie 100 M$ pour des options sur six siARN de Ribo et de sa filiale suédoise Ribocure, un accord jusqu'à 4,4 Md$",
+      "summary": "Annoncé le 10 décembre, l'accord couvre deux programmes en hémophilie et troubles de la coagulation, deux en néphrologie et deux en cardiométabolique, dont SR122, siARN conjugué GalNAc qui abaisse à la fois l'ApoC-III et le PCSK9 (demande d'essai de phase 1 déposée en Europe en novembre) ; Ribo finance le développement précoce, Sobi lève l'option après l'IND (hémostase) ou la phase 1 (rein, cardiométabolique) moyennant 20 M$ par programme. Jusqu'à 2,7 Md$ pour les six programmes, 4,4 Md$ si Sobi en ajoute quatre : un nouveau signe que les acheteurs européens s'approvisionnent en ARN interférent via la Chine.",
+      "url": "https://european-biotechnology.com/latest-news/sobi-strikes-sirna-deal-with-chinese-ribo-worth-up-to-4-4b/"
     },
     {
-      "company": "TME Pharma",
-      "place": "Berlin",
-      "country": "DE",
-      "sector": "Oncologie",
+      "company": "GSK",
+      "place": "Oxford",
+      "country": "GB",
+      "sector": "Biotech",
       "pillar": "marche",
       "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Le japonais TMS crée Glorna Therapeutics pour relancer le NOX-A12 de TME Pharma dans le glioblastome",
-      "summary": "Étape clé de l'accord d'exclusivité signé le 29 octobre en vue d'une licence, la filiale est immatriculée et TME Pharma (Euronext Growth Paris) a encaissé 150 000 € de paiement d'exclusivité. NOX-A12 (olaptesed pegol), testé dans l'essai GLORIA chez des glioblastomes nouvellement diagnostiqués, dispose d'une désignation Fast Track de la FDA et d'un design de phase 2 randomisée validé par la FDA et le BfArM.",
-      "url": "https://www.biospace.com/press-releases/tms-co-ltd-establishes-glorna-therapeutics-as-next-step-towards-nox-a12-restart"
+      "strength": 3,
+      "title": "GSK et l'Université d'Oxford signent une alliance de recherche de 100 M£ couvrant plus de 100 chercheurs",
+      "summary": "Annoncée le 9 décembre, l'alliance porte sur la médecine expérimentale, la prévention des cancers, la neurodégénérescence, la modélisation, la biostatistique et l'IA ; l'essai PEGASUS de l'anticorps anti-IL-18 aletekitug a déjà dosé ses premiers participants et des vaccins d'immunoprévention du cancer approchent de la clinique. Les deux partenaires la présentent comme une réponse à la « vallée de la mort » entre recherche académique et développement, un réservoir de futures spin-off d'Oxford adossées à un industriel.",
+      "url": "https://pharmaphorum.com/news/gsk-partners-oxford-university-new-drug-hunt"
     }
   ],
-  "brefsIntl": [],
+  "brefsIntl": [
+    {
+      "company": "Progentos Therapeutics",
+      "place": "Cambridge (Massachusetts)",
+      "country": "US",
+      "sector": "Neurosciences",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "Roche rachète Progentos jusqu'à 1,45 Md$ pour un remyélinisant oral dans la sclérose en plaques",
+      "summary": "Le groupe bâlois met la main sur PRO-1562, petite molécule qui pousse les précurseurs d'oligodendrocytes à reformer la myéline, entrée en phase 1/2a début novembre (volontaires sains en Australie, puis patients avec atteinte du nerf optique) ; l'upfront n'est pas dévoilé. Sortie rapide pour le néerlandais Forbion, qui avait mené la Series A de 65 M$ en mai 2024, et comparable direct pour la remyélinisation, où l'écossaise Pheno Therapeutics vient de lever 24 M$.",
+      "url": "https://european-biotechnology.com/latest-news/roche-expands-its-multiple-sclerosis-pipeline-with-1-45b-progentos-acquisition/"
+    },
+    {
+      "company": "Halia Therapeutics",
+      "place": "États-Unis",
+      "country": "US",
+      "sector": "Immunologie",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "BMS rachète Halia 1,8 Md$ en cash pour son inhibiteur de NEK7 dans les syndromes myélodysplasiques",
+      "summary": "Ofirnoflast (HT-6184), inhibiteur allostérique oral de NEK7 qui empêche l'assemblage de l'inflammasome NLRP3, est en phase 2a dans les SMD avec des premiers signes d'activité, une désignation orpheline et Fast Track de la FDA, et une phase 2b prévue avant la fin de l'année ; BMS ajoute un CVR lié à un jalon commercial. Une sortie à 1,8 Md$ pour une société qui n'avait levé que 56,7 M$ au total selon PitchBook : le prix de référence de la classe NLRP3.",
+      "url": "https://www.biospace.com/business/bms-brings-new-blood-to-reblozyl-franchise-with-1-8b-halia-acquisition"
+    }
+  ],
   "word": {
-    "term": "Dual AAV",
-    "full": "Dual adeno-associated virus vectors",
-    "fr": "Double vecteur AAV",
-    "field": "Thérapie génique",
-    "definition": "Une technique qui coupe un gène trop gros pour tenir dans un seul virus AAV (environ 5 kb de capacité) en deux moitiés, chacune transportée par son propre vecteur, la cellule recollant ensuite les morceaux pour produire la protéine complète.",
+    "term": "NLRP3",
+    "full": "NOD-, LRR- and pyrin domain-containing protein 3 (inflammasome NLRP3)",
+    "fr": "Inflammasome NLRP3",
+    "field": "Immunologie / inflammation",
+    "definition": "Un capteur de danger logé dans les cellules immunitaires qui, lorsqu'il détecte une menace (cristaux d'acide urique, stress métabolique…), s'assemble en un complexe appelé inflammasome et déclenche la production des molécules inflammatoires IL-1β et IL-18 : les inhibiteurs de NLRP3 veulent couper cette alarme à la source, par un simple comprimé.",
     "parts": [
-      {
-        "label": "Vecteur 5′",
-        "role": "porte la première moitié du gène, avec le promoteur et un signal de jonction"
-      },
-      {
-        "label": "Vecteur 3′",
-        "role": "porte la seconde moitié et le signal complémentaire de jonction"
-      },
-      {
-        "label": "Mécanisme de recollage",
-        "role": "l'étape qui réunit les deux moitiés dans la cellule : recombinaison de l'ADN, épissage de l'ARN ou intéine sur la protéine"
-      }
+      { "label": "Capteur NLRP3", "role": "détecte le signal de danger et déclenche l'assemblage de l'inflammasome" },
+      { "label": "Caspase-1", "role": "l'enzyme activée par l'inflammasome, qui découpe les précurseurs inflammatoires" },
+      { "label": "IL-1β et IL-18", "role": "les cytokines libérées, qui propagent l'inflammation dans le tissu" }
     ],
     "how": [
-      {
-        "n": "1",
-        "h": "Couper",
-        "t": "Le gène thérapeutique (6 à 7 kb pour MYO7A ou ABCA4) est scindé en deux cassettes de taille compatible avec l'AAV, avec aux extrémités soit une séquence chevauchante, soit des signaux d'épissage, soit une moitié d'intéine."
-      },
-      {
-        "n": "2",
-        "h": "Co-infecter",
-        "t": "Les deux vecteurs sont injectés ensemble dans le tissu cible (sous la rétine, dans la cochlée, dans le muscle) ; il faut qu'une même cellule reçoive les deux pour que la reconstitution opère."
-      },
-      {
-        "n": "3",
-        "h": "Recoller",
-        "t": "Dans la cellule, les génomes AAV se concatémérisent puis l'épissage ou la recombinaison homologue reconstitue l'ARN complet ; la variante protéique utilise une intéine qui soude les deux demi-protéines après traduction."
-      }
+      { "n": "1", "h": "Amorçage", "t": "Un premier signal pro-inflammatoire pousse la cellule (souvent un macrophage) à fabriquer le précurseur inactif de l'IL-1β." },
+      { "n": "2", "h": "Activation", "t": "Un second signal, par exemple des cristaux d'urate dans la goutte, active NLRP3, qui s'assemble en inflammasome et transforme la pro-caspase-1 en caspase-1 active ; la kinase NEK7 participe à cet assemblage, d'où la cible choisie par Halia." },
+      { "n": "3", "h": "Libération", "t": "La caspase-1 coupe la pro-IL-1β (et la pro-IL-18) en cytokines matures qui entretiennent l'inflammation ; un inhibiteur oral de NLRP3 bloque la chaîne en amont, avant même la production d'IL-1β." }
     ],
-    "why": "Le plafond de 5 kb de l'AAV excluait jusqu'ici des maladies à gros gènes pourtant bien caractérisées — Usher, Stargardt, surdités à mutation OTOF, dysferlinopathies. Les premières données cliniques positives font passer ce verrou technique du statut de pari préclinique à celui d'actif valorisable : pour un investisseur, c'est une plateforme réutilisable indication après indication, avec des maladies orphelines, des essais courts sur critères fonctionnels et un intérêt pharma documenté.",
+    "why": "L'IL-1 est une cible validée (le bloqueur injectable Arcalyst de Kiniksa est commercialisé), mais NLRP3 promet la même efficacité en comprimé, avec des molécules capables d'entrer dans le cerveau pour Parkinson ou Alzheimer et une cible cardiovasculaire massive : l'inflammation résiduelle. Le 10 décembre, deux transactions l'ont valorisée le même jour, BMS rachetant Halia 1,8 Md$ et Kiniksa prenant le portefeuille d'AC Immune pour jusqu'à 697 M CHF : la classe sort du stade du pari pour devenir un marché d'actifs, où les biotechs encore indépendantes ont un pouvoir de négociation.",
     "startups": [
-      {
-        "name": "AAVantgarde Bio",
-        "use": "Double vecteur AAV par recombinaison pour MYO7A (Usher 1B) : preuve de concept clinique annoncée le 9 décembre 2026 sur 12 patients ; second programme AAVB-039 sur ABCA4 (Stargardt)",
-        "place": "Milan, Italie"
-      },
-      {
-        "name": "SpliceBio",
-        "use": "Double vecteur AAV8 à épissage de protéine (intéine) pour reconstituer ABCA4 : SB-007 en phase 1/2 ASTRA dans la maladie de Stargardt, partie d'expansion de dose lancée en 2026",
-        "place": "Barcelone, Espagne"
-      },
-      {
-        "name": "Sensorion",
-        "use": "SENS-501, double vecteur AAV portant les deux moitiés du gène OTOF, en phase 1/2 Audiogene chez des enfants de 6 à 31 mois sourds profonds (hôpital Necker, consortium AUDINNOVE)",
-        "place": "Montpellier, France"
-      },
-      {
-        "name": "Kinea Bio",
-        "use": "KNA-155, double vecteur AAV à intéine scindée pour le gène de la dysferline (LGMD R2) : données précliniques publiées dans Science Translational Medicine en octobre 2026, travaux réglementaires pré-IND financés par la Jain Foundation",
-        "place": "États-Unis"
-      }
+      { "name": "NodThera", "use": "Ruvonoflast (ex-NT-0796), inhibiteur oral de NLRP3 qui passe la barrière hémato-encéphalique, en phase 2 cardiométabolique (RESOLVE-1 et -2) avec une phase 3 prévue au premier semestre 2027 ; soutenue notamment par Sofinnova Partners, Novo Holdings et Sanofi Ventures", "place": "Boston (R&D au Royaume-Uni)" },
+      { "name": "Olatec Therapeutics", "use": "Dapansutrile (OLT1177), inhibiteur oral sélectif de NLRP3, en phase 2/3 d'environ 300 patients dans la crise de goutte et, depuis mars 2026, en phase 2 DAPA-PD dans la maladie de Parkinson à l'Université de Cambridge (financée par Cure Parkinson's et le Van Andel Institute)", "place": "États-Unis" },
+      { "name": "Ventus Therapeutics", "use": "VENT-02, inhibiteur oral de NLRP3 pénétrant le cerveau, entré en phase 2a dans la maladie de Parkinson (premier patient dosé en mars 2025)", "place": "États-Unis / Canada" }
     ],
     "sources": [
-      {
-        "publisher": "EMBO Molecular Medicine",
-        "title": "Effective delivery of large genes to the retina by dual AAV vectors",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3927955/"
-      },
-      {
-        "publisher": "BioSpace",
-        "title": "AAVantgarde Reports Clinical PoC for Dual-AAV Gene Therapy AAVB-081 in Usher Syndrome Type 1B",
-        "url": "https://www.biospace.com/press-releases/aavantgarde-reports-clinical-poc-for-dual-aav-gene-therapy-aavb-081-in-usher-syndrome-type-1b-with-visual-improvements-sustained-for-up-to-two-years"
-      },
-      {
-        "publisher": "SpliceBio",
-        "title": "SpliceBio Initiates Dose-Expansion Portion of Phase 1/2 ASTRA Clinical Trial for SB-007",
-        "url": "https://splice.bio/splicebio-initiates-dose-expansion-portion-of-phase-1-2-astra-for-sb-007/"
-      },
-      {
-        "publisher": "Institut Pasteur",
-        "title": "Audiogene: first clinical trial in France of a gene therapy to treat hearing loss in children",
-        "url": "https://www.pasteur.fr/en/press-area/press-documents/audiogene-first-clinical-trial-france-gene-therapy-treat-hearing-loss-children"
-      }
+      { "publisher": "The Lancet Rheumatology (PMC)", "title": "Dapansutrile, an oral selective NLRP3 inflammasome inhibitor, for treatment of gout flares: an open-label, dose-adaptive, proof-of-concept, phase 2a trial", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7523621/" },
+      { "publisher": "BioSpace", "title": "BMS brings 'new blood' to Reblozyl franchise with $1.8B Halia acquisition", "url": "https://www.biospace.com/business/bms-brings-new-blood-to-reblozyl-franchise-with-1-8b-halia-acquisition" },
+      { "publisher": "BioSpace", "title": "Kiniksa bets up to $750M for AC Immune's oral NLRP3 inhibitors", "url": "https://www.biospace.com/deals/kiniksa-bets-up-to-750m-for-ac-immunes-oral-nlrp3-inhibitors" },
+      { "publisher": "Ventus Therapeutics", "title": "Ventus Therapeutics Announces First Patient Dosed in Phase 2a Clinical Trial Evaluating VENT-02, an Oral Brain Penetrant NLRP3 Inhibitor in Parkinson's Disease", "url": "https://ventustx.com/ventus-therapeutics-announces-first-patient-dosed-in-phase-2a-clinical-trial-evaluating-vent-02-an-oral-brain-penetrant-nlrp3-inhibitor-in-parkinsons-disease/" }
     ]
   }
 }
