@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-11",
   "words": [
     {
+      "term": "SBOM",
+      "full": "Software Bill of Materials",
+      "fr": "Software bill of materials",
+      "field": "Health software cybersecurity",
+      "definition": "A structured, machine-readable list of every component (libraries, versions, suppliers) that goes into a piece of software, like the ingredient list on a product.",
+      "parts": [
+        {
+          "label": "Components",
+          "role": "name, version and supplier of each building block"
+        },
+        {
+          "label": "Dependencies",
+          "role": "what relies on what inside the software"
+        },
+        {
+          "label": "VEX",
+          "role": "states whether a known flaw is actually exploitable"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Inventory",
+          "t": "The vendor or manufacturer automatically generates the bill of materials for each shipped release, including open-source and third-party components."
+        },
+        {
+          "n": "2",
+          "h": "Matching",
+          "t": "The bill of materials is continuously checked against vulnerability databases: when a new CVE is published, affected products and versions are known immediately."
+        },
+        {
+          "n": "3",
+          "h": "Disclosure",
+          "t": "The manufacturer shares the bill of materials and a VEX document with customers and regulators, who know whether the flaw concerns them and which fix to apply."
+        }
+      ],
+      "why": "In the US, a machine-readable bill of materials is required in premarket submissions for 'cyber devices' (Section 524B), and Europe is tightening up: the Council's MDR mandate requires 24-hour reporting of exploited vulnerabilities, NHS England will tie procurement to suppliers' cyber maturity, and vendors such as Mesalvo now publish their own CVEs. Without an SBOM, those deadlines are impossible to meet: it is a recurring tooling market, sold to device makers and hospital software vendors alike.",
+      "startups": [
+        {
+          "name": "ONEKEY",
+          "use": "Automated firmware analysis platform that generates and validates SBOMs for medical device makers, with continuous vulnerability monitoring (FDA, MDR, CRA)",
+          "place": "Düsseldorf, Germany"
+        },
+        {
+          "name": "Medcrypt",
+          "use": "Cybersecurity services for medical device makers: FDA submission readiness, SBOM and vulnerability management, threat modelling",
+          "place": "Solana Beach, United States"
+        },
+        {
+          "name": "Finite State",
+          "use": "Platform that continuously produces SBOMs, VEX documents and compliance packages for connected device makers, including medical devices; $27M Series C",
+          "place": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "CISA",
+          "title": "Software Bill of Materials (SBOM) | CISA",
+          "url": "https://www.cisa.gov/sbom"
+        },
+        {
+          "publisher": "Medcrypt",
+          "title": "SBOM Beyond FDA: From Regulatory Checkbox to Security Backbone",
+          "url": "https://www.medcrypt.com/blog/sbom----from-regulatory-checkbox-to-cybersecurity-backbone"
+        },
+        {
+          "publisher": "ONEKEY",
+          "title": "Medical Device Cybersecurity | ONEKEY for FDA & EU MDR Compliance",
+          "url": "https://www.onekey.com/industry/medical"
+        },
+        {
+          "publisher": "DSIH",
+          "title": "Dispositifs médicaux : le Conseil de l'UE revoit les règles applicables aux logiciels et à l'IA",
+          "url": "https://dsih.fr/articles/6502/dispositifs-medicaux-le-conseil-de-lue-revoit-les-regles-applicables-aux-logiciels-et-a-lia"
+        }
+      ],
+      "date": "2026-12-11",
+      "dateLong": "Dec 11, 2026"
+    },
+    {
       "term": "NLRP3",
       "full": "NOD-, LRR- and pyrin domain-containing protein 3 (NLRP3 inflammasome)",
       "fr": "NLRP3 inflammasome",

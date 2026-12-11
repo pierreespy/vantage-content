@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-11",
   "words": [
     {
+      "term": "SBOM",
+      "full": "Software Bill of Materials",
+      "fr": "Nomenclature logicielle",
+      "field": "Cybersécurité des logiciels de santé",
+      "definition": "La liste structurée et lisible par machine de tous les composants (bibliothèques, versions, fournisseurs) qui entrent dans un logiciel, comme la liste d'ingrédients d'un produit.",
+      "parts": [
+        {
+          "label": "Composants",
+          "role": "nom, version et fournisseur de chaque brique"
+        },
+        {
+          "label": "Dépendances",
+          "role": "qui s'appuie sur quoi dans le logiciel"
+        },
+        {
+          "label": "VEX",
+          "role": "dire si une faille connue est réellement exploitable"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Inventaire",
+          "t": "L'éditeur ou le fabricant génère automatiquement la nomenclature de chaque version livrée, y compris des composants open source et tiers."
+        },
+        {
+          "n": "2",
+          "h": "Rapprochement",
+          "t": "La nomenclature est confrontée en continu aux bases de vulnérabilités : quand une nouvelle CVE est publiée, on sait aussitôt quels produits et quelles versions sont touchés."
+        },
+        {
+          "n": "3",
+          "h": "Communication",
+          "t": "Le fabricant transmet la nomenclature et un document VEX à ses clients et aux autorités, qui savent si la faille les concerne et quel correctif appliquer."
+        }
+      ],
+      "why": "Aux États-Unis, une nomenclature lisible par machine est exigée dans les dossiers de mise sur le marché des « cyber devices » (section 524B), et l'Europe durcit le ton : le mandat du Conseil sur le MDR impose un signalement sous 24 heures des vulnérabilités exploitées, NHS England va conditionner ses achats à la maturité cyber des fournisseurs, et des éditeurs comme Mesalvo publient eux-mêmes leurs CVE. Sans SBOM, impossible de tenir ces délais : c'est un marché d'outillage récurrent, vendu aux fabricants comme aux éditeurs de logiciels hospitaliers.",
+      "startups": [
+        {
+          "name": "ONEKEY",
+          "use": "Plateforme d'analyse automatisée de firmware qui génère et valide les SBOM des fabricants de dispositifs médicaux, avec surveillance continue des vulnérabilités (FDA, MDR, CRA)",
+          "place": "Düsseldorf, Allemagne"
+        },
+        {
+          "name": "Medcrypt",
+          "use": "Services de cybersécurité pour fabricants de dispositifs médicaux : préparation des dossiers FDA, gestion des SBOM et des vulnérabilités, modélisation des menaces",
+          "place": "Solana Beach, États-Unis"
+        },
+        {
+          "name": "Finite State",
+          "use": "Plateforme qui produit en continu SBOM, documents VEX et dossiers de conformité pour les fabricants d'appareils connectés, dont les dispositifs médicaux ; Series C de 27 M$",
+          "place": "États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "CISA",
+          "title": "Software Bill of Materials (SBOM) | CISA",
+          "url": "https://www.cisa.gov/sbom"
+        },
+        {
+          "publisher": "Medcrypt",
+          "title": "SBOM Beyond FDA: From Regulatory Checkbox to Security Backbone",
+          "url": "https://www.medcrypt.com/blog/sbom----from-regulatory-checkbox-to-cybersecurity-backbone"
+        },
+        {
+          "publisher": "ONEKEY",
+          "title": "Medical Device Cybersecurity | ONEKEY for FDA & EU MDR Compliance",
+          "url": "https://www.onekey.com/industry/medical"
+        },
+        {
+          "publisher": "DSIH",
+          "title": "Dispositifs médicaux : le Conseil de l'UE revoit les règles applicables aux logiciels et à l'IA",
+          "url": "https://dsih.fr/articles/6502/dispositifs-medicaux-le-conseil-de-lue-revoit-les-regles-applicables-aux-logiciels-et-a-lia"
+        }
+      ],
+      "date": "2026-12-11",
+      "dateLong": "11 déc. 2026"
+    },
+    {
       "term": "NLRP3",
       "full": "NOD-, LRR- and pyrin domain-containing protein 3 (inflammasome NLRP3)",
       "fr": "Inflammasome NLRP3",
