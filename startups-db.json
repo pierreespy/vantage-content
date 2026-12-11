@@ -30,36 +30,440 @@
       "fit": {
         "today": [
           {
+            "fund": "Truffle Capital",
+            "fundId": "truffle-capital",
+            "vehicle": "Truffle Medeor",
+            "score": 76,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Implant cardiovasculaire en clinique à mener vers l'industrialisation, proche de Symetis et Holistick Medical.",
+            "whyEn": "Clinical-stage cardiovascular implant to take to industrial scale, close to Symetis and Holistick Medical."
+          },
+          {
             "fund": "Kurma Partners",
             "fundId": "kurma-partners",
             "vehicle": "Kurma Growth Opportunities",
+            "score": 74,
             "invested": true,
-            "why": "Implant vasculaire restaurateur déjà au portefeuille de Kurma, en phase de commercialisation européenne.",
-            "whyEn": "Restorative vascular implant already in Kurma's portfolio, now in European commercial rollout.",
-            "score": 86
+            "competitors": [],
+            "penalty": 0,
+            "why": "Kurma est déjà au capital ; l'implant vasculaire restaurateur aXess est désormais implanté commercialement en Europe.",
+            "whyEn": "Kurma is already a shareholder; the aXess restorative vascular implant is now commercially implanted in Europe."
           },
           {
             "fund": "Sofinnova Partners",
             "fundId": "sofinnova-partners",
             "vehicle": "Sofinnova Crossover II",
+            "score": 73,
             "invested": false,
-            "why": "Dispositif cardiovasculaire marqué CE avec essai pivot américain en cours, proche de LimFlow et HighLife.",
-            "whyEn": "CE-marked cardiovascular device with an ongoing US pivotal trial, close to LimFlow and HighLife.",
-            "score": 84
+            "competitors": [],
+            "penalty": 0,
+            "why": "Implant vasculaire commercialisé en Europe avec essai pivot américain, proche de LimFlow, HighLife et Tissium.",
+            "whyEn": "Vascular implant on the European market with a US pivotal trial, close to LimFlow, HighLife and Tissium."
           },
           {
-            "fund": "Truffle Capital",
-            "fundId": "truffle-capital",
-            "vehicle": "Truffle Medeor",
+            "fund": "Andera Partners",
+            "fundId": "andera-partners",
+            "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+            "score": 73,
             "invested": false,
-            "why": "Implant cardiovasculaire en clinique à mener vers l'industrialisation, thèse de Medeor.",
-            "whyEn": "Clinical-stage cardiovascular implant to take to industrial scale, Medeor's thesis.",
-            "score": 80
+            "competitors": [],
+            "penalty": 0,
+            "why": "Technologie médicale de rupture jusqu'aux premières ventes, thèse du fonds ; proche de Kestra Medical Technologies.",
+            "whyEn": "Breakthrough medical technology up to first sales, the fund's thesis; close to Kestra Medical Technologies."
+          },
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Health",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Matériau implantable innovant, axe dispositifs et matériaux du fonds ; proche de Tissium.",
+            "whyEn": "Innovative implantable material, the fund's devices and materials axis; close to Tissium."
+          },
+          {
+            "fund": "Turenne Groupe",
+            "fundId": "turenne-groupe",
+            "vehicle": "Next Health Capital",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Technologie validée, marquée et en premières ventes européennes : le profil visé par le fonds.",
+            "whyEn": "Validated, CE-marked technology in its first European sales: the profile the fund targets."
+          },
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "Large Venture",
+            "score": 70,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Implant vasculaire résorbable, proche d'Arterial Remodeling Technologies et de LimFlow au portefeuille.",
+            "whyEn": "Resorbable vascular implant, close to Arterial Remodeling Technologies and LimFlow in the portfolio."
+          },
+          {
+            "fund": "Eurazeo",
+            "fundId": "eurazeo",
+            "vehicle": "Nov Santé Actions Non Cotées",
+            "score": 66,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Medtech européenne commercialisée, mais encore loin de la PME rentable visée.",
+            "whyEn": "Commercial European medtech, but still far from the profitable SME targeted."
           }
         ],
         "watch": []
       },
-      "fitAt": "2026-12-07"
+      "fitAt": "2026-12-11",
+      "fitInputs": [
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Growth Opportunities",
+          "criteria": {
+            "technology": 75,
+            "indication": 70,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 70,
+            "aiData": 50,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 65,
+            "synergies": 60,
+            "coInvestors": 85,
+            "exitPath": 65,
+            "team": 60,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "MedLumics",
+            "Sensome"
+          ],
+          "invested": true,
+          "why": "Kurma est déjà au capital ; l'implant vasculaire restaurateur aXess est désormais implanté commercialement en Europe.",
+          "whyEn": "Kurma is already a shareholder; the aXess restorative vascular implant is now commercially implanted in Europe."
+        },
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Crossover II",
+          "criteria": {
+            "technology": 80,
+            "indication": 75,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 70,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 70,
+            "portfolioSimilarity": 75,
+            "synergies": 60,
+            "coInvestors": 55,
+            "exitPath": 70,
+            "team": 60,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "LimFlow",
+            "HighLife",
+            "Tissium"
+          ],
+          "invested": false,
+          "why": "Implant vasculaire commercialisé en Europe avec essai pivot américain, proche de LimFlow, HighLife et Tissium.",
+          "whyEn": "Vascular implant on the European market with a US pivotal trial, close to LimFlow, HighLife and Tissium."
+        },
+        {
+          "fund": "andera-partners",
+          "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+          "criteria": {
+            "technology": 75,
+            "indication": 65,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 70,
+            "aiData": 50,
+            "impact": 65,
+            "scalability": 70,
+            "portfolioSimilarity": 55,
+            "synergies": 50,
+            "coInvestors": 55,
+            "exitPath": 65,
+            "team": 60,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Kestra Medical Technologies"
+          ],
+          "invested": false,
+          "why": "Technologie médicale de rupture jusqu'aux premières ventes, thèse du fonds ; proche de Kestra Medical Technologies.",
+          "whyEn": "Breakthrough medical technology up to first sales, the fund's thesis; close to Kestra Medical Technologies."
+        },
+        {
+          "fund": "truffle-capital",
+          "vehicle": "Truffle Medeor",
+          "criteria": {
+            "technology": 80,
+            "indication": 75,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 65,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 65,
+            "portfolioSimilarity": 75,
+            "synergies": 55,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 60,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Symetis",
+            "Holistick Medical",
+            "Carvolix"
+          ],
+          "invested": false,
+          "why": "Implant cardiovasculaire en clinique à mener vers l'industrialisation, proche de Symetis et Holistick Medical.",
+          "whyEn": "Clinical-stage cardiovascular implant to take to industrial scale, close to Symetis and Holistick Medical."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Health",
+          "criteria": {
+            "technology": 75,
+            "indication": 60,
+            "clinicalNeed": 70,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 70,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 70,
+            "portfolioSimilarity": 65,
+            "synergies": 60,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 60,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Tissium"
+          ],
+          "invested": false,
+          "why": "Matériau implantable innovant, axe dispositifs et matériaux du fonds ; proche de Tissium.",
+          "whyEn": "Innovative implantable material, the fund's devices and materials axis; close to Tissium."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "Large Venture",
+          "criteria": {
+            "technology": 75,
+            "indication": 70,
+            "clinicalNeed": 70,
+            "businessModel": 65,
+            "regulatoryPath": 75,
+            "marketSize": 65,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 65,
+            "portfolioSimilarity": 70,
+            "synergies": 55,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 60,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [
+            "Arterial Remodeling Technologies",
+            "LimFlow",
+            "CorWave"
+          ],
+          "invested": false,
+          "why": "Implant vasculaire résorbable, proche d'Arterial Remodeling Technologies et de LimFlow au portefeuille.",
+          "whyEn": "Resorbable vascular implant, close to Arterial Remodeling Technologies and LimFlow in the portfolio."
+        },
+        {
+          "fund": "supernova-invest",
+          "vehicle": "Supernova Tech Scale II",
+          "criteria": {
+            "technology": 65,
+            "indication": 60,
+            "clinicalNeed": 70,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 65,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 65,
+            "portfolioSimilarity": 60,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 55,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "HighLife",
+            "SoniVie"
+          ],
+          "invested": false,
+          "why": "Medtech cardiovasculaire deeptech en late-stage, proche de HighLife et SoniVie.",
+          "whyEn": "Late-stage deeptech cardiovascular medtech, close to HighLife and SoniVie."
+        },
+        {
+          "fund": "turenne-groupe",
+          "vehicle": "Next Health Capital",
+          "criteria": {
+            "technology": 70,
+            "indication": 60,
+            "clinicalNeed": 70,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 65,
+            "aiData": 50,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 55,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Pixee Medical"
+          ],
+          "invested": false,
+          "why": "Technologie validée, marquée et en premières ventes européennes : le profil visé par le fonds.",
+          "whyEn": "Validated, CE-marked technology in its first European sales: the profile the fund targets."
+        },
+        {
+          "fund": "eurazeo",
+          "vehicle": "Nov Santé Actions Non Cotées",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 60,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 65,
+            "portfolioSimilarity": 40,
+            "synergies": 40,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 55,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Medtech européenne commercialisée, mais encore loin de la PME rentable visée.",
+          "whyEn": "Commercial European medtech, but still far from the profitable SME targeted."
+        },
+        {
+          "fund": "karista",
+          "vehicle": "Karista Fund V",
+          "criteria": {
+            "technology": 65,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 60,
+            "portfolioSimilarity": 55,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 55,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Tissium"
+          ],
+          "invested": false,
+          "why": "Implant à base de biomatériaux en Benelux, zone du fonds ; proche de Tissium.",
+          "whyEn": "Biomaterial implant in the Benelux, within the fund's area; close to Tissium."
+        },
+        {
+          "fund": "bnp-paribas-developpement",
+          "vehicle": "BNP Paribas Développement Venture",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 60,
+            "portfolioSimilarity": 55,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 55,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [
+            "HighLife"
+          ],
+          "invested": false,
+          "why": "Implant cardiovasculaire, proche de HighLife au portefeuille.",
+          "whyEn": "Cardiovascular implant, close to HighLife in the portfolio."
+        },
+        {
+          "fund": "relyens-innovation-sante",
+          "vehicle": "Relyens Innovation Santé",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 55,
+            "aiData": 50,
+            "impact": 65,
+            "scalability": 60,
+            "portfolioSimilarity": 40,
+            "synergies": 40,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 55,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Abord de dialyse qui vise moins de complications et de reprises, en ligne avec des soins plus sûrs.",
+          "whyEn": "Dialysis access aiming at fewer complications and re-interventions, in line with safer care."
+        }
+      ],
+      "fitVersion": 3
     },
     "Medtronic": {
       "name": "Medtronic",
@@ -10501,6 +10905,1698 @@
             "whyEn": "A vehicle for mature companies; Brainever and MedDay give it a neurology precedent."
           }
         ]
+      },
+      "fitAt": "2026-12-11",
+      "fitVersion": 3
+    },
+    "Scialytics": {
+      "name": "Scialytics",
+      "country": "France",
+      "countryEn": "France",
+      "founded": 2025,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": "Amorçage",
+      "stageEn": "Seed",
+      "lastRound": {
+        "round": "Amorçage",
+        "roundEn": "Seed",
+        "amount": "5 M€",
+        "amountEn": "€5M",
+        "date": "2026-12",
+        "lead": "Cosmo Pharmaceuticals"
+      },
+      "linkedin": null,
+      "evidence": 1,
+      "sources": [
+        "https://tech.eu/2026/12/10/scialytics-lands-eur5m-to-advance-ai-assisted-surgery",
+        "https://dealroom.co/news/175174-cosmo-takes-23-stake-in-surgical-ai-startup-scialytics-in-seed-round/",
+        "https://www.streetinsider.com/Newsfile/Cosmo+Takes+Real-Time+AI+into+the+Operating+Room/27389703.html"
+      ],
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "fitInputs": [
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Digital Medicine I",
+          "criteria": {
+            "technology": 80,
+            "indication": 60,
+            "clinicalNeed": 70,
+            "businessModel": 65,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 90,
+            "impact": 55,
+            "scalability": 75,
+            "portfolioSimilarity": 65,
+            "synergies": 65,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 75,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Moon Surgical",
+            "deepc"
+          ],
+          "invested": false,
+          "why": "IA sur la vidéo opératoire issue d'un labo académique, au croisement données et médecine visé par le fonds ; complémentaire du robot de Moon Surgical.",
+          "whyEn": "AI on surgical video from an academic lab, at the data-medicine intersection the fund targets; complementary to Moon Surgical's robot."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Health",
+          "criteria": {
+            "technology": 70,
+            "indication": 60,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 75,
+            "impact": 50,
+            "scalability": 70,
+            "portfolioSimilarity": 70,
+            "synergies": 70,
+            "coInvestors": 45,
+            "exitPath": 65,
+            "team": 65,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Moon Surgical",
+            "Ganymed Robotics"
+          ],
+          "invested": false,
+          "why": "Logiciel au bloc opératoire, proche des participations chirurgicales Moon Surgical et Ganymed Robotics.",
+          "whyEn": "Operating-room software, close to surgical holdings Moon Surgical and Ganymed Robotics."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Innovation Fund III",
+          "criteria": {
+            "technology": 75,
+            "indication": 55,
+            "clinicalNeed": 70,
+            "businessModel": 65,
+            "regulatoryPath": 60,
+            "marketSize": 70,
+            "aiData": 90,
+            "impact": 50,
+            "scalability": 75,
+            "portfolioSimilarity": 55,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 65,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Nabla",
+            "Owkin"
+          ],
+          "invested": false,
+          "why": "IA verticale pour les soignants (équipes chirurgicales), un des axes santé du fonds aux côtés de Nabla et Owkin.",
+          "whyEn": "Vertical AI for caregivers (surgical teams), one of the fund's health themes alongside Nabla and Owkin."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Diagnostics II",
+          "criteria": {
+            "technology": 60,
+            "indication": 50,
+            "clinicalNeed": 65,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 60,
+            "aiData": 70,
+            "impact": 50,
+            "scalability": 65,
+            "portfolioSimilarity": 60,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 65,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Ganymed Robotics",
+            "Raidium"
+          ],
+          "invested": false,
+          "why": "Aide à la décision par IA en chirurgie, à la marge du diagnostic numérique visé ; proche de Ganymed Robotics et Raidium.",
+          "whyEn": "AI decision support in surgery, at the edge of the digital diagnostics focus; close to Ganymed Robotics and Raidium."
+        },
+        {
+          "fund": "supernova-invest",
+          "vehicle": "Supernova Innovation 3",
+          "criteria": {
+            "technology": 70,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 65,
+            "impact": 50,
+            "scalability": 65,
+            "portfolioSimilarity": 70,
+            "synergies": 60,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 85,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Gleamer",
+            "Robocath",
+            "Acusurgical"
+          ],
+          "invested": false,
+          "why": "Spin-off de recherche en dispositif médical, profil des participations Gleamer, Robocath et Acusurgical.",
+          "whyEn": "Research spin-off in medical devices, matching holdings Gleamer, Robocath and Acusurgical."
+        },
+        {
+          "fund": "elaia",
+          "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+          "criteria": {
+            "technology": 75,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 65,
+            "regulatoryPath": 60,
+            "marketSize": 65,
+            "aiData": 80,
+            "impact": 50,
+            "scalability": 70,
+            "portfolioSimilarity": 60,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 90,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Gleamer"
+          ],
+          "invested": false,
+          "why": "Start-up B2B issue d'un laboratoire (équipe CAMMA, Université de Strasbourg), cœur de la thèse deeptech du fonds ; proche de Gleamer.",
+          "whyEn": "B2B start-up spun out of a lab (CAMMA team, University of Strasbourg), core to the fund's deeptech thesis; close to Gleamer."
+        },
+        {
+          "fund": "karista",
+          "vehicle": "Karista Fund V",
+          "criteria": {
+            "technology": 80,
+            "indication": 60,
+            "clinicalNeed": 70,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 65,
+            "aiData": 80,
+            "impact": 55,
+            "scalability": 70,
+            "portfolioSimilarity": 60,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 70,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Incepto Medical"
+          ],
+          "invested": false,
+          "why": "Aide à la décision par IA et robotique font partie de la thèse HealthTech du fonds ; proche d'Incepto Medical.",
+          "whyEn": "AI decision support and robotics are part of the fund's HealthTech thesis; close to Incepto Medical."
+        },
+        {
+          "fund": "lbo-france",
+          "vehicle": "Digital Health 2",
+          "criteria": {
+            "technology": 75,
+            "indication": 55,
+            "clinicalNeed": 70,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 65,
+            "aiData": 85,
+            "impact": 55,
+            "scalability": 70,
+            "portfolioSimilarity": 65,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 65,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Incepto Medical",
+            "Mediaire"
+          ],
+          "invested": false,
+          "why": "IA au service de l'efficience des soignants et des résultats cliniques, comme Incepto Medical et Mediaire en portefeuille.",
+          "whyEn": "AI for caregiver efficiency and clinical outcomes, like Incepto Medical and Mediaire in the portfolio."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "Patient Autonome",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 55,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 80,
+            "impact": 55,
+            "scalability": 65,
+            "portfolioSimilarity": 55,
+            "synergies": 50,
+            "coInvestors": 55,
+            "exitPath": 50,
+            "team": 70,
+            "ecosystem": 65
+          },
+          "competitors": [],
+          "peers": [
+            "Incepto Medical",
+            "Owkin"
+          ],
+          "invested": false,
+          "why": "Logiciel d'IA à valeur médicale, mais centré sur le bloc plutôt que sur le patient ; Bpifrance soutient déjà le tour.",
+          "whyEn": "Medical-grade AI software, though focused on the OR rather than the patient; Bpifrance already supports the round."
+        },
+        {
+          "fund": "xange",
+          "vehicle": "XAnge 5",
+          "criteria": {
+            "technology": 70,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 65,
+            "regulatoryPath": 60,
+            "marketSize": 65,
+            "aiData": 85,
+            "impact": 50,
+            "scalability": 70,
+            "portfolioSimilarity": 60,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 50
+          },
+          "competitors": [
+            {
+              "name": "Surgar",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "Gleamer"
+          ],
+          "invested": false,
+          "why": "IA appliquée à la chirurgie ; Surgar, en portefeuille, exploite aussi la vidéo laparoscopique (réalité augmentée).",
+          "whyEn": "Applied AI in surgery; Surgar, in the portfolio, also works on laparoscopic video (augmented reality)."
+        },
+        {
+          "fund": "relyens-innovation-sante",
+          "vehicle": "Relyens Innovation Santé",
+          "criteria": {
+            "technology": 70,
+            "indication": 60,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 70,
+            "impact": 80,
+            "scalability": 65,
+            "portfolioSimilarity": 60,
+            "synergies": 65,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 65,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "SamanTree Medical"
+          ],
+          "invested": false,
+          "why": "Vise les plaies de la voie biliaire en cholécystectomie, un enjeu de sécurité des soins au cœur de la thèse de l'assureur ; proche de SamanTree Medical.",
+          "whyEn": "Targets bile duct injuries in cholecystectomy, a patient-safety issue at the core of the insurer's thesis; close to SamanTree Medical."
+        },
+        {
+          "fund": "daphni",
+          "vehicle": "daphni Blue",
+          "criteria": {
+            "technology": 65,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 60,
+            "regulatoryPath": 55,
+            "marketSize": 60,
+            "aiData": 80,
+            "impact": 50,
+            "scalability": 65,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 90,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Lifen"
+          ],
+          "invested": false,
+          "why": "Chercheurs-entrepreneurs issus d'un labo académique en IA, profil recherché par le fonds.",
+          "whyEn": "Researcher-entrepreneurs from an academic AI lab, the profile the fund backs."
+        },
+        {
+          "fund": "alven",
+          "vehicle": "Alven VI",
+          "criteria": {
+            "technology": 65,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 60,
+            "regulatoryPath": 55,
+            "marketSize": 60,
+            "aiData": 85,
+            "impact": 50,
+            "scalability": 65,
+            "portfolioSimilarity": 55,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 70,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "StratifAI",
+            "Okeiro"
+          ],
+          "invested": false,
+          "why": "IA appliquée à la santé, comme les tours récents d'Alven (StratifAI, Okeiro).",
+          "whyEn": "AI applied to healthcare, like Alven's recent deals (StratifAI, Okeiro)."
+        },
+        {
+          "fund": "omnes-capital",
+          "vehicle": "Omnes Real Tech 2",
+          "criteria": {
+            "technology": 65,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 60,
+            "aiData": 85,
+            "impact": 45,
+            "scalability": 65,
+            "portfolioSimilarity": 60,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 70,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Therapixel"
+          ],
+          "invested": false,
+          "why": "IA d'analyse d'images médicales, proche de Therapixel ; la thèse exige toutefois une techno déjà validée par des clients.",
+          "whyEn": "Medical image-analysis AI, close to Therapixel; the thesis however requires technology already validated by customers."
+        },
+        {
+          "fund": "truffle-capital",
+          "vehicle": "Truffle Medeor",
+          "criteria": {
+            "technology": 55,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 55,
+            "regulatoryPath": 60,
+            "marketSize": 60,
+            "aiData": 60,
+            "impact": 50,
+            "scalability": 60,
+            "portfolioSimilarity": 50,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 60,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Caranx Medical"
+          ],
+          "invested": false,
+          "why": "Medtech logicielle de rupture en chirurgie, proche de Caranx Medical (robotique guidée par IA).",
+          "whyEn": "Disruptive surgical software medtech, close to Caranx Medical (AI-guided robotics)."
+        },
+        {
+          "fund": "angels-sante",
+          "vehicle": "Réseau Angels Santé",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 60,
+            "aiData": 60,
+            "impact": 55,
+            "scalability": 60,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 50,
+            "exitPath": 50,
+            "team": 70,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Medtech française en premier tour avec prototype testé chez l'humain, cible du réseau.",
+          "whyEn": "French medtech in its first round with a prototype tested in humans, the network's target."
+        },
+        {
+          "fund": "bnp-paribas-developpement",
+          "vehicle": "BNP Paribas Développement Venture",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 60,
+            "aiData": 60,
+            "impact": 50,
+            "scalability": 60,
+            "portfolioSimilarity": 55,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 65,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Ganymed Robotics"
+          ],
+          "invested": false,
+          "why": "Medtech française au bloc opératoire, proche de Ganymed Robotics en portefeuille.",
+          "whyEn": "French operating-room medtech, close to Ganymed Robotics in the portfolio."
+        }
+      ],
+      "fit": {
+        "today": [
+          {
+            "fund": "Relyens Innovation Santé",
+            "fundId": "relyens-innovation-sante",
+            "vehicle": "Relyens Innovation Santé",
+            "score": 78,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Vise les plaies de la voie biliaire en cholécystectomie, un enjeu de sécurité des soins au cœur de la thèse de l'assureur ; proche de SamanTree Medical.",
+            "whyEn": "Targets bile duct injuries in cholecystectomy, a patient-safety issue at the core of the insurer's thesis; close to SamanTree Medical."
+          },
+          {
+            "fund": "Karista",
+            "fundId": "karista",
+            "vehicle": "Karista Fund V",
+            "score": 76,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Aide à la décision par IA et robotique font partie de la thèse HealthTech du fonds ; proche d'Incepto Medical.",
+            "whyEn": "AI decision support and robotics are part of the fund's HealthTech thesis; close to Incepto Medical."
+          },
+          {
+            "fund": "Supernova Invest",
+            "fundId": "supernova-invest",
+            "vehicle": "Supernova Innovation 3",
+            "score": 75,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Spin-off de recherche en dispositif médical, profil des participations Gleamer, Robocath et Acusurgical.",
+            "whyEn": "Research spin-off in medical devices, matching holdings Gleamer, Robocath and Acusurgical."
+          },
+          {
+            "fund": "Elaia",
+            "fundId": "elaia",
+            "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+            "score": 75,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Start-up B2B issue d'un laboratoire (équipe CAMMA, Université de Strasbourg), cœur de la thèse deeptech du fonds ; proche de Gleamer.",
+            "whyEn": "B2B start-up spun out of a lab (CAMMA team, University of Strasbourg), core to the fund's deeptech thesis; close to Gleamer."
+          },
+          {
+            "fund": "Angels Santé",
+            "fundId": "angels-sante",
+            "vehicle": "Réseau Angels Santé",
+            "score": 74,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Medtech française en premier tour avec prototype testé chez l'humain, cible du réseau.",
+            "whyEn": "French medtech in its first round with a prototype tested in humans, the network's target."
+          },
+          {
+            "fund": "Sofinnova Partners",
+            "fundId": "sofinnova-partners",
+            "vehicle": "Sofinnova Digital Medicine I",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA sur la vidéo opératoire issue d'un labo académique, au croisement données et médecine visé par le fonds ; complémentaire du robot de Moon Surgical.",
+            "whyEn": "AI on surgical video from an academic lab, at the data-medicine intersection the fund targets; complementary to Moon Surgical's robot."
+          },
+          {
+            "fund": "BNP Paribas Développement",
+            "fundId": "bnp-paribas-developpement",
+            "vehicle": "BNP Paribas Développement Venture",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Medtech française au bloc opératoire, proche de Ganymed Robotics en portefeuille.",
+            "whyEn": "French operating-room medtech, close to Ganymed Robotics in the portfolio."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Diagnostics II",
+            "score": 71,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Aide à la décision par IA en chirurgie, à la marge du diagnostic numérique visé ; proche de Ganymed Robotics et Raidium.",
+            "whyEn": "AI decision support in surgery, at the edge of the digital diagnostics focus; close to Ganymed Robotics and Raidium."
+          },
+          {
+            "fund": "Alven",
+            "fundId": "alven",
+            "vehicle": "Alven VI",
+            "score": 69,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA appliquée à la santé, comme les tours récents d'Alven (StratifAI, Okeiro).",
+            "whyEn": "AI applied to healthcare, like Alven's recent deals (StratifAI, Okeiro)."
+          },
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "Patient Autonome",
+            "score": 68,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Logiciel d'IA à valeur médicale, mais centré sur le bloc plutôt que sur le patient ; Bpifrance soutient déjà le tour.",
+            "whyEn": "Medical-grade AI software, though focused on the OR rather than the patient; Bpifrance already supports the round."
+          }
+        ],
+        "watch": [
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Health",
+            "score": 68,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Logiciel au bloc opératoire, proche des participations chirurgicales Moon Surgical et Ganymed Robotics.",
+            "whyEn": "Operating-room software, close to surgical holdings Moon Surgical and Ganymed Robotics."
+          },
+          {
+            "fund": "LBO France",
+            "fundId": "lbo-france",
+            "vehicle": "Digital Health 2",
+            "score": 67,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA au service de l'efficience des soignants et des résultats cliniques, comme Incepto Medical et Mediaire en portefeuille.",
+            "whyEn": "AI for caregiver efficiency and clinical outcomes, like Incepto Medical and Mediaire in the portfolio."
+          },
+          {
+            "fund": "Truffle Capital",
+            "fundId": "truffle-capital",
+            "vehicle": "Truffle Medeor",
+            "score": 64,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Medtech logicielle de rupture en chirurgie, proche de Caranx Medical (robotique guidée par IA).",
+            "whyEn": "Disruptive surgical software medtech, close to Caranx Medical (AI-guided robotics)."
+          },
+          {
+            "fund": "Omnes Capital",
+            "fundId": "omnes-capital",
+            "vehicle": "Omnes Real Tech 2",
+            "score": 61,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA d'analyse d'images médicales, proche de Therapixel ; la thèse exige toutefois une techno déjà validée par des clients.",
+            "whyEn": "Medical image-analysis AI, close to Therapixel; the thesis however requires technology already validated by customers."
+          }
+        ]
+      },
+      "fitAt": "2026-12-11",
+      "fitVersion": 3
+    },
+    "Guerbet": {
+      "name": "Guerbet",
+      "country": "France",
+      "countryEn": "France",
+      "founded": 1926,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Guerbet",
+        "https://fr.finance.yahoo.com/quote/GBT.PA/profile/"
+      ],
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "fitInputs": [],
+      "fit": {
+        "today": [],
+        "watch": []
+      },
+      "fitAt": "2026-12-11",
+      "fitVersion": 3
+    },
+    "Pylote": {
+      "name": "Pylote",
+      "country": "France",
+      "countryEn": "France",
+      "founded": null,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": "Rachetée",
+      "stageEn": "Acquired",
+      "lastRound": {
+        "round": "Rachat",
+        "roundEn": "Acquisition",
+        "amount": null,
+        "amountEn": null,
+        "date": "2026-12",
+        "lead": "Sophysa"
+      },
+      "linkedin": null,
+      "evidence": null,
+      "sources": [
+        "https://auris-finance.fr/en/sophysa-pylote-acquisition/"
+      ],
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "fitInputs": [],
+      "fit": {
+        "today": [],
+        "watch": []
+      },
+      "fitAt": "2026-12-11",
+      "fitVersion": 3
+    },
+    "O-Techno": {
+      "name": "O-Techno",
+      "country": "France",
+      "countryEn": "France",
+      "founded": 2025,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 0,
+      "sources": [
+        "https://www.inovallee.com/en/o-techno-prix-innovation-medicale-audition-levee-fonds/"
+      ],
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "fitInputs": [
+        {
+          "fund": "angels-sante",
+          "vehicle": "Réseau Angels Santé",
+          "criteria": {
+            "technology": 70,
+            "indication": 60,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 55,
+            "aiData": 50,
+            "impact": 65,
+            "scalability": 60,
+            "portfolioSimilarity": 55,
+            "synergies": 50,
+            "coInvestors": 50,
+            "exitPath": 50,
+            "team": 60,
+            "ecosystem": 65
+          },
+          "competitors": [],
+          "peers": [
+            "Austral DX"
+          ],
+          "invested": false,
+          "why": "Dispositif de diagnostic français au stade prototype, avant son premier tour : la cible du réseau ; proche d'Austral DX.",
+          "whyEn": "French diagnostic device at prototype stage, before its first round: the network's target; close to Austral DX."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Diagnostics II",
+          "criteria": {
+            "technology": 70,
+            "indication": 55,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 55,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 60,
+            "portfolioSimilarity": 60,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 55,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "NaoX Technologies",
+            "Damae Medical"
+          ],
+          "invested": false,
+          "why": "Dispositif de diagnostic (réflectométrie acoustique) dans la thèse du fonds ; proche de NaoX Technologies (capteurs intra-auriculaires).",
+          "whyEn": "Diagnostic device (acoustic reflectometry) within the fund's thesis; close to NaoX Technologies (in-ear sensors)."
+        },
+        {
+          "fund": "supernova-invest",
+          "vehicle": "Supernova Innovation 3",
+          "criteria": {
+            "technology": 65,
+            "indication": 50,
+            "clinicalNeed": 65,
+            "businessModel": 55,
+            "regulatoryPath": 60,
+            "marketSize": 50,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 55,
+            "portfolioSimilarity": 50,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 55,
+            "ecosystem": 75
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Dispositif médical sous licence exclusive de brevet, incubé à Meylan, au cœur de l'écosystème grenoblois du fonds.",
+          "whyEn": "Medical device under an exclusive patent licence, incubated in Meylan, in the fund's Grenoble ecosystem."
+        },
+        {
+          "fund": "elaia",
+          "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+          "criteria": {
+            "technology": 55,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 55,
+            "regulatoryPath": 55,
+            "marketSize": 50,
+            "aiData": 45,
+            "impact": 50,
+            "scalability": 55,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 45,
+            "team": 55,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Dispositif médical sous licence, mais sans laboratoire partenaire du fonds identifié.",
+          "whyEn": "Licensed medical device, but with no identified partner lab of the fund."
+        },
+        {
+          "fund": "relyens-innovation-sante",
+          "vehicle": "Relyens Innovation Santé",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 50,
+            "aiData": 50,
+            "impact": 70,
+            "scalability": 55,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 55,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Diagnostic plus sûr de l'otite séreuse de l'enfant, pour moins d'antibiotiques et d'erreurs de diagnostic.",
+          "whyEn": "Safer diagnosis of childhood otitis media with effusion, aiming at fewer antibiotics and misdiagnoses."
+        },
+        {
+          "fund": "bnp-paribas-developpement",
+          "vehicle": "BNP Paribas Développement Venture",
+          "criteria": {
+            "technology": 60,
+            "indication": 50,
+            "clinicalNeed": 65,
+            "businessModel": 55,
+            "regulatoryPath": 55,
+            "marketSize": 50,
+            "aiData": 45,
+            "impact": 55,
+            "scalability": 55,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 55,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "DESKi"
+          ],
+          "invested": false,
+          "why": "Medtech française de diagnostic en amorçage, comme DESKi au portefeuille.",
+          "whyEn": "French diagnostic medtech at seed stage, like DESKi in the portfolio."
+        },
+        {
+          "fund": "karista",
+          "vehicle": "Karista Fund V",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 55,
+            "regulatoryPath": 60,
+            "marketSize": 50,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 55,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 55,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Diagnostic connecté utilisable en ville, à la marge de la thèse HealthTech du fonds.",
+          "whyEn": "Connected diagnostic usable in primary care, at the edge of the fund's HealthTech thesis."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "Prévention Numérique",
+          "criteria": {
+            "technology": 55,
+            "indication": 55,
+            "clinicalNeed": 70,
+            "businessModel": 50,
+            "regulatoryPath": 60,
+            "marketSize": 50,
+            "aiData": 45,
+            "impact": 75,
+            "scalability": 55,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 50,
+            "exitPath": 45,
+            "team": 55,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Dépistage précoce des otites de l'enfant, une prévention secondaire visée par le fonds, avec application associée.",
+          "whyEn": "Early screening of childhood ear infections, secondary prevention the fund targets, with a companion app."
+        },
+        {
+          "fund": "mutuelles-impact",
+          "vehicle": "Mutuelles Impact",
+          "criteria": {
+            "technology": 50,
+            "indication": 55,
+            "clinicalNeed": 70,
+            "businessModel": 55,
+            "regulatoryPath": 55,
+            "marketSize": 50,
+            "aiData": 45,
+            "impact": 75,
+            "scalability": 55,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 45,
+            "team": 50,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Dépistage simple de l'otite chez l'enfant, utile au parcours de soins et à l'accès au diagnostic.",
+          "whyEn": "Simple ear-infection screening for children, useful to care pathways and access to diagnosis."
+        },
+        {
+          "fund": "ring-capital",
+          "vehicle": "Generations, powered by EDHEC",
+          "criteria": {
+            "technology": 45,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 50,
+            "regulatoryPath": 45,
+            "marketSize": 45,
+            "aiData": 40,
+            "impact": 70,
+            "scalability": 50,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 45,
+            "team": 50,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Dermascan"
+          ],
+          "invested": false,
+          "why": "Dépistage destiné aux familles, thème santé des générations futures ; proche de Dermascan (dépistage).",
+          "whyEn": "Screening aimed at families, a future-generations health theme; close to Dermascan (screening)."
+        },
+        {
+          "fund": "xange",
+          "vehicle": "La Poste Ventures",
+          "criteria": {
+            "technology": 50,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 50,
+            "regulatoryPath": 50,
+            "marketSize": 45,
+            "aiData": 45,
+            "impact": 60,
+            "scalability": 50,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 45,
+            "team": 50,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Dispositif connecté de santé familiale, à la marge de l'axe e-santé et bien-vivre du fonds.",
+          "whyEn": "Connected family-health device, at the edge of the fund's e-health and well-being axis."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Health",
+          "criteria": {
+            "technology": 55,
+            "indication": 45,
+            "clinicalNeed": 60,
+            "businessModel": 55,
+            "regulatoryPath": 55,
+            "marketSize": 50,
+            "aiData": 45,
+            "impact": 50,
+            "scalability": 55,
+            "portfolioSimilarity": 40,
+            "synergies": 40,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 50,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Dispositif de diagnostic, dans le périmètre du fonds sans participation comparable.",
+          "whyEn": "Diagnostic device within the fund's scope, with no comparable holding."
+        },
+        {
+          "fund": "360-capital",
+          "vehicle": "360 Square II",
+          "criteria": {
+            "technology": 50,
+            "indication": 45,
+            "clinicalNeed": 55,
+            "businessModel": 50,
+            "regulatoryPath": 45,
+            "marketSize": 45,
+            "aiData": 45,
+            "impact": 50,
+            "scalability": 50,
+            "portfolioSimilarity": 50,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 45,
+            "team": 50,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Withings"
+          ],
+          "invested": false,
+          "why": "Objet de santé connecté grand public-médical, comme Withings au portefeuille.",
+          "whyEn": "Connected consumer-medical health device, like Withings in the portfolio."
+        }
+      ],
+      "fit": {
+        "today": [],
+        "watch": [
+          {
+            "fund": "Angels Santé",
+            "fundId": "angels-sante",
+            "vehicle": "Réseau Angels Santé",
+            "score": 68,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dispositif de diagnostic français au stade prototype, avant son premier tour : la cible du réseau ; proche d'Austral DX.",
+            "whyEn": "French diagnostic device at prototype stage, before its first round: the network's target; close to Austral DX."
+          },
+          {
+            "fund": "Relyens Innovation Santé",
+            "fundId": "relyens-innovation-sante",
+            "vehicle": "Relyens Innovation Santé",
+            "score": 64,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Diagnostic plus sûr de l'otite séreuse de l'enfant, pour moins d'antibiotiques et d'erreurs de diagnostic.",
+            "whyEn": "Safer diagnosis of childhood otitis media with effusion, aiming at fewer antibiotics and misdiagnoses."
+          },
+          {
+            "fund": "Mutuelles Impact",
+            "fundId": "mutuelles-impact",
+            "vehicle": "Mutuelles Impact",
+            "score": 62,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dépistage simple de l'otite chez l'enfant, utile au parcours de soins et à l'accès au diagnostic.",
+            "whyEn": "Simple ear-infection screening for children, useful to care pathways and access to diagnosis."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Diagnostics II",
+            "score": 61,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dispositif de diagnostic (réflectométrie acoustique) dans la thèse du fonds ; proche de NaoX Technologies (capteurs intra-auriculaires).",
+            "whyEn": "Diagnostic device (acoustic reflectometry) within the fund's thesis; close to NaoX Technologies (in-ear sensors)."
+          },
+          {
+            "fund": "Supernova Invest",
+            "fundId": "supernova-invest",
+            "vehicle": "Supernova Innovation 3",
+            "score": 61,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dispositif médical sous licence exclusive de brevet, incubé à Meylan, au cœur de l'écosystème grenoblois du fonds.",
+            "whyEn": "Medical device under an exclusive patent licence, incubated in Meylan, in the fund's Grenoble ecosystem."
+          },
+          {
+            "fund": "BNP Paribas Développement",
+            "fundId": "bnp-paribas-developpement",
+            "vehicle": "BNP Paribas Développement Venture",
+            "score": 59,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Medtech française de diagnostic en amorçage, comme DESKi au portefeuille.",
+            "whyEn": "French diagnostic medtech at seed stage, like DESKi in the portfolio."
+          },
+          {
+            "fund": "Karista",
+            "fundId": "karista",
+            "vehicle": "Karista Fund V",
+            "score": 59,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Diagnostic connecté utilisable en ville, à la marge de la thèse HealthTech du fonds.",
+            "whyEn": "Connected diagnostic usable in primary care, at the edge of the fund's HealthTech thesis."
+          },
+          {
+            "fund": "Elaia",
+            "fundId": "elaia",
+            "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+            "score": 57,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dispositif médical sous licence, mais sans laboratoire partenaire du fonds identifié.",
+            "whyEn": "Licensed medical device, but with no identified partner lab of the fund."
+          },
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Health",
+            "score": 56,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dispositif de diagnostic, dans le périmètre du fonds sans participation comparable.",
+            "whyEn": "Diagnostic device within the fund's scope, with no comparable holding."
+          }
+        ]
+      },
+      "fitAt": "2026-12-11",
+      "fitVersion": 3
+    },
+    "SonoMotion": {
+      "name": "SonoMotion",
+      "country": "États-Unis",
+      "countryEn": "United States",
+      "founded": 2014,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": "Série D",
+      "stageEn": "Series D",
+      "lastRound": {
+        "round": "Série D",
+        "roundEn": "Series D",
+        "amount": "76 M$",
+        "amountEn": "$76M",
+        "date": "2026-12",
+        "lead": "MVM Partners"
+      },
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/sonomotion-closes-76-million-oversubscribed-series-d-financing-to-launch-and-expand-commercial-use-of-anesthesia-free-kidney-stone-treatment-platform-302962984.html",
+        "https://comotion.uw.edu/startups/sonomotion"
+      ],
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "fitInputs": [
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Crossover II",
+          "criteria": {
+            "technology": 80,
+            "indication": 60,
+            "clinicalNeed": 70,
+            "businessModel": 75,
+            "regulatoryPath": 85,
+            "marketSize": 75,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 75,
+            "portfolioSimilarity": 70,
+            "synergies": 55,
+            "coInvestors": 50,
+            "exitPath": 75,
+            "team": 60,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Shockwave Medical",
+            "ReCor Medical"
+          ],
+          "invested": false,
+          "why": "Lithotritie non invasive autorisée par la FDA, proche de Shockwave Medical (lithotritie) et ReCor Medical (ultrasons).",
+          "whyEn": "FDA-cleared non-invasive lithotripsy, close to Shockwave Medical (lithotripsy) and ReCor Medical (ultrasound)."
+        },
+        {
+          "fund": "andera-partners",
+          "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+          "criteria": {
+            "technology": 75,
+            "indication": 70,
+            "clinicalNeed": 70,
+            "businessModel": 70,
+            "regulatoryPath": 80,
+            "marketSize": 75,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 70,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 50,
+            "exitPath": 70,
+            "team": 60,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Rivermark Medical",
+            "Axonics"
+          ],
+          "invested": false,
+          "why": "Dispositif urologique en premières ventes, proche de Rivermark Medical et Axonics en portefeuille.",
+          "whyEn": "Urology device in early sales, close to Rivermark Medical and Axonics in the portfolio."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Growth Opportunities",
+          "criteria": {
+            "technology": 65,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 70,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 70,
+            "portfolioSimilarity": 50,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 55,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [
+            "MedLumics"
+          ],
+          "invested": false,
+          "why": "Medtech commerciale en late-stage, hors des aires de ses participations.",
+          "whyEn": "Commercial late-stage medtech, outside the areas of its holdings."
+        },
+        {
+          "fund": "truffle-capital",
+          "vehicle": "Truffle Medeor",
+          "criteria": {
+            "technology": 70,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 65,
+            "regulatoryPath": 75,
+            "marketSize": 65,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 65,
+            "portfolioSimilarity": 65,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 55,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [
+            "Theraclion"
+          ],
+          "invested": false,
+          "why": "Thérapie par ultrasons focalisés sans incision, comme Theraclion au portefeuille, à accompagner vers le succès commercial.",
+          "whyEn": "Incision-free focused-ultrasound therapy, like Theraclion in the portfolio, to take to commercial success."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Health",
+          "criteria": {
+            "technology": 70,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 70,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 75,
+            "portfolioSimilarity": 50,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 55,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Moon Surgical"
+          ],
+          "invested": false,
+          "why": "Dispositif innovant en phase commerciale aux États-Unis, zone du fonds ; nouveau modèle de soins en consultation sans anesthésie.",
+          "whyEn": "Innovative device in US commercial phase, within the fund's geography; new outpatient, anesthesia-free care model."
+        },
+        {
+          "fund": "supernova-invest",
+          "vehicle": "Supernova Tech Scale II",
+          "criteria": {
+            "technology": 75,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 65,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 65,
+            "portfolioSimilarity": 70,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 60,
+            "ecosystem": 40
+          },
+          "competitors": [],
+          "peers": [
+            "SoniVie",
+            "Carthera",
+            "UroMems"
+          ],
+          "invested": false,
+          "why": "Plateforme thérapeutique à ultrasons, proche de SoniVie et Carthera, et urologique comme UroMems.",
+          "whyEn": "Ultrasound therapeutic platform, close to SoniVie and Carthera, and urological like UroMems."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "Large Venture",
+          "criteria": {
+            "technology": 65,
+            "indication": 60,
+            "clinicalNeed": 65,
+            "businessModel": 65,
+            "regulatoryPath": 75,
+            "marketSize": 65,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 65,
+            "portfolioSimilarity": 55,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 55,
+            "ecosystem": 30
+          },
+          "competitors": [],
+          "peers": [
+            "UroMems",
+            "SuperSonic Imagine"
+          ],
+          "invested": false,
+          "why": "Medtech d'ultrasons en urologie, proche d'UroMems et SuperSonic Imagine au portefeuille.",
+          "whyEn": "Ultrasound medtech in urology, close to UroMems and SuperSonic Imagine in the portfolio."
+        },
+        {
+          "fund": "turenne-groupe",
+          "vehicle": "Next Health Capital",
+          "criteria": {
+            "technology": 65,
+            "indication": 55,
+            "clinicalNeed": 65,
+            "businessModel": 70,
+            "regulatoryPath": 75,
+            "marketSize": 60,
+            "aiData": 50,
+            "impact": 55,
+            "scalability": 65,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 55,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Technologie validée et autorisée, en premières ventes : profil visé par le fonds.",
+          "whyEn": "Validated, cleared technology in early sales: the profile the fund targets."
+        },
+        {
+          "fund": "eurazeo",
+          "vehicle": "Nov Santé Actions Non Cotées",
+          "criteria": {
+            "technology": 55,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 65,
+            "regulatoryPath": 70,
+            "marketSize": 60,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 60,
+            "portfolioSimilarity": 40,
+            "synergies": 40,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 50,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Medtech commercialisée, mais hors de la zone France-Europe du fonds.",
+          "whyEn": "Commercial medtech, but outside the fund's France-Europe focus."
+        },
+        {
+          "fund": "karista",
+          "vehicle": "Karista Fund V",
+          "criteria": {
+            "technology": 55,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 60,
+            "portfolioSimilarity": 40,
+            "synergies": 40,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 50,
+            "ecosystem": 35
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Dispositif thérapeutique, à la marge de la thèse HealthTech du fonds.",
+          "whyEn": "Therapeutic device, at the edge of the fund's HealthTech thesis."
+        },
+        {
+          "fund": "bnp-paribas-developpement",
+          "vehicle": "BNP Paribas Développement Venture",
+          "criteria": {
+            "technology": 55,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 50,
+            "impact": 50,
+            "scalability": 60,
+            "portfolioSimilarity": 45,
+            "synergies": 40,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 50,
+            "ecosystem": 30
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Medtech de dispositif, mais américaine alors que le véhicule investit en France.",
+          "whyEn": "Device medtech, but US-based while the vehicle invests in France."
+        },
+        {
+          "fund": "relyens-innovation-sante",
+          "vehicle": "Relyens Innovation Santé",
+          "criteria": {
+            "technology": 55,
+            "indication": 50,
+            "clinicalNeed": 60,
+            "businessModel": 60,
+            "regulatoryPath": 65,
+            "marketSize": 55,
+            "aiData": 50,
+            "impact": 65,
+            "scalability": 60,
+            "portfolioSimilarity": 40,
+            "synergies": 40,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 50,
+            "ecosystem": 30
+          },
+          "competitors": [],
+          "peers": [],
+          "invested": false,
+          "why": "Traitement sans anesthésie ni incision, en ligne avec des soins plus sûrs.",
+          "whyEn": "Anesthesia- and incision-free treatment, in line with safer care."
+        }
+      ],
+      "fit": {
+        "today": [
+          {
+            "fund": "Andera Partners",
+            "fundId": "andera-partners",
+            "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+            "score": 75,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dispositif urologique en premières ventes, proche de Rivermark Medical et Axonics en portefeuille.",
+            "whyEn": "Urology device in early sales, close to Rivermark Medical and Axonics in the portfolio."
+          },
+          {
+            "fund": "Sofinnova Partners",
+            "fundId": "sofinnova-partners",
+            "vehicle": "Sofinnova Crossover II",
+            "score": 72,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Lithotritie non invasive autorisée par la FDA, proche de Shockwave Medical (lithotritie) et ReCor Medical (ultrasons).",
+            "whyEn": "FDA-cleared non-invasive lithotripsy, close to Shockwave Medical (lithotripsy) and ReCor Medical (ultrasound)."
+          },
+          {
+            "fund": "Truffle Capital",
+            "fundId": "truffle-capital",
+            "vehicle": "Truffle Medeor",
+            "score": 70,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Thérapie par ultrasons focalisés sans incision, comme Theraclion au portefeuille, à accompagner vers le succès commercial.",
+            "whyEn": "Incision-free focused-ultrasound therapy, like Theraclion in the portfolio, to take to commercial success."
+          },
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Health",
+            "score": 69,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dispositif innovant en phase commerciale aux États-Unis, zone du fonds ; nouveau modèle de soins en consultation sans anesthésie.",
+            "whyEn": "Innovative device in US commercial phase, within the fund's geography; new outpatient, anesthesia-free care model."
+          },
+          {
+            "fund": "Turenne Groupe",
+            "fundId": "turenne-groupe",
+            "vehicle": "Next Health Capital",
+            "score": 68,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Technologie validée et autorisée, en premières ventes : profil visé par le fonds.",
+            "whyEn": "Validated, cleared technology in early sales: the profile the fund targets."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Growth Opportunities",
+            "score": 65,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Medtech commerciale en late-stage, hors des aires de ses participations.",
+            "whyEn": "Commercial late-stage medtech, outside the areas of its holdings."
+          },
+          {
+            "fund": "Eurazeo",
+            "fundId": "eurazeo",
+            "vehicle": "Nov Santé Actions Non Cotées",
+            "score": 65,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Medtech commercialisée, mais hors de la zone France-Europe du fonds.",
+            "whyEn": "Commercial medtech, but outside the fund's France-Europe focus."
+          },
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "Large Venture",
+            "score": 64,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Medtech d'ultrasons en urologie, proche d'UroMems et SuperSonic Imagine au portefeuille.",
+            "whyEn": "Ultrasound medtech in urology, close to UroMems and SuperSonic Imagine in the portfolio."
+          }
+        ],
+        "watch": []
+      },
+      "fitAt": "2026-12-11",
+      "fitVersion": 3
+    },
+    "Stryker": {
+      "name": "Stryker",
+      "country": "États-Unis",
+      "countryEn": "United States",
+      "founded": 1941,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/stryker-receives-fda-510k-clearance-for-amplified-ivl-302962738.html",
+        "https://www.stryker.com/dk/en/about/history.html"
+      ],
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "fitInputs": [],
+      "fit": {
+        "today": [],
+        "watch": []
       },
       "fitAt": "2026-12-11",
       "fitVersion": 3
