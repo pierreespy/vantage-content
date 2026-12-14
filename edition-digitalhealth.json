@@ -1,97 +1,188 @@
 {
-  "dateLong": "11 déc. 2026",
+  "dateLong": "14 déc. 2026",
   "ticker": [
-    { "company": "REMATIQ", "amount": "$23M", "kind": "lev" },
-    { "company": "CONSEIL UE", "amount": "MDR · logiciels & IA", "kind": "reg" },
-    { "company": "MON ESPACE SANTÉ", "amount": "Parcours diabète 2027", "kind": "tech" },
-    { "company": "MESALVO", "amount": "CNA ENISA", "kind": "reg" },
-    { "company": "NHS ENGLAND", "amount": "Standard cyber fournisseurs", "kind": "reg" },
-    { "company": "ASCERTAIN", "amount": "$24M", "kind": "lev" }
+    {
+      "company": "DMP",
+      "amount": "Décret n° 2026-1145",
+      "kind": "reg"
+    },
+    {
+      "company": "VIVALTO SANTÉ",
+      "amount": "EDS autorisé CNIL",
+      "kind": "reg"
+    },
+    {
+      "company": "CEGEDIM",
+      "amount": "Exfiltration confirmée",
+      "kind": "tech"
+    },
+    {
+      "company": "MIN. SANTÉ & TRAVAIL",
+      "amount": "Cyberattaque",
+      "kind": "tech"
+    },
+    {
+      "company": "OURA",
+      "amount": "$625M",
+      "kind": "mna"
+    },
+    {
+      "company": "NAO",
+      "amount": "FDP £570M",
+      "kind": "reg"
+    }
   ],
   "lead": {
-    "kicker": "Series A · IA réglementaire",
-    "title": "La berlinoise REMATIQ lève 23 M$ menés par Acton Capital et Karma Ventures pour automatiser la conformité réglementaire des fabricants de dispositifs médicaux",
-    "deck": "Annoncée le 10 décembre, cette Series A est co-menée par Acton Capital et Karma Ventures, avec le retour de Project A, Amino Collective et HelloWorld ; fondée en 2023 par David Boutellier (CEO) et Florian Scherer (CTO), installée à Berlin avec un bureau à New York, REMATIQ relie les systèmes de cycle de vie produit, d'affaires réglementaires et de qualité dans un graphe de connaissances, avec traçabilité et validation pour environnements régulés, et revendique Novartis, Johnson & Johnson, B. Braun, Philips et Siemens Healthineers comme clients. Le tour arrive vingt mois après un seed de 5,4 M€ mené par Project A, et deux jours après l'adoption par le Conseil de l'UE de sa position sur la révision du MDR/IVDR : pour un VC, l'IA « back-office » de la conformité est l'un des rares logiciels de santé vendus aux industriels plutôt qu'aux hôpitaux, avec un besoin qui ne fait que croître à chaque réforme.",
-    "company": "REMATIQ",
-    "stage": "Series A",
-    "sector": "IA réglementaire",
-    "pillar": "financement",
-    "signalType": "funding_round",
-    "strength": 4,
-    "url": "https://hitconsultant.net/2026/12/10/rematiq-raises-23m-series-a-ai-product-compliance-life-sciences/"
+    "kicker": "Décret · Dossier patient",
+    "title": "Un décret fait de Mon espace santé le canal par défaut des lettres de liaison de sortie d'hôpital et ouvre le DMP à la médecine du travail",
+    "deck": "Le décret n° 2026-1145 du 8 décembre, publié au Journal officiel du 10 décembre et en vigueur depuis le 11, impose que toute lettre de liaison dématérialisée soit envoyée par la messagerie sécurisée de Mon espace santé et versée au DMP du patient, la copie papier ne restant due que si le document n'est pas numérique, si le patient n'a pas d'espace ou s'il la demande ; il organise aussi l'accès des médecins du travail au DMP sur consentement explicite validé dans Mon espace santé, supprime la consultation préalable de la CNIL pour réviser la matrice d'habilitation, étend la protection des mineurs aux prescriptions de contraceptifs et allonge les délais de masquage des résultats en attente de consultation d'annonce (deux à quatre semaines, un à deux mois). La CNIL avait recommandé en juillet de garder le papier systématique ; le texte final tranche pour le numérique par défaut, ce qui oblige éditeurs de dossiers patients et d'outils de sortie à router leurs documents vers Mon espace santé, alors qu'environ un tiers seulement des titulaires ont activé leur espace.",
+    "company": "Dossier médical partagé (DMP)",
+    "sector": "Réglementaire",
+    "pillar": "marche",
+    "signalType": "regulatory_milestone",
+    "strength": 3,
+    "url": "https://dsih.fr/articles/6504/dmp-un-decret-precise-les-regles-de-transmission-des-lettres-de-liaison-et-dacces-aux-donnees"
   },
   "milestone": {
-    "company": "Conseil de l'UE",
-    "milestone": "Mandat de négociation MDR/IVDR",
-    "title": "Les ministres de la Santé de l'UE adoptent leur position sur la révision du MDR et de l'IVDR, qui réécrit les règles des logiciels et de l'IA médicale",
-    "summary": "Adopté à l'unanimité le 8 décembre, le mandat prévoit que la classification d'un logiciel repose sur ses fonctions et usages raisonnablement prévisibles, et non sur les seules restrictions déclarées par le fabricant ; propose de basculer MDR et IVDR de la section A à la section B de l'annexe I de l'AI Act pour éviter le double régime ; impose aux établissements utilisateurs d'IA une supervision humaine par du personnel formé et la conservation des journaux au moins six mois ; et exige des fabricants qu'ils signalent sous 24 heures les vulnérabilités activement exploitées aux CSIRT nationaux et à l'ENISA via Eudamed, les dispositifs sortant du Cyber Resilience Act.",
-    "why": "C'est le cadre dans lequel tous les logiciels dispositifs médicaux européens seront vendus : fin de l'échappatoire de « l'usage revendiqué », obligations nouvelles côté hôpitaux (traçabilité, monitoring) qui créent un marché pour les outils de gouvernance de l'IA, et cybersécurité intégrée au règlement. Ce n'est pas une adoption définitive : les négociations s'ouvrent avec le Parlement européen, et les actes d'exécution (dont les exigences cyber) sont attendus d'ici le 1er juillet 2028.",
-    "place": "Bruxelles",
-    "sector": "Réglementaire",
+    "company": "Vivalto Santé",
+    "milestone": "Autorisation CNIL",
+    "title": "Vivalto Santé obtient de la CNIL l'autorisation, pour dix ans, de l'entrepôt de données de santé de ses 52 établissements français",
+    "summary": "Annoncée le 11 décembre, l'autorisation délivrée par la CNIL le 29 octobre 2026 couvre l'entrepôt de données de santé (EDS) du groupe d'hospitalisation privée, qui prend en charge plus de 2 millions de patients par an dans 52 établissements en France ; il servira à la recherche, à l'évaluation des innovations et à la mesure de leur effet sur la qualité des soins, avec trois premiers chantiers : parcours patients, impact des pratiques de soins et recrutement dans les essais cliniques.",
+    "why": "Les entrepôts de données restaient surtout l'affaire des CHU, que la Cour des comptes vient de critiquer pour leur pilotage dispersé : un grand groupe privé dispose désormais d'un cadre autorisé pour exploiter ses données à grande échelle. C'est un débouché pour les start-up d'IA clinique, de structuration de données et de recrutement de patients, qui ont besoin de données réelles et d'un partenaire hospitalier capable de les mettre à disposition.",
+    "place": "France",
+    "sector": "Données de santé",
     "signalType": "regulatory_milestone",
-    "url": "https://dsih.fr/articles/6502/dispositifs-medicaux-le-conseil-de-lue-revoit-les-regles-applicables-aux-logiciels-et-a-lia"
+    "url": "https://www.mysih.fr/feu-vert-de-la-cnil-vivalto-sante-accelere-sa-strategie-data-ia-avec-son-entrepot-de-donnees-de-sante/"
+  },
+  "deal": {
+    "company": "Oura",
+    "amount": "625 M$",
+    "round": "M&A",
+    "thesis": "Le fabricant finlandais de la bague connectée a finalisé le 11 décembre, en numéraire, le rachat de Counsel Health, service de soins primaires « IA d'abord » déjà intégré à son application : l'IA répond, puis un médecin de Counsel Medical Group peut rejoindre la conversation pour diagnostiquer, prescrire ou orienter en consultant, avec consentement, les données de sommeil et de cœur. Aux États-Unis, l'offre coûte 159 $ par an (dont 76,50 $ reversés au groupe médical) contre 69,99 $ pour l'abonnement Oura, dont le chiffre d'affaires d'abonnement a bondi de 121 % sur neuf mois ; la thèse est celle d'un wearable qui devient porte d'entrée vers le soin remboursable, un comparable direct pour les acteurs européens de la santé connectée.",
+    "sector": "Wearables",
+    "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition"
   },
   "brefsEurope": [
-    { "company": "Mon espace santé", "place": "Paris", "country": "FR", "sector": "Réglementaire", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 2,
-      "title": "Mon espace santé proposera dès janvier 2027 des parcours dédiés au diabète et aux maladies cardiovasculaires",
-      "summary": "Annoncés par la DGRINES lors d'un comité de suivi du Ségur numérique et détaillés le 9 décembre, ces parcours regrouperont sur une page de suivi documents et traitements, une liste d'examens et de vaccinations avec rappels et un espace de commentaires, dans le prolongement de la feuille de route de prévention cardioneurovasculaire de la ministre Stéphanie Rist ; l'accès « aidant », attendu depuis 2024, est désormais prévu début 2027 (un aidant non professionnel par patient, jusqu'à cinq profils par aidant). Le carnet de santé public devient un canal de suivi des maladies chroniques sur lequel les éditeurs de télésurveillance devront s'articuler.",
-      "url": "https://www.ticsante.com/story?ID=8559" },
-    { "company": "NHS England", "place": "Londres", "country": "GB", "sector": "Réglementaire", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 3,
-      "title": "NHS England prévient ses fournisseurs numériques : un standard de gestion du risque cyber des tiers va conditionner les achats",
-      "summary": "Dans une lettre ouverte du 9 décembre (« Own it. Assess it. Reduce it. »), NHS England annonce un standard de gestion du risque cyber des fournisseurs, testé dans les prochains mois avant publication, qui exigera plus de preuves avant l'attribution des contrats et tout au long de la relation, avec une vigilance accrue selon l'impact potentiel sur les patients et les données ; NHS England et le DHSC travaillent déjà avec certains fournisseurs sur des plans de remédiation. Pour les start-up qui vendent au NHS, la maturité cyber devient un critère d'achat explicite.",
-      "url": "https://htn.co.uk/2026/12/09/nhse-tells-suppliers-own-it-assess-it-reduce-it-on-cyber-risks/" },
-    { "company": "Mesalvo", "place": "Allemagne", "country": "DE", "sector": "Logiciel hospitalier", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 2,
-      "title": "L'éditeur allemand de logiciels hospitaliers Mesalvo devient autorité de numérotation CVE sous la racine européenne de l'ENISA",
-      "summary": "Annoncé le 9 décembre, ce statut de « CVE Numbering Authority » permet à l'éditeur de la plateforme Mesalvo HealthCentre (environ 460 salariés) d'attribuer lui-même les identifiants CVE et de publier fiches et avis de sécurité pour les vulnérabilités de ses produits ; il rejoint plus de 38 organisations opérant sous la racine de l'ENISA, nommée le 3 décembre « Top-Level Root » aux côtés de la CISA et de MITRE. Un geste de transparence qui anticipe les obligations de signalement prévues par la révision du MDR.",
-      "url": "https://e-health-com.de/details-unternehmensnews/mesalvo-wird-cve-numbering-authority-unter-dem-enisa-tl-root/" },
-    { "company": "Deutsches Ärzteblatt", "place": "Cologne", "country": "DE", "sector": "IA clinique", "pillar": "innovation",
-      "signalType": "publication_preprint", "strength": 2,
-      "title": "En Allemagne, 67,6 % des médecins et psychothérapeutes interrogés utilisent des chatbots d'IA au travail, et 17,1 % y ont saisi des informations patients",
-      "summary": "L'enquête en ligne publiée le 10 décembre dans le Deutsches Ärzteblatt (1 079 réponses analysées sur 42 182 invitations, échantillon non représentatif) montre que 90 % des utilisateurs passent par des outils généralistes (ChatGPT, Gemini, Claude) et environ la moitié par des outils médicaux comme Amboss AI, les trois quarts sur appareil personnel ; parmi ceux qui ont saisi des données patients, 25,9 % les jugent potentiellement identifiables. Un argument de plus pour les assistants cliniques certifiés et hébergés en Europe.",
-      "url": "https://www.aerzteblatt.de/themen/e-health/zwei-drittel-der-arzte-und-psychotherapeuten-nutzen-chatbots-im-berufsalltag-3cdb68e6-af41-486e-928d-8757cd8ad46d" }
+    {
+      "company": "Cegedim",
+      "place": "Boulogne-Billancourt",
+      "country": "FR",
+      "sector": "Cybersécurité santé",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "Cegedim confirme une cyberattaque avec exfiltration de données, revendiquée par le groupe qui a piraté le CHU de Bordeaux",
+      "summary": "Le 12 décembre, l'éditeur a confirmé une intrusion passée par l'outil de ticketing Ivanti utilisé par certains clients de Cegedim Outsourcing, survenue pendant le déploiement de correctifs Ivanti ; il assure l'incident contenu et ses logiciels médicaux, de paie et d'assurance non touchés. ScarlettGroup revendique 84 Go, environ 911 000 fichiers et 687 000 enregistrements, chiffres non vérifiés, et laisse environ une semaine pour négocier : la faille d'un outil tiers devient le premier risque des éditeurs de santé.",
+      "url": "https://www.cyberattaque.org/cegedim-cyberattaque-ransomware-chu-bordeaux/"
+    },
+    {
+      "company": "Ministères de la Santé et du Travail",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Réglementaire",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Les ministères de la Santé et du Travail victimes d'une cyberattaque visant une plateforme d'hébergement de leurs applications",
+      "summary": "Détectée le 6 décembre et confirmée le 11 au soir par le cabinet de Stéphanie Rist, l'intrusion touche une plateforme d'hébergement utilisée par quelques applications, non listées ; une cellule de crise est active, l'ANSSI appuie l'enquête et aucune revendication ni vol de données n'est établi à ce stade, les services essentiels restant opérationnels. Nouvelle alerte dans la santé française après les attaques du CHU de Bordeaux et de la clinique Bizet.",
+      "url": "https://www.clubic.com/actualite-644101-cyberattaque-ministere-travail-sante-anssi.html"
+    },
+    {
+      "company": "National Audit Office",
+      "place": "Londres",
+      "country": "GB",
+      "sector": "Réglementaire",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "La Cour des comptes britannique chiffre à 570 M£ le coût de la plateforme de données Palantir du NHS, plus de trois fois la prévision",
+      "summary": "Le rapport « Digital patient records and NHS productivity » du 11 décembre note que 94 % des trusts ont un dossier patient électronique et 76 % atteignent le socle de fonctionnalités (contre 23 % en 2022), mais que la Federated Data Platform coûtera 570 M£ d'ici mars 2029 contre 163 M£ prévus, pour 245 M£ de bénéfices constatés à mars 2026 ; le contrat sera remis en concurrence en 2029 et le dossier patient unique visé pour 2030 est jugé ambitieux.",
+      "url": "https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records"
+    },
+    {
+      "company": "Zorggroep Drenthe",
+      "place": "Drenthe",
+      "country": "NL",
+      "sector": "Interopérabilité",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Aux Pays-Bas, le groupe de soins aux personnes âgées Zorggroep Drenthe se connecte à Zorgviewer pour consulter les dossiers hospitaliers",
+      "summary": "Annoncé le 11 décembre, le raccordement permet à une première vague d'environ 25 médecins, thérapeutes et psychologues de consulter allergies, résultats de laboratoire et rendez-vous de leurs résidents dans les établissements connectés, dont tous les hôpitaux du nord du pays (UMCG, Martini, Wilhelmina Assen) ; les infirmiers de ville suivront en 2027 et Zonnehuisgroep Noord et Kwadrant préparent leur propre connexion via le réseau régional RIVO-Noord.",
+      "url": "https://www.icthealth.nl/nieuws/zorggroep-drenthe-sluit-aan-op-zorgviewer-voor-medische-gegevens"
+    }
   ],
-  "brefsIntl": [
-    { "company": "Ascertain", "place": "États-Unis", "sector": "IA administrative", "pillar": "financement",
-      "signalType": "funding_round", "strength": 3,
-      "title": "Ascertain lève 24 M$ auprès de Deerfield, Alive VC et Atlas Health Venture pour ses agents d'IA dédiés aux cabinets de spécialistes",
-      "summary": "Ce financement stratégique, rejoint par Aegis Ventures et Northwell Holdings, finance des agents qui traitent autorisations préalables, adressages, vérifications d'éligibilité et transitions de soins dans les systèmes existants des groupes de cardiologie, d'oncologie, de santé mentale et d'orthopédie ; plus de 350 000 dossiers traités en deux ans, dont un déploiement dans plus de 100 cliniques de Starling Oncology en huit semaines. Un comparable pour les start-up européennes d'automatisation administrative.",
-      "url": "https://hitconsultant.net/2026/12/10/ascertain-announces-24-million-strategic-financing-agentic-ai-specialty-care/" },
-    { "company": "Zocdoc", "place": "New York", "sector": "Télésanté", "pillar": "marche",
-      "signalType": "early_partnership", "strength": 3,
-      "title": "Zocdoc ouvre la prise de rendez-vous médicaux en temps réel directement dans ChatGPT",
-      "summary": "Les utilisateurs de ChatGPT peuvent désormais trouver un praticien conventionné avec leur assurance, voir ses disponibilités et réserver sans quitter la conversation, sur un réseau de plus de 200 000 praticiens et 10 000 contrats d'assurance ; OpenAI rejoint le « Care Access Network » de Zocdoc aux côtés de Muse (Meta), Gemini et Amazon Health AI. Les assistants conversationnels deviennent une porte d'entrée du parcours de soins, un enjeu direct pour les plateformes européennes de rendez-vous.",
-      "url": "https://hitconsultant.net/2026/12/10/zocdoc-powers-real-time-appointment-booking-patients-chatgpt/" }
-  ],
+  "brefsIntl": [],
   "word": {
-    "term": "SBOM",
-    "full": "Software Bill of Materials",
-    "fr": "Nomenclature logicielle",
-    "field": "Cybersécurité des logiciels de santé",
-    "definition": "La liste structurée et lisible par machine de tous les composants (bibliothèques, versions, fournisseurs) qui entrent dans un logiciel, comme la liste d'ingrédients d'un produit.",
+    "term": "TPRM",
+    "full": "Third-Party Risk Management",
+    "fr": "Gestion du risque cyber des fournisseurs et prestataires",
+    "field": "Cybersécurité santé",
+    "definition": "La discipline qui consiste à recenser, évaluer et surveiller en continu les risques de sécurité apportés par les fournisseurs, éditeurs et prestataires qui accèdent aux systèmes ou aux données d'un établissement de santé.",
     "parts": [
-      { "label": "Composants", "role": "nom, version et fournisseur de chaque brique" },
-      { "label": "Dépendances", "role": "qui s'appuie sur quoi dans le logiciel" },
-      { "label": "VEX", "role": "dire si une faille connue est réellement exploitable" }
+      {
+        "label": "Inventaire",
+        "role": "savoir quels tiers touchent quels systèmes et quelles données"
+      },
+      {
+        "label": "Évaluation",
+        "role": "questionnaires, notation externe et preuves de sécurité"
+      },
+      {
+        "label": "Contrat et suivi",
+        "role": "clauses de sécurité, indicateurs et plan d'incident"
+      }
     ],
     "how": [
-      { "n": "1", "h": "Inventaire", "t": "L'éditeur ou le fabricant génère automatiquement la nomenclature de chaque version livrée, y compris des composants open source et tiers." },
-      { "n": "2", "h": "Rapprochement", "t": "La nomenclature est confrontée en continu aux bases de vulnérabilités : quand une nouvelle CVE est publiée, on sait aussitôt quels produits et quelles versions sont touchés." },
-      { "n": "3", "h": "Communication", "t": "Le fabricant transmet la nomenclature et un document VEX à ses clients et aux autorités, qui savent si la faille les concerne et quel correctif appliquer." }
+      {
+        "n": "1",
+        "h": "Cartographie",
+        "t": "L'établissement dresse l'inventaire de ses fournisseurs et les classe selon leur criticité : accès aux données patients, aux réseaux, aux applications de soins."
+      },
+      {
+        "n": "2",
+        "h": "Évaluation",
+        "t": "Chaque tiers critique est évalué avant et pendant le contrat, par questionnaire, preuves et notation de sa surface d'attaque externe, pour décider d'accepter, de réduire ou de refuser le risque."
+      },
+      {
+        "n": "3",
+        "h": "Contractualisation",
+        "t": "Les exigences de sécurité, les indicateurs de conformité et les obligations de notification d'incident sont inscrits au contrat, puis suivis en continu jusqu'à la fin de la relation."
+      }
     ],
-    "why": "Aux États-Unis, une nomenclature lisible par machine est exigée dans les dossiers de mise sur le marché des « cyber devices » (section 524B), et l'Europe durcit le ton : le mandat du Conseil sur le MDR impose un signalement sous 24 heures des vulnérabilités exploitées, NHS England va conditionner ses achats à la maturité cyber des fournisseurs, et des éditeurs comme Mesalvo publient eux-mêmes leurs CVE. Sans SBOM, impossible de tenir ces délais : c'est un marché d'outillage récurrent, vendu aux fabricants comme aux éditeurs de logiciels hospitaliers.",
+    "why": "Les incidents de la semaine montrent que le point faible est souvent le tiers : chez Cegedim, l'exfiltration est passée par un outil de ticketing Ivanti ; aux ministères de la Santé et du Travail, par une plateforme d'hébergement partagée ; et la directive NIS 2 impose de sécuriser la chaîne d'approvisionnement. Pour un VC, c'est un marché logiciel récurrent, porté par la réglementation, et un critère d'achat que doivent désormais anticiper toutes les start-up qui vendent aux hôpitaux.",
     "startups": [
-      { "name": "ONEKEY", "use": "Plateforme d'analyse automatisée de firmware qui génère et valide les SBOM des fabricants de dispositifs médicaux, avec surveillance continue des vulnérabilités (FDA, MDR, CRA)", "place": "Düsseldorf, Allemagne" },
-      { "name": "Medcrypt", "use": "Services de cybersécurité pour fabricants de dispositifs médicaux : préparation des dossiers FDA, gestion des SBOM et des vulnérabilités, modélisation des menaces", "place": "Solana Beach, États-Unis" },
-      { "name": "Finite State", "use": "Plateforme qui produit en continu SBOM, documents VEX et dossiers de conformité pour les fabricants d'appareils connectés, dont les dispositifs médicaux ; Series C de 27 M$", "place": "États-Unis" }
+      {
+        "name": "Censinet",
+        "use": "Plateforme RiskOps dédiée aux établissements de santé : évaluation du risque des tiers, gouvernance de l'IA et benchmark cyber entre pairs",
+        "place": "États-Unis"
+      },
+      {
+        "name": "Board of Cyber",
+        "use": "Notation cyber externe et continue des organisations et de leurs fournisseurs, adossée au référentiel ReCyF de l'ANSSI ; choisie par la Région Île-de-France pour mutualiser le risque fournisseurs",
+        "place": "France"
+      },
+      {
+        "name": "Panorays",
+        "use": "Plateforme de gestion du risque cyber des tiers, enrichie en août 2026 d'un module qui chiffre en dollars le risque de chaque relation fournisseur"
+      }
     ],
     "sources": [
-      { "publisher": "CISA", "title": "Software Bill of Materials (SBOM) | CISA", "url": "https://www.cisa.gov/sbom" },
-      { "publisher": "Medcrypt", "title": "SBOM Beyond FDA: From Regulatory Checkbox to Security Backbone", "url": "https://www.medcrypt.com/blog/sbom----from-regulatory-checkbox-to-cybersecurity-backbone" },
-      { "publisher": "ONEKEY", "title": "Medical Device Cybersecurity | ONEKEY for FDA & EU MDR Compliance", "url": "https://www.onekey.com/industry/medical" },
-      { "publisher": "DSIH", "title": "Dispositifs médicaux : le Conseil de l'UE revoit les règles applicables aux logiciels et à l'IA", "url": "https://dsih.fr/articles/6502/dispositifs-medicaux-le-conseil-de-lue-revoit-les-regles-applicables-aux-logiciels-et-a-lia" }
+      {
+        "publisher": "Health Sector Coordinating Council",
+        "title": "Health Industry Cybersecurity - Supply Chain Risk Management Guide v2.0",
+        "url": "https://healthsectorcouncil.org/wp-content/uploads/2023/10/HIC-SCRiM_2023-2.pdf"
+      },
+      {
+        "publisher": "Censinet",
+        "title": "Purpose-Built Solutions to Take the Risk Out of Healthcare | Censinet",
+        "url": "https://www.censinet.com/"
+      },
+      {
+        "publisher": "Leto",
+        "title": "NIS 2 : selon Board of Cyber, 10 % des entités françaises portent 93,1 % des failles critiques",
+        "url": "https://www.leto.legal/news/board-of-cyber-panorama-nis2-maturite-entites-francaises-2026"
+      }
     ]
   }
 }

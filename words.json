@@ -2,6 +2,80 @@
   "generatedAt": "2026-12-14",
   "words": [
     {
+      "term": "TPRM",
+      "full": "Third-Party Risk Management",
+      "fr": "Gestion du risque cyber des fournisseurs et prestataires",
+      "field": "Cybersécurité santé",
+      "definition": "La discipline qui consiste à recenser, évaluer et surveiller en continu les risques de sécurité apportés par les fournisseurs, éditeurs et prestataires qui accèdent aux systèmes ou aux données d'un établissement de santé.",
+      "parts": [
+        {
+          "label": "Inventaire",
+          "role": "savoir quels tiers touchent quels systèmes et quelles données"
+        },
+        {
+          "label": "Évaluation",
+          "role": "questionnaires, notation externe et preuves de sécurité"
+        },
+        {
+          "label": "Contrat et suivi",
+          "role": "clauses de sécurité, indicateurs et plan d'incident"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Cartographie",
+          "t": "L'établissement dresse l'inventaire de ses fournisseurs et les classe selon leur criticité : accès aux données patients, aux réseaux, aux applications de soins."
+        },
+        {
+          "n": "2",
+          "h": "Évaluation",
+          "t": "Chaque tiers critique est évalué avant et pendant le contrat, par questionnaire, preuves et notation de sa surface d'attaque externe, pour décider d'accepter, de réduire ou de refuser le risque."
+        },
+        {
+          "n": "3",
+          "h": "Contractualisation",
+          "t": "Les exigences de sécurité, les indicateurs de conformité et les obligations de notification d'incident sont inscrits au contrat, puis suivis en continu jusqu'à la fin de la relation."
+        }
+      ],
+      "why": "Les incidents de la semaine montrent que le point faible est souvent le tiers : chez Cegedim, l'exfiltration est passée par un outil de ticketing Ivanti ; aux ministères de la Santé et du Travail, par une plateforme d'hébergement partagée ; et la directive NIS 2 impose de sécuriser la chaîne d'approvisionnement. Pour un VC, c'est un marché logiciel récurrent, porté par la réglementation, et un critère d'achat que doivent désormais anticiper toutes les start-up qui vendent aux hôpitaux.",
+      "startups": [
+        {
+          "name": "Censinet",
+          "use": "Plateforme RiskOps dédiée aux établissements de santé : évaluation du risque des tiers, gouvernance de l'IA et benchmark cyber entre pairs",
+          "place": "États-Unis"
+        },
+        {
+          "name": "Board of Cyber",
+          "use": "Notation cyber externe et continue des organisations et de leurs fournisseurs, adossée au référentiel ReCyF de l'ANSSI ; choisie par la Région Île-de-France pour mutualiser le risque fournisseurs",
+          "place": "France"
+        },
+        {
+          "name": "Panorays",
+          "use": "Plateforme de gestion du risque cyber des tiers, enrichie en août 2026 d'un module qui chiffre en dollars le risque de chaque relation fournisseur"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Health Sector Coordinating Council",
+          "title": "Health Industry Cybersecurity - Supply Chain Risk Management Guide v2.0",
+          "url": "https://healthsectorcouncil.org/wp-content/uploads/2023/10/HIC-SCRiM_2023-2.pdf"
+        },
+        {
+          "publisher": "Censinet",
+          "title": "Purpose-Built Solutions to Take the Risk Out of Healthcare | Censinet",
+          "url": "https://www.censinet.com/"
+        },
+        {
+          "publisher": "Leto",
+          "title": "NIS 2 : selon Board of Cyber, 10 % des entités françaises portent 93,1 % des failles critiques",
+          "url": "https://www.leto.legal/news/board-of-cyber-panorama-nis2-maturite-entites-francaises-2026"
+        }
+      ],
+      "date": "2026-12-14",
+      "dateLong": "14 déc. 2026"
+    },
+    {
       "term": "PSI",
       "full": "Patient-Specific Implant",
       "fr": "Implant spécifique au patient (sur mesure)",

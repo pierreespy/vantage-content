@@ -2,6 +2,80 @@
   "generatedAt": "2026-12-14",
   "words": [
     {
+      "term": "TPRM",
+      "full": "Third-Party Risk Management",
+      "fr": "Third-party (supplier) cyber risk management",
+      "field": "Health cybersecurity",
+      "definition": "The discipline of identifying, assessing and continuously monitoring the security risks introduced by the suppliers, software vendors and service providers that access a healthcare organisation's systems or data.",
+      "parts": [
+        {
+          "label": "Inventory",
+          "role": "knowing which third parties touch which systems and data"
+        },
+        {
+          "label": "Assessment",
+          "role": "questionnaires, external ratings and security evidence"
+        },
+        {
+          "label": "Contract and monitoring",
+          "role": "security clauses, KPIs and an incident plan"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Mapping",
+          "t": "The organisation builds an inventory of its suppliers and ranks them by criticality: access to patient data, networks and clinical applications."
+        },
+        {
+          "n": "2",
+          "h": "Assessment",
+          "t": "Each critical third party is assessed before and during the contract, through questionnaires, evidence and a rating of its external attack surface, to decide whether to accept, reduce or refuse the risk."
+        },
+        {
+          "n": "3",
+          "h": "Contracting",
+          "t": "Security requirements, compliance indicators and incident-notification duties are written into the contract, then monitored continuously until the relationship ends."
+        }
+      ],
+      "why": "This week's incidents show the weak point is often the third party: at Cegedim, data was exfiltrated through an Ivanti ticketing tool; at the Health and Labour ministries, through a shared hosting platform; and the NIS 2 directive requires securing the supply chain. For a VC, it is a recurring, regulation-driven software market, and a purchasing criterion every startup selling to hospitals now has to anticipate.",
+      "startups": [
+        {
+          "name": "Censinet",
+          "use": "RiskOps platform built for healthcare organisations: third-party risk assessment, AI governance and peer cybersecurity benchmarking",
+          "place": "United States"
+        },
+        {
+          "name": "Board of Cyber",
+          "use": "Continuous external cyber rating of organisations and their suppliers, based on ANSSI's ReCyF framework; chosen by the Île-de-France Region to pool supplier risk management",
+          "place": "France"
+        },
+        {
+          "name": "Panorays",
+          "use": "Third-party cyber risk management platform, which added in August 2026 a module putting a dollar value on the risk of each supplier relationship"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Health Sector Coordinating Council",
+          "title": "Health Industry Cybersecurity - Supply Chain Risk Management Guide v2.0",
+          "url": "https://healthsectorcouncil.org/wp-content/uploads/2023/10/HIC-SCRiM_2023-2.pdf"
+        },
+        {
+          "publisher": "Censinet",
+          "title": "Purpose-Built Solutions to Take the Risk Out of Healthcare | Censinet",
+          "url": "https://www.censinet.com/"
+        },
+        {
+          "publisher": "Leto",
+          "title": "NIS 2 : selon Board of Cyber, 10 % des entités françaises portent 93,1 % des failles critiques",
+          "url": "https://www.leto.legal/news/board-of-cyber-panorama-nis2-maturite-entites-francaises-2026"
+        }
+      ],
+      "date": "2026-12-14",
+      "dateLong": "Dec 14, 2026"
+    },
+    {
       "term": "PSI",
       "full": "Patient-Specific Implant",
       "fr": "Patient-specific (custom) implant",
