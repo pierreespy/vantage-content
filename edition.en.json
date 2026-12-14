@@ -1,207 +1,189 @@
 {
-  "dateLong": "Dec 11, 2026",
+  "dateLong": "Dec 14, 2026",
   "ticker": [
     {
-      "company": "SCIALYTICS",
-      "amount": "€5M",
-      "kind": "lev"
+      "company": "RADBOUDUMC",
+      "amount": "Self-service MRI",
+      "kind": "tech"
     },
     {
-      "company": "GUERBET",
-      "amount": "EU Breakthrough",
+      "company": "MHRA",
+      "amount": "PCCP guidance",
       "kind": "reg"
     },
     {
-      "company": "SOPHYSA",
-      "amount": "Pylote buyout",
-      "kind": "mna"
+      "company": "QBONE",
+      "amount": "Boldbrain prize",
+      "kind": "new"
     },
     {
-      "company": "PULSESIGHT",
-      "amount": "1st patients",
+      "company": "MINDMAZE",
+      "amount": "US deal",
       "kind": "tech"
     },
     {
-      "company": "XELTIS",
-      "amount": "1st implants",
-      "kind": "tech"
+      "company": "TERUMO NEURO",
+      "amount": "MDR · EMEA",
+      "kind": "reg"
     },
     {
-      "company": "SONOMOTION",
-      "amount": "$76M",
-      "kind": "lev"
+      "company": "MEDTRONIC",
+      "amount": "250 Hugo",
+      "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "Spin-off · Surgical AI",
-    "title": "Scialytics, a spin-off of IHU Strasbourg and the University of Strasbourg, raises about €5M led by Cosmo for AI that makes surgery safer using operating-room video",
-    "deck": "Announced on December 10, the seed round is led by Cosmo, with Vento, Sharpstone Capital, business angels and support from Bpifrance. The software analyses video of laparoscopic and robotic procedures in real time; it targets gallbladder removal first, checking the 'Critical View of Safety' that prevents bile duct injury. Built on ten years of research at the CAMMA lab (Prof. Nicolas Padoy), the company has a first-in-human study run at IHU Strasbourg with a prototype and is preparing regulatory filings in Europe and the US.",
-    "company": "Scialytics",
-    "stage": "Seed",
-    "sector": "Surgical AI",
-    "pillar": "naissances",
-    "signalType": "funding_round",
+    "kicker": "Prototype · Imaging",
+    "title": "Radboudumc and Tesla Engineering secure €25M for a helium-free MRI 'chair' that patients could operate on their own",
+    "deck": "Presented on December 11, the consortium led by Radboud University Medical Center (Nijmegen) and UK-based Tesla Engineering, headed by Prof. Dennis Klomp (also at UMC Utrecht), has secured €25M for a scanner in which the patient sits on a conical magnet instead of entering a tunnel. The high-temperature superconducting magnet needs no liquid helium, the machine runs at 20 kHz, above the audible range, a camera-equipped metal-detector gateway screens entry and a virtual guide walks the patient through; prostate imaging will be the first indication, with a radiologist keeping the final call. The bet targets a real bottleneck: about 10% of Europe's MRI systems sit idle during regular hours for lack of radiographers.",
+    "company": "Radboudumc",
+    "sector": "Imaging",
+    "pillar": "innovation",
+    "signalType": "early_partnership",
     "strength": 3,
-    "url": "https://tech.eu/2026/12/10/scialytics-lands-eur5m-to-advance-ai-assisted-surgery"
+    "url": "https://ioplus.nl/en/posts/self-service-mri-chair-aims-to-ease-hospital-staff-shortage"
   },
   "milestone": {
-    "company": "Guerbet",
-    "milestone": "EU Breakthrough Device",
-    "title": "Guerbet wins European Breakthrough Medical Device status for LIPIOJOINT, its embolic agent for knee osteoarthritis",
-    "summary": "Announced on December 10, the status recognises, according to Guerbet, the highly innovative nature of LIPIOJOINT, a transient liquid embolic agent injected into the knee arteries to reduce blood flow and occlude the neovessels that sustain osteoarthritis pain (genicular artery embolization). Already designated a Breakthrough Device by the FDA in February 2025, the product remains investigational with no CE mark; it builds on the LipioJoint-1 study led by Prof. Marc Sapoval at Hôpital Européen Georges-Pompidou.",
-    "why": "The status opens a privileged dialogue with authorities and notified bodies on the studies needed before CE marking: a rare lever under the MDR. For medtech, it validates a new interventional radiology pathway between medical treatment and knee replacement, a market where embolization start-ups now have a French comparable.",
-    "place": "Villepinte",
-    "sector": "Interventional radiology",
+    "company": "MHRA",
+    "milestone": "Draft PCCP guidance",
+    "title": "UK regulator publishes draft guidance on predetermined change control plans (PCCPs) for software and AI medical devices",
+    "summary": "Published on December 11 and open for consultation until February 12, 2027, the draft would let makers of software medical devices, including AI, have planned modifications, or an 'envelope' of allowed changes with the associated testing, controls and monitoring, approved upfront by their approved body; anything outside those boundaries would still follow the normal route. It is the first delivered recommendation of the National Commission into the Regulation of AI in Healthcare, whose 44 recommendations the government accepted.",
+    "why": "Updating an algorithm without redoing the full regulatory pathway is make-or-break for medical AI startups. With this guidance the UK aligns with the FDA's approach and moves ahead of the EU, where the issue remains unsettled between the MDR and the AI Act: one more argument for an early UK launch.",
+    "place": "London",
+    "sector": "Regulatory",
     "signalType": "regulatory_milestone",
-    "url": "https://www.globenewswire.com/news-release/2026/12/10/3419500/0/en/lipiojoint-receives-breakthrough-medical-device-status-in-europe.html"
-  },
-  "deal": {
-    "company": "Pylote",
-    "amount": "Undisclosed",
-    "round": "Acquisition by Sophysa",
-    "thesis": "After three years of collaboration, the Besançon-based maker of neurosurgical valves and shunts is buying the Toulouse company whose patented mineral microspheres make materials antimicrobial without releasing chemicals. Sophysa plans to build the technology into its implants from the design stage to cut infection risk and is moving production to Besançon; co-founder Loïc Marchin joins the group. A French manufacturer buying a 'materials brick': the typical exit for a biomaterials deeptech.",
-    "sector": "Biomaterials",
-    "url": "https://auris-finance.fr/en/sophysa-pylote-acquisition/"
+    "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements"
   },
   "brefsEurope": [
     {
-      "company": "PulseSight",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Ophthalmology",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "PulseSight treats its first patients in the Phase 2a trial of PST-611, delivered into the eye by electrotransfection for geographic atrophy",
-      "summary": "Announced on December 9, the PST-611-CT2a trial will enrol up to 24 patients across three French sites, with up to three injections over 12 months; the first two were treated by Prof. Francine Behar-Cohen at Hôpital Cochin (AP-HP). The electrotransfection device makes the ciliary muscle produce transferrin; first efficacy data are expected in 2027, final results in 2028.",
-      "url": "https://menafn.com/1112086750/Pulsesight-Therapeutics-Announces-First-Patients-Treated-In-The-Phase-Iia-Clinical-Trial-Of-PST-611-For-Dry-AMDGeographic-Atrophy"
-    },
-    {
-      "company": "O-Techno",
-      "place": "Meylan",
-      "country": "FR",
-      "sector": "Diagnostics",
+      "company": "QBone",
+      "place": "Switzerland",
+      "country": "CH",
+      "sector": "Implants",
       "pillar": "naissances",
       "signalType": "grant_award",
       "strength": 2,
-      "stage": "Seed",
-      "title": "O-Techno, winner of the first national 'Medical Innovation in Hearing' prize, opens a seed round for OTICHECK, its ear infection screening tool for children",
-      "summary": "Founded in March 2025 and incubated at Le Tarmac (inovallée), the start-up is targeting €200k to €600k by June 2027 to fund ISO 13485, clinical trials and CE marking. OTICHECK detects fluid behind the eardrum using acoustic reflectometry; a 110-child study is planned with CHU Grenoble Alpes, pending authorisation.",
-      "url": "https://www.inovallee.com/en/o-techno-prix-innovation-medicale-audition-levee-fonds/"
+      "title": "QBone, which uses AI to design a custom cranial implant from a CT scan in under a minute, wins at the Boldbrain Startup Challenge",
+      "summary": "At the December 11 final in Lugano, the young company took CHF 10,000 in jury prize money and the CHF 10,000 audience award. Its software generates an initial cranial implant design from a CT scan for designers to review; a working prototype exists and launch is targeted for 2027.",
+      "url": "https://www.startupticker.ch/en/news/boldbrain-2026-neosens-wins-first-prize-in-the-ninth-edition"
     },
     {
-      "company": "Xeltis",
-      "place": "Eindhoven (Netherlands)",
-      "country": "NL",
-      "sector": "Biomaterials",
+      "company": "MindMaze",
+      "place": "Lausanne (Switzerland)",
+      "country": "CH",
+      "sector": "Neurotech",
       "pillar": "marche",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "Xeltis performs its first commercial aXess implants in Italy, its bioresorbable vessel for dialysis access",
-      "summary": "Announced on December 10, two patients were implanted on the same day at Policlinico di Bari and ASST Sette Laghi in Varese, following a first commercial implant in Germany this summer. The graft is gradually replaced by the patient's own tissue; Xeltis is completing enrolment in its US pivotal trial.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418859/0/en/xeltis-announces-first-commercial-implants-of-axess-in-italy.html"
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "MindMaze teams up with US-based Neurosuite to roll out its MindMotion Lite neurorehabilitation in occupational therapy",
+      "summary": "Announced on Thursday, December 10, the deal brings the Vaud neurotech's motor rehabilitation platform into Neurosuite's occupational therapy centers (Washington D.C., Maryland, Virginia), at home, in the community or via telehealth; terms were not disclosed. After Vibra Healthcare and Mount Sinai earlier this year, MindMaze is building out its US strategy through care-provider partners.",
+      "url": "https://bioalps.org/mindmaze-enters-into-a-partnership-with-us-firm-neurosuite/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "SonoMotion",
-      "place": "San Mateo (USA)",
-      "sector": "Urology",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 5,
-      "stage": "Growth",
-      "title": "SonoMotion raises $76M in a Series D led by MVM to roll out Break Wave, anaesthesia-free ultrasound treatment for kidney stones",
-      "summary": "Announced on December 10, the round brings in Blue Venture Fund and Sandbox Clinical Ventures alongside Lyndon Rive, Advanced MedTech and MedVenture Partners. FDA-cleared Break Wave, whose SOUND pivotal trial met its efficacy endpoint, breaks up stones in an office setting: a comparable for European non-invasive lithotripsy start-ups.",
-      "url": "https://www.prnewswire.com/news-releases/sonomotion-closes-76-million-oversubscribed-series-d-financing-to-launch-and-expand-commercial-use-of-anesthesia-free-kidney-stone-treatment-platform-302962984.html"
+      "company": "Terumo Neuro",
+      "place": "Aliso Viejo (United States)",
+      "sector": "Neurovascular",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Terumo Neuro to exclusively distribute China-based SINOMED's sirolimus-eluting intracranial stent across EMEA",
+      "summary": "Announced on December 11, the deal covers the COMETIU self-expanding stent and the COMEX balloon microcatheter for intracranial atherosclerotic disease, both EU MDR-certified but not authorized in the US despite an FDA Breakthrough designation. A Chinese device entering Europe through a Japanese distributor: competition is going global in an underserved neurovascular niche.",
+      "url": "https://www.medicaldevice-network.com/news/terumo-distribute-sinomeds-neurovascular-emea/"
     },
     {
-      "company": "Stryker",
-      "place": "Kalamazoo (USA)",
-      "sector": "Cardio",
+      "company": "Medtronic",
+      "place": "Minneapolis (United States)",
+      "sector": "Surgical robotics",
       "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 5,
-      "title": "Stryker wins FDA 510(k) clearance for Amplified IVL, its peripheral intravascular lithotripsy system from the Amplitude Vascular acquisition",
-      "summary": "Announced on December 10, the clearance covers balloon dilatation of calcified lesions in peripheral arteries. Following Boston Scientific's recent IVL catheter approval, intravascular lithotripsy is becoming a multi-player market against Johnson & Johnson (Shockwave): an exit comparable for vascular calcium start-ups.",
-      "url": "https://www.prnewswire.com/news-releases/stryker-receives-fda-510k-clearance-for-amplified-ivl-302962738.html"
+      "signalType": "conference_abstract",
+      "strength": 1,
+      "title": "At its first investor day in six years, Medtronic targets about 250 Hugo robots installed and weighs exiting slower product lines in China",
+      "summary": "On December 11, the group guided to about 250 Hugo systems and 50,000 procedures by fiscal year-end, called renal denervation its 'biggest commercial opportunity' and targeted roughly 7.5% organic growth. A market benchmark for European robotics startups facing an Intuitive that placed 546 da Vinci systems in the third quarter.",
+      "url": "https://parameter.io/medtronic-mdt-stock-rises-3-as-investor-day-details-robot-and-china-plans/"
     }
   ],
   "word": {
-    "term": "SDS",
-    "full": "Surgical Data Science",
-    "fr": "Surgical data science",
-    "field": "Surgical AI",
-    "definition": "A discipline that captures, organises and analyses data from a procedure (video, device signals, patient outcomes) to make surgery safer and more effective.",
+    "term": "PSI",
+    "full": "Patient-Specific Implant",
+    "fr": "Patient-specific (custom) implant",
+    "field": "Biomaterials & additive manufacturing",
+    "definition": "An implant designed from a given patient's imaging (CT, MRI) to match their anatomy or bone defect exactly, instead of being picked from a range of standard sizes.",
     "parts": [
       {
-        "label": "Capture",
-        "role": "record OR video and signals"
+        "label": "3D imaging",
+        "role": "capture the patient's anatomy and defect"
       },
       {
-        "label": "AI models",
-        "role": "recognise phases, actions and risks"
+        "label": "Digital design",
+        "role": "model the implant, often with the surgeon"
       },
       {
-        "label": "Clinical feedback",
-        "role": "alert in real time or debrief after surgery"
+        "label": "Manufacturing",
+        "role": "3D printing or machining in PEEK, titanium, ceramic or resorbable polymer"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Recording",
-        "t": "The laparoscope or robot camera and OR equipment generate a data stream during the procedure."
+        "h": "Acquisition",
+        "t": "The surgeon sends the patient's CT scan (plus MRI if needed) to the manufacturer."
       },
       {
         "n": "2",
-        "h": "Analysis",
-        "t": "Computer vision models trained on thousands of procedures identify steps, instruments and anatomical landmarks (e.g. the 'Critical View of Safety' in cholecystectomy)."
+        "h": "Design",
+        "t": "Engineers model the implant and its surgical guides, validated with the surgeon; at Xilloc this step usually takes 2 to 3 working days, and startups such as QBone aim to automate it with AI."
       },
       {
         "n": "3",
-        "h": "Output",
-        "t": "The software alerts the team in real time or produces a structured report for quality, training and research."
+        "h": "Production and implantation",
+        "t": "The implant is made through a validated process (e.g. Cerhum's 3D-printed hydroxyapatite graft) and then implanted in the operating room."
       }
     ],
-    "why": "The operating room remains one of the least data-driven places in the hospital, even though every robot and laparoscope already films everything. SDS start-ups turn that stream into software medical devices or quality tools: recurring revenue, little hardware, and strategic interest from robot and endoscope makers (Cosmo just led Scialytics' round).",
+    "why": "Custom implants are moving from craft to industrial process: imaging, software and 3D printing make it possible to produce one-off implants at controlled cost in craniomaxillofacial, orthopedic or breast reconstruction. For a VC, value sits in the software chain (automated design) and in proprietary materials; the watch-point is regulatory, since a 3D-printed implant is not 'custom-made' under the MDR by default and usually goes through a standard CE marking as a patient-matched device.",
     "startups": [
       {
-        "name": "Scialytics",
-        "use": "IHU Strasbourg spin-off: AI on surgical video to make cholecystectomy safer; ~€5M raised in December 2026",
-        "place": "Strasbourg, France"
+        "name": "QBone",
+        "use": "AI that generates an initial cranial implant design from a CT scan in under a minute; working prototype, launch targeted for 2027, prize winner at the Boldbrain Startup Challenge (Dec 2026)",
+        "place": "Switzerland"
       },
       {
-        "name": "Theator",
-        "use": "'Surgical intelligence' platform turning laparoscopic and robotic video into data and operative reports, integrated with Epic and Oracle Health",
-        "place": "USA / Israel"
+        "name": "Cerhum",
+        "use": "MyBone, a patient-specific 3D-printed hydroxyapatite bone graft for maxillofacial defects, described as the first of its kind authorized under the MDR; a Sirris spin-off",
+        "place": "Liège, Belgium"
       },
       {
-        "name": "Aimbient",
-        "use": "Formerly Surgical Safety Technologies: automatic capture of every procedure and 25+ AI models for quality, safety and training",
-        "place": "Toronto / New York"
+        "name": "BellaSeno",
+        "use": "3D-printed resorbable polycaprolactone scaffolds, including a patient-specific bone scaffold used at Hannover Medical School on a 14 cm radius defect",
+        "place": "Germany"
+      },
+      {
+        "name": "Xilloc Medical",
+        "use": "Custom PEEK and titanium craniomaxillofacial implants designed from CT scans; EU MDR Class III and ISO 13485 certification from TÜV SÜD in 2025",
+        "place": "Sittard-Geleen, Netherlands"
       }
     ],
     "sources": [
       {
-        "publisher": "arXiv (Maier-Hein et al.)",
-        "title": "Surgical Data Science: Enabling Next-Generation Surgery",
-        "url": "https://arxiv.org/abs/1701.06482v1"
+        "publisher": "European Commission",
+        "title": "Custom-made devices - Public Health - European Commission",
+        "url": "https://health.ec.europa.eu/medical-devices-topics-interest/custom-made-devices_en"
       },
       {
-        "publisher": "arXiv (Maier-Hein et al.)",
-        "title": "Surgical Data Science -- from Concepts toward Clinical Translation",
-        "url": "https://arxiv.org/pdf/2011.02284"
+        "publisher": "Xilloc",
+        "title": "About Xilloc | Experts in Patient-Specific CMF Solutions | Xilloc",
+        "url": "https://www.xilloc.com/about-us/"
       },
       {
-        "publisher": "Tech.eu",
-        "title": "Scialytics lands €5M to advance AI-assisted surgery",
-        "url": "https://tech.eu/2026/12/10/scialytics-lands-eur5m-to-advance-ai-assisted-surgery"
+        "publisher": "3D Printing Industry",
+        "title": "3D printed MyBone maxillofacial graft approved for patient use in Europe",
+        "url": "https://3dprintingindustry.com/news/3d-printed-mybone-maxillofacial-graft-approved-for-patient-use-in-europe-211938/"
       },
       {
-        "publisher": "Theator",
-        "title": "Theator — Surgical Intelligence Platform",
-        "url": "https://theator.io/"
+        "publisher": "3DPrint.com",
+        "title": "BellaSeno Moves into Trauma Care with 3D Printed Patient-specific Bone Scaffold",
+        "url": "https://3dprint.com/307752/bellaseno-moves-into-trauma-care-with-3d-printed-patient-specific-bone-scaffold/"
       }
     ]
   }

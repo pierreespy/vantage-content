@@ -2,6 +2,91 @@
   "generatedAt": "2026-12-14",
   "words": [
     {
+      "term": "PSI",
+      "full": "Patient-Specific Implant",
+      "fr": "Patient-specific (custom) implant",
+      "field": "Biomaterials & additive manufacturing",
+      "definition": "An implant designed from a given patient's imaging (CT, MRI) to match their anatomy or bone defect exactly, instead of being picked from a range of standard sizes.",
+      "parts": [
+        {
+          "label": "3D imaging",
+          "role": "capture the patient's anatomy and defect"
+        },
+        {
+          "label": "Digital design",
+          "role": "model the implant, often with the surgeon"
+        },
+        {
+          "label": "Manufacturing",
+          "role": "3D printing or machining in PEEK, titanium, ceramic or resorbable polymer"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Acquisition",
+          "t": "The surgeon sends the patient's CT scan (plus MRI if needed) to the manufacturer."
+        },
+        {
+          "n": "2",
+          "h": "Design",
+          "t": "Engineers model the implant and its surgical guides, validated with the surgeon; at Xilloc this step usually takes 2 to 3 working days, and startups such as QBone aim to automate it with AI."
+        },
+        {
+          "n": "3",
+          "h": "Production and implantation",
+          "t": "The implant is made through a validated process (e.g. Cerhum's 3D-printed hydroxyapatite graft) and then implanted in the operating room."
+        }
+      ],
+      "why": "Custom implants are moving from craft to industrial process: imaging, software and 3D printing make it possible to produce one-off implants at controlled cost in craniomaxillofacial, orthopedic or breast reconstruction. For a VC, value sits in the software chain (automated design) and in proprietary materials; the watch-point is regulatory, since a 3D-printed implant is not 'custom-made' under the MDR by default and usually goes through a standard CE marking as a patient-matched device.",
+      "startups": [
+        {
+          "name": "QBone",
+          "use": "AI that generates an initial cranial implant design from a CT scan in under a minute; working prototype, launch targeted for 2027, prize winner at the Boldbrain Startup Challenge (Dec 2026)",
+          "place": "Switzerland"
+        },
+        {
+          "name": "Cerhum",
+          "use": "MyBone, a patient-specific 3D-printed hydroxyapatite bone graft for maxillofacial defects, described as the first of its kind authorized under the MDR; a Sirris spin-off",
+          "place": "Liège, Belgium"
+        },
+        {
+          "name": "BellaSeno",
+          "use": "3D-printed resorbable polycaprolactone scaffolds, including a patient-specific bone scaffold used at Hannover Medical School on a 14 cm radius defect",
+          "place": "Germany"
+        },
+        {
+          "name": "Xilloc Medical",
+          "use": "Custom PEEK and titanium craniomaxillofacial implants designed from CT scans; EU MDR Class III and ISO 13485 certification from TÜV SÜD in 2025",
+          "place": "Sittard-Geleen, Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "European Commission",
+          "title": "Custom-made devices - Public Health - European Commission",
+          "url": "https://health.ec.europa.eu/medical-devices-topics-interest/custom-made-devices_en"
+        },
+        {
+          "publisher": "Xilloc",
+          "title": "About Xilloc | Experts in Patient-Specific CMF Solutions | Xilloc",
+          "url": "https://www.xilloc.com/about-us/"
+        },
+        {
+          "publisher": "3D Printing Industry",
+          "title": "3D printed MyBone maxillofacial graft approved for patient use in Europe",
+          "url": "https://3dprintingindustry.com/news/3d-printed-mybone-maxillofacial-graft-approved-for-patient-use-in-europe-211938/"
+        },
+        {
+          "publisher": "3DPrint.com",
+          "title": "BellaSeno Moves into Trauma Care with 3D Printed Patient-specific Bone Scaffold",
+          "url": "https://3dprint.com/307752/bellaseno-moves-into-trauma-care-with-3d-printed-patient-specific-bone-scaffold/"
+        }
+      ],
+      "date": "2026-12-14",
+      "dateLong": "Dec 14, 2026"
+    },
+    {
       "term": "CMA",
       "full": "Conditional Marketing Authorisation",
       "fr": "Conditional marketing authorisation",
