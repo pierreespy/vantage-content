@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-14",
   "words": [
+    {
+      "term": "CMA",
+      "full": "Conditional Marketing Authorisation",
+      "fr": "Conditional marketing authorisation",
+      "field": "EU regulatory",
+      "definition": "A European authorisation granted on less complete data than usual to a medicine that meets an unmet medical need in a serious disease, on condition that the company later provides the missing evidence.",
+      "parts": [
+        {
+          "label": "Unmet need",
+          "role": "the entry condition: a serious or life-threatening disease without satisfactory treatment, including rare diseases"
+        },
+        {
+          "label": "Specific obligations",
+          "role": "studies to complete or data to collect, with deadlines set and published in the assessment report"
+        },
+        {
+          "label": "Annual renewal",
+          "role": "the authorisation is valid for one year and is renewed only if the benefit-risk balance remains positive"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "CHMP opinion",
+          "t": "The EMA committee checks that the benefit-risk balance is positive, that the applicant can provide comprehensive data, and that immediate patient access outweighs the risk of the missing data."
+        },
+        {
+          "n": "2",
+          "h": "Decision and follow-up",
+          "t": "The European Commission grants the authorisation, valid for one year and renewable annually; the agency reviews any new information and can suspend or revoke the product if the benefit is not confirmed."
+        },
+        {
+          "n": "3",
+          "h": "Conversion",
+          "t": "Once the obligations are met and the complete data are favorable, it becomes a standard authorisation: valid for five years, then renewable with unlimited validity."
+        }
+      ],
+      "why": "For a biotech, a conditional authorisation brings forward by years the first European revenues of an orphan drug or cell therapy validated on a single-arm trial or a surrogate endpoint, as with Yorlivi this week. The flip side, to factor into any valuation: the confirmatory trial becomes a regulatory commitment, and its failure can cost the authorisation.",
+      "startups": [
+        {
+          "name": "Autolus Therapeutics",
+          "use": "Its CAR-T Aucatzyl (obecabtagene autoleucel) received a conditional EU authorisation in July 2025 in B-cell acute lymphoblastic leukemia in adults aged 26 and over, based on a single-arm trial, with two long-term follow-up studies to deliver",
+          "place": "London"
+        },
+        {
+          "name": "Hansa Biopharma",
+          "use": "Its enzyme imlifidase (Idefirix) received a conditional EU authorisation in August 2020 to desensitize highly sensitized patients before a kidney transplant; the authorisation is now held by its Belgian partner SERB",
+          "place": "Lund (Sweden)"
+        },
+        {
+          "name": "Dr. Falk Pharma",
+          "use": "Family-owned liver and gut specialist: on December 10 the CHMP recommended a conditional authorisation for its norucholic acid (Yorlivi) in primary sclerosing cholangitis",
+          "place": "Freiburg (Germany)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "European Medicines Agency",
+          "title": "Conditional marketing authorisation",
+          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/conditional-marketing-authorisation"
+        },
+        {
+          "publisher": "European Medicines Agency",
+          "title": "Aucatzyl | European Medicines Agency (EMA)",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aucatzyl"
+        },
+        {
+          "publisher": "European Medicines Agency",
+          "title": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026",
+          "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+        }
+      ],
+      "date": "2026-12-14",
+      "dateLong": "Dec 14, 2026"
+    },
     {
       "term": "SBOM",
       "full": "Software Bill of Materials",

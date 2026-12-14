@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-14",
   "words": [
+    {
+      "term": "CMA",
+      "full": "Conditional Marketing Authorisation",
+      "fr": "Autorisation de mise sur le marché conditionnelle",
+      "field": "Réglementaire européen",
+      "definition": "Une autorisation européenne accordée sur des données moins complètes que d'habitude à un médicament qui répond à un besoin médical non couvert dans une maladie grave, à condition que le laboratoire apporte ensuite les preuves manquantes.",
+      "parts": [
+        {
+          "label": "Besoin non couvert",
+          "role": "la condition d'entrée : une maladie grave ou mortelle sans traitement satisfaisant, y compris les maladies orphelines"
+        },
+        {
+          "label": "Obligations spécifiques",
+          "role": "les études à terminer ou les données à collecter, avec des échéances fixées et publiées dans le rapport d'évaluation"
+        },
+        {
+          "label": "Renouvellement annuel",
+          "role": "l'autorisation vaut un an et n'est reconduite que si le rapport bénéfice-risque reste positif"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Avis du CHMP",
+          "t": "Le comité de l'EMA vérifie que le bénéfice-risque est positif, que le demandeur pourra fournir des données complètes et que l'accès immédiat des patients l'emporte sur le risque lié aux données manquantes."
+        },
+        {
+          "n": "2",
+          "h": "Décision et suivi",
+          "t": "La Commission européenne accorde l'autorisation, valable un an et renouvelable chaque année ; l'agence réexamine toute nouvelle information et peut suspendre ou retirer le produit si le bénéfice ne se confirme pas."
+        },
+        {
+          "n": "3",
+          "h": "Conversion",
+          "t": "Une fois les obligations remplies et les données complètes favorables, l'AMM devient standard : valable cinq ans, puis renouvelable sans limite de durée."
+        }
+      ],
+      "why": "Pour une biotech, l'AMM conditionnelle avance de plusieurs années les premiers revenus européens d'un médicament orphelin ou d'une thérapie cellulaire validés sur un essai à un bras ou sur un critère intermédiaire, comme Yorlivi cette semaine. Le revers, à intégrer dans toute valorisation : l'essai confirmatoire devient un engagement réglementaire, et son échec peut coûter l'autorisation.",
+      "startups": [
+        {
+          "name": "Autolus Therapeutics",
+          "use": "Sa CAR-T Aucatzyl (obécabtagène autoleucel) a obtenu en juillet 2025 une AMM conditionnelle européenne dans la leucémie aiguë lymphoblastique B de l'adulte de 26 ans et plus, sur la base d'un essai à un bras, avec deux études de suivi à long terme à fournir",
+          "place": "Londres"
+        },
+        {
+          "name": "Hansa Biopharma",
+          "use": "Son enzyme imlifidase (Idefirix) a reçu en août 2020 une AMM conditionnelle européenne pour désensibiliser les patients hyperimmunisés avant une greffe de rein ; l'autorisation est aujourd'hui portée par son partenaire belge SERB",
+          "place": "Lund (Suède)"
+        },
+        {
+          "name": "Dr. Falk Pharma",
+          "use": "Laboratoire familial spécialiste du foie et du tube digestif : le CHMP a recommandé le 10 décembre une AMM conditionnelle pour son acide norucholique (Yorlivi) dans la cholangite sclérosante primitive",
+          "place": "Fribourg-en-Brisgau (Allemagne)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "European Medicines Agency",
+          "title": "Conditional marketing authorisation",
+          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/conditional-marketing-authorisation"
+        },
+        {
+          "publisher": "European Medicines Agency",
+          "title": "Aucatzyl | European Medicines Agency (EMA)",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aucatzyl"
+        },
+        {
+          "publisher": "European Medicines Agency",
+          "title": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026",
+          "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+        }
+      ],
+      "date": "2026-12-14",
+      "dateLong": "14 déc. 2026"
+    },
     {
       "term": "SBOM",
       "full": "Software Bill of Materials",
