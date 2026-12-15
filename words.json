@@ -1,6 +1,91 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "words": [
+    {
+      "term": "Robotic Microsurgery",
+      "full": "Robot-Assisted Microsurgery",
+      "fr": "Microchirurgie robotisée",
+      "field": "Robotique chirurgicale",
+      "definition": "Des robots téléopérés qui filtrent le tremblement de la main du chirurgien et démultiplient la précision de ses gestes pour opérer des structures de l'ordre du dixième de millimètre (rétine, vaisseaux lymphatiques, nerfs).",
+      "parts": [
+        {
+          "label": "Console maître",
+          "role": "le chirurgien y commande les instruments"
+        },
+        {
+          "label": "Bras esclaves",
+          "role": "tiennent et déplacent les micro-instruments"
+        },
+        {
+          "label": "Contrôleur",
+          "role": "filtre le tremblement et réduit l'échelle des gestes"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Commande",
+          "t": "Le chirurgien manipule des poignées à la console, sous microscope ou caméra, avec des gestes d'amplitude naturelle."
+        },
+        {
+          "n": "2",
+          "h": "Filtrage et mise à l'échelle",
+          "t": "Les algorithmes d'asservissement suppriment le tremblement physiologique et réduisent les mouvements (ex. de 1:5 à 1:50) avant de les transmettre aux bras."
+        },
+        {
+          "n": "3",
+          "h": "Exécution",
+          "t": "Les bras reproduisent le geste dans l'œil ou sur un vaisseau ; le chirurgien peut reprendre la main à tout moment."
+        }
+      ],
+      "why": "Après la laparoscopie dominée par les grands robots, la microchirurgie reste un territoire de startups : l'ophtalmologie (cataracte, rétine) et la chirurgie reconstructrice manquent de chirurgiens formés, et les premières autorisations (De Novo de MMI aux États-Unis) ouvrent la voie. Les tours récents (125 M$ pour MMI comme pour ForSight) montrent que les VC parient sur une nouvelle catégorie de robots, dont les acquéreurs naturels sont les leaders de l'ophtalmologie et de la robotique.",
+      "startups": [
+        {
+          "name": "AcuSurgical",
+          "use": "Robot bimanuel Luca pour la chirurgie vitréo-rétinienne ; première chirurgie de membrane épirétinienne entièrement robotisée (CHIREC, décembre 2026)",
+          "place": "Montpellier, France"
+        },
+        {
+          "name": "MMI (Medical Microinstruments)",
+          "use": "Robot Symani pour la microchirurgie ouverte (lymphatique, nerfs) ; De Novo FDA, marquage CE, Series D de 125 M$ menée par BioStar Capital",
+          "place": "Italie"
+        },
+        {
+          "name": "ForSight Robotics",
+          "use": "Plateforme JASPER (ex-ORYOM) de chirurgie de la cataracte robotisée ; Series B de 125 M$ menée par Eclipse",
+          "place": "Israël"
+        },
+        {
+          "name": "Horizon Surgical Systems",
+          "use": "Robot Polaris guidé par imagerie et IA pour la cataracte, spin-off de UCLA, en étude de faisabilité",
+          "place": "Los Angeles, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sensors (MDPI) / PMC",
+          "title": "Microsurgery Robots: Applications, Design, and Development",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10611418/"
+        },
+        {
+          "publisher": "MedTech Dive",
+          "title": "MMI raises $125M to scale up in robotic microsurgery",
+          "url": "https://www.medtechdive.com/news/mmi-raises-125m-to-scale-up-in-robotic-microsurgery/832607/"
+        },
+        {
+          "publisher": "Business Wire",
+          "title": "ForSight Robotics Secures $125M in Series B Funding Addressing Global Surgeon Shortage and Exploding Demand for Ophthalmic Surgery",
+          "url": "https://www.businesswire.com/news/home/20250624465565/en/ForSight-Robotics-Secures-$125M-in-Series-B-Funding-Addressing-Global-Surgeon-Shortage-and-Exploding-Demand-for-Ophthalmic-Surgery"
+        },
+        {
+          "publisher": "Medi-Sphere",
+          "title": "Première mondiale en chirurgie rétinienne robotisée au CHIREC",
+          "url": "https://medi-sphere.be/fr/actualites/premiere-mondiale-en-chirurgie-retinienne-robotisee-au-chirec.html"
+        }
+      ],
+      "date": "2026-12-15",
+      "dateLong": "15 déc. 2026"
+    },
     {
       "term": "TPRM",
       "full": "Third-Party Risk Management",

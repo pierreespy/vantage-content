@@ -1,6 +1,91 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "words": [
+    {
+      "term": "Robotic Microsurgery",
+      "full": "Robot-Assisted Microsurgery",
+      "fr": "Robotic microsurgery",
+      "field": "Surgical robotics",
+      "definition": "Teleoperated robots that filter out the surgeon's hand tremor and scale down movements to operate on structures a tenth of a millimetre across (retina, lymphatic vessels, nerves).",
+      "parts": [
+        {
+          "label": "Master console",
+          "role": "where the surgeon controls the instruments"
+        },
+        {
+          "label": "Slave arms",
+          "role": "hold and move the micro-instruments"
+        },
+        {
+          "label": "Controller",
+          "role": "filters tremor and scales down motion"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Command",
+          "t": "The surgeon moves handles at the console, under a microscope or camera, with natural-range gestures."
+        },
+        {
+          "n": "2",
+          "h": "Filtering and scaling",
+          "t": "Servo algorithms remove physiological tremor and scale movements down (e.g. 1:5 to 1:50) before sending them to the arms."
+        },
+        {
+          "n": "3",
+          "h": "Execution",
+          "t": "The arms reproduce the gesture inside the eye or on a vessel; the surgeon can take back manual control at any time."
+        }
+      ],
+      "why": "After laparoscopy, dominated by the big robots, microsurgery remains startup territory: ophthalmology (cataract, retina) and reconstructive surgery lack trained surgeons, and first authorizations (MMI's US De Novo) are opening the way. Recent rounds ($125M each for MMI and ForSight) show VCs betting on a new robot category, whose natural acquirers are the ophthalmology and robotics leaders.",
+      "startups": [
+        {
+          "name": "AcuSurgical",
+          "use": "Luca bimanual robot for vitreoretinal surgery; first fully robotic epiretinal membrane surgery (CHIREC, December 2026)",
+          "place": "Montpellier, France"
+        },
+        {
+          "name": "MMI (Medical Microinstruments)",
+          "use": "Symani robot for open microsurgery (lymphatics, nerves); FDA De Novo, CE mark, $125M Series D led by BioStar Capital",
+          "place": "Italy"
+        },
+        {
+          "name": "ForSight Robotics",
+          "use": "JASPER (formerly ORYOM) robotic cataract surgery platform; $125M Series B led by Eclipse",
+          "place": "Israel"
+        },
+        {
+          "name": "Horizon Surgical Systems",
+          "use": "Polaris imaging- and AI-guided cataract robot, a UCLA spin-off, in feasibility study",
+          "place": "Los Angeles, USA"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sensors (MDPI) / PMC",
+          "title": "Microsurgery Robots: Applications, Design, and Development",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10611418/"
+        },
+        {
+          "publisher": "MedTech Dive",
+          "title": "MMI raises $125M to scale up in robotic microsurgery",
+          "url": "https://www.medtechdive.com/news/mmi-raises-125m-to-scale-up-in-robotic-microsurgery/832607/"
+        },
+        {
+          "publisher": "Business Wire",
+          "title": "ForSight Robotics Secures $125M in Series B Funding Addressing Global Surgeon Shortage and Exploding Demand for Ophthalmic Surgery",
+          "url": "https://www.businesswire.com/news/home/20250624465565/en/ForSight-Robotics-Secures-$125M-in-Series-B-Funding-Addressing-Global-Surgeon-Shortage-and-Exploding-Demand-for-Ophthalmic-Surgery"
+        },
+        {
+          "publisher": "Medi-Sphere",
+          "title": "Première mondiale en chirurgie rétinienne robotisée au CHIREC",
+          "url": "https://medi-sphere.be/fr/actualites/premiere-mondiale-en-chirurgie-retinienne-robotisee-au-chirec.html"
+        }
+      ],
+      "date": "2026-12-15",
+      "dateLong": "Dec 15, 2026"
+    },
     {
       "term": "TPRM",
       "full": "Third-Party Risk Management",
