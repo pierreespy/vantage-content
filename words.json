@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-15",
   "words": [
     {
+      "term": "OMOP",
+      "full": "Observational Medical Outcomes Partnership Common Data Model",
+      "fr": "Modèle commun de données OMOP pour la recherche en vie réelle",
+      "field": "Données de santé",
+      "definition": "Un format standard, ouvert et maintenu par la communauté OHDSI, dans lequel chaque hôpital range ses données (diagnostics, traitements, examens) avec le même schéma et le même vocabulaire, pour que la même étude puisse tourner partout sans déplacer les données.",
+      "parts": [
+        {
+          "label": "Schéma de tables",
+          "role": "la même structure pour les patients, séjours, diagnostics, médicaments et mesures"
+        },
+        {
+          "label": "Vocabulaires standardisés",
+          "role": "les codes locaux traduits vers des concepts communs"
+        },
+        {
+          "label": "Outils OHDSI",
+          "role": "contrôle qualité et analyses réutilisables d'un site à l'autre"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Conversion (ETL)",
+          "t": "Les données du dossier patient et du PMSI sont extraites, nettoyées puis chargées dans les tables OMOP, les codes locaux étant reliés aux vocabulaires standardisés."
+        },
+        {
+          "n": "2",
+          "h": "Contrôle qualité",
+          "t": "Un tableau de bord de qualité des données est exécuté sur la base avant qu'un site puisse participer à une étude en réseau."
+        },
+        {
+          "n": "3",
+          "h": "Étude fédérée",
+          "t": "Le même script d'analyse est envoyé à chaque site, s'exécute localement et seuls des résultats agrégés reviennent au promoteur de l'étude."
+        }
+      ],
+      "why": "OMOP est devenu la langue commune des entrepôts de données de santé : il permet des études multicentriques et multi-pays sans centraliser les données, exactement ce que visent l'EHDS et les évaluations cliniques communes des médicaments, et ce que Vivalto Santé et Promptly Health viennent de choisir. Pour un VC, la valeur se loge chez ceux qui convertissent les données hospitalières (ETL, NLP), opèrent les réseaux fédérés et vendent l'accès aux preuves en vie réelle aux industriels.",
+      "startups": [
+        {
+          "name": "Promptly Health",
+          "use": "Plateforme fédérée qui harmonise les données au format OMOP et exécute les requêtes localement ; réseau de recherche en vie réelle reliant plus de 35 systèmes de santé, rejoint par Vivalto Santé",
+          "place": "Portugal"
+        },
+        {
+          "name": "Arkhn",
+          "use": "Construit depuis 2019 des entrepôts de données de santé hospitaliers certifiés HDS et ISO 27001, en standardisant les données en OMOP, FHIR, SNOMED CT et CCAM",
+          "place": "Paris"
+        },
+        {
+          "name": "LynxCare",
+          "use": "Convertit les dossiers hospitaliers au modèle OMOP pour des études en vie réelle multi-pays ; augmentation de capital menée par Holland Capital en novembre 2026",
+          "place": "Belgique"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "OHDSI",
+          "title": "OMOP Common Data Model",
+          "url": "https://ohdsi.github.io/CommonDataModel/"
+        },
+        {
+          "publisher": "Health Data Hub",
+          "title": "OMOP-CDM : Observational Medical Outcomes Partnership Common Data Model",
+          "url": "https://www.health-data-hub.fr/sites/default/files/2025-03/omop-cdm.pdf"
+        },
+        {
+          "publisher": "Arkhn",
+          "title": "Notre offre : Expert des entrepôts de données de santé souverains",
+          "url": "https://uploads-ssl.webflow.com/64c8b5b4f99e7b87ac6f0bdd/66435f10c1c4a60998918c65_Arkhn_Flyer_Offre.pdf"
+        },
+        {
+          "publisher": "Dealroom",
+          "title": "Holland Capital backs LynxCare to scale its European hospital network",
+          "url": "https://dealroom.co/news/173583-holland-capital-backs-lynxcare-to-scale-its-european-hospital-network/"
+        }
+      ],
+      "date": "2026-12-15",
+      "dateLong": "15 déc. 2026"
+    },
+    {
       "term": "DNA Vaccine",
       "full": "DNA Vaccine (vaccin à ADN plasmidique)",
       "fr": "Vaccin à ADN",

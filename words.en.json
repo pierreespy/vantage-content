@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-15",
   "words": [
     {
+      "term": "OMOP",
+      "full": "Observational Medical Outcomes Partnership Common Data Model",
+      "fr": "OMOP common data model for real-world research",
+      "field": "Health data",
+      "definition": "An open standard maintained by the OHDSI community in which every hospital stores its data (diagnoses, treatments, tests) with the same schema and vocabulary, so the same study can run everywhere without moving the data.",
+      "parts": [
+        {
+          "label": "Table schema",
+          "role": "the same structure for patients, visits, diagnoses, drugs and measurements"
+        },
+        {
+          "label": "Standardised vocabularies",
+          "role": "local codes mapped to shared concepts"
+        },
+        {
+          "label": "OHDSI tools",
+          "role": "quality checks and analyses reusable from one site to the next"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Conversion (ETL)",
+          "t": "Data from the patient record and hospital billing systems is extracted, cleaned and loaded into the OMOP tables, with local codes linked to the standardised vocabularies."
+        },
+        {
+          "n": "2",
+          "h": "Quality control",
+          "t": "A data quality dashboard is run on the database before a site can take part in a network study."
+        },
+        {
+          "n": "3",
+          "h": "Federated study",
+          "t": "The same analysis script is sent to each site, runs locally, and only aggregated results go back to the study sponsor."
+        }
+      ],
+      "why": "OMOP has become the common language of health data warehouses: it enables multi-centre, multi-country studies without centralising data, exactly what the EHDS and joint clinical assessments of medicines are aiming for, and what Vivalto Santé and Promptly Health have just chosen. For a VC, value sits with those who convert hospital data (ETL, NLP), operate federated networks and sell access to real-world evidence to industry.",
+      "startups": [
+        {
+          "name": "Promptly Health",
+          "use": "Federated platform that harmonises data to OMOP and runs queries locally; real-world research network linking more than 35 health systems, now joined by Vivalto Santé",
+          "place": "Portugal"
+        },
+        {
+          "name": "Arkhn",
+          "use": "Has built HDS- and ISO 27001-certified hospital health data warehouses since 2019, standardising data to OMOP, FHIR, SNOMED CT and CCAM",
+          "place": "Paris"
+        },
+        {
+          "name": "LynxCare",
+          "use": "Converts hospital records to the OMOP model for multi-country real-world studies; capital increase led by Holland Capital in November 2026",
+          "place": "Belgium"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "OHDSI",
+          "title": "OMOP Common Data Model",
+          "url": "https://ohdsi.github.io/CommonDataModel/"
+        },
+        {
+          "publisher": "Health Data Hub",
+          "title": "OMOP-CDM : Observational Medical Outcomes Partnership Common Data Model",
+          "url": "https://www.health-data-hub.fr/sites/default/files/2025-03/omop-cdm.pdf"
+        },
+        {
+          "publisher": "Arkhn",
+          "title": "Notre offre : Expert des entrepôts de données de santé souverains",
+          "url": "https://uploads-ssl.webflow.com/64c8b5b4f99e7b87ac6f0bdd/66435f10c1c4a60998918c65_Arkhn_Flyer_Offre.pdf"
+        },
+        {
+          "publisher": "Dealroom",
+          "title": "Holland Capital backs LynxCare to scale its European hospital network",
+          "url": "https://dealroom.co/news/173583-holland-capital-backs-lynxcare-to-scale-its-european-hospital-network/"
+        }
+      ],
+      "date": "2026-12-15",
+      "dateLong": "Dec 15, 2026"
+    },
+    {
       "term": "DNA Vaccine",
       "full": "DNA Vaccine (plasmid DNA vaccine)",
       "fr": "DNA vaccine",

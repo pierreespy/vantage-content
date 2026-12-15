@@ -1,187 +1,210 @@
 {
-  "dateLong": "14 déc. 2026",
+  "dateLong": "15 déc. 2026",
   "ticker": [
     {
-      "company": "DMP",
-      "amount": "Décret n° 2026-1145",
-      "kind": "reg"
-    },
-    {
-      "company": "VIVALTO SANTÉ",
-      "amount": "EDS autorisé CNIL",
-      "kind": "reg"
-    },
-    {
-      "company": "CEGEDIM",
-      "amount": "Exfiltration confirmée",
+      "company": "PROMPTLY HEALTH",
+      "amount": "Réseau fédéré",
       "kind": "tech"
     },
     {
-      "company": "MIN. SANTÉ & TRAVAIL",
-      "amount": "Cyberattaque",
+      "company": "OMNIDOC",
+      "amount": "Téléexpertise",
       "kind": "tech"
     },
     {
-      "company": "OURA",
-      "amount": "$625M",
-      "kind": "mna"
+      "company": "AP-HP",
+      "amount": "6,93 M€",
+      "kind": "tech"
     },
     {
-      "company": "NAO",
-      "amount": "FDP £570M",
-      "kind": "reg"
+      "company": "CURRENT HEALTH",
+      "amount": "$17M",
+      "kind": "lev"
+    },
+    {
+      "company": "HEALURA",
+      "amount": "Création",
+      "kind": "new"
+    },
+    {
+      "company": "MINDDISTRICT",
+      "amount": "Revalidation hybride",
+      "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "Décret · Dossier patient",
-    "title": "Un décret fait de Mon espace santé le canal par défaut des lettres de liaison de sortie d'hôpital et ouvre le DMP à la médecine du travail",
-    "deck": "Le décret n° 2026-1145 du 8 décembre, publié au Journal officiel du 10 décembre et en vigueur depuis le 11, impose que toute lettre de liaison dématérialisée soit envoyée par la messagerie sécurisée de Mon espace santé et versée au DMP du patient, la copie papier ne restant due que si le document n'est pas numérique, si le patient n'a pas d'espace ou s'il la demande ; il organise aussi l'accès des médecins du travail au DMP sur consentement explicite validé dans Mon espace santé, supprime la consultation préalable de la CNIL pour réviser la matrice d'habilitation, étend la protection des mineurs aux prescriptions de contraceptifs et allonge les délais de masquage des résultats en attente de consultation d'annonce (deux à quatre semaines, un à deux mois). La CNIL avait recommandé en juillet de garder le papier systématique ; le texte final tranche pour le numérique par défaut, ce qui oblige éditeurs de dossiers patients et d'outils de sortie à router leurs documents vers Mon espace santé, alors qu'environ un tiers seulement des titulaires ont activé leur espace.",
-    "company": "Dossier médical partagé (DMP)",
-    "sector": "Réglementaire",
+    "kicker": "Partenariat · Données de santé",
+    "title": "Vivalto Santé s'appuie sur la plateforme fédérée de Promptly Health pour relier ses données de santé en France, au Portugal et en Espagne",
+    "deck": "Annoncé le 14 décembre, le partenariat connecte d'abord trois environnements de données du groupe : Vivalto Santé en France, Lusíadas Saúde au Portugal et Ribera Salud en Espagne ; la plateforme de la société portugaise exécute les requêtes localement, chez chaque entité, harmonise les données au format OMOP et ne laisse sortir que des résultats agrégés et non identifiants, chaque projet devant être autorisé séparément. Le premier projet fédéré, attendu au premier trimestre 2027, mesurera le délai entre diagnostic et premier traitement du cancer du sein, et les trois entités rejoignent le réseau de recherche en vie réelle de Promptly, qui relie plus de 35 systèmes de santé. Trois jours après avoir annoncé l'autorisation CNIL de son entrepôt de données, le groupe présent dans sept pays choisit donc le fédéré plutôt qu'une infrastructure européenne centralisée, au moment où l'espace européen des données de santé (EHDS) et les évaluations cliniques communes des médicaments réclament des preuves multi-pays : un signal fort pour les plateformes de données fédérées.",
+    "company": "Promptly Health",
+    "sector": "Données de santé",
     "pillar": "marche",
-    "signalType": "regulatory_milestone",
+    "signalType": "early_partnership",
     "strength": 3,
-    "url": "https://dsih.fr/articles/6504/dmp-un-decret-precise-les-regles-de-transmission-des-lettres-de-liaison-et-dacces-aux-donnees"
+    "url": "https://www.mysih.fr/vivalto-sante-et-promptly-health-sallient-pour-batir-un-reseau-europeen-de-donnees-de-sante-et-de-recherche/"
   },
   "milestone": {
-    "company": "Vivalto Santé",
-    "milestone": "Autorisation CNIL",
-    "title": "Vivalto Santé obtient de la CNIL l'autorisation, pour dix ans, de l'entrepôt de données de santé de ses 52 établissements français",
-    "summary": "Annoncée le 11 décembre, l'autorisation délivrée par la CNIL le 29 octobre 2026 couvre l'entrepôt de données de santé (EDS) du groupe d'hospitalisation privée, qui prend en charge plus de 2 millions de patients par an dans 52 établissements en France ; il servira à la recherche, à l'évaluation des innovations et à la mesure de leur effet sur la qualité des soins, avec trois premiers chantiers : parcours patients, impact des pratiques de soins et recrutement dans les essais cliniques.",
-    "why": "Les entrepôts de données restaient surtout l'affaire des CHU, que la Cour des comptes vient de critiquer pour leur pilotage dispersé : un grand groupe privé dispose désormais d'un cadre autorisé pour exploiter ses données à grande échelle. C'est un débouché pour les start-up d'IA clinique, de structuration de données et de recrutement de patients, qui ont besoin de données réelles et d'un partenaire hospitalier capable de les mettre à disposition.",
-    "place": "France",
-    "sector": "Données de santé",
-    "signalType": "regulatory_milestone",
-    "url": "https://www.mysih.fr/feu-vert-de-la-cnil-vivalto-sante-accelere-sa-strategie-data-ia-avec-son-entrepot-de-donnees-de-sante/"
-  },
-  "deal": {
-    "company": "Oura",
-    "amount": "625 M$",
-    "round": "M&A",
-    "thesis": "Le fabricant finlandais de la bague connectée a finalisé le 11 décembre, en numéraire, le rachat de Counsel Health, service de soins primaires « IA d'abord » déjà intégré à son application : l'IA répond, puis un médecin de Counsel Medical Group peut rejoindre la conversation pour diagnostiquer, prescrire ou orienter en consultant, avec consentement, les données de sommeil et de cœur. Aux États-Unis, l'offre coûte 159 $ par an (dont 76,50 $ reversés au groupe médical) contre 69,99 $ pour l'abonnement Oura, dont le chiffre d'affaires d'abonnement a bondi de 121 % sur neuf mois ; la thèse est celle d'un wearable qui devient porte d'entrée vers le soin remboursable, un comparable direct pour les acteurs européens de la santé connectée.",
-    "sector": "Wearables",
-    "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition"
+    "company": "Omnidoc",
+    "milestone": "Déploiement régional",
+    "title": "Maladies rares : le CHU de Montpellier pilote une téléexpertise régionale sur Omnidoc, avec un délai médian de réponse de cinq heures",
+    "summary": "Financé par l'ARS Occitanie et porté par Maladies Rares Occitanie et l'URPS Médecins Libéraux, le dispositif permet aux médecins de ville de solliciter de façon sécurisée les centres experts maladies rares via la plateforme de téléexpertise Omnidoc, utilisable sur ordinateur ou smartphone ; une Interface Numérique d'Orientation aide d'abord à trouver le bon centre. Pendant le pilote, le délai médian de réponse a été de cinq heures, et plus de la moitié des centres experts du CHU de Montpellier ont déjà rejoint le dispositif, les autres suivant progressivement.",
+    "why": "Une maladie rare touche environ une personne sur vingt et l'errance diagnostique reste l'enjeu central du quatrième plan national maladies rares : outiller le lien ville-hôpital par la téléexpertise est une réponse concrète et mesurable. Pour Omnidoc, c'est une vitrine régionale associant l'ARS, l'Assurance Maladie, le GRADeS et les trois CHU d'Occitanie (Montpellier, Nîmes, Toulouse), dont les enseignements doivent guider l'extension aux autres hôpitaux de recours de la région.",
+    "place": "Montpellier",
+    "sector": "Télésanté",
+    "signalType": "early_partnership",
+    "url": "https://www.mysih.fr/maladies-rares-le-chu-de-montpellier-accelere-lacces-au-diagnostic-grace-a-la-teleexpertise/"
   },
   "brefsEurope": [
     {
-      "company": "Cegedim",
-      "place": "Boulogne-Billancourt",
-      "country": "FR",
-      "sector": "Cybersécurité santé",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "Cegedim confirme une cyberattaque avec exfiltration de données, revendiquée par le groupe qui a piraté le CHU de Bordeaux",
-      "summary": "Le 12 décembre, l'éditeur a confirmé une intrusion passée par l'outil de ticketing Ivanti utilisé par certains clients de Cegedim Outsourcing, survenue pendant le déploiement de correctifs Ivanti ; il assure l'incident contenu et ses logiciels médicaux, de paie et d'assurance non touchés. ScarlettGroup revendique 84 Go, environ 911 000 fichiers et 687 000 enregistrements, chiffres non vérifiés, et laisse environ une semaine pour négocier : la faille d'un outil tiers devient le premier risque des éditeurs de santé.",
-      "url": "https://www.cyberattaque.org/cegedim-cyberattaque-ransomware-chu-bordeaux/"
-    },
-    {
-      "company": "Ministères de la Santé et du Travail",
+      "company": "AP-HP",
       "place": "Paris",
       "country": "FR",
-      "sector": "Réglementaire",
+      "sector": "Logiciel hospitalier",
       "pillar": "marche",
-      "signalType": "regulatory_milestone",
+      "signalType": "early_partnership",
       "strength": 2,
-      "title": "Les ministères de la Santé et du Travail victimes d'une cyberattaque visant une plateforme d'hébergement de leurs applications",
-      "summary": "Détectée le 6 décembre et confirmée le 11 au soir par le cabinet de Stéphanie Rist, l'intrusion touche une plateforme d'hébergement utilisée par quelques applications, non listées ; une cellule de crise est active, l'ANSSI appuie l'enquête et aucune revendication ni vol de données n'est établi à ce stade, les services essentiels restant opérationnels. Nouvelle alerte dans la santé française après les attaques du CHU de Bordeaux et de la clinique Bizet.",
-      "url": "https://www.clubic.com/actualite-644101-cyberattaque-ministere-travail-sante-anssi.html"
+      "title": "L'AP-HP renouvelle avec SEA TPI la surveillance de ses SI critiques, pour un plafond de 6,93 M€ HT sur quatre ans",
+      "summary": "Notifié le 7 décembre à l'issue d'un appel d'offres ouvert lancé en juin (trois offres reçues), l'accord-cadre confie à l'ESN de La Ciotat la surveillance en heures non ouvrées et le maintien en condition opérationnelle des applications et infrastructures critiques du CHU pendant 48 mois. Le montant maximum déclaré est en hausse de 128 % par rapport au précédent contrat de 2022 (3,03 M€), un plafond et non un engagement ferme, signe du coût croissant de la continuité numérique à l'hôpital.",
+      "url": "https://dsih.fr/articles/6510/ap-hp-de-3-a-pres-de-7-millions-deuros-pour-la-surveillance-des-si-critiques"
     },
     {
-      "company": "National Audit Office",
-      "place": "Londres",
+      "company": "Information Commissioner's Office",
+      "place": "Wilmslow",
       "country": "GB",
       "sector": "Réglementaire",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "La Cour des comptes britannique chiffre à 570 M£ le coût de la plateforme de données Palantir du NHS, plus de trois fois la prévision",
-      "summary": "Le rapport « Digital patient records and NHS productivity » du 11 décembre note que 94 % des trusts ont un dossier patient électronique et 76 % atteignent le socle de fonctionnalités (contre 23 % en 2022), mais que la Federated Data Platform coûtera 570 M£ d'ici mars 2029 contre 163 M£ prévus, pour 245 M£ de bénéfices constatés à mars 2026 ; le contrat sera remis en concurrence en 2029 et le dossier patient unique visé pour 2030 est jugé ambitieux.",
-      "url": "https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records"
+      "strength": 2,
+      "title": "Le régulateur britannique des données exige des dirigeants de santé des garanties contre la consultation indue des dossiers médicaux",
+      "summary": "Le directeur général de l'ICO, Paul Arnold, a écrit à plus de 200 dirigeants du secteur pour obtenir l'assurance personnelle que les accès aux dossiers sont accordés, revus et retirés correctement, que la surveillance et l'audit repèrent les consultations suspectes et que les cas sont instruits rapidement ; plus de 300 signalements d'accès non autorisés ont été reçus depuis le début de l'année. Un marché pour les outils de journalisation et de détection d'accès anormaux aux DPI.",
+      "url": "https://healthcaretoday.com/article/ico-tells-sector-to-tackle-medical-record-snooping"
     },
     {
-      "company": "Zorggroep Drenthe",
-      "place": "Drenthe",
+      "company": "Minddistrict",
+      "place": "Pays-Bas",
       "country": "NL",
-      "sector": "Interopérabilité",
+      "sector": "Digital Health",
       "pillar": "innovation",
       "signalType": "early_partnership",
       "strength": 2,
-      "title": "Aux Pays-Bas, le groupe de soins aux personnes âgées Zorggroep Drenthe se connecte à Zorgviewer pour consulter les dossiers hospitaliers",
-      "summary": "Annoncé le 11 décembre, le raccordement permet à une première vague d'environ 25 médecins, thérapeutes et psychologues de consulter allergies, résultats de laboratoire et rendez-vous de leurs résidents dans les établissements connectés, dont tous les hôpitaux du nord du pays (UMCG, Martini, Wilhelmina Assen) ; les infirmiers de ville suivront en 2027 et Zonnehuisgroep Noord et Kwadrant préparent leur propre connexion via le réseau régional RIVO-Noord.",
-      "url": "https://www.icthealth.nl/nieuws/zorggroep-drenthe-sluit-aan-op-zorgviewer-voor-medische-gegevens"
+      "title": "Le centre de rééducation De Hoogstraat lance une rééducation hybride sur la plateforme Minddistrict",
+      "summary": "Depuis le 11 décembre, les patients adultes en ambulatoire après une lésion cérébrale acquise ou une lésion médullaire font exercices, lectures et suivi de progression à domicile entre deux rendez-vous, sans perdre le contact présentiel avec l'équipe. Les établissements clients peuvent créer leurs propres modules et les partager entre eux, un levier face à la hausse de la demande et au manque de soignants.",
+      "url": "https://www.icthealth.nl/nieuws/de-hoogstraat-start-blended-revalidatiezorg-met-minddistrict"
+    },
+    {
+      "company": "Healura",
+      "place": "Berlin",
+      "country": "DE",
+      "sector": "Santé mentale",
+      "pillar": "naissances",
+      "signalType": "company_incorporation",
+      "strength": 2,
+      "title": "Nouvelle pousse berlinoise, Healura détecte les signes précoces de stress à partir de signaux physiologiques",
+      "summary": "Fondée par Vanessa Bella Ndaa, Niccolò Milani et Eunji Kang et présentée le 14 décembre, la start-up développe KairOS, une plateforme d'IA qui analyse des signaux physiologiques pour repérer l'escalade d'un stress psychologique et proposer des recommandations individualisées, en ciblant notamment les personnes neurodivergentes.",
+      "url": "https://www.deutsche-startups.de/2026/12/14/5-neue-startups-healura-caltrix-fintavo-aedil-coswap/"
+    },
+    {
+      "company": "Eindhoven University of Technology (TU/e)",
+      "place": "Eindhoven",
+      "country": "NL",
+      "sector": "Télésurveillance",
+      "pillar": "innovation",
+      "signalType": "publication_preprint",
+      "strength": 2,
+      "title": "Insuffisance cardiaque : la télésurveillance seule ne suffit pas, montre une thèse de la TU/e menée avec un cardiologue de Máxima MC",
+      "summary": "Chez des patients âgés récemment hospitalisés pour une décompensation, la télésurveillance par capteurs portés associée à une réadaptation à distance (exercice, nutrition, soutien psychologique) a mieux amélioré la fonction physique que la surveillance seule, et le programme a été jugé faisable et bien accepté. Conclusion de Mayke van Leunen : le soin numérique doit aller au-delà de la collecte de données.",
+      "url": "https://www.icthealth.nl/nieuws/met-hartfalen-langer-actief-dankzij-digitale-zorg-thuis"
     }
   ],
-  "brefsIntl": [],
+  "brefsIntl": [
+    {
+      "company": "Current Health",
+      "place": "Boston",
+      "sector": "Télésurveillance",
+      "stage": "Growth",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 4,
+      "title": "Current Health lève 17 M$ menés par LRVHealth pour suivre à domicile les patients sous CAR-T",
+      "summary": "Premier tour depuis que le cofondateur Christopher McGhee a racheté en 2025 à Best Buy la société née à Édimbourg, ce tour de croissance sursouscrit associe FCA Venture Partners et MMC Ventures ; une équipe infirmière 24 h/24 surveille les patients grâce à une IA lisant des wearables autorisés par la FDA, et l'activité thérapies avancées a été multipliée par dix en un an (plus de 1 500 épisodes). Un modèle à suivre pour l'hospitalisation à domicile des thérapies innovantes en Europe.",
+      "url": "https://dealroom.co/news/181660-current-health-lands-17m-to-deliver-car-t-therapies-at-home/"
+    }
+  ],
   "word": {
-    "term": "TPRM",
-    "full": "Third-Party Risk Management",
-    "fr": "Gestion du risque cyber des fournisseurs et prestataires",
-    "field": "Cybersécurité santé",
-    "definition": "La discipline qui consiste à recenser, évaluer et surveiller en continu les risques de sécurité apportés par les fournisseurs, éditeurs et prestataires qui accèdent aux systèmes ou aux données d'un établissement de santé.",
+    "term": "OMOP",
+    "full": "Observational Medical Outcomes Partnership Common Data Model",
+    "fr": "Modèle commun de données OMOP pour la recherche en vie réelle",
+    "field": "Données de santé",
+    "definition": "Un format standard, ouvert et maintenu par la communauté OHDSI, dans lequel chaque hôpital range ses données (diagnostics, traitements, examens) avec le même schéma et le même vocabulaire, pour que la même étude puisse tourner partout sans déplacer les données.",
     "parts": [
       {
-        "label": "Inventaire",
-        "role": "savoir quels tiers touchent quels systèmes et quelles données"
+        "label": "Schéma de tables",
+        "role": "la même structure pour les patients, séjours, diagnostics, médicaments et mesures"
       },
       {
-        "label": "Évaluation",
-        "role": "questionnaires, notation externe et preuves de sécurité"
+        "label": "Vocabulaires standardisés",
+        "role": "les codes locaux traduits vers des concepts communs"
       },
       {
-        "label": "Contrat et suivi",
-        "role": "clauses de sécurité, indicateurs et plan d'incident"
+        "label": "Outils OHDSI",
+        "role": "contrôle qualité et analyses réutilisables d'un site à l'autre"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Cartographie",
-        "t": "L'établissement dresse l'inventaire de ses fournisseurs et les classe selon leur criticité : accès aux données patients, aux réseaux, aux applications de soins."
+        "h": "Conversion (ETL)",
+        "t": "Les données du dossier patient et du PMSI sont extraites, nettoyées puis chargées dans les tables OMOP, les codes locaux étant reliés aux vocabulaires standardisés."
       },
       {
         "n": "2",
-        "h": "Évaluation",
-        "t": "Chaque tiers critique est évalué avant et pendant le contrat, par questionnaire, preuves et notation de sa surface d'attaque externe, pour décider d'accepter, de réduire ou de refuser le risque."
+        "h": "Contrôle qualité",
+        "t": "Un tableau de bord de qualité des données est exécuté sur la base avant qu'un site puisse participer à une étude en réseau."
       },
       {
         "n": "3",
-        "h": "Contractualisation",
-        "t": "Les exigences de sécurité, les indicateurs de conformité et les obligations de notification d'incident sont inscrits au contrat, puis suivis en continu jusqu'à la fin de la relation."
+        "h": "Étude fédérée",
+        "t": "Le même script d'analyse est envoyé à chaque site, s'exécute localement et seuls des résultats agrégés reviennent au promoteur de l'étude."
       }
     ],
-    "why": "Les incidents de la semaine montrent que le point faible est souvent le tiers : chez Cegedim, l'exfiltration est passée par un outil de ticketing Ivanti ; aux ministères de la Santé et du Travail, par une plateforme d'hébergement partagée ; et la directive NIS 2 impose de sécuriser la chaîne d'approvisionnement. Pour un VC, c'est un marché logiciel récurrent, porté par la réglementation, et un critère d'achat que doivent désormais anticiper toutes les start-up qui vendent aux hôpitaux.",
+    "why": "OMOP est devenu la langue commune des entrepôts de données de santé : il permet des études multicentriques et multi-pays sans centraliser les données, exactement ce que visent l'EHDS et les évaluations cliniques communes des médicaments, et ce que Vivalto Santé et Promptly Health viennent de choisir. Pour un VC, la valeur se loge chez ceux qui convertissent les données hospitalières (ETL, NLP), opèrent les réseaux fédérés et vendent l'accès aux preuves en vie réelle aux industriels.",
     "startups": [
       {
-        "name": "Censinet",
-        "use": "Plateforme RiskOps dédiée aux établissements de santé : évaluation du risque des tiers, gouvernance de l'IA et benchmark cyber entre pairs",
-        "place": "États-Unis"
+        "name": "Promptly Health",
+        "use": "Plateforme fédérée qui harmonise les données au format OMOP et exécute les requêtes localement ; réseau de recherche en vie réelle reliant plus de 35 systèmes de santé, rejoint par Vivalto Santé",
+        "place": "Portugal"
       },
       {
-        "name": "Board of Cyber",
-        "use": "Notation cyber externe et continue des organisations et de leurs fournisseurs, adossée au référentiel ReCyF de l'ANSSI ; choisie par la Région Île-de-France pour mutualiser le risque fournisseurs",
-        "place": "France"
+        "name": "Arkhn",
+        "use": "Construit depuis 2019 des entrepôts de données de santé hospitaliers certifiés HDS et ISO 27001, en standardisant les données en OMOP, FHIR, SNOMED CT et CCAM",
+        "place": "Paris"
       },
       {
-        "name": "Panorays",
-        "use": "Plateforme de gestion du risque cyber des tiers, enrichie en août 2026 d'un module qui chiffre en dollars le risque de chaque relation fournisseur"
+        "name": "LynxCare",
+        "use": "Convertit les dossiers hospitaliers au modèle OMOP pour des études en vie réelle multi-pays ; augmentation de capital menée par Holland Capital en novembre 2026",
+        "place": "Belgique"
       }
     ],
     "sources": [
       {
-        "publisher": "Health Sector Coordinating Council",
-        "title": "Health Industry Cybersecurity - Supply Chain Risk Management Guide v2.0",
-        "url": "https://healthsectorcouncil.org/wp-content/uploads/2023/10/HIC-SCRiM_2023-2.pdf"
+        "publisher": "OHDSI",
+        "title": "OMOP Common Data Model",
+        "url": "https://ohdsi.github.io/CommonDataModel/"
       },
       {
-        "publisher": "Censinet",
-        "title": "Purpose-Built Solutions to Take the Risk Out of Healthcare | Censinet",
-        "url": "https://www.censinet.com/"
+        "publisher": "Health Data Hub",
+        "title": "OMOP-CDM : Observational Medical Outcomes Partnership Common Data Model",
+        "url": "https://www.health-data-hub.fr/sites/default/files/2025-03/omop-cdm.pdf"
       },
       {
-        "publisher": "Leto",
-        "title": "NIS 2 : selon Board of Cyber, 10 % des entités françaises portent 93,1 % des failles critiques",
-        "url": "https://www.leto.legal/news/board-of-cyber-panorama-nis2-maturite-entites-francaises-2026"
+        "publisher": "Arkhn",
+        "title": "Notre offre : Expert des entrepôts de données de santé souverains",
+        "url": "https://uploads-ssl.webflow.com/64c8b5b4f99e7b87ac6f0bdd/66435f10c1c4a60998918c65_Arkhn_Flyer_Offre.pdf"
+      },
+      {
+        "publisher": "Dealroom",
+        "title": "Holland Capital backs LynxCare to scale its European hospital network",
+        "url": "https://dealroom.co/news/173583-holland-capital-backs-lynxcare-to-scale-its-european-hospital-network/"
       }
     ]
   }
