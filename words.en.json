@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-15",
   "words": [
     {
+      "term": "DNA Vaccine",
+      "full": "DNA Vaccine (plasmid DNA vaccine)",
+      "fr": "DNA vaccine",
+      "field": "Vaccines & immunotherapy",
+      "definition": "A vaccine that does not inject the antigen itself but a small ring of DNA (a plasmid) carrying its gene, so that the patient's own cells make it and train the immune system to recognize it.",
+      "parts": [
+        {
+          "label": "Plasmid",
+          "role": "the carrier: a loop of DNA produced in bacteria, carrying the antigen gene under the control of a promoter active in humans"
+        },
+        {
+          "label": "Encoded antigen",
+          "role": "the target: a viral protein or tumor antigen that the patient's cells will produce and present to the immune system"
+        },
+        {
+          "label": "Delivery system",
+          "role": "getting through the membrane: electroporation, needle-free injector or formulation that brings the DNA into cells"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Injection and entry",
+          "t": "The plasmid is injected into muscle or skin; brief electrical pulses (electroporation) temporarily open cell membranes and increase the amount of DNA entering cells 100- to 1,000-fold."
+        },
+        {
+          "n": "2",
+          "h": "Antigen production",
+          "t": "Transfected cells read the gene and make the antigen; antigen-presenting cells display it on HLA class I and class II molecules."
+        },
+        {
+          "n": "3",
+          "h": "Immune response",
+          "t": "This dual display activates both killer CD8 T cells and helper CD4 T cells, plus antibodies; because the plasmid is not a virus, it triggers no anti-vector immunity and can be given repeatedly."
+        }
+      ],
+      "why": "Long considered too weakly immunogenic in humans, DNA vaccines are coming back thanks to better delivery systems and therapeutic use in oncology alongside anti-PD-1 drugs. Their manufacturing advantages (fast, low-cost production, stability, no ultra-cold chain, repeat dosing) make them an alternative to mRNA; the FDA's accelerated approval of Voceryq in late October and Scancell's move into Phase 3 this week mark a turning point for a modality where Europe has several clinical-stage players.",
+      "startups": [
+        {
+          "name": "Scancell",
+          "use": "Its needle-free DNA ImmunoBody inzitagene plasmivec is entering the Phase 3 SCOPE Plus trial (about 550 patients) with ipilimumab and nivolumab in advanced melanoma; first patient dosed in December 2026",
+          "place": "Oxford"
+        },
+        {
+          "name": "Nykode Therapeutics",
+          "use": "Its DNA vaccine abi-suva (VB10.16), which targets the HPV16 antigen to antigen-presenting cells, achieved a 38.5% response rate with pembrolizumab in head and neck cancer and is in a randomized Phase 2 (Abili-T)",
+          "place": "Oslo"
+        },
+        {
+          "name": "Inovio Pharmaceuticals",
+          "use": "Its DNA immunotherapy Voceryq (formerly INO-3107), delivered with its Cellectra electroporation device, won FDA accelerated approval in late October 2026 in recurrent respiratory papillomatosis",
+          "place": "Plymouth Meeting (US)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Handbook of Electroporation (Springer), via PubMed Central",
+          "title": "Clinical Use of DNA Vaccines",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7153459"
+        },
+        {
+          "publisher": "BioSpace (Scancell press release)",
+          "title": "Scancell Announces First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine Inzitagene Plasmivec in Advanced Melanoma",
+          "url": "https://www.biospace.com/press-releases/scancell-announces-first-patient-dosed-for-global-phase-3-trial-of-lead-cancer-vaccine-inzitagene-plasmivec-in-advanced-melanoma"
+        },
+        {
+          "publisher": "Pharmaceutical Technology",
+          "title": "Inovio's Voceryq receives FDA accelerated approval for RRP",
+          "url": "https://www.pharmaceutical-technology.com/news/inovios-voceryq-fda-accelerated-approval/"
+        },
+        {
+          "publisher": "Inderes (Nykode press release)",
+          "title": "Nykode Therapeutics Announces New Interim Data from the VB-C-03 Trial Showing Encouraging Anti-Tumor Activity and Tolerability of Abi-suva (VB10.16)",
+          "url": "https://www.inderes.fi/en/releases/nykd-nykode-therapeutics-announces-new-interim-data-from-the-vb-c-03-trial-showing-encouraging-anti-tumor-activity-and-tolerability-of-abi-suva-vb1016"
+        }
+      ],
+      "date": "2026-12-15",
+      "dateLong": "Dec 15, 2026"
+    },
+    {
       "term": "Robotic Microsurgery",
       "full": "Robot-Assisted Microsurgery",
       "fr": "Robotic microsurgery",

@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-15",
   "words": [
     {
+      "term": "DNA Vaccine",
+      "full": "DNA Vaccine (vaccin à ADN plasmidique)",
+      "fr": "Vaccin à ADN",
+      "field": "Vaccins & immunothérapie",
+      "definition": "Un vaccin qui n'injecte pas l'antigène lui-même mais un petit anneau d'ADN (un plasmide) portant son gène, pour que les propres cellules du patient le fabriquent et entraînent le système immunitaire à le reconnaître.",
+      "parts": [
+        {
+          "label": "Plasmide",
+          "role": "le support : une boucle d'ADN produite dans des bactéries, qui porte le gène de l'antigène sous le contrôle d'un promoteur actif chez l'humain"
+        },
+        {
+          "label": "Antigène codé",
+          "role": "la cible : protéine virale ou antigène tumoral que les cellules du patient vont produire et présenter au système immunitaire"
+        },
+        {
+          "label": "Système de délivrance",
+          "role": "le passage de la membrane : électroporation, injecteur sans aiguille ou formulation qui fait entrer l'ADN dans les cellules"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Injection et entrée",
+          "t": "Le plasmide est injecté dans le muscle ou la peau ; de brèves impulsions électriques (électroporation) ouvrent transitoirement les membranes et multiplient par 100 à 1 000 la quantité d'ADN qui entre dans les cellules."
+        },
+        {
+          "n": "2",
+          "h": "Production de l'antigène",
+          "t": "Les cellules transfectées lisent le gène et fabriquent l'antigène ; les cellules présentatrices de l'antigène l'affichent sur les molécules HLA de classe I et II."
+        },
+        {
+          "n": "3",
+          "h": "Réponse immunitaire",
+          "t": "Ce double affichage active à la fois des lymphocytes T CD8 tueurs et des T CD4 auxiliaires, plus des anticorps ; comme le plasmide n'est pas un virus, il ne suscite pas d'immunité contre le vecteur et peut être réinjecté."
+        }
+      ],
+      "why": "Longtemps jugés trop peu immunogènes chez l'humain, les vaccins à ADN reviennent grâce à de meilleurs systèmes de délivrance et à leur usage thérapeutique en cancérologie, combinés aux anti-PD-1. Leurs atouts industriels (fabrication rapide et peu coûteuse, stabilité, pas de chaîne du froid extrême, réinjection possible) en font une alternative à l'ARNm ; l'approbation accélérée de Voceryq par la FDA fin octobre et l'entrée en phase 3 de Scancell cette semaine marquent un tournant pour une modalité où l'Europe compte plusieurs acteurs cliniques.",
+      "startups": [
+        {
+          "name": "Scancell",
+          "use": "Son ImmunoBody à ADN inzitagene plasmivec, injecté sans aiguille, entre en phase 3 SCOPE Plus (environ 550 patients) avec ipilimumab et nivolumab dans le mélanome avancé ; premier patient dosé en décembre 2026",
+          "place": "Oxford"
+        },
+        {
+          "name": "Nykode Therapeutics",
+          "use": "Son vaccin à ADN abi-suva (VB10.16), qui adresse l'antigène HPV16 aux cellules présentatrices, a obtenu 38,5 % de réponses avec le pembrolizumab dans le cancer ORL et est en phase 2 randomisée (Abili-T)",
+          "place": "Oslo"
+        },
+        {
+          "name": "Inovio Pharmaceuticals",
+          "use": "Son immunothérapie à ADN Voceryq (ex-INO-3107), délivrée par son électroporateur Cellectra, a reçu fin octobre 2026 une approbation accélérée de la FDA dans la papillomatose respiratoire récidivante",
+          "place": "Plymouth Meeting (États-Unis)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Handbook of Electroporation (Springer), via PubMed Central",
+          "title": "Clinical Use of DNA Vaccines",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7153459"
+        },
+        {
+          "publisher": "BioSpace (communiqué Scancell)",
+          "title": "Scancell Announces First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine Inzitagene Plasmivec in Advanced Melanoma",
+          "url": "https://www.biospace.com/press-releases/scancell-announces-first-patient-dosed-for-global-phase-3-trial-of-lead-cancer-vaccine-inzitagene-plasmivec-in-advanced-melanoma"
+        },
+        {
+          "publisher": "Pharmaceutical Technology",
+          "title": "Inovio's Voceryq receives FDA accelerated approval for RRP",
+          "url": "https://www.pharmaceutical-technology.com/news/inovios-voceryq-fda-accelerated-approval/"
+        },
+        {
+          "publisher": "Inderes (communiqué Nykode)",
+          "title": "Nykode Therapeutics Announces New Interim Data from the VB-C-03 Trial Showing Encouraging Anti-Tumor Activity and Tolerability of Abi-suva (VB10.16)",
+          "url": "https://www.inderes.fi/en/releases/nykd-nykode-therapeutics-announces-new-interim-data-from-the-vb-c-03-trial-showing-encouraging-anti-tumor-activity-and-tolerability-of-abi-suva-vb1016"
+        }
+      ],
+      "date": "2026-12-15",
+      "dateLong": "15 déc. 2026"
+    },
+    {
       "term": "Robotic Microsurgery",
       "full": "Robot-Assisted Microsurgery",
       "fr": "Microchirurgie robotisée",
