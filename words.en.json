@@ -2,6 +2,81 @@
   "generatedAt": "2026-12-16",
   "words": [
     {
+      "term": "Telerehabilitation",
+      "full": "Telerehabilitation",
+      "fr": "Remote rehabilitation",
+      "field": "Telehealth",
+      "definition": "The use of digital technology (app, camera, sensors, video) to deliver a rehabilitation programme at a distance, linking the clinician with the patient or their caregiver, in real time or asynchronously.",
+      "parts": [
+        {
+          "label": "Motion capture",
+          "role": "smartphone camera or sensors measuring how exercises are performed"
+        },
+        {
+          "label": "Personalised programme",
+          "role": "the prescribed exercises, tailored to the patient and condition"
+        },
+        {
+          "label": "Clinician interface",
+          "role": "remote monitoring, adjustment and supervision by the professional"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Assessment",
+          "t": "The physiotherapist or physician assesses the patient, in person or remotely, and prescribes a tailored programme (COPD, low back pain…)."
+        },
+        {
+          "n": "2",
+          "h": "Home sessions",
+          "t": "The patient follows guided exercises on a smartphone, live (synchronous) or at their own pace (asynchronous), with real-time feedback on posture or breathing."
+        },
+        {
+          "n": "3",
+          "h": "Monitoring and adjustment",
+          "t": "Data flows back to the clinician, who tracks adherence and progress and adjusts the programme or triggers a consultation."
+        }
+      ],
+      "why": "The Cochrane review in chronic respiratory disease shows endurance gains comparable to centre-based rehabilitation, with 93% of patients completing the programme versus 70% in centres: an access and adherence argument amid a shortage of places. The model is becoming fundable: in France, the HAS judged Axomove's telemonitoring superior to conventional follow-up in low back pain in April 2026; consolidation (Sword Health buying Kaia Health) shows payers want multi-condition platforms.",
+      "startups": [
+        {
+          "name": "Breathment",
+          "use": "Home pulmonary rehabilitation (COPD, asthma, lung cancer) using the smartphone camera as a coach; €1.2M seed in December 2026",
+          "place": "Munich, Germany"
+        },
+        {
+          "name": "Axomove",
+          "use": "Telemonitored rehabilitation for low back pain after a hospital stay; April 14, 2026 CNEDiMTS opinion rating it superior to conventional follow-up",
+          "place": "France"
+        },
+        {
+          "name": "Sword Health",
+          "use": "AI-led digital physiotherapy (musculoskeletal, pelvic health); acquired rival Kaia Health in January 2026",
+          "place": "Portugal"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cochrane",
+          "title": "Telerehabilitation for chronic respiratory disease",
+          "url": "https://www.cochrane.org/CD013040"
+        },
+        {
+          "publisher": "International Journal of Telerehabilitation (PMC)",
+          "title": "Reaching a Consensus on the Definition of Telerehabilitation: World Federation of Neurorehabilitation Telerehabilitation Special Interest Group",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188926/"
+        },
+        {
+          "publisher": "Haute Autorité de santé",
+          "title": "AXOMOVE THERAPY",
+          "url": "https://www.has-sante.fr/jcms/p_3975559/fr/axomove-therapy"
+        }
+      ],
+      "date": "2026-12-16",
+      "dateLong": "Dec 16, 2026"
+    },
+    {
       "term": "POCT",
       "full": "Point-of-Care Testing",
       "fr": "Point-of-care testing (near-patient testing)",

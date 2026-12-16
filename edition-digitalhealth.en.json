@@ -1,210 +1,216 @@
 {
-  "dateLong": "Dec 15, 2026",
+  "dateLong": "Dec 16, 2026",
   "ticker": [
     {
-      "company": "PROMPTLY HEALTH",
-      "amount": "Federated network",
+      "company": "ASSURANCE MALADIE",
+      "amount": "Public AI 2027",
+      "kind": "reg"
+    },
+    {
+      "company": "PARLEMENT",
+      "amount": "NIS2 law passed",
+      "kind": "reg"
+    },
+    {
+      "company": "POCDOC",
+      "amount": "55+ NHS sites",
       "kind": "tech"
     },
     {
-      "company": "OMNIDOC",
-      "amount": "Tele-expertise",
-      "kind": "tech"
-    },
-    {
-      "company": "AP-HP",
-      "amount": "€6.93M",
-      "kind": "tech"
-    },
-    {
-      "company": "CURRENT HEALTH",
-      "amount": "$17M",
+      "company": "DOCTOLIB",
+      "amount": "Saadé family in",
       "kind": "lev"
     },
     {
-      "company": "HEALURA",
-      "amount": "Founded",
-      "kind": "new"
+      "company": "HONORAIRES.APP",
+      "amount": "Launch",
+      "kind": "tech"
     },
     {
-      "company": "MINDDISTRICT",
-      "amount": "Blended rehab",
-      "kind": "tech"
+      "company": "BREATHMENT",
+      "amount": "€1.2M",
+      "kind": "lev"
     }
   ],
   "lead": {
-    "kicker": "Partnership · Health data",
-    "title": "Vivalto Santé taps Promptly Health's federated platform to link its health data across France, Portugal and Spain",
-    "deck": "Announced on December 14, the partnership first connects three of the group's data environments: Vivalto Santé in France, Lusíadas Saúde in Portugal and Ribera Salud in Spain. The Portuguese company's platform runs queries locally inside each entity, harmonises data to the OMOP model and only lets aggregated, non-identifying results leave, with every project requiring its own authorisation. The first federated project, expected in Q1 2027, will measure the time between diagnosis and first treatment in breast cancer, and the three entities also join Promptly's real-world research network, which links more than 35 health systems. Three days after announcing CNIL approval for its health data warehouse, the group, present in seven countries, is choosing a federated model over a centralised European infrastructure, just as the European Health Data Space (EHDS) and joint clinical assessments of medicines demand multi-country evidence: a strong signal for federated data platforms.",
-    "company": "Promptly Health",
-    "sector": "Health data",
+    "kicker": "Public policy · Consumer health AI",
+    "title": "France's national health insurer will launch its own free, sovereign AI health assistant in 2027, taking on ChatGPT, Doctolib and Alan",
+    "deck": "On December 15 the French health ministry said it endorsed the main recommendations of a report delivered the day before by Stéphanie Allassonnière, Laurent Cytermann and Aymeril Hoang: a public conversational assistant run by the Cnam that will first, in 2027, answer general questions without accessing user data (glasses reimbursement, cervical cancer screening…), then from 2028 give personalised answers via Mon espace santé or the Ameli account, with consent, drawing on consultation reports, lab results and reimbursement records; diagnosis stays out of scope. The state is stepping into a space where 45% of patients already use AI for health questions (75% of 18-24-year-olds), where Alan already offers an assistant and Doctolib plans its own in early 2027; the report recommends sharing the software building blocks as widely as possible, which also makes it a potential market for private vendors.",
+    "company": "Assurance maladie (Cnam)",
+    "sector": "Regulatory",
     "pillar": "marche",
-    "signalType": "early_partnership",
-    "strength": 3,
-    "url": "https://www.mysih.fr/vivalto-sante-et-promptly-health-sallient-pour-batir-un-reseau-europeen-de-donnees-de-sante-et-de-recherche/"
+    "signalType": "regulatory_milestone",
+    "strength": 4,
+    "url": "https://www.whatsupdoc-lemag.fr/article/face-chatgpt-lassurance-maladie-veut-lancer-sa-propre-ia-de-sante-des-2027"
   },
   "milestone": {
-    "company": "Omnidoc",
-    "milestone": "Regional rollout",
-    "title": "Rare diseases: Montpellier University Hospital pilots regional tele-expertise on Omnidoc, with a five-hour median response time",
-    "summary": "Funded by ARS Occitanie and led by Maladies Rares Occitanie and the regional union of private-practice doctors (URPS), the scheme lets community doctors securely consult rare-disease expert centres through the Omnidoc tele-expertise platform, on a computer or smartphone; a digital orientation interface first helps them find the right centre. During the pilot the median response time was five hours, and more than half of Montpellier University Hospital's expert centres have already joined, with the rest following gradually.",
-    "why": "Rare diseases affect roughly one person in twenty, and diagnostic delay is the central issue of France's fourth national rare disease plan: tooling the community-hospital link with tele-expertise is a concrete, measurable response. For Omnidoc, it is a regional showcase involving the ARS, the national health insurer, the regional e-health agency and Occitanie's three university hospitals (Montpellier, Nîmes, Toulouse), whose lessons will guide the extension to other referral hospitals in the region.",
-    "place": "Montpellier",
-    "sector": "Telehealth",
-    "signalType": "early_partnership",
-    "url": "https://www.mysih.fr/maladies-rares-le-chu-de-montpellier-accelere-lacces-au-diagnostic-grace-a-la-teleexpertise/"
+    "company": "Parlement français",
+    "milestone": "Law passed",
+    "title": "French Parliament gives final approval to the Resilience law, transposing NIS2 and tightening hospitals' cybersecurity obligations",
+    "summary": "Passed definitively on December 15, with only LFI lawmakers voting against, the bill transposes three EU directives several years late, including NIS2, which aims to raise the resilience of more than 18,000 entities (companies, hospitals, local authorities) against cyberthreats, and strengthens the powers of the national cybersecurity agency Anssi.",
+    "why": "Healthcare providers, hit repeatedly in recent weeks (Bordeaux University Hospital, the health ministry, Cerballiance laboratories), move from recommendations to legal obligations: a spending trigger for healthcare cybersecurity and managed IT vendors, whose timing now depends on the implementing decrees.",
+    "place": "Paris",
+    "sector": "Regulatory",
+    "signalType": "regulatory_milestone",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-a-repetition-le-parlement-adopte-le-projet-de-loi-sur-la-cybersecurite_8330451.html"
   },
   "brefsEurope": [
     {
-      "company": "AP-HP",
+      "company": "Doctolib",
       "place": "Paris",
       "country": "FR",
-      "sector": "Hospital software",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "AP-HP renews SEA TPI to monitor its critical IT systems, with a €6.93M (excl. VAT) ceiling over four years",
-      "summary": "Notified on December 7 after an open tender launched in June (three bids received), the framework agreement hands the IT services firm from La Ciotat out-of-hours monitoring and operational maintenance of the Paris hospital group's critical applications and infrastructure for 48 months. The declared maximum is 128% higher than the previous 2022 contract (€3.03M), a ceiling rather than a firm commitment, and a sign of the rising cost of digital continuity in hospitals.",
-      "url": "https://dsih.fr/articles/6510/ap-hp-de-3-a-pres-de-7-millions-deuros-pour-la-surveillance-des-si-critiques"
+      "sector": "Digital Health",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 3,
+      "title": "The Saadé family (CMA CGM) takes a stake in Doctolib, valued at €3.6B last spring",
+      "summary": "Rodolphe Saadé and his family take a minority stake through personal vehicles, with no board seat, for an undisclosed amount, while German investor Athos increases its holding; Nvidia joined the cap table in mid-October. A French anchoring signal for the platform as it prepares a consumer AI health assistant for early 2027.",
+      "url": "https://www.maddyness.com/2026/12/15/le-milliardaire-rodolphe-saade-entre-au-capital-de-doctolib/"
     },
     {
-      "company": "Information Commissioner's Office",
-      "place": "Wilmslow",
-      "country": "GB",
+      "company": "Cerballiance",
+      "place": "France",
+      "country": "FR",
+      "sector": "Health data",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Cerballiance warns patients after unauthorised access to their data through its sample-management software",
+      "summary": "The network of about 700 labs owned by Cerba HealthCare told patients on December 14 that a flaw on an IT provider's server exposed civil status, contact details and social security numbers; France's data regulator CNIL received the breach notification and a police complaint was filed. The third incident in under two years, at a different provider: supplier risk remains the weak link in clinical biology.",
+      "url": "https://www.whatsupdoc-lemag.fr/article/les-labos-danalyse-cerballiance-victimes-dun-incident-de-cybersecurite-le-troisieme-en"
+    },
+    {
+      "company": "Honoraires.app",
+      "place": "France",
+      "country": "FR",
+      "sector": "Medical software",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Honoraires.app launches a tool to manage extra billing, from signed quote to payment",
+      "summary": "Built by self-employed doctors, the tool creates the quote from a screenshot of the practice software, collects remote e-signatures for quote and consent, sends the fee note and chases unpaid bills, for €35 a month (€60 with online payment) and no commission, with HDS-certified hosting. It mainly targets specialists performing technical procedures (surgeons, anaesthetists, gastroenterologists).",
+      "url": "https://www.whatsupdoc-lemag.fr/article/un-nouvel-outil-de-gestion-des-depassements-dhonoraires-du-devis-lencaissement"
+    },
+    {
+      "company": "Agence du Numérique en Santé",
+      "place": "Paris",
+      "country": "FR",
       "sector": "Regulatory",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "UK data regulator demands assurances from health leaders against snooping on medical records",
-      "summary": "ICO chief executive Paul Arnold wrote to more than 200 sector leaders seeking personal assurance that record access is granted, reviewed and removed properly, that monitoring and audit catch suspicious access and that cases are investigated promptly; more than 300 reports of unauthorised access have been received so far this year. A market for EHR access-logging and anomaly-detection tools.",
-      "url": "https://healthcaretoday.com/article/ico-tells-sector-to-tackle-medical-record-snooping"
+      "title": "France's digital health agency rolls out version 3 of the Écoscore, which measures the environmental footprint of digital health services",
+      "summary": "Developed with the Digital Health Delegation and Greenspector, v3 measures energy, performance and data exchanged along a representative user journey to pinpoint the steps to fix; running a journey drops from about three days to three hours. A measurement is required from services applying to the Mon espace santé catalogue and from teleconsultation companies' systems, with no minimum score.",
+      "url": "https://www.mysih.fr/lecoscore-passe-de-la-mesure-a-laction/"
     },
     {
-      "company": "Minddistrict",
-      "place": "Netherlands",
-      "country": "NL",
+      "company": "Breathment",
+      "place": "Munich",
+      "country": "DE",
+      "sector": "Telehealth",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 3,
+      "title": "Breathment raises €1.2M seed for AI-guided home pulmonary rehabilitation",
+      "summary": "Diffusion Capital Partners, APY Ventures, ZOHO VC, the İTÜ ARI Teknokent fund and business angels back the platform, which turns the smartphone camera into a coach tracking movement and breathing for COPD, asthma and lung cancer patients, with remote monitoring by clinicians. Funds go to growing the team, adding respiratory conditions and entering new markets.",
+      "url": "https://www.thesaasnews.com/news/breathment-raises-1-2m-seed/"
+    },
+    {
+      "company": "Amorphous",
+      "place": "Oxford",
+      "country": "GB",
+      "sector": "Health data",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 3,
+      "title": "Amorphous raises $2.3M pre-seed to structure free text in hospital records",
+      "summary": "Co-led by Specialist VC and Calm/Storm Ventures, with PurposeTech, Plug and Play and more than 30 angels including Markus Villig, the round funds Data Engine (structuring free-text clinical reports), the Voyager analysis assistant and the Striata natural-language interface, plus partnerships with major European EHR vendors.",
+      "url": "https://www.thesaasnews.com/news/amorphous-raises-2-3m-pre-seed/"
+    },
+    {
+      "company": "PocDoc",
+      "place": "England",
+      "country": "GB",
       "sector": "Digital Health",
       "pillar": "innovation",
       "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Rehabilitation centre De Hoogstraat launches blended rehab on the Minddistrict platform",
-      "summary": "Since December 11, adult outpatients with acquired brain injury or spinal cord injury do exercises, reading and progress tracking at home between appointments while keeping in-person contact with their team. Client organisations can build their own modules and share them with each other, a lever against rising demand and staff shortages.",
-      "url": "https://www.icthealth.nl/nieuws/de-hoogstraat-start-blended-revalidatiezorg-met-minddistrict"
-    },
-    {
-      "company": "Healura",
-      "place": "Berlin",
-      "country": "DE",
-      "sector": "Mental health",
-      "pillar": "naissances",
-      "signalType": "company_incorporation",
-      "strength": 2,
-      "title": "New Berlin startup Healura detects early signs of stress from physiological signals",
-      "summary": "Founded by Vanessa Bella Ndaa, Niccolò Milani and Eunji Kang and presented on December 14, the startup is building KairOS, an AI platform that analyses physiological signals to spot escalating psychological stress and offer individualised recommendations, with a particular focus on neurodivergent people.",
-      "url": "https://www.deutsche-startups.de/2026/12/14/5-neue-startups-healura-caltrix-fintavo-aedil-coswap/"
-    },
-    {
-      "company": "Eindhoven University of Technology (TU/e)",
-      "place": "Eindhoven",
-      "country": "NL",
-      "sector": "Remote monitoring",
-      "pillar": "innovation",
-      "signalType": "publication_preprint",
-      "strength": 2,
-      "title": "Heart failure: remote monitoring alone is not enough, finds a TU/e PhD run with a Máxima MC cardiologist",
-      "summary": "In older patients recently hospitalised for worsening heart failure, wearable-based home monitoring combined with remote rehabilitation (exercise, nutrition, mental support) improved physical functioning more than monitoring alone, and the programme proved feasible and well accepted. Mayke van Leunen's conclusion: digital care must go beyond collecting data.",
-      "url": "https://www.icthealth.nl/nieuws/met-hartfalen-langer-actief-dankzij-digitale-zorg-thuis"
+      "strength": 3,
+      "title": "PocDoc expands its smartphone heart health check to more than 55 Modality Partnership GP sites",
+      "summary": "The NHS GP super-partnership will offer PocDoc's Healthy Heart Check (finger-prick sample read by smartphone or tablet: cholesterol profile, NHS Heart Age, ten-year cardiovascular risk, results written to the record in real time) to more than 500,000 patients under an annual arrangement with no per-test charge. Billed as the largest GP-led rapid-testing rollout since Covid-19.",
+      "url": "https://healthtechdigital.com/modality-partnership-and-pocdoc-to-expand-heart-health-checks-across-more-than-55-nhs-gp-sites/"
     }
   ],
-  "brefsIntl": [
-    {
-      "company": "Current Health",
-      "place": "Boston",
-      "sector": "Remote monitoring",
-      "stage": "Growth",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 4,
-      "title": "Current Health raises $17M led by LRVHealth to monitor CAR-T patients at home",
-      "summary": "The first round since co-founder Christopher McGhee bought the Edinburgh-born company back from Best Buy in 2025, the oversubscribed growth round includes FCA Venture Partners and MMC Ventures; a 24/7 nursing team monitors patients with AI reading FDA-cleared wearables, and the advanced-therapy business grew tenfold in a year (more than 1,500 episodes). A model to watch for hospital-at-home delivery of advanced therapies in Europe.",
-      "url": "https://dealroom.co/news/181660-current-health-lands-17m-to-deliver-car-t-therapies-at-home/"
-    }
-  ],
+  "brefsIntl": [],
   "word": {
-    "term": "OMOP",
-    "full": "Observational Medical Outcomes Partnership Common Data Model",
-    "fr": "OMOP common data model for real-world research",
-    "field": "Health data",
-    "definition": "An open standard maintained by the OHDSI community in which every hospital stores its data (diagnoses, treatments, tests) with the same schema and vocabulary, so the same study can run everywhere without moving the data.",
+    "term": "Telerehabilitation",
+    "full": "Telerehabilitation",
+    "fr": "Remote rehabilitation",
+    "field": "Telehealth",
+    "definition": "The use of digital technology (app, camera, sensors, video) to deliver a rehabilitation programme at a distance, linking the clinician with the patient or their caregiver, in real time or asynchronously.",
     "parts": [
       {
-        "label": "Table schema",
-        "role": "the same structure for patients, visits, diagnoses, drugs and measurements"
+        "label": "Motion capture",
+        "role": "smartphone camera or sensors measuring how exercises are performed"
       },
       {
-        "label": "Standardised vocabularies",
-        "role": "local codes mapped to shared concepts"
+        "label": "Personalised programme",
+        "role": "the prescribed exercises, tailored to the patient and condition"
       },
       {
-        "label": "OHDSI tools",
-        "role": "quality checks and analyses reusable from one site to the next"
+        "label": "Clinician interface",
+        "role": "remote monitoring, adjustment and supervision by the professional"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Conversion (ETL)",
-        "t": "Data from the patient record and hospital billing systems is extracted, cleaned and loaded into the OMOP tables, with local codes linked to the standardised vocabularies."
+        "h": "Assessment",
+        "t": "The physiotherapist or physician assesses the patient, in person or remotely, and prescribes a tailored programme (COPD, low back pain…)."
       },
       {
         "n": "2",
-        "h": "Quality control",
-        "t": "A data quality dashboard is run on the database before a site can take part in a network study."
+        "h": "Home sessions",
+        "t": "The patient follows guided exercises on a smartphone, live (synchronous) or at their own pace (asynchronous), with real-time feedback on posture or breathing."
       },
       {
         "n": "3",
-        "h": "Federated study",
-        "t": "The same analysis script is sent to each site, runs locally, and only aggregated results go back to the study sponsor."
+        "h": "Monitoring and adjustment",
+        "t": "Data flows back to the clinician, who tracks adherence and progress and adjusts the programme or triggers a consultation."
       }
     ],
-    "why": "OMOP has become the common language of health data warehouses: it enables multi-centre, multi-country studies without centralising data, exactly what the EHDS and joint clinical assessments of medicines are aiming for, and what Vivalto Santé and Promptly Health have just chosen. For a VC, value sits with those who convert hospital data (ETL, NLP), operate federated networks and sell access to real-world evidence to industry.",
+    "why": "The Cochrane review in chronic respiratory disease shows endurance gains comparable to centre-based rehabilitation, with 93% of patients completing the programme versus 70% in centres: an access and adherence argument amid a shortage of places. The model is becoming fundable: in France, the HAS judged Axomove's telemonitoring superior to conventional follow-up in low back pain in April 2026; consolidation (Sword Health buying Kaia Health) shows payers want multi-condition platforms.",
     "startups": [
       {
-        "name": "Promptly Health",
-        "use": "Federated platform that harmonises data to OMOP and runs queries locally; real-world research network linking more than 35 health systems, now joined by Vivalto Santé",
+        "name": "Breathment",
+        "use": "Home pulmonary rehabilitation (COPD, asthma, lung cancer) using the smartphone camera as a coach; €1.2M seed in December 2026",
+        "place": "Munich, Germany"
+      },
+      {
+        "name": "Axomove",
+        "use": "Telemonitored rehabilitation for low back pain after a hospital stay; April 14, 2026 CNEDiMTS opinion rating it superior to conventional follow-up",
+        "place": "France"
+      },
+      {
+        "name": "Sword Health",
+        "use": "AI-led digital physiotherapy (musculoskeletal, pelvic health); acquired rival Kaia Health in January 2026",
         "place": "Portugal"
-      },
-      {
-        "name": "Arkhn",
-        "use": "Has built HDS- and ISO 27001-certified hospital health data warehouses since 2019, standardising data to OMOP, FHIR, SNOMED CT and CCAM",
-        "place": "Paris"
-      },
-      {
-        "name": "LynxCare",
-        "use": "Converts hospital records to the OMOP model for multi-country real-world studies; capital increase led by Holland Capital in November 2026",
-        "place": "Belgium"
       }
     ],
     "sources": [
       {
-        "publisher": "OHDSI",
-        "title": "OMOP Common Data Model",
-        "url": "https://ohdsi.github.io/CommonDataModel/"
+        "publisher": "Cochrane",
+        "title": "Telerehabilitation for chronic respiratory disease",
+        "url": "https://www.cochrane.org/CD013040"
       },
       {
-        "publisher": "Health Data Hub",
-        "title": "OMOP-CDM : Observational Medical Outcomes Partnership Common Data Model",
-        "url": "https://www.health-data-hub.fr/sites/default/files/2025-03/omop-cdm.pdf"
+        "publisher": "International Journal of Telerehabilitation (PMC)",
+        "title": "Reaching a Consensus on the Definition of Telerehabilitation: World Federation of Neurorehabilitation Telerehabilitation Special Interest Group",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188926/"
       },
       {
-        "publisher": "Arkhn",
-        "title": "Notre offre : Expert des entrepôts de données de santé souverains",
-        "url": "https://uploads-ssl.webflow.com/64c8b5b4f99e7b87ac6f0bdd/66435f10c1c4a60998918c65_Arkhn_Flyer_Offre.pdf"
-      },
-      {
-        "publisher": "Dealroom",
-        "title": "Holland Capital backs LynxCare to scale its European hospital network",
-        "url": "https://dealroom.co/news/173583-holland-capital-backs-lynxcare-to-scale-its-european-hospital-network/"
+        "publisher": "Haute Autorité de santé",
+        "title": "AXOMOVE THERAPY",
+        "url": "https://www.has-sante.fr/jcms/p_3975559/fr/axomove-therapy"
       }
     ]
   }

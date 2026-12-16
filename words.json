@@ -2,6 +2,81 @@
   "generatedAt": "2026-12-16",
   "words": [
     {
+      "term": "Telerehabilitation",
+      "full": "Telerehabilitation",
+      "fr": "Télé-réadaptation (rééducation à distance)",
+      "field": "Télésanté",
+      "definition": "L'usage des technologies numériques (application, caméra, capteurs, visio) pour délivrer à distance un programme de rééducation, en reliant le soignant au patient ou à son aidant, en temps réel ou en différé.",
+      "parts": [
+        {
+          "label": "Capture du mouvement",
+          "role": "caméra du smartphone ou capteurs qui mesurent l'exécution des exercices"
+        },
+        {
+          "label": "Programme personnalisé",
+          "role": "les exercices prescrits, adaptés au patient et à sa pathologie"
+        },
+        {
+          "label": "Interface soignant",
+          "role": "le suivi à distance, l'ajustement et la supervision par le professionnel"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Évaluation",
+          "t": "Le kinésithérapeute ou le médecin évalue le patient, en présentiel ou à distance, et prescrit un programme adapté (BPCO, lombalgie…)."
+        },
+        {
+          "n": "2",
+          "h": "Séances à domicile",
+          "t": "Le patient suit les exercices guidés sur son smartphone, en direct (synchrone) ou à son rythme (asynchrone), avec un retour en temps réel sur sa posture ou sa respiration."
+        },
+        {
+          "n": "3",
+          "h": "Suivi et ajustement",
+          "t": "Les données remontent au soignant, qui surveille l'adhésion et les progrès et ajuste le programme ou déclenche une consultation."
+        }
+      ],
+      "why": "La revue Cochrane sur les maladies respiratoires chroniques montre des gains d'endurance comparables à la réadaptation en centre, avec 93 % de patients allant au bout du programme contre 70 % en centre : un argument d'accès et d'adhésion face au manque de places. Le modèle devient finançable : en France, la HAS a jugé en avril 2026 la télésurveillance d'Axomove supérieure au suivi conventionnel dans la lombalgie ; la consolidation (Sword Health rachetant Kaia Health) montre que les payeurs veulent des plateformes multi-pathologies.",
+      "startups": [
+        {
+          "name": "Breathment",
+          "use": "Réadaptation respiratoire à domicile (BPCO, asthme, cancer du poumon) avec la caméra du smartphone comme coach ; seed de 1,2 M€ en décembre 2026",
+          "place": "Munich, Allemagne"
+        },
+        {
+          "name": "Axomove",
+          "use": "Télésurveillance de rééducation de la lombalgie après séjour hospitalier ; avis CNEDiMTS du 14 avril 2026 la jugeant supérieure au suivi conventionnel",
+          "place": "France"
+        },
+        {
+          "name": "Sword Health",
+          "use": "Physiothérapie numérique pilotée par IA (troubles musculo-squelettiques, santé pelvienne) ; a racheté son concurrent Kaia Health en janvier 2026",
+          "place": "Portugal"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cochrane",
+          "title": "Telerehabilitation for chronic respiratory disease",
+          "url": "https://www.cochrane.org/CD013040"
+        },
+        {
+          "publisher": "International Journal of Telerehabilitation (PMC)",
+          "title": "Reaching a Consensus on the Definition of Telerehabilitation: World Federation of Neurorehabilitation Telerehabilitation Special Interest Group",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188926/"
+        },
+        {
+          "publisher": "Haute Autorité de santé",
+          "title": "AXOMOVE THERAPY",
+          "url": "https://www.has-sante.fr/jcms/p_3975559/fr/axomove-therapy"
+        }
+      ],
+      "date": "2026-12-16",
+      "dateLong": "16 déc. 2026"
+    },
+    {
       "term": "POCT",
       "full": "Point-of-Care Testing",
       "fr": "Test au point de soin (biologie délocalisée)",
