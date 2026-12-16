@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-16",
   "words": [
     {
+      "term": "PDUFA date",
+      "full": "Prescription Drug User Fee Act goal date",
+      "fr": "Date butoir de décision de la FDA",
+      "field": "Réglementaire & accès au marché",
+      "definition": "La date à laquelle la FDA s'engage à rendre sa décision sur une demande d'autorisation d'un nouveau médicament (NDA) ou d'un biologique (BLA), fixée selon les délais négociés dans le cadre de la loi américaine sur les redevances payées par les laboratoires (PDUFA).",
+      "parts": [
+        {
+          "label": "Le dossier",
+          "role": "la demande d'autorisation : NDA pour une petite molécule, BLA pour un biologique (anticorps, thérapie cellulaire ou génique)"
+        },
+        {
+          "label": "Le « filing »",
+          "role": "le tri d'entrée : la FDA dispose de 60 jours pour accepter le dossier, puis confirme la date butoir et le type d'examen (standard ou prioritaire)"
+        },
+        {
+          "label": "L'horloge d'examen",
+          "role": "le compte à rebours : 10 mois en revue standard ou 6 mois en revue prioritaire, comptés à partir de la date de filing pour les nouvelles molécules et les BLA"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Dépôt et acceptation",
+          "t": "Le laboratoire dépose son dossier ; si la FDA le juge recevable dans les 60 jours, elle l'accepte (filing) et communique la date butoir, ce que les sociétés annoncent comme leur « PDUFA date »."
+        },
+        {
+          "n": "2",
+          "h": "Examen",
+          "t": "Pour une nouvelle molécule ou une BLA, la FDA s'engage à statuer sur 90 % des dossiers dans les 10 mois suivant la date de filing en revue standard, ou dans les 6 mois en revue prioritaire."
+        },
+        {
+          "n": "3",
+          "h": "Décision ou report",
+          "t": "La FDA rend sa décision à l'échéance ; un amendement majeur (nouvelle étude, réanalyse, plan de gestion des risques) déposé en cours d'examen peut repousser la date de trois mois, une seule fois par cycle."
+        }
+      ],
+      "why": "La date PDUFA est le catalyseur binaire par excellence : un jour précis où se joue souvent l'essentiel de la valeur d'une biotech, et autour duquel se calent levées, accords de licence et rachats. Pour un investisseur, la connaître permet de dater le risque réglementaire et de choisir son point d'entrée. Le calendrier 2027 se remplit déjà de biotechs européennes ou alliées (uniQure le 1er mai, MoonLake le 30 septembre), alors que le cadre actuel, PDUFA VII, couvre les exercices 2023 à 2027.",
+      "startups": [
+        {
+          "name": "MoonLake Immunotherapeutics",
+          "use": "Son nanobody sonélokimab (IL-17A/IL-17F) a vu son dossier BLA dans l'hidradénite suppurée accepté en revue standard, avec une date PDUFA fixée au 30 septembre 2027",
+          "place": "Zoug (Suisse)"
+        },
+        {
+          "name": "uniQure",
+          "use": "Sa thérapie génique AMT-130 contre la maladie de Huntington est examinée par la FDA en revue prioritaire dans le cadre de l'approbation accélérée, date PDUFA au 1er mai 2027",
+          "place": "Amsterdam (Pays-Bas)"
+        },
+        {
+          "name": "Kyverna Therapeutics",
+          "use": "Son CAR-T autologue anti-CD19 miv-cel a vu son dossier BLA dans le syndrome de la personne raide accepté le 14 décembre 2026 en revue prioritaire, date PDUFA au 15 juin 2027",
+          "place": "Emeryville (États-Unis)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "U.S. Food and Drug Administration",
+          "title": "PDUFA Reauthorization Performance Goals and Procedures Fiscal Years 2023 Through 2027",
+          "url": "https://www.fda.gov/media/151712/download"
+        },
+        {
+          "publisher": "BioSpace (communiqué MoonLake)",
+          "title": "MoonLake Announces the PDUFA Goal Date for its Biologics License Application for Sonelokimab in Hidradenitis Suppurativa and Advances its U.S. Commercial Build and a New Phase 3 Trial in Palmoplantar Pustulosis",
+          "url": "https://www.biospace.com/press-releases/moonlake-announces-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokimab-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-new-phase-3-trial-in-palmoplantar-pustulosis"
+        },
+        {
+          "publisher": "BioSpace (communiqué Kyverna)",
+          "title": "Kyverna Therapeutics Announces FDA Acceptance and Priority Review of BLA for Miv-cel in Stiff Person Syndrome",
+          "url": "https://www.biospace.com/press-releases/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome"
+        },
+        {
+          "publisher": "BioSpace (communiqué uniQure)",
+          "title": "uniQure Announces Publication of 36-Month Clinical Data for ifezuntirgene inilparvovec (AMT-130) in The Lancet Neurology",
+          "url": "https://www.biospace.com/press-releases/uniqure-announces-publication-of-36-month-clinical-data-for-ifezuntirgene-inilparvovec-amt-130-in-the-lancet-neurology"
+        }
+      ],
+      "date": "2026-12-16",
+      "dateLong": "16 déc. 2026"
+    },
+    {
       "term": "Telerehabilitation",
       "full": "Telerehabilitation",
       "fr": "Télé-réadaptation (rééducation à distance)",
