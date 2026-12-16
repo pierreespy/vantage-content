@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "words": [
+    {
+      "term": "POCT",
+      "full": "Point-of-Care Testing",
+      "fr": "Test au point de soin (biologie délocalisée)",
+      "field": "Diagnostic in vitro",
+      "definition": "Un test de biologie réalisé au chevet du patient, en cabinet ou en pharmacie, avec un appareil compact qui rend le résultat en quelques minutes, sans passer par le laboratoire central.",
+      "parts": [
+        {
+          "label": "Cartouche ou bandelette",
+          "role": "reçoit l'échantillon et contient les réactifs"
+        },
+        {
+          "label": "Lecteur portable",
+          "role": "mesure le signal (électrochimique, optique, PCR rapide)"
+        },
+        {
+          "label": "Logiciel",
+          "role": "interprète, contrôle la qualité et transmet le résultat"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Prélèvement",
+          "t": "Une goutte de sang, un écouvillon ou un peu d'urine est déposé directement dans la cartouche, sans préparation en laboratoire."
+        },
+        {
+          "n": "2",
+          "h": "Analyse",
+          "t": "Le lecteur mesure le biomarqueur (protéine, ADN/ARN) en quelques minutes ; aux États-Unis, la FDA classe ces tests par complexité et les plus simples peuvent être « CLIA-waived »."
+        },
+        {
+          "n": "3",
+          "h": "Décision",
+          "t": "Le soignant agit pendant la consultation : écarter une prééclampsie, suspecter un sepsis, cibler un traitement anti-infectieux."
+        }
+      ],
+      "why": "Le POCT déplace la valeur du laboratoire central vers le lit du patient et les pays à ressources limitées : pour un VC, l'intérêt est un modèle « lecteur + consommables » récurrent, mais le risque est double (preuve clinique face au test de laboratoire de référence, puis IVDR en Europe et classement CLIA aux États-Unis). Les gagnants sont ceux qui transposent au chevet un biomarqueur déjà validé.",
+      "startups": [
+        {
+          "name": "MOMM Diagnostics",
+          "use": "Test préXclude du ratio sFlt-1/PlGF (prééclampsie) sur plateforme électrochimique eFlow ; pre-seed de près de 900 000 CHF en décembre 2026",
+          "place": "Bâle, Suisse"
+        },
+        {
+          "name": "Abionic",
+          "use": "Plateforme abioSCOPE et test PSP de détection précoce du sepsis au chevet en quelques minutes ; marquage CE et 510(k) FDA",
+          "place": "Lausanne, Suisse"
+        },
+        {
+          "name": "BforCure",
+          "use": "PCR ultra-rapide au point de soin (thermocycleur Chronos Dx marqué CE, résultat en ~15 min), adaptée à la détection de cancers",
+          "place": "Île-de-France, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "CDC",
+          "title": "Test Complexities (CLIA)",
+          "url": "https://www.cdc.gov/clia/php/test-complexities"
+        },
+        {
+          "publisher": "Startupticker.ch",
+          "title": "MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to the point of care",
+          "url": "https://startupticker.ch/en/news/momm-diagnostics-secures-chf-900-000-to-bring-preeclampsia-testing-to-the-point-of-care"
+        },
+        {
+          "publisher": "BioXconomy",
+          "title": "Abionic presents at LSX Investival Showcase London 2026",
+          "url": "https://www.bioxconomy.com/growth-strategy/abionic-presents-at-lsx-investival-showcase-london-2026"
+        },
+        {
+          "publisher": "GenomeWeb",
+          "title": "BforCure raises $2.3M to adapt rapid PCR platform for cancer detection",
+          "url": "https://www.genomeweb.com/cancer/bforcure-raises-23m-adapt-rapid-pcr-platform-cancer-detection"
+        }
+      ],
+      "date": "2026-12-16",
+      "dateLong": "16 déc. 2026"
+    },
     {
       "term": "OMOP",
       "full": "Observational Medical Outcomes Partnership Common Data Model",

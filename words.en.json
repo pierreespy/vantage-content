@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "words": [
+    {
+      "term": "POCT",
+      "full": "Point-of-Care Testing",
+      "fr": "Point-of-care testing (near-patient testing)",
+      "field": "In vitro diagnostics",
+      "definition": "A lab test performed at the bedside, in a clinic or a pharmacy, with a compact device that returns a result in minutes, without going through the central laboratory.",
+      "parts": [
+        {
+          "label": "Cartridge or strip",
+          "role": "receives the sample and holds the reagents"
+        },
+        {
+          "label": "Portable reader",
+          "role": "measures the signal (electrochemical, optical, rapid PCR)"
+        },
+        {
+          "label": "Software",
+          "role": "interprets, runs quality control and transmits the result"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Sampling",
+          "t": "A drop of blood, a swab or a little urine goes straight into the cartridge, with no lab preparation."
+        },
+        {
+          "n": "2",
+          "h": "Analysis",
+          "t": "The reader measures the biomarker (protein, DNA/RNA) in minutes; in the US, the FDA categorizes these tests by complexity and the simplest can be CLIA-waived."
+        },
+        {
+          "n": "3",
+          "h": "Decision",
+          "t": "The clinician acts during the visit: rule out preeclampsia, suspect sepsis, target an anti-infective treatment."
+        }
+      ],
+      "why": "POCT shifts value from the central lab to the bedside and to resource-limited countries: for a VC, the appeal is a recurring reader-plus-consumables model, but the risk is twofold (clinical proof against the reference lab test, then IVDR in Europe and CLIA categorization in the US). The winners are those who bring an already validated biomarker to the bedside.",
+      "startups": [
+        {
+          "name": "MOMM Diagnostics",
+          "use": "préXclude sFlt-1/PlGF ratio test (preeclampsia) on the eFlow electrochemical platform; nearly CHF900,000 pre-seed in December 2026",
+          "place": "Basel, Switzerland"
+        },
+        {
+          "name": "Abionic",
+          "use": "abioSCOPE platform and PSP test for early bedside sepsis detection in minutes; CE-marked and FDA 510(k)-cleared",
+          "place": "Lausanne, Switzerland"
+        },
+        {
+          "name": "BforCure",
+          "use": "Ultra-fast point-of-care PCR (CE-marked Chronos Dx thermocycler, results in ~15 min), being adapted for cancer detection",
+          "place": "Île-de-France, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "CDC",
+          "title": "Test Complexities (CLIA)",
+          "url": "https://www.cdc.gov/clia/php/test-complexities"
+        },
+        {
+          "publisher": "Startupticker.ch",
+          "title": "MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to the point of care",
+          "url": "https://startupticker.ch/en/news/momm-diagnostics-secures-chf-900-000-to-bring-preeclampsia-testing-to-the-point-of-care"
+        },
+        {
+          "publisher": "BioXconomy",
+          "title": "Abionic presents at LSX Investival Showcase London 2026",
+          "url": "https://www.bioxconomy.com/growth-strategy/abionic-presents-at-lsx-investival-showcase-london-2026"
+        },
+        {
+          "publisher": "GenomeWeb",
+          "title": "BforCure raises $2.3M to adapt rapid PCR platform for cancer detection",
+          "url": "https://www.genomeweb.com/cancer/bforcure-raises-23m-adapt-rapid-pcr-platform-cancer-detection"
+        }
+      ],
+      "date": "2026-12-16",
+      "dateLong": "Dec 16, 2026"
+    },
     {
       "term": "OMOP",
       "full": "Observational Medical Outcomes Partnership Common Data Model",
