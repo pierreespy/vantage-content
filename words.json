@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "words": [
+    {
+      "term": "NMP",
+      "full": "Normothermic Machine Perfusion",
+      "fr": "Perfusion normothermique des greffons",
+      "field": "Transplantation / préservation d'organes",
+      "definition": "Une technique qui maintient un organe prélevé (foie, rein, cœur, poumon) hors du corps à 37 °C, perfusé par une machine avec un liquide oxygéné et nutritif, pour qu'il reste métaboliquement actif au lieu d'être conservé dans la glace.",
+      "parts": [
+        {
+          "label": "Pompe et circuit",
+          "role": "reproduisent le flux sanguin dans l'organe, avec des consommables à usage unique"
+        },
+        {
+          "label": "Perfusat oxygéné à 37 °C",
+          "role": "apporte oxygène et nutriments grâce à un oxygénateur et une thermorégulation"
+        },
+        {
+          "label": "Capteurs et logiciel",
+          "role": "mesurent pressions, débits, lactate ou production de bile pour juger la viabilité de l'organe"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Connexion",
+          "t": "Après le prélèvement, l'organe est canulé et branché sur le circuit de la machine."
+        },
+        {
+          "n": "2",
+          "h": "Perfusion",
+          "t": "La machine le perfuse en continu à température corporelle pendant des heures, voire des jours, en ajustant oxygène et chimie."
+        },
+        {
+          "n": "3",
+          "h": "Décision",
+          "t": "L'équipe lit les marqueurs de fonction et décide de greffer ou d'écarter l'organe, éventuellement après reconditionnement."
+        }
+      ],
+      "why": "La NMP transforme un acte logistique en plateforme à revenus récurrents (machine + consommables par organe) et augmente le nombre de greffons utilisables, notamment les organes marginaux ; la conservation sur plusieurs jours ouvre la voie à la « réparation » ex vivo. Les comparables existent (TransMedics cotée, OrganOx), et Apersys vient de lever 7 M CHF avec une désignation FDA Breakthrough.",
+      "startups": [
+        {
+          "name": "Apersys",
+          "use": "Perfusion hépatique normothermique de longue durée issue de Liver4Life ; désignation FDA Breakthrough, foie greffé après 3 jours sur machine, levée de 7 M CHF en décembre 2026",
+          "place": "Zurich, Suisse"
+        },
+        {
+          "name": "EBERS Medical Technology",
+          "use": "Dispositif portable de perfusion normothermique rénale et hépatique soutenu par l'UE (projet NORMOPERF)",
+          "place": "Espagne"
+        },
+        {
+          "name": "Vivalyx",
+          "use": "Omnisol, perfusat entièrement synthétique pour la perfusion d'organes sans sang de donneur ; seed de 5,4 M€",
+          "place": "Allemagne"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "startupticker.ch",
+          "title": "CHF 7 million to fuel Apersys clinical developments",
+          "url": "https://startupticker.ch/en/news/chf-7-million-to-fuel-apersys-clinical-developments"
+        },
+        {
+          "publisher": "CORDIS (Commission européenne)",
+          "title": "Normothermic Perfusion Device for Renal and Hepatic Preservation and Viability Assessment",
+          "url": "https://cordis.europa.eu/project/id/804252/reporting"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Vivalyx raises €5.4M for new organ preservation liquid",
+          "url": "https://tech.eu/2024/04/30/vivalyx-raises-5-4m-for-new-organ-preservation-liquid/"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Machine perfusion",
+          "url": "https://en.wikipedia.org/wiki/Machine_perfusion"
+        }
+      ],
+      "date": "2026-12-17",
+      "dateLong": "17 déc. 2026"
+    },
     {
       "term": "PDUFA date",
       "full": "Prescription Drug User Fee Act goal date",

@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "words": [
+    {
+      "term": "NMP",
+      "full": "Normothermic Machine Perfusion",
+      "fr": "Normothermic machine perfusion of donor organs",
+      "field": "Transplantation / organ preservation",
+      "definition": "A technique that keeps a retrieved organ (liver, kidney, heart, lung) outside the body at 37°C, perfused by a machine with an oxygenated, nutrient-rich fluid, so that it stays metabolically active instead of being stored on ice.",
+      "parts": [
+        {
+          "label": "Pump and circuit",
+          "role": "recreate blood flow through the organ, using single-use disposables"
+        },
+        {
+          "label": "Oxygenated perfusate at 37°C",
+          "role": "delivers oxygen and nutrients via an oxygenator and temperature control"
+        },
+        {
+          "label": "Sensors and software",
+          "role": "measure pressures, flows, lactate or bile production to judge organ viability"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Connection",
+          "t": "After retrieval, the organ is cannulated and connected to the machine's circuit."
+        },
+        {
+          "n": "2",
+          "h": "Perfusion",
+          "t": "The machine perfuses it continuously at body temperature for hours or even days, adjusting oxygen and chemistry."
+        },
+        {
+          "n": "3",
+          "h": "Decision",
+          "t": "The team reads function markers and decides to transplant or discard the organ, possibly after reconditioning."
+        }
+      ],
+      "why": "NMP turns a logistics step into a recurring-revenue platform (machine + per-organ disposables) and increases the number of usable grafts, especially marginal organs; multi-day preservation opens the way to ex vivo \"repair\". Comparables exist (listed TransMedics, OrganOx), and Apersys has just raised CHF 7M with an FDA Breakthrough designation.",
+      "startups": [
+        {
+          "name": "Apersys",
+          "use": "Long-duration normothermic liver perfusion from Liver4Life; FDA Breakthrough designation, liver transplanted after 3 days on the machine, CHF 7M raised in December 2026",
+          "place": "Zurich, Switzerland"
+        },
+        {
+          "name": "EBERS Medical Technology",
+          "use": "Portable normothermic kidney and liver perfusion device backed by the EU (NORMOPERF project)",
+          "place": "Spain"
+        },
+        {
+          "name": "Vivalyx",
+          "use": "Omnisol, a fully synthetic perfusate for organ perfusion without donor blood; €5.4M seed",
+          "place": "Germany"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "startupticker.ch",
+          "title": "CHF 7 million to fuel Apersys clinical developments",
+          "url": "https://startupticker.ch/en/news/chf-7-million-to-fuel-apersys-clinical-developments"
+        },
+        {
+          "publisher": "CORDIS (Commission européenne)",
+          "title": "Normothermic Perfusion Device for Renal and Hepatic Preservation and Viability Assessment",
+          "url": "https://cordis.europa.eu/project/id/804252/reporting"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Vivalyx raises €5.4M for new organ preservation liquid",
+          "url": "https://tech.eu/2024/04/30/vivalyx-raises-5-4m-for-new-organ-preservation-liquid/"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Machine perfusion",
+          "url": "https://en.wikipedia.org/wiki/Machine_perfusion"
+        }
+      ],
+      "date": "2026-12-17",
+      "dateLong": "Dec 17, 2026"
+    },
     {
       "term": "PDUFA date",
       "full": "Prescription Drug User Fee Act goal date",
