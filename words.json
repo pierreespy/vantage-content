@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-17",
   "words": [
     {
+      "term": "LNP",
+      "full": "Lipid Nanoparticle",
+      "fr": "Nanoparticule lipidique",
+      "field": "Délivrance d'ARN",
+      "definition": "Une petite sphère de lipides, dont un lipide ionisable, qui encapsule un ARN fragile, le protège de la dégradation et le fait entrer dans les cellules cibles.",
+      "parts": [
+        {
+          "label": "Lipide ionisable",
+          "role": "chargé positivement à pH acide, il capture l'ARN puis provoque sa sortie de l'endosome"
+        },
+        {
+          "label": "Lipide PEGylé",
+          "role": "stabilise la particule, contrôle sa taille et sa durée de circulation"
+        },
+        {
+          "label": "Cholestérol et phospholipide",
+          "role": "rigidifient et structurent la particule"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Assemblage",
+          "t": "Les lipides en solution éthanolique sont mélangés à l'ARN en tampon acide dans un dispositif microfluidique : les particules s'auto-assemblent (environ 80 à 100 nm)."
+        },
+        {
+          "n": "2",
+          "h": "Captation",
+          "t": "Après injection, des protéines du plasma (dont l'ApoE) se fixent à la particule, qui est orientée surtout vers le foie et captée par endocytose."
+        },
+        {
+          "n": "3",
+          "h": "Libération",
+          "t": "Dans l'endosome acidifié, le lipide ionisable déstabilise la membrane et libère l'ARN dans le cytoplasme, où il est traduit (ARNm) ou agit (siARN)."
+        }
+      ],
+      "why": "La délivrance reste le goulot de toute la vague ARN (vaccins, siARN, édition in vivo, CAR-T in vivo). Un LNP stable à température ambiante, efficace à plus faible dose ou capable d'éviter le foie réduit coûts et chaîne du froid et ouvre des licences de plateforme — l'intérêt de Bayer et Sobi pour la délivrance extra-hépatique chez Ribo cette semaine le montre.",
+      "startups": [
+        {
+          "name": "AlphaVectors Biotech",
+          "use": "Spin-off d'Imperial lancée le 15 décembre 2026 : LNP inspirées des virus, stables 6 mois à 20 °C, efficaces à un dixième de la dose chez la souris",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "SRTD Biotech",
+          "use": "LNP fusogènes atteignant foie, poumon et cerveau pour des ARN à expression sélective ; seed de 31,5 M€ en novembre 2026 avec Mérieux Equity Partners et Boehringer Ingelheim Venture Fund",
+          "place": "Allemagne"
+        },
+        {
+          "name": "Ethris",
+          "use": "Plateformes SNaP LNP et SNIM RNA ; candidat inhalé ETH47 en Phase 2a et collaboration vaccins avec le DZIF",
+          "place": "Planegg, Allemagne"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Nature Reviews Materials",
+          "title": "Lipid nanoparticles for mRNA delivery",
+          "url": "https://www.nature.com/articles/s41578-021-00358-0"
+        },
+        {
+          "publisher": "Imperial College London",
+          "title": "AlphaVectors Biotech launches to unlock the next generation of RNA vaccines and therapeutics",
+          "url": "https://www.imperial.ac.uk/news/articles/admin-services/enterprise/2026/alphavectors-biotech-spinout-launch/"
+        },
+        {
+          "publisher": "Tech Funding News",
+          "title": "Why Lilly and Boehringer backed a German startup's mRNA 'on-off switch' in a €31.5M seed",
+          "url": "https://techfundingnews.com/srtd-biotech-31-5m-seed-selectively-expressed-rna-therapies/"
+        },
+        {
+          "publisher": "idw / Ethris",
+          "title": "Ethris and German Center for Infection Research (DZIF) announce strategic collaboration to develop mRNA-based vaccines",
+          "url": "https://nachrichten.idw-online.de/2026/02/10/ethris-and-german-center-for-infection-research-dzif-announce-strategic-collaboration-to-develop-mrna-based-vaccines"
+        }
+      ],
+      "date": "2026-12-17",
+      "dateLong": "17 déc. 2026"
+    },
+    {
       "term": "NMP",
       "full": "Normothermic Machine Perfusion",
       "fr": "Perfusion normothermique des greffons",
@@ -8019,91 +8099,6 @@
           "publisher": "Heartbeat Medical",
           "title": "PROMs in Routine Arthroplasty Care: Better Outcomes for Patients and up to 100 Million Euros in Cost Savings annually",
           "url": "https://heartbeat-med.com/resources/proms-in-routine-arthroplasty-care-better-outcomes-for-patients-and-up-to-100-million-euros-in-cost-savings-annually/"
-        }
-      ],
-      "date": "2026-11-11",
-      "dateLong": "11 nov. 2026"
-    },
-    {
-      "term": "LNP",
-      "full": "Lipid Nanoparticle",
-      "fr": "Nanoparticule lipidique",
-      "field": "Délivrance des médicaments à ARN",
-      "definition": "Une minuscule bulle de graisses qui emballe un ARN fragile, le protège dans le sang et le fait entrer dans les cellules, comme dans les vaccins ARN anti-Covid.",
-      "parts": [
-        {
-          "label": "Lipide ionisable",
-          "role": "le moteur : il se lie à l'ARN pendant la fabrication et devient positif dans l'endosome acide, ce qui libère la charge"
-        },
-        {
-          "label": "Lipides auxiliaires (DSPC, cholestérol)",
-          "role": "la charpente : forme, stabilité et fusion avec les membranes"
-        },
-        {
-          "label": "Lipide PEG",
-          "role": "le manteau : évite l'agrégation, mais freine l'entrée dans la cellule s'il y en a trop"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Emballage",
-          "t": "L'ARN et les quatre lipides sont mélangés à pH acide : le lipide ionisable, chargé positivement, capte l'ARN chargé négativement et la particule se referme."
-        },
-        {
-          "n": "2",
-          "h": "Voyage",
-          "t": "Injectée dans le sang, la particule fixe l'apolipoprotéine E et est captée surtout par le foie via le récepteur LDL ; viser un autre organe exige de changer la formule ou la voie (nasale, inhalée)."
-        },
-        {
-          "n": "3",
-          "h": "Évasion",
-          "t": "Dans l'endosome qui s'acidifie, le lipide ionisable se protone et déstabilise la membrane ; seule une petite fraction de l'ARN, souvent citée sous 5 %, s'échappe vers le cytoplasme où il est traduit."
-        }
-      ],
-      "why": "Les LNP sont validées en clinique (Onpattro, Comirnaty, Spikevax) mais tombent par défaut dans le foie : la valeur se déplace vers les formules qui ciblent d'autres tissus (poumon, tumeur, système immunitaire). Pour un VC, une plateforme de délivrance propriétaire est souvent l'actif le plus défendable d'une biotech ARN — la levée de 31,5 M€ de SRTD, adossée à des LNP fusogènes maison, le confirme. Point de vigilance en due diligence : la propriété intellectuelle sur le lipide ionisable.",
-      "startups": [
-        {
-          "name": "SRTD Biotech",
-          "use": "Associe ses ARN à expression sélective (seRNA) à des LNP fusogènes propriétaires pour une distribution spécifique d'organe ; seed de 31,5 M€ mené par Mérieux Equity Partners en novembre 2026.",
-          "place": "Jülich, Allemagne"
-        },
-        {
-          "name": "Ethris",
-          "use": "Plateforme SNaP LNP à base de lipidoïdes pour une délivrance locale des voies respiratoires ; son ARNm nasal ETH47 (interféron lambda) a terminé une phase 2a de provocation par rhinovirus.",
-          "place": "Munich, Allemagne"
-        },
-        {
-          "name": "NanoZymeX",
-          "use": "Spin-off de l'Université de Bâle qui encapsule des enzymes dans des LNP pour la thérapie enzymatique substitutive (Pompe) ; 150 000 CHF de Venture Kick en mars 2026.",
-          "place": "Bâle, Suisse"
-        },
-        {
-          "name": "ReCode Therapeutics",
-          "use": "Plateforme SORT (Selective Organ Targeting) pour des ARNm inhalés ; premières preuves d'activité en phase 1b dans la dyskinésie ciliaire primitive (mai 2026).",
-          "place": "Menlo Park, États-Unis"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "Advanced Drug Delivery Reviews (PMC)",
-          "title": "The role of lipid components in lipid nanoparticles for vaccines and gene therapy",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9250827"
-        },
-        {
-          "publisher": "European Biotechnology Magazine",
-          "title": "SRTD raises €31.5M seed round to develop cell-selective RNA therapies",
-          "url": "https://european-biotechnology.com/latest-news/srtd-raises-e31-5m-seed-round-to-develop-cell-selective-rna-therapies/"
-        },
-        {
-          "publisher": "BioSpace (communiqué Ethris)",
-          "title": "Ethris Presents Positive Topline Phase 1 Data with mRNA Lead Candidate ETH47 for Uncontrolled Asthma",
-          "url": "https://www.biospace.com/press-releases/ethris-presents-positive-topline-phase-1-data-with-mrna-lead-candidate-eth47-for-uncontrolled-asthma"
-        },
-        {
-          "publisher": "Tech.eu",
-          "title": "NanoZymeX secures €160K to advance lipid nanoparticle enzyme therapies for rare diseases",
-          "url": "https://tech.eu/2026/03/24/nanozymex-secures-venture-kick-backing-to-advance-lipid-nanoparticle-enzyme-therapies-for-rare-diseases/"
         }
       ],
       "date": "2026-11-11",

@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-17",
   "words": [
     {
+      "term": "LNP",
+      "full": "Lipid Nanoparticle",
+      "fr": "Lipid nanoparticle",
+      "field": "RNA delivery",
+      "definition": "A tiny sphere of lipids, including an ionisable lipid, that encapsulates fragile RNA, protects it from degradation and carries it into target cells.",
+      "parts": [
+        {
+          "label": "Ionisable lipid",
+          "role": "positively charged at acidic pH, it captures the RNA then triggers its escape from the endosome"
+        },
+        {
+          "label": "PEGylated lipid",
+          "role": "stabilises the particle, controls its size and circulation time"
+        },
+        {
+          "label": "Cholesterol and phospholipid",
+          "role": "stiffen and structure the particle"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Assembly",
+          "t": "Lipids in ethanol are mixed with RNA in acidic buffer in a microfluidic device: particles self-assemble (about 80 to 100 nm)."
+        },
+        {
+          "n": "2",
+          "h": "Uptake",
+          "t": "After injection, plasma proteins (including ApoE) bind to the particle, which is directed mainly to the liver and taken up by endocytosis."
+        },
+        {
+          "n": "3",
+          "h": "Release",
+          "t": "In the acidified endosome, the ionisable lipid destabilises the membrane and releases the RNA into the cytoplasm, where it is translated (mRNA) or acts (siRNA)."
+        }
+      ],
+      "why": "Delivery remains the bottleneck of the whole RNA wave (vaccines, siRNA, in vivo editing, in vivo CAR-T). An LNP that is room-temperature stable, works at lower doses or avoids the liver cuts costs and cold-chain needs and opens platform licensing — as shown this week by Bayer's and Sobi's interest in Ribo's extra-hepatic delivery.",
+      "startups": [
+        {
+          "name": "AlphaVectors Biotech",
+          "use": "Imperial spinout launched on December 15, 2026: virus-inspired LNPs, stable 6 months at 20°C, effective at one tenth of the dose in mice",
+          "place": "London, United Kingdom"
+        },
+        {
+          "name": "SRTD Biotech",
+          "use": "Fusogenic LNPs reaching liver, lung and brain for selectively expressed RNA; €31.5M seed in November 2026 with Mérieux Equity Partners and Boehringer Ingelheim Venture Fund",
+          "place": "Germany"
+        },
+        {
+          "name": "Ethris",
+          "use": "SNaP LNP and SNIM RNA platforms; inhaled candidate ETH47 in Phase 2a and a vaccine collaboration with DZIF",
+          "place": "Planegg, Germany"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Nature Reviews Materials",
+          "title": "Lipid nanoparticles for mRNA delivery",
+          "url": "https://www.nature.com/articles/s41578-021-00358-0"
+        },
+        {
+          "publisher": "Imperial College London",
+          "title": "AlphaVectors Biotech launches to unlock the next generation of RNA vaccines and therapeutics",
+          "url": "https://www.imperial.ac.uk/news/articles/admin-services/enterprise/2026/alphavectors-biotech-spinout-launch/"
+        },
+        {
+          "publisher": "Tech Funding News",
+          "title": "Why Lilly and Boehringer backed a German startup's mRNA 'on-off switch' in a €31.5M seed",
+          "url": "https://techfundingnews.com/srtd-biotech-31-5m-seed-selectively-expressed-rna-therapies/"
+        },
+        {
+          "publisher": "idw / Ethris",
+          "title": "Ethris and German Center for Infection Research (DZIF) announce strategic collaboration to develop mRNA-based vaccines",
+          "url": "https://nachrichten.idw-online.de/2026/02/10/ethris-and-german-center-for-infection-research-dzif-announce-strategic-collaboration-to-develop-mrna-based-vaccines"
+        }
+      ],
+      "date": "2026-12-17",
+      "dateLong": "Dec 17, 2026"
+    },
+    {
       "term": "NMP",
       "full": "Normothermic Machine Perfusion",
       "fr": "Normothermic machine perfusion of donor organs",
@@ -8019,91 +8099,6 @@
           "publisher": "Heartbeat Medical",
           "title": "PROMs in Routine Arthroplasty Care: Better Outcomes for Patients and up to 100 Million Euros in Cost Savings annually",
           "url": "https://heartbeat-med.com/resources/proms-in-routine-arthroplasty-care-better-outcomes-for-patients-and-up-to-100-million-euros-in-cost-savings-annually/"
-        }
-      ],
-      "date": "2026-11-11",
-      "dateLong": "Nov 11, 2026"
-    },
-    {
-      "term": "LNP",
-      "full": "Lipid Nanoparticle",
-      "fr": "Lipid nanoparticle",
-      "field": "RNA drug delivery",
-      "definition": "A tiny bubble of fats that wraps a fragile RNA, protects it in the bloodstream and carries it into cells, as in the Covid mRNA vaccines.",
-      "parts": [
-        {
-          "label": "Ionizable lipid",
-          "role": "the engine: it binds the RNA during manufacturing and turns positive in the acidic endosome, releasing the cargo"
-        },
-        {
-          "label": "Helper lipids (DSPC, cholesterol)",
-          "role": "the frame: shape, stability and membrane fusion"
-        },
-        {
-          "label": "PEG-lipid",
-          "role": "the coat: prevents aggregation, but slows cell entry if there is too much"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Packaging",
-          "t": "The RNA and the four lipids are mixed at acidic pH: the positively charged ionizable lipid captures the negatively charged RNA and the particle closes up."
-        },
-        {
-          "n": "2",
-          "h": "Travel",
-          "t": "Injected into the blood, the particle picks up apolipoprotein E and is taken up mainly by the liver via the LDL receptor; reaching another organ requires changing the formulation or the route (nasal, inhaled)."
-        },
-        {
-          "n": "3",
-          "h": "Escape",
-          "t": "In the acidifying endosome, the ionizable lipid becomes protonated and destabilizes the membrane; only a small fraction of the RNA, often cited as under 5%, escapes into the cytoplasm, where it is translated."
-        }
-      ],
-      "why": "LNPs are clinically validated (Onpattro, Comirnaty, Spikevax) but end up in the liver by default: value is shifting to formulations that target other tissues (lung, tumor, immune system). For a VC, a proprietary delivery platform is often an RNA biotech's most defensible asset — SRTD's €31.5M raise, built on in-house fusogenic LNPs, makes the point. Due-diligence watch item: intellectual property on the ionizable lipid.",
-      "startups": [
-        {
-          "name": "SRTD Biotech",
-          "use": "Pairs its selectively expressed RNAs (seRNA) with proprietary fusogenic LNPs for organ-specific distribution; €31.5M seed led by Mérieux Equity Partners in November 2026.",
-          "place": "Jülich, Germany"
-        },
-        {
-          "name": "Ethris",
-          "use": "Lipidoid-based SNaP LNP platform for local airway delivery; its nasal mRNA ETH47 (interferon lambda) has completed a Phase 2a rhinovirus challenge study.",
-          "place": "Munich, Germany"
-        },
-        {
-          "name": "NanoZymeX",
-          "use": "University of Basel spin-off encapsulating enzymes in LNPs for enzyme replacement therapy (Pompe); CHF 150,000 from Venture Kick in March 2026.",
-          "place": "Basel, Switzerland"
-        },
-        {
-          "name": "ReCode Therapeutics",
-          "use": "SORT (Selective Organ Targeting) platform for inhaled mRNAs; first proof of activity in a Phase 1b trial in primary ciliary dyskinesia (May 2026).",
-          "place": "Menlo Park, USA"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "Advanced Drug Delivery Reviews (PMC)",
-          "title": "The role of lipid components in lipid nanoparticles for vaccines and gene therapy",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9250827"
-        },
-        {
-          "publisher": "European Biotechnology Magazine",
-          "title": "SRTD raises €31.5M seed round to develop cell-selective RNA therapies",
-          "url": "https://european-biotechnology.com/latest-news/srtd-raises-e31-5m-seed-round-to-develop-cell-selective-rna-therapies/"
-        },
-        {
-          "publisher": "BioSpace (communiqué Ethris)",
-          "title": "Ethris Presents Positive Topline Phase 1 Data with mRNA Lead Candidate ETH47 for Uncontrolled Asthma",
-          "url": "https://www.biospace.com/press-releases/ethris-presents-positive-topline-phase-1-data-with-mrna-lead-candidate-eth47-for-uncontrolled-asthma"
-        },
-        {
-          "publisher": "Tech.eu",
-          "title": "NanoZymeX secures €160K to advance lipid nanoparticle enzyme therapies for rare diseases",
-          "url": "https://tech.eu/2026/03/24/nanozymex-secures-venture-kick-backing-to-advance-lipid-nanoparticle-enzyme-therapies-for-rare-diseases/"
         }
       ],
       "date": "2026-11-11",
