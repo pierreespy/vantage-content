@@ -2,6 +2,76 @@
   "generatedAt": "2026-12-17",
   "words": [
     {
+      "term": "EHDS",
+      "full": "European Health Data Space",
+      "fr": "European Health Data Space",
+      "field": "Health data",
+      "definition": "EU Regulation 2025/327, in force since March 26, 2025, which creates a common framework for patients to access their electronic health data anywhere in the EU and for that data to be reused, under conditions, for research, innovation and public policy.",
+      "parts": [
+        {
+          "label": "Primary use (MyHealth@EU)",
+          "role": "cross-border exchange of patient records: patient summary and e-prescription by 2029, imaging, lab results and discharge reports by 2031"
+        },
+        {
+          "label": "Secondary use (HealthData@EU)",
+          "role": "reuse of data for research, under permit, in secure processing environments, from 2029"
+        },
+        {
+          "label": "Access bodies (HDAB)",
+          "role": "national authorities issuing permits; in France the future Orad, part of whose missions the Health Data Hub will take on"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Cataloguing",
+          "t": "The data holder (hospital, software vendor, registry) describes and documents its datasets in a national catalogue."
+        },
+        {
+          "n": "2",
+          "h": "Permit",
+          "t": "A researcher or company applies to the access body, which issues a permit for an authorised purpose."
+        },
+        {
+          "n": "3",
+          "h": "Secure environment",
+          "t": "Pseudonymised or anonymised data are made available in a secure space from which only aggregated results leave; re-identification and marketing use are banned."
+        }
+      ],
+      "why": "The EHDS creates a compliance obligation for thousands of data holders by 2029: cataloguing, quality and interoperability, anonymisation and synthetic data, secure research environments, EHR certification. A recurring, pan-European regulatory market that favours sovereign vendors already \"EHDS-ready\" — in France, the Health Data Hub's \"Ready for the EHDS\" programme sets the timetable.",
+      "startups": [
+        {
+          "name": "Aridhia",
+          "use": "Secure research environment for health data (Aridhia DRE), marketed as \"EHDS ready\" for secondary use",
+          "place": "United Kingdom"
+        },
+        {
+          "name": "Arkhn",
+          "use": "Data and AI platform connected to hospital systems (EHR, PMSI coding, labs), partnering with 16 of France's 32 university hospitals",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Octopize",
+          "use": "Anonymous synthetic data (\"avatars\") for sharing health data, used notably by Brest and Rennes university hospitals",
+          "place": "Nantes, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Commission européenne",
+          "title": "European Health Data Space Regulation (EHDS)",
+          "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en"
+        },
+        {
+          "publisher": "Hospitalia",
+          "title": "La Plateforme des données de santé lance le programme « Prêt pour l'EEDS » pour accompagner les détenteurs de données au règlement européen",
+          "url": "https://www.hospitalia.fr/La-Plateforme-des-donnees-de-sante-lance-le-programme-%20Pret-pour-l-EEDS%20-pour-accompagner-les-detenteurs-de-donnees-au_a5395.html"
+        }
+      ],
+      "date": "2026-12-17",
+      "dateLong": "Dec 17, 2026"
+    },
+    {
       "term": "LNP",
       "full": "Lipid Nanoparticle",
       "fr": "Lipid nanoparticle",
@@ -9033,86 +9103,6 @@
       ],
       "date": "2026-11-03",
       "dateLong": "Nov 3, 2026"
-    },
-    {
-      "term": "EHDS",
-      "full": "European Health Data Space",
-      "fr": "European Health Data Space",
-      "field": "Health data",
-      "definition": "EU regulation (in force since March 2025) governing patient access to their data and the secure reuse of that data for research and innovation.",
-      "parts": [
-        {
-          "label": "Primary use",
-          "role": "care"
-        },
-        {
-          "label": "Secondary use",
-          "role": "research and innovation"
-        },
-        {
-          "label": "Access bodies",
-          "role": "the gatekeeper"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Holders",
-          "t": "Hospitals and other data holders must make data available."
-        },
-        {
-          "n": "2",
-          "h": "Request",
-          "t": "Users request access through a dedicated body."
-        },
-        {
-          "n": "3",
-          "h": "Timeline",
-          "t": "Secondary use largely applies from March 2029, with some categories (genomics, trials) in March 2031."
-        }
-      ],
-      "why": "VC angle: creates a regulated health-data market; commercial uses such as advertising or insurance are excluded, steering business models toward research and product development.",
-      "startups": [
-        {
-          "name": "Agora Labs",
-          "use": "GPU nodes in hospitals to structure and anonymize data; €4.3M led by P101 SGR.",
-          "place": "Rome"
-        },
-        {
-          "name": "Owkin",
-          "use": "Sends algorithms to the data, which stays inside hospitals (federated learning).",
-          "place": "Paris"
-        },
-        {
-          "name": "Tandem Health",
-          "use": "AI scribe turned clinic software; $100M Series B led by the Scaleup Europe Fund (EQT).",
-          "place": "Stockholm"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "Tech.eu",
-          "title": "Agora Labs raises €4.3M to expand clinical data infrastructure for medical research",
-          "url": "https://tech.eu/2026/10/27/agora-labs-raises-eur43m-to-expand-clinical-data-infrastructure-for-medical-research/"
-        },
-        {
-          "publisher": "McCann FitzGerald",
-          "title": "EHDS Regulation: Secondary Use of Electronic Health Data",
-          "url": "https://www.mccannfitzgerald.com/knowledge/data-privacy-and-cyber-risk/ehds-regulation-secondary-use-of-electronic-health-data"
-        },
-        {
-          "publisher": "Crunchbase News",
-          "title": "Owkin closes $18M Series A to make medical research more collaborative",
-          "url": "https://news.crunchbase.com/news/french-american-ai-startup-owkin-closes-18m-series-a-to-make-medical-research-more-collaborative"
-        },
-        {
-          "publisher": "Tech.eu",
-          "title": "Tandem Health scores $100M Series B, led by EU’s €5bn tech startup fund",
-          "url": "https://tech.eu/2026/09/14/swedish-healthtech-tandem-health-scores-100m-series-b-led-by-eus-eur5bn-tech-startup-fund/"
-        }
-      ],
-      "date": "2026-11-01",
-      "dateLong": "Nov 1, 2026"
     },
     {
       "term": "Oncolytic Virus",

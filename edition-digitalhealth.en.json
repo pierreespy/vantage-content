@@ -1,217 +1,132 @@
 {
-  "dateLong": "Dec 16, 2026",
+  "dateLong": "Dec 17, 2026",
   "ticker": [
-    {
-      "company": "ASSURANCE MALADIE",
-      "amount": "Public AI 2027",
-      "kind": "reg"
-    },
-    {
-      "company": "PARLEMENT",
-      "amount": "NIS2 law passed",
-      "kind": "reg"
-    },
-    {
-      "company": "POCDOC",
-      "amount": "55+ NHS sites",
-      "kind": "tech"
-    },
-    {
-      "company": "DOCTOLIB",
-      "amount": "Saadé family in",
-      "kind": "lev"
-    },
-    {
-      "company": "HONORAIRES.APP",
-      "amount": "Launch",
-      "kind": "tech"
-    },
-    {
-      "company": "BREATHMENT",
-      "amount": "€1.2M",
-      "kind": "lev"
-    }
+    { "company": "PDS", "amount": "EHDS-ready", "kind": "reg" },
+    { "company": "PULSELIFE", "amount": "Reims University Hospital", "kind": "tech" },
+    { "company": "MIEUX", "amount": "€300k", "kind": "lev" },
+    { "company": "PRISME", "amount": "Wait −55%", "kind": "tech" },
+    { "company": "VOICEPOINT", "amount": "NEXUS buyout", "kind": "mna" },
+    { "company": "DOCTARIO", "amount": "€915k", "kind": "lev" }
   ],
   "lead": {
-    "kicker": "Public policy · Consumer health AI",
-    "title": "France's national health insurer will launch its own free, sovereign AI health assistant in 2027, taking on ChatGPT, Doctolib and Alan",
-    "deck": "On December 15 the French health ministry said it endorsed the main recommendations of a report delivered the day before by Stéphanie Allassonnière, Laurent Cytermann and Aymeril Hoang: a public conversational assistant run by the Cnam that will first, in 2027, answer general questions without accessing user data (glasses reimbursement, cervical cancer screening…), then from 2028 give personalised answers via Mon espace santé or the Ameli account, with consent, drawing on consultation reports, lab results and reimbursement records; diagnosis stays out of scope. The state is stepping into a space where 45% of patients already use AI for health questions (75% of 18-24-year-olds), where Alan already offers an assistant and Doctolib plans its own in early 2027; the report recommends sharing the software building blocks as widely as possible, which also makes it a potential market for private vendors.",
-    "company": "Assurance maladie (Cnam)",
+    "kicker": "Regulatory · Health data",
+    "title": "France's Health Data Hub launches \"Ready for the EHDS\", enlisting AP-HP, Unicancer and ELSAN to comply with the European Health Data Space",
+    "deck": "Launched on December 15 at PariSanté Campus before 300+ attendees, the programme brings together a first cohort of 16 partners (AP-HP, ATIH, ELSAN, GCS HUGO, INCa, Unicancer, Roche…) around 10+ modules covering compliance, data quality and interoperability, and data valorisation; it widens in 2027 and will cover all data holders in 2028, with the Health Data Hub taking on part of the missions of France's future health data access body (Orad). It is the operational kick-off in France of an obligation that will hit thousands of hospitals and software vendors by 2029: cataloguing, anonymisation, secure environments and interoperability become a recurring regulatory market for sovereign vendors.",
+    "company": "Plateforme des données de santé",
     "sector": "Regulatory",
     "pillar": "marche",
     "signalType": "regulatory_milestone",
     "strength": 4,
-    "url": "https://www.whatsupdoc-lemag.fr/article/face-chatgpt-lassurance-maladie-veut-lancer-sa-propre-ia-de-sante-des-2027"
+    "url": "https://www.hospitalia.fr/La-Plateforme-des-donnees-de-sante-lance-le-programme-%20Pret-pour-l-EEDS%20-pour-accompagner-les-detenteurs-de-donnees-au_a5395.html"
   },
   "milestone": {
-    "company": "Parlement français",
-    "milestone": "Law passed",
-    "title": "French Parliament gives final approval to the Resilience law, transposing NIS2 and tightening hospitals' cybersecurity obligations",
-    "summary": "Passed definitively on December 15, with only LFI lawmakers voting against, the bill transposes three EU directives several years late, including NIS2, which aims to raise the resilience of more than 18,000 entities (companies, hospitals, local authorities) against cyberthreats, and strengthens the powers of the national cybersecurity agency Anssi.",
-    "why": "Healthcare providers, hit repeatedly in recent weeks (Bordeaux University Hospital, the health ministry, Cerballiance laboratories), move from recommendations to legal obligations: a spending trigger for healthcare cybersecurity and managed IT vendors, whose timing now depends on the implementing decrees.",
-    "place": "Paris",
-    "sector": "Regulatory",
-    "signalType": "regulatory_milestone",
-    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-a-repetition-le-parlement-adopte-le-projet-de-loi-sur-la-cybersecurite_8330451.html"
+    "company": "PulseLife",
+    "milestone": "Hospital rollout",
+    "title": "Reims University Hospital deploys PulseLife's clinical decision-support AI and plans a hospital-wide rollout in 2027",
+    "summary": "After its Class IIb medical device certification, Lyon-based PulseLife's conversational medical assistant, built on Mistral and hosted on HDS-certified infrastructure, is being deployed on a first scope at Reims University Hospital; next come integration into the hospital's patient record system and a hospital-wide rollout in 2027, with staff training run with Invivox.",
+    "why": "This is the move from certificate to the ward: a Class IIb-certified clinical generative AI entering a university hospital's workflow, after the announced integration into the Maincare IC EHR, builds the hospital reference the company needs ahead of a growth round.",
+    "place": "Reims",
+    "sector": "Clinical AI",
+    "signalType": "early_partnership",
+    "url": "https://www.hospitalia.fr/Chatbot-medical-IA%20-le-CHU-de-Reims-et-PulseLife-preparent-le-passage-a-l-echelle_a5394.html"
+  },
+  "deal": {
+    "company": "Voicepoint",
+    "amount": "Undisclosed",
+    "round": "M&A (majority stake)",
+    "thesis": "NEXUS Schweiz takes a majority stake in Switzerland's leader in medical speech recognition (200+ hospitals, 1,500 practices, ~44,000 licences) to move from dictation to AI clinical documentation: EHR vendors are bringing the voice layer in-house, narrowing the field for independent AI scribes in Europe.",
+    "sector": "Clinical AI",
+    "url": "https://startupticker.ch/en/news/nexus-uebernimmt-marktleader-fuer-spracherkennungssoftware"
   },
   "brefsEurope": [
-    {
-      "company": "Doctolib",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Digital Health",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 3,
-      "title": "The Saadé family (CMA CGM) takes a stake in Doctolib, valued at €3.6B last spring",
-      "summary": "Rodolphe Saadé and his family take a minority stake through personal vehicles, with no board seat, for an undisclosed amount, while German investor Athos increases its holding; Nvidia joined the cap table in mid-October. A French anchoring signal for the platform as it prepares a consumer AI health assistant for early 2027.",
-      "url": "https://www.maddyness.com/2026/12/15/le-milliardaire-rodolphe-saade-entre-au-capital-de-doctolib/"
-    },
-    {
-      "company": "Cerballiance",
-      "place": "France",
-      "country": "FR",
-      "sector": "Health data",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "Cerballiance warns patients after unauthorised access to their data through its sample-management software",
-      "summary": "The network of about 700 labs owned by Cerba HealthCare told patients on December 14 that a flaw on an IT provider's server exposed civil status, contact details and social security numbers; France's data regulator CNIL received the breach notification and a police complaint was filed. The third incident in under two years, at a different provider: supplier risk remains the weak link in clinical biology.",
-      "url": "https://www.whatsupdoc-lemag.fr/article/les-labos-danalyse-cerballiance-victimes-dun-incident-de-cybersecurite-le-troisieme-en"
-    },
-    {
-      "company": "Honoraires.app",
-      "place": "France",
-      "country": "FR",
-      "sector": "Medical software",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Honoraires.app launches a tool to manage extra billing, from signed quote to payment",
-      "summary": "Built by self-employed doctors, the tool creates the quote from a screenshot of the practice software, collects remote e-signatures for quote and consent, sends the fee note and chases unpaid bills, for €35 a month (€60 with online payment) and no commission, with HDS-certified hosting. It mainly targets specialists performing technical procedures (surgeons, anaesthetists, gastroenterologists).",
-      "url": "https://www.whatsupdoc-lemag.fr/article/un-nouvel-outil-de-gestion-des-depassements-dhonoraires-du-devis-lencaissement"
-    },
-    {
-      "company": "Agence du Numérique en Santé",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "France's digital health agency rolls out version 3 of the Écoscore, which measures the environmental footprint of digital health services",
-      "summary": "Developed with the Digital Health Delegation and Greenspector, v3 measures energy, performance and data exchanged along a representative user journey to pinpoint the steps to fix; running a journey drops from about three days to three hours. A measurement is required from services applying to the Mon espace santé catalogue and from teleconsultation companies' systems, with no minimum score.",
-      "url": "https://www.mysih.fr/lecoscore-passe-de-la-mesure-a-laction/"
-    },
-    {
-      "company": "Breathment",
-      "place": "Munich",
-      "country": "DE",
-      "sector": "Telehealth",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 3,
-      "title": "Breathment raises €1.2M seed for AI-guided home pulmonary rehabilitation",
-      "summary": "Diffusion Capital Partners, APY Ventures, ZOHO VC, the İTÜ ARI Teknokent fund and business angels back the platform, which turns the smartphone camera into a coach tracking movement and breathing for COPD, asthma and lung cancer patients, with remote monitoring by clinicians. Funds go to growing the team, adding respiratory conditions and entering new markets.",
-      "url": "https://www.thesaasnews.com/news/breathment-raises-1-2m-seed/"
-    },
-    {
-      "company": "Amorphous",
-      "place": "Oxford",
-      "country": "GB",
-      "sector": "Health data",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 3,
-      "title": "Amorphous raises $2.3M pre-seed to structure free text in hospital records",
-      "summary": "Co-led by Specialist VC and Calm/Storm Ventures, with PurposeTech, Plug and Play and more than 30 angels including Markus Villig, the round funds Data Engine (structuring free-text clinical reports), the Voyager analysis assistant and the Striata natural-language interface, plus partnerships with major European EHR vendors.",
-      "url": "https://www.thesaasnews.com/news/amorphous-raises-2-3m-pre-seed/"
-    },
-    {
-      "company": "PocDoc",
-      "place": "England",
-      "country": "GB",
-      "sector": "Digital Health",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "PocDoc expands its smartphone heart health check to more than 55 Modality Partnership GP sites",
-      "summary": "The NHS GP super-partnership will offer PocDoc's Healthy Heart Check (finger-prick sample read by smartphone or tablet: cholesterol profile, NHS Heart Age, ten-year cardiovascular risk, results written to the record in real time) to more than 500,000 patients under an annual arrangement with no per-test charge. Billed as the largest GP-led rapid-testing rollout since Covid-19.",
-      "url": "https://healthtechdigital.com/modality-partnership-and-pocdoc-to-expand-heart-health-checks-across-more-than-55-nhs-gp-sites/"
-    }
+    { "company": "Mieux", "place": "Paris", "country": "FR", "sector": "Digital Health", "pillar": "financement",
+      "signalType": "funding_round", "strength": 3, "stage": "Pre-seed",
+      "title": "Mieux raises €300k from InsurAngels and Vessoa for AI-augmented preventive health check-ups",
+      "summary": "Founded in 2022 by Serge Morelli and Jean Kramarz, the company sells check-ups (imaging, lab tests, AI, doctor debrief and 100 days of follow-up) to 70+ companies and insurers, flagging a major risk in one case out of ten; the round funds the AI platform and a first partner centre outside Paris in 2027.",
+      "url": "https://www.jaimelesstartups.fr/news/mieux-levee-de-fonds-bilans-sante-preventifs/" },
+    { "company": "Groupe PRISME", "place": "Tours", "country": "FR", "sector": "Hospital software", "pillar": "innovation",
+      "signalType": "early_partnership", "strength": 2,
+      "title": "At Tours University Hospital, PRISME's ONCOSuite software more than halves chemotherapy waiting times",
+      "summary": "Built with Eticsys and a Polytech'Tours scheduling engine, the tool cut patient waits from 90 to 40 minutes and doubled the oncology pharmacy unit's yearly preparations (16,000 to 32,000); PRISME holds a Resah framework agreement for traceability.",
+      "url": "https://www.hospitalia.fr/Groupe-PRISME%20-federer-les-expertises-pour-garder-la-maitrise-des-technologies-a-l-hopital_a5397.html" },
+    { "company": "Cour des comptes", "place": "Paris", "country": "FR", "sector": "Regulatory", "pillar": "marche",
+      "signalType": "regulatory_milestone", "strength": 2,
+      "title": "France's Court of Audit flags unclear hosting rules for hospital health data warehouses",
+      "summary": "HDS certification and the CNIL framework apply, but whether a SecNumCloud-qualified cloud is mandatory (article 31 of the SREN law, \"Cloud au centre\" doctrine) remains unresolved, exposing hospitals to legal risk: an uncertainty weighing on hosting choices for data warehouses.",
+      "url": "https://www.ticsante.com/story?ID=8574" },
+    { "company": "Office européen des brevets", "place": "France", "country": "FR", "sector": "Regulatory", "pillar": "innovation",
+      "signalType": "publication_preprint", "strength": 2,
+      "title": "AI in medicine: France ranks 9th worldwide for patent filings, according to an EPO study",
+      "summary": "Medical AI patent filings grew 22% a year worldwide between 2015 and 2024; France ranks 9th by international patent families, with strengths in AI for in vitro diagnostics, bioinformatics and drug manufacturing.",
+      "url": "https://www.whatsupdoc-lemag.fr/article/ia-en-medecine-la-france-parmi-les-dix-pays-les-plus-innovants-au-monde" },
+    { "company": "Computer Engineering", "place": "France", "country": "FR", "sector": "Hospital software", "pillar": "marche",
+      "signalType": "early_partnership", "strength": 2,
+      "title": "Computer Engineering claims 450 facilities running its Chimio and Pharma software and about twenty new installations in 2026",
+      "summary": "The vendor launches an e-learning platform and a first user club for its \"Essais\" clinical-trial management software, and steers its 2027 development towards hospital logistics.",
+      "url": "https://dsih.fr/articles/6506/computer-engineering-poursuit-ses-developpements-au-service-des-equipes-hospitalieres" },
+    { "company": "Doctario", "place": "Munich", "country": "DE", "sector": "Clinical AI", "pillar": "financement",
+      "signalType": "funding_round", "strength": 3, "stage": "Pre-seed",
+      "title": "Doctario raises €915k to automate private-patient billing in German hospitals with AI",
+      "summary": "Founded in October 2025, the company turns discharge letters and surgical reports into GOÄ billing proposals; already live in 10 hospitals, it cuts processing time per case by 60% at Oberberg Kliniken and is paid only on collected revenue (altitude, Maximilian Greschke and Carla Naumann in the round).",
+      "url": "https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/" },
+    { "company": "Hedepy", "place": "Prague", "country": "CZ", "sector": "Mental health", "pillar": "financement",
+      "signalType": "acquisition", "strength": 4,
+      "title": "Czech mental health platform Hedepy acquires Poland's Mental Health Helpline",
+      "summary": "Hedepy's second Polish acquisition (1,200+ professionals, 9 markets, 300,000+ employees covered), partly funded by about €4M of venture debt from Orbit Capital: Helpline brings ~25 corporate clients and 20,000 employees, a sign of consolidation in B2B mental health across Central Europe.",
+      "url": "https://www.therecursive.com/czech-mental-health-platform-hedepy-acquires-polands-helpline/" },
+    { "company": "BetterLetter", "place": "United Kingdom", "country": "GB", "sector": "Clinical AI", "pillar": "marche",
+      "signalType": "early_partnership", "strength": 3,
+      "title": "BetterLetter extends its AI GP-correspondence tool to TPP SystmOne practices and joins Medicus",
+      "summary": "Already used by 200+ EMIS practices (400,000 letters a month), the tool will reach 50+ SystmOne practices by end-January 2027, then the Medicus system in H1 2027: it now covers the NHS's main primary-care record systems.",
+      "url": "https://healthtechdigital.com/betterletter-expands-to-tpp-systmone-gp-practices-and-joins-the-medicus-partner-programme/" },
+    { "company": "St. Antonius Hartcentrum", "place": "Nieuwegein", "country": "NL", "sector": "Clinical AI", "pillar": "innovation",
+      "signalType": "publication_preprint", "strength": 2,
+      "title": "St. Antonius's in-house AI flags complications after cardiac catheterisation with 94-100% sensitivity",
+      "summary": "Trained on 6,564 records, the tool left only 127 of 3,565 records for manual review in testing (specificity 99.4-100%), saving about 100 hours of quality registration a year.",
+      "url": "https://www.icthealth.nl/nieuws/ai-spoort-complicaties-op-in-dossiers-van-hartpatienten" }
   ],
-  "brefsIntl": [],
+  "brefsIntl": [
+    { "company": "SuperDial", "place": "San Francisco", "sector": "Clinical AI", "pillar": "financement",
+      "signalType": "funding_round", "strength": 4, "stage": "Series B",
+      "title": "SuperDial raises $38.5M led by N47 for AI voice agents that call payers on behalf of providers",
+      "summary": "11M+ calls handled, about 4 minutes per call versus 17+ minutes waiting for a human: voice-driven revenue-cycle automation is becoming a funded category, a comparable for European billing software vendors.",
+      "url": "https://hitconsultant.net/2026/12/16/superdial-raises-38-5m-scale-ai-platform-healthcare-revenue-cycle-teams/" },
+    { "company": "Elucid", "place": "Boston", "sector": "Clinical AI", "pillar": "financement",
+      "signalType": "funding_round", "strength": 5,
+      "title": "Elucid upsizes its Series D to $80M as GE HealthCare and IAG Capital join",
+      "summary": "The software analyses coronary and carotid plaque on CT (Plaque-IQ FDA-cleared and CE-marked, FFR-IQ 510(k)-cleared in September 2026): an imaging major's entry signals coming consolidation in CT-based cardiac AI.",
+      "url": "https://hitconsultant.net/2026/12/15/elucid-upsizes-series-d-financing-80-million-ge-healthcare-iag-capital-partners/" },
+    { "company": "Apple", "place": "Cupertino", "sector": "Wearables", "pillar": "innovation",
+      "signalType": "early_partnership", "strength": 2,
+      "title": "Apple redesigns its Health app with Apple Intelligence, a \"Health Age\" and a $119 Quest blood panel",
+      "summary": "iOS 27.3 adds a Longevity tab, 12 at-home physical assessments and a 50+ biomarker panel sold with Quest (US only): Apple moves onto preventive check-ups, the turf of start-ups such as France's Mieux.",
+      "url": "https://hitconsultant.net/2026/12/16/redesigned-apple-health-app-apple-intelligence-fitness-plus-gym-strength/" }
+  ],
   "word": {
-    "term": "Telerehabilitation",
-    "full": "Telerehabilitation",
-    "fr": "Remote rehabilitation",
-    "field": "Telehealth",
-    "definition": "The use of digital technology (app, camera, sensors, video) to deliver a rehabilitation programme at a distance, linking the clinician with the patient or their caregiver, in real time or asynchronously.",
+    "term": "EHDS",
+    "full": "European Health Data Space",
+    "fr": "European Health Data Space",
+    "field": "Health data",
+    "definition": "EU Regulation 2025/327, in force since March 26, 2025, which creates a common framework for patients to access their electronic health data anywhere in the EU and for that data to be reused, under conditions, for research, innovation and public policy.",
     "parts": [
-      {
-        "label": "Motion capture",
-        "role": "smartphone camera or sensors measuring how exercises are performed"
-      },
-      {
-        "label": "Personalised programme",
-        "role": "the prescribed exercises, tailored to the patient and condition"
-      },
-      {
-        "label": "Clinician interface",
-        "role": "remote monitoring, adjustment and supervision by the professional"
-      }
+      { "label": "Primary use (MyHealth@EU)", "role": "cross-border exchange of patient records: patient summary and e-prescription by 2029, imaging, lab results and discharge reports by 2031" },
+      { "label": "Secondary use (HealthData@EU)", "role": "reuse of data for research, under permit, in secure processing environments, from 2029" },
+      { "label": "Access bodies (HDAB)", "role": "national authorities issuing permits; in France the future Orad, part of whose missions the Health Data Hub will take on" }
     ],
     "how": [
-      {
-        "n": "1",
-        "h": "Assessment",
-        "t": "The physiotherapist or physician assesses the patient, in person or remotely, and prescribes a tailored programme (COPD, low back pain…)."
-      },
-      {
-        "n": "2",
-        "h": "Home sessions",
-        "t": "The patient follows guided exercises on a smartphone, live (synchronous) or at their own pace (asynchronous), with real-time feedback on posture or breathing."
-      },
-      {
-        "n": "3",
-        "h": "Monitoring and adjustment",
-        "t": "Data flows back to the clinician, who tracks adherence and progress and adjusts the programme or triggers a consultation."
-      }
+      { "n": "1", "h": "Cataloguing", "t": "The data holder (hospital, software vendor, registry) describes and documents its datasets in a national catalogue." },
+      { "n": "2", "h": "Permit", "t": "A researcher or company applies to the access body, which issues a permit for an authorised purpose." },
+      { "n": "3", "h": "Secure environment", "t": "Pseudonymised or anonymised data are made available in a secure space from which only aggregated results leave; re-identification and marketing use are banned." }
     ],
-    "why": "The Cochrane review in chronic respiratory disease shows endurance gains comparable to centre-based rehabilitation, with 93% of patients completing the programme versus 70% in centres: an access and adherence argument amid a shortage of places. The model is becoming fundable: in France, the HAS judged Axomove's telemonitoring superior to conventional follow-up in low back pain in April 2026; consolidation (Sword Health buying Kaia Health) shows payers want multi-condition platforms.",
+    "why": "The EHDS creates a compliance obligation for thousands of data holders by 2029: cataloguing, quality and interoperability, anonymisation and synthetic data, secure research environments, EHR certification. A recurring, pan-European regulatory market that favours sovereign vendors already \"EHDS-ready\" — in France, the Health Data Hub's \"Ready for the EHDS\" programme sets the timetable.",
     "startups": [
-      {
-        "name": "Breathment",
-        "use": "Home pulmonary rehabilitation (COPD, asthma, lung cancer) using the smartphone camera as a coach; €1.2M seed in December 2026",
-        "place": "Munich, Germany"
-      },
-      {
-        "name": "Axomove",
-        "use": "Telemonitored rehabilitation for low back pain after a hospital stay; April 14, 2026 CNEDiMTS opinion rating it superior to conventional follow-up",
-        "place": "France"
-      },
-      {
-        "name": "Sword Health",
-        "use": "AI-led digital physiotherapy (musculoskeletal, pelvic health); acquired rival Kaia Health in January 2026",
-        "place": "Portugal"
-      }
+      { "name": "Aridhia", "use": "Secure research environment for health data (Aridhia DRE), marketed as \"EHDS ready\" for secondary use", "place": "United Kingdom" },
+      { "name": "Arkhn", "use": "Data and AI platform connected to hospital systems (EHR, PMSI coding, labs), partnering with 16 of France's 32 university hospitals", "place": "Paris, France" },
+      { "name": "Octopize", "use": "Anonymous synthetic data (\"avatars\") for sharing health data, used notably by Brest and Rennes university hospitals", "place": "Nantes, France" }
     ],
     "sources": [
-      {
-        "publisher": "Cochrane",
-        "title": "Telerehabilitation for chronic respiratory disease",
-        "url": "https://www.cochrane.org/CD013040"
-      },
-      {
-        "publisher": "International Journal of Telerehabilitation (PMC)",
-        "title": "Reaching a Consensus on the Definition of Telerehabilitation: World Federation of Neurorehabilitation Telerehabilitation Special Interest Group",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188926/"
-      },
-      {
-        "publisher": "Haute Autorité de santé",
-        "title": "AXOMOVE THERAPY",
-        "url": "https://www.has-sante.fr/jcms/p_3975559/fr/axomove-therapy"
-      }
+      { "publisher": "Commission européenne", "title": "European Health Data Space Regulation (EHDS)", "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en" },
+      { "publisher": "Hospitalia", "title": "La Plateforme des données de santé lance le programme « Prêt pour l'EEDS » pour accompagner les détenteurs de données au règlement européen", "url": "https://www.hospitalia.fr/La-Plateforme-des-donnees-de-sante-lance-le-programme-%20Pret-pour-l-EEDS%20-pour-accompagner-les-detenteurs-de-donnees-au_a5395.html" }
     ]
   }
 }
