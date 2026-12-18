@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "words": [
+    {
+      "term": "IVL",
+      "full": "Intravascular Lithotripsy",
+      "fr": "Lithotripsie intravasculaire",
+      "field": "Cardiologie interventionnelle",
+      "definition": "Une technique qui casse le calcaire durci dans la paroi des artères avec des ondes de pression envoyées depuis un ballonnet, pour pouvoir ensuite dilater l'artère et poser un stent correctement.",
+      "parts": [
+        {
+          "label": "Cathéter à ballonnet",
+          "role": "amène la thérapie au contact de la lésion calcifiée"
+        },
+        {
+          "label": "Émetteurs",
+          "role": "génèrent les ondes de pression (arc électrique, laser…)"
+        },
+        {
+          "label": "Générateur",
+          "role": "délivre les impulsions d'énergie de façon contrôlée"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Positionnement",
+          "t": "Le ballonnet rempli de liquide est placé dans la zone calcifiée et gonflé à basse pression (4 à 6 atm), sans traumatiser la paroi."
+        },
+        {
+          "n": "2",
+          "h": "Ondes",
+          "t": "Les émetteurs créent des bulles de vapeur dont l'effondrement produit des ondes acoustiques qui traversent les tissus mous mais fissurent le calcium, plus dense, en surface comme en profondeur."
+        },
+        {
+          "n": "3",
+          "h": "Dilatation",
+          "t": "L'artère redevenue souple se dilate à basse pression, ce qui permet une expansion optimale du stent."
+        }
+      ],
+      "why": "L'IVL est devenue l'un des segments les plus disputés de la cardiologie interventionnelle : J&J a racheté Shockwave, Boston Scientific et Stryker viennent d'obtenir leurs autorisations FDA, et Medtronic vient d'entrer via Spectrumedics. Pour un VC, la valeur se joue sur les approches de deuxième génération (laser, sans émetteurs, périphérique, valves) que les majors achètent avant même l'échelle commerciale.",
+      "startups": [
+        {
+          "name": "Spectrumedics",
+          "use": "Système IVL coronaire Sonico-CX marqué CE en janvier 2026 ; Medtronic investit jusqu'à 80 M$ avec option de rachat",
+          "place": "Singapour"
+        },
+        {
+          "name": "FastWave Medical",
+          "use": "IVL laser Sola : 96,4 % de succès procédural en première étude chez l'homme ; tour de 19 M$ mené par Epic Venture Partners",
+          "place": "États-Unis"
+        },
+        {
+          "name": "Elixir Medical",
+          "use": "Système IVL LithiX Hertz Contact, marqué CE MDR et lancé en Europe en avril 2025",
+          "place": "Milpitas, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EuroIntervention",
+          "title": "Intravascular lithotripsy for calcific coronary and peripheral stenoses",
+          "url": "https://eurointervention.pcronline.com/article/intravascular-lithotripsy-for-calcific-coronary-and-peripheral-stenoses"
+        },
+        {
+          "publisher": "American College of Cardiology",
+          "title": "Shocking the Rock With Coronary Intravascular Lithotripsy in Contemporary Practice",
+          "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/02/03/11/30/Shocking-the-Rock-With-Coronary-Intravascular-Lithotripsy"
+        },
+        {
+          "publisher": "CI Today",
+          "title": "Spectrumedics Sonico-CX Coronary Intravascular Lithotripsy System Receives CE Mark Approval",
+          "url": "https://citoday.com/news/spectrumedics-sonico-cx-coronary-intravascular-lithotripsy-system-receives-ce-mark-approval"
+        },
+        {
+          "publisher": "Elixir Medical",
+          "title": "Elixir Medical Announces Launch of LithiX Hertz Contact (HC) Intravascular Lithotripsy System (IVL) in Europe",
+          "url": "https://elixirmedical.com/elixir-medical-announces-launch-of-lithix-hertz-contact-hc-intravascular-lithotripsy-system-ivl-in-europe/"
+        }
+      ],
+      "date": "2026-12-18",
+      "dateLong": "18 déc. 2026"
+    },
     {
       "term": "EHDS",
       "full": "European Health Data Space",
