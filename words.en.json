@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-18",
   "words": [
     {
+      "term": "AVT",
+      "full": "Ambient Voice Technology",
+      "fr": "Ambient voice technology (ambient AI scribe)",
+      "field": "Clinical AI · Documentation",
+      "definition": "Software that listens, with the patient's consent, to the conversation between clinician and patient, then automatically drafts the consultation note, letter or codes, which the clinician reviews and approves before they go into the record.",
+      "parts": [
+        {
+          "label": "Audio capture",
+          "role": "the ear: a smartphone, workstation or microphone that records the consultation, often without retaining the audio"
+        },
+        {
+          "label": "Transcription and language model",
+          "role": "the writer: turns speech into a structured note, letter or coding suggestions"
+        },
+        {
+          "label": "EHR integration",
+          "role": "the output: the clinician-approved note lands in the EHR or clinical software"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Listening",
+          "t": "The clinician starts recording at the beginning of the consultation after informing the patient; the tool captures the conversation in the background."
+        },
+        {
+          "n": "2",
+          "h": "Summarising",
+          "t": "Speech is transcribed and then summarised into a structured report, letter or code suggestions, depending on the specialty."
+        },
+        {
+          "n": "3",
+          "h": "Approval",
+          "t": "The clinician reviews, corrects and signs off; as long as the tool only transcribes and summarises for review, the UK's MHRA does not classify it as a medical device, but it becomes one once it supports diagnosis or acts without human review."
+        }
+      ],
+      "why": "With documentation taking up to 40% of physicians' time, AVT is the generative AI category hospitals are buying fastest: an entire French university hospital (Poitiers with Nabla), public psychiatry (Ville-Évrard with Tandem Health), NHS tenders. Differentiation is shifting to certification (coding and decision-support modules in Class IIa), sovereign hosting and evidence, and the market is consolidating: NEXUS took Voicepoint and Accurx bought Tortus in the same week. For a VC, the question is no longer adoption but who controls the workflow: the EHR vendor, the patient platform or the independent scribe.",
+      "startups": [
+        {
+          "name": "Nabla",
+          "use": "Ambient AI assistant used by more than 125,000 professionals across 190 health systems; selected by Poitiers University Hospital for its roughly 1,000 practitioners",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Tandem Health",
+          "use": "AI scribe, coding assistant and decision support certified Class IIa (MDR), hosted on European cloud; three-year contract with Ville-Évrard hospital (about 600 licences)",
+          "place": "Stockholm, Sweden"
+        },
+        {
+          "name": "Heidi",
+          "use": "Clinical AI scribe (2.8 million patient interactions a week) that raised a $100M Series C led by Blackbird in September 2026 to move into clinician-supervised agents",
+          "place": "Melbourne, Australia"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "GOV.UK (MHRA)",
+          "title": "MHRA clarifies regulatory status of ambient voice technologies used in the NHS",
+          "url": "https://www.gov.uk/government/news/mhra-clarifies-regulatory-status-of-ambient-voice-technologies-used-in-the-nhs"
+        },
+        {
+          "publisher": "mySIH",
+          "title": "Le CHU de Poitiers déploie l'IA ambiante de Nabla auprès de ses praticiens",
+          "url": "https://www.mysih.fr/le-chu-de-poitiers-deploie-lia-ambiante-de-nabla-aupres-de-ses-praticiens/"
+        },
+        {
+          "publisher": "mySIH",
+          "title": "Psychiatrie publique : l'EPS Ville-Évrard déploie l'assistant d'IA médicale de Tandem Health",
+          "url": "https://www.mysih.fr/psychiatrie-publique-leps-ville-evrard-deploie-lassistant-dia-medicale-de-tandem-health/"
+        },
+        {
+          "publisher": "The Next Web",
+          "title": "Heidi raises $340m and doubles its valuation to $900m",
+          "url": "https://thenextweb.com/news/heidi-340m-series-c-900m-valuation"
+        }
+      ],
+      "date": "2026-12-18",
+      "dateLong": "Dec 18, 2026"
+    },
+    {
       "term": "IVL",
       "full": "Intravascular Lithotripsy",
       "fr": "Intravascular lithotripsy",
@@ -10886,89 +10966,6 @@
       ],
       "date": "2026-10-19",
       "dateLong": "Oct 19, 2026"
-    },
-    {
-      "term": "AVT",
-      "full": "Ambient Voice Technology",
-      "fr": "Ambient voice technology (AI scribe)",
-      "field": "Clinical AI",
-      "definition": "A tool that listens to the consultation, transcribes the conversation and automatically drafts a clinical note or letter for the clinician to validate.",
-      "parts": [
-        {
-          "label": "Ambient microphone",
-          "role": "the ear"
-        },
-        {
-          "label": "Transcription + AI",
-          "role": "the pen"
-        },
-        {
-          "label": "Clinician sign-off",
-          "role": "the safeguard"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Capture",
-          "t": "The tool listens to the consultation in the room or by video."
-        },
-        {
-          "n": "2",
-          "h": "Drafting",
-          "t": "It generates a draft of notes and referral letters."
-        },
-        {
-          "n": "3",
-          "h": "Validation",
-          "t": "The clinician reviews and signs each draft before it enters the patient record."
-        }
-      ],
-      "why": "UK public procurement is accelerating: Heidi Health picked as sole supplier for 15 Midlands trusts (70,000 clinicians), Lyrebird for South West London (20,000 clinicians over 4 years), 19 scribes approved by the NHS in February. In continental Europe, Tandem Health raised a $100M Series B in September.",
-      "startups": [
-        {
-          "name": "Accurx",
-          "use": "Accurx Scribe being rolled out at Rotherham, Doncaster and South Humber NHS FT",
-          "place": "London, UK"
-        },
-        {
-          "name": "Tandem Health",
-          "use": "AI scribe certified MDR Class IIa (per the company), $100M Series B led by EQT's Scaleup Europe Fund (Sept 2026)",
-          "place": "Stockholm, Sweden"
-        },
-        {
-          "name": "Heidi Health",
-          "use": "Selected as sole supplier of the NHS England Midlands regional framework (15 trusts)"
-        },
-        {
-          "name": "Lyrebird Health",
-          "use": "Contract with South West London acute trusts, rollout planned for 20,000 clinicians over 4 years"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "HTN",
-          "title": "Rotherham, Doncaster and South Humber introduces AI scribe for mental health services",
-          "url": "https://htn.co.uk/2026/10/13/rotherham-doncaster-and-south-humber-introduces-ai-scribe-for-mental-health-services/"
-        },
-        {
-          "publisher": "HTN",
-          "title": "North West London trusts invite suppliers to help shape upcoming AVT procurement",
-          "url": "https://htn.co.uk/2026/10/13/north-west-london-trusts-invite-suppliers-to-help-shape-upcoming-avt-procurement/"
-        },
-        {
-          "publisher": "HSJ",
-          "title": "NHSE region signs AI scribe deal covering 15 trusts",
-          "url": "https://www.hsj.co.uk/technology-and-innovation/nhse-region-signs-ai-scribe-deal-covering-15-trusts/8123832.article"
-        },
-        {
-          "publisher": "Unite.AI",
-          "title": "Tandem Health raises $100M Series B to build AI clinic operating system",
-          "url": "https://unite.ai/tandem-health-raises-100m-series-b-to-build-ai-clinic-operating-system"
-        }
-      ],
-      "date": "2026-10-18",
-      "dateLong": "Oct 18, 2026"
     },
     {
       "term": "NIRS",

@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-18",
   "words": [
     {
+      "term": "AVT",
+      "full": "Ambient Voice Technology",
+      "fr": "Technologie vocale ambiante (scribe IA ambiant)",
+      "field": "IA clinique · Documentation",
+      "definition": "Un logiciel qui écoute, avec l'accord du patient, la conversation entre le soignant et le patient, puis rédige automatiquement la note de consultation, le courrier ou les codes, que le clinicien relit et valide avant de les verser au dossier.",
+      "parts": [
+        {
+          "label": "Capture audio",
+          "role": "l'oreille : smartphone, poste ou micro qui enregistre la consultation, souvent sans conserver l'audio"
+        },
+        {
+          "label": "Transcription et modèle de langage",
+          "role": "le rédacteur : transforme la parole en note structurée, courrier ou suggestions de codage"
+        },
+        {
+          "label": "Intégration au dossier patient",
+          "role": "la sortie : la note validée par le clinicien rejoint le DPI ou le logiciel métier"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Écoute",
+          "t": "Le soignant lance l'enregistrement en début de consultation après avoir informé le patient ; l'outil capte l'échange en arrière-plan."
+        },
+        {
+          "n": "2",
+          "h": "Synthèse",
+          "t": "La parole est transcrite puis résumée en compte rendu structuré, lettre ou propositions de codes, selon la spécialité."
+        },
+        {
+          "n": "3",
+          "h": "Validation",
+          "t": "Le clinicien relit, corrige et signe ; tant que l'outil se limite à transcrire et résumer pour relecture, le MHRA britannique ne le classe pas comme dispositif médical, mais il le devient dès qu'il aide au diagnostic ou agit sans revue humaine."
+        }
+      ],
+      "why": "Avec une documentation qui peut absorber jusqu'à 40 % du temps médical, l'AVT est la catégorie d'IA générative la plus rapidement achetée par les hôpitaux : un CHU entier en France (Poitiers avec Nabla), la psychiatrie publique (Ville-Évrard avec Tandem Health), des appels d'offres au NHS. La différenciation se déplace vers la certification (modules de codage et d'aide à la décision en classe IIa), l'hébergement souverain et la preuve, et le marché se consolide : NEXUS a pris Voicepoint et Accurx a racheté Tortus la même semaine. Pour un VC, la question n'est plus l'adoption mais qui contrôle le flux de travail, l'éditeur de DPI, la plateforme patient ou le scribe indépendant.",
+      "startups": [
+        {
+          "name": "Nabla",
+          "use": "Assistant d'IA ambiante utilisé par plus de 125 000 professionnels dans 190 systèmes de santé ; retenu par le CHU de Poitiers pour ses quelque 1 000 praticiens",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Tandem Health",
+          "use": "Scribe IA, assistant de codage et aide à la décision certifiés classe IIa (MDR), hébergés sur cloud européen ; contrat de trois ans avec l'EPS de Ville-Évrard (environ 600 licences)",
+          "place": "Stockholm, Suède"
+        },
+        {
+          "name": "Heidi",
+          "use": "Scribe IA clinique (2,8 millions d'interactions patients par semaine) qui a levé une Series C de 100 M$ menée par Blackbird en septembre 2026 pour évoluer vers des agents supervisés par le clinicien",
+          "place": "Melbourne, Australie"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "GOV.UK (MHRA)",
+          "title": "MHRA clarifies regulatory status of ambient voice technologies used in the NHS",
+          "url": "https://www.gov.uk/government/news/mhra-clarifies-regulatory-status-of-ambient-voice-technologies-used-in-the-nhs"
+        },
+        {
+          "publisher": "mySIH",
+          "title": "Le CHU de Poitiers déploie l'IA ambiante de Nabla auprès de ses praticiens",
+          "url": "https://www.mysih.fr/le-chu-de-poitiers-deploie-lia-ambiante-de-nabla-aupres-de-ses-praticiens/"
+        },
+        {
+          "publisher": "mySIH",
+          "title": "Psychiatrie publique : l'EPS Ville-Évrard déploie l'assistant d'IA médicale de Tandem Health",
+          "url": "https://www.mysih.fr/psychiatrie-publique-leps-ville-evrard-deploie-lassistant-dia-medicale-de-tandem-health/"
+        },
+        {
+          "publisher": "The Next Web",
+          "title": "Heidi raises $340m and doubles its valuation to $900m",
+          "url": "https://thenextweb.com/news/heidi-340m-series-c-900m-valuation"
+        }
+      ],
+      "date": "2026-12-18",
+      "dateLong": "18 déc. 2026"
+    },
+    {
       "term": "IVL",
       "full": "Intravascular Lithotripsy",
       "fr": "Lithotripsie intravasculaire",
@@ -10886,89 +10966,6 @@
       ],
       "date": "2026-10-19",
       "dateLong": "19 oct. 2026"
-    },
-    {
-      "term": "AVT",
-      "full": "Ambient Voice Technology",
-      "fr": "Technologie vocale ambiante (scribe IA)",
-      "field": "IA clinique",
-      "definition": "Outil qui écoute la consultation, transcrit la conversation et en tire automatiquement un brouillon de note clinique ou de courrier, que le soignant valide.",
-      "parts": [
-        {
-          "label": "Micro ambiant",
-          "role": "l'oreille"
-        },
-        {
-          "label": "Transcription + IA",
-          "role": "la plume"
-        },
-        {
-          "label": "Validation clinicien",
-          "role": "le garde-fou"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Capture",
-          "t": "L'outil écoute la consultation en salle ou en visio."
-        },
-        {
-          "n": "2",
-          "h": "Rédaction",
-          "t": "Il génère un brouillon de notes et de lettres d'adressage."
-        },
-        {
-          "n": "3",
-          "h": "Validation",
-          "t": "Le clinicien relit et signe chaque brouillon avant son entrée au dossier patient."
-        }
-      ],
-      "why": "Les achats publics s'accélèrent au Royaume-Uni : Heidi Health retenu seul fournisseur pour 15 trusts des Midlands (70 000 cliniciens), Lyrebird pour Londres Sud-Ouest (20 000 cliniciens sur 4 ans), 19 scribes approuvés par le NHS en février. En Europe continentale, Tandem Health a levé 100 M$ en Series B en septembre.",
-      "startups": [
-        {
-          "name": "Accurx",
-          "use": "Accurx Scribe en déploiement au NHS Rotherham, Doncaster and South Humber",
-          "place": "Londres, Royaume-Uni"
-        },
-        {
-          "name": "Tandem Health",
-          "use": "Scribe IA certifié classe IIa MDR (selon la société), Series B de 100 M$ menée par le Scaleup Europe Fund d'EQT (sept. 2026)",
-          "place": "Stockholm, Suède"
-        },
-        {
-          "name": "Heidi Health",
-          "use": "Retenu comme fournisseur unique du cadre régional Midlands du NHS England (15 trusts)"
-        },
-        {
-          "name": "Lyrebird Health",
-          "use": "Contrat avec les hôpitaux aigus de Londres Sud-Ouest, déploiement prévu pour 20 000 cliniciens sur 4 ans"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "HTN",
-          "title": "Rotherham, Doncaster and South Humber introduces AI scribe for mental health services",
-          "url": "https://htn.co.uk/2026/10/13/rotherham-doncaster-and-south-humber-introduces-ai-scribe-for-mental-health-services/"
-        },
-        {
-          "publisher": "HTN",
-          "title": "North West London trusts invite suppliers to help shape upcoming AVT procurement",
-          "url": "https://htn.co.uk/2026/10/13/north-west-london-trusts-invite-suppliers-to-help-shape-upcoming-avt-procurement/"
-        },
-        {
-          "publisher": "HSJ",
-          "title": "NHSE region signs AI scribe deal covering 15 trusts",
-          "url": "https://www.hsj.co.uk/technology-and-innovation/nhse-region-signs-ai-scribe-deal-covering-15-trusts/8123832.article"
-        },
-        {
-          "publisher": "Unite.AI",
-          "title": "Tandem Health raises $100M Series B to build AI clinic operating system",
-          "url": "https://unite.ai/tandem-health-raises-100m-series-b-to-build-ai-clinic-operating-system"
-        }
-      ],
-      "date": "2026-10-18",
-      "dateLong": "18 oct. 2026"
     },
     {
       "term": "NIRS",
