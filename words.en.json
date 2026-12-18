@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-18",
   "words": [
     {
+      "term": "Treg",
+      "full": "Regulatory T cell",
+      "fr": "Regulatory T cell",
+      "field": "Immunology / autoimmunity",
+      "definition": "A 'peacekeeper' T cell that restrains other immune cells and stops the immune system from attacking the body; strengthening it could treat autoimmune diseases without weakening immunity as a whole.",
+      "parts": [
+        {
+          "label": "FOXP3",
+          "role": "the transcription factor that defines Treg identity and keeps the cell stable"
+        },
+        {
+          "label": "CD25",
+          "role": "the alpha chain of the IL-2 receptor, highly expressed: it makes Tregs ultra-sensitive to IL-2"
+        },
+        {
+          "label": "Suppressive mechanisms",
+          "role": "cell contact and inhibitory cytokines (IL-10, TGF-β, IL-35) that dampen inflammation"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Expand in vivo",
+          "t": "Low-dose IL-2 or an engineered IL-2 (mutein) that preferentially binds CD25 multiplies the patient's Tregs while sparing effector T cells and NK cells."
+        },
+        {
+          "n": "2",
+          "h": "Transfer",
+          "t": "The patient's Tregs are collected, expanded in the lab and reinfused, an approach tested in type 1 diabetes, cutaneous lupus and Crohn's disease."
+        },
+        {
+          "n": "3",
+          "h": "Redirect",
+          "t": "A CAR receptor guides Tregs to the diseased tissue (for example to B cells via CD19) to exert local suppression: 'chill, not kill'."
+        }
+      ],
+      "why": "Current autoimmune treatments broadly suppress immunity; restoring tolerance through Tregs promises a more targeted, durable effect. The field has been revived by selective IL-2 successes in eczema, but preclinical selectivity has not always translated into clinical efficacy (several muteins were stopped): 2027 patient data (Egle, Quell) will be decisive for valuations.",
+      "startups": [
+        {
+          "name": "Egle Therapeutics",
+          "use": "CD25-biased IL-2 mutein (EGL-003) that expands Tregs; Phase 1b in atopic dermatitis, about €20M raised in December 2026",
+          "place": "Suresnes, France"
+        },
+        {
+          "name": "Quell Therapeutics",
+          "use": "Autologous 'Phenotype Locked' CAR-Tregs; CHILL Phase 1/2 (QEL-005, anti-CD19) in rheumatoid arthritis and systemic sclerosis, AstraZeneca partnership",
+          "place": "London, UK"
+        },
+        {
+          "name": "PolTREG",
+          "use": "Treg cell therapy for type 1 diabetes; Phase 2 prevention trial in at-risk children, with rituximab",
+          "place": "Gdańsk, Poland"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Nature Immunology (PMC)",
+          "title": "Regulatory T cells in autoimmune diseases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7882196"
+        },
+        {
+          "publisher": "Genes and Immunity (PMC)",
+          "title": "IL-2 immunotherapy for targeting regulatory T cells in autoimmunity",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10575774"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "Quell Therapeutics Initiates CHILL Phase 1/2 Trial of Novel QEL-005 CAR-Treg Therapy in Refractory Rheumatoid Arthritis and Systemic Sclerosis Following UK CTA Approval",
+          "url": "https://www.biospace.com/press-releases/quell-therapeutics-initiates-chill-phase-1-2-trial-of-novel-qel-005-car-treg-therapy-in-refractory-rheumatoid-arthritis-and-systemic-sclerosis-following-uk-cta-approval"
+        },
+        {
+          "publisher": "Dealroom",
+          "title": "Egle raises €20M to push EGL-003 into first patient study",
+          "url": "https://dealroom.co/news/182973-egle-raises-20m-to-push-egl-003-into-first-patient-study/"
+        }
+      ],
+      "date": "2026-12-18",
+      "dateLong": "Dec 18, 2026"
+    },
+    {
       "term": "AVT",
       "full": "Ambient Voice Technology",
       "fr": "Ambient voice technology (ambient AI scribe)",

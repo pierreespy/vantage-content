@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-18",
   "words": [
     {
+      "term": "Treg",
+      "full": "Regulatory T cell",
+      "fr": "Lymphocyte T régulateur",
+      "field": "Immunologie / auto-immunité",
+      "definition": "Un lymphocyte T « gardien de la paix » qui freine les autres cellules immunitaires et empêche le système immunitaire d'attaquer l'organisme ; le renforcer pourrait soigner les maladies auto-immunes sans affaiblir toute l'immunité.",
+      "parts": [
+        {
+          "label": "FOXP3",
+          "role": "le facteur de transcription qui définit l'identité du Treg et assure sa stabilité"
+        },
+        {
+          "label": "CD25",
+          "role": "la chaîne alpha du récepteur de l'IL-2, très exprimée : elle rend le Treg ultra-sensible à l'IL-2"
+        },
+        {
+          "label": "Mécanismes suppresseurs",
+          "role": "contact cellulaire et cytokines inhibitrices (IL-10, TGF-β, IL-35) qui calment l'inflammation"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Amplifier in vivo",
+          "t": "De l'IL-2 à faible dose ou une IL-2 modifiée (mutéine) qui se lie de préférence à CD25 multiplie les Treg du patient en épargnant les lymphocytes effecteurs et les NK."
+        },
+        {
+          "n": "2",
+          "h": "Transférer",
+          "t": "Les Treg du patient sont prélevés, multipliés en laboratoire puis réinjectés, approche testée dans le diabète de type 1, le lupus cutané ou la maladie de Crohn."
+        },
+        {
+          "n": "3",
+          "h": "Rediriger",
+          "t": "Un récepteur CAR guide les Treg vers le tissu malade (par exemple vers les lymphocytes B via CD19) pour y exercer une suppression locale, « calmer plutôt que tuer »."
+        }
+      ],
+      "why": "Les traitements actuels de l'auto-immunité suppriment l'immunité de façon large ; restaurer la tolérance via les Treg promet un effet plus ciblé et durable. Le champ est relancé par des succès d'IL-2 sélectives dans l'eczéma, mais la sélectivité préclinique ne s'est pas toujours traduite en efficacité clinique (plusieurs mutéines arrêtées) : les données patients de 2027 (Egle, Quell) seront décisives pour les valorisations.",
+      "startups": [
+        {
+          "name": "Egle Therapeutics",
+          "use": "Mutéine d'IL-2 biaisée CD25 (EGL-003) qui amplifie les Treg ; Phase 1b dans la dermatite atopique, environ 20 M€ levés en décembre 2026",
+          "place": "Suresnes, France"
+        },
+        {
+          "name": "Quell Therapeutics",
+          "use": "CAR-Treg autologues « Phenotype Locked » ; Phase 1/2 CHILL (QEL-005, anti-CD19) dans la polyarthrite et la sclérodermie, partenariat AstraZeneca",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "PolTREG",
+          "use": "Thérapie cellulaire par Treg dans le diabète de type 1 ; Phase 2 de prévention chez l'enfant à risque, avec rituximab",
+          "place": "Gdańsk, Pologne"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Nature Immunology (PMC)",
+          "title": "Regulatory T cells in autoimmune diseases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7882196"
+        },
+        {
+          "publisher": "Genes and Immunity (PMC)",
+          "title": "IL-2 immunotherapy for targeting regulatory T cells in autoimmunity",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10575774"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "Quell Therapeutics Initiates CHILL Phase 1/2 Trial of Novel QEL-005 CAR-Treg Therapy in Refractory Rheumatoid Arthritis and Systemic Sclerosis Following UK CTA Approval",
+          "url": "https://www.biospace.com/press-releases/quell-therapeutics-initiates-chill-phase-1-2-trial-of-novel-qel-005-car-treg-therapy-in-refractory-rheumatoid-arthritis-and-systemic-sclerosis-following-uk-cta-approval"
+        },
+        {
+          "publisher": "Dealroom",
+          "title": "Egle raises €20M to push EGL-003 into first patient study",
+          "url": "https://dealroom.co/news/182973-egle-raises-20m-to-push-egl-003-into-first-patient-study/"
+        }
+      ],
+      "date": "2026-12-18",
+      "dateLong": "18 déc. 2026"
+    },
+    {
       "term": "AVT",
       "full": "Ambient Voice Technology",
       "fr": "Technologie vocale ambiante (scribe IA ambiant)",
