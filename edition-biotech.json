@@ -1,108 +1,242 @@
 {
-  "dateLong": "18 déc. 2026",
+  "dateLong": "21 déc. 2026",
   "ticker": [
-    { "company": "EGLE", "amount": "1er patient Ph1b", "kind": "tech" },
-    { "company": "THX PHARMA", "amount": "Soutien MJFF", "kind": "tech" },
-    { "company": "OSE IMMUNO", "amount": "Jusqu'à 15 M€", "kind": "lev" },
-    { "company": "BRAINEVER", "amount": "Clinique 2027", "kind": "tech" },
-    { "company": "ODD × BASILEA", "amount": "115 M$ jalons", "kind": "lev" },
-    { "company": "AIRFIELD", "amount": "285 M$", "kind": "lev" }
+    {
+      "company": "ARTIOS",
+      "amount": "IPO 100 M$",
+      "kind": "lev"
+    },
+    {
+      "company": "BIOCODEX",
+      "amount": "≈100 M€",
+      "kind": "mna"
+    },
+    {
+      "company": "SANOFI × CHEPLAPHARM",
+      "amount": "3 Md€",
+      "kind": "mna"
+    },
+    {
+      "company": "NANOBIOTIX",
+      "amount": "Ph3 → T4 2028",
+      "kind": "tech"
+    },
+    {
+      "company": "RNALEAD",
+      "amount": "1er patient",
+      "kind": "tech"
+    },
+    {
+      "company": "FARON",
+      "amount": "Type D FDA",
+      "kind": "reg"
+    }
   ],
   "lead": {
-    "kicker": "Premier patient · Immunologie",
-    "title": "Egle Therapeutics dose le premier patient de sa Phase 1b dans la dermatite atopique et lève environ 20 M€ auprès d'EQT Life Sciences, Bpifrance et Fund+",
-    "deck": "La biotech francilienne a lancé une étude randomisée contre placebo à doses multiples croissantes chez environ 50 patients atteints de dermatite atopique modérée à sévère, avec des données préliminaires attendues mi-2027 et les résultats complets fin 2027 ; ses actionnaires historiques remettent environ 20 M€ (près de 70 M€ levés au total, trésorerie jusqu'en 2028). EGL-003, une mutéine d'IL-2 biaisée vers CD25, avait multiplié par plus de 20 les lymphocytes T régulateurs chez le volontaire sain pendant plus de quatre semaines : 2027 dira si cet effet se traduit en bénéfice clinique, au moment où les approches Treg reprennent de la valeur dans l'eczéma.",
-    "company": "Egle Therapeutics",
-    "sector": "Immunologie",
-    "pillar": "innovation",
-    "signalType": "clinical_update",
+    "kicker": "IPO · Oncologie",
+    "title": "Artios Pharma dépose son introduction au Nasdaq pour lever jusqu'à 100 M$ et lancer en 2027 la Phase 3 de son inhibiteur d'ATR",
+    "deck": "La biotech de Cambridge, fondée en 2016, a rendu public le 18 décembre son dossier d'IPO auprès de la SEC (ticker DDR, Jefferies, Leerink Partners et Guggenheim comme teneurs de livre, prix non fixé) après un dépôt confidentiel en juillet ; son alnodesertib, inhibiteur oral d'ATR associé à l'irinotécan à faible dose, affiche des taux de réponse intermédiaires d'environ 30 % dans le cancer colorectal et 40 % dans le pancréas chez des patients lourdement prétraités porteurs d'un déficit en ATM. Une Phase 3 randomisée dans le colorectal est prévue en 2027, et ART6043, inhibiteur de Polθ, est en Phase 2 randomisée avec l'olaparib dans le cancer du sein BRCA muté : un test grandeur nature de l'appétit du Nasdaq pour une biotech européenne de la réparation de l'ADN, un an après sa Series D de 115 M$.",
+    "company": "Artios Pharma",
+    "stage": "IPO",
+    "sector": "Oncologie",
+    "pillar": "financement",
+    "signalType": "funding_round",
     "strength": 4,
-    "url": "https://dealroom.co/news/182973-egle-raises-20m-to-push-egl-003-into-first-patient-study/"
+    "url": "https://www.renaissancecapital.com/IPO-Center/News/123186/uk-based-cancer-biotech-artios-pharma-files-for-a-100-million-us-ipo"
   },
   "milestone": {
-    "company": "THX Pharma",
-    "milestone": "Subvention MJFF",
-    "title": "THX Pharma (Theranexus) obtient le soutien de la Michael J. Fox Foundation pour son antisens THN-ASO1 dans la maladie de Parkinson",
-    "summary": "Annoncé le 17 décembre, le consortium CLEAR-SYN, coordonné par la société lyonnaise avec le Rush University Medical Center (Chicago) et l'université de Milan, dispose de 1,8 M$ sur 30 mois pour établir la preuve de concept préclinique d'un oligonucléotide antisens ciblant TFEB, régulateur de la fonction lysosomale : il doit restaurer l'autophagie et réduire l'accumulation d'alpha-synucléine dans des modèles sporadiques et génétiques.",
-    "why": "Le label du Therapeutics Pipeline Program de la MJFF valide une approche qui vise une cause du Parkinson plutôt que ses symptômes ; en parallèle, le projet PickASO financé par Bpifrance prépare la toxicologie réglementaire et les lots GMP, de quoi rapprocher le programme de la clinique.",
-    "place": "Lyon",
-    "sector": "Neurosciences",
-    "signalType": "grant_award",
-    "url": "https://www.webdisclosure.fr/press-release/theranexus-epa-althx-thx-pharma-le-centre-medical-de-luniversite-rush-et-luniversite-de-milan-obtiennent-le-soutien-de-la-fondation-michael-j-fox-pour-faire-progresser-la-recherche-sur-les-oligonucleotides-antisens-dans-le-traitement-de-la-maladie-de-parkinson-Yb6gR0egKOK"
+    "company": "Faron Pharmaceuticals",
+    "milestone": "Retour FDA (Type D)",
+    "title": "Faron obtient de la FDA le cadre d'une Phase 3 de bexmarilimab dans les syndromes myélodysplasiques en rechute, avec la survie globale comme critère principal",
+    "summary": "Annoncée le 17 décembre, la réunion de Type D a clarifié deux points : la Phase 3 confirmatoire comparerait bexmarilimab à un placebo, les deux bras recevant un agent hypométhylant, avec la survie globale médiane comme critère d'enregistrement. L'appui vient de l'essai monobras BEXMAB : 64 % de réponses et 11,2 mois de survie médiane chez 33 patients après échec des hypométhylants (18,7 mois chez les TP53 non mutés), contre 6,7 mois en moyenne dans une méta-analyse de plus de 5 000 patients soutenue par Faron.",
+    "why": "Après échec des hypométhylants, les SMD de haut risque n'ont quasiment pas d'option : un anticorps anti-Clever-1 qui reprogramme les macrophages s'ouvre une seconde voie vers l'enregistrement. Faron ne s'engage pas encore et garde la priorité sur BEXERA, Phase 2b randomisée d'environ 90 patients en première ligne, qui choisira la dose de Phase 3.",
+    "place": "Turku",
+    "sector": "Oncologie",
+    "signalType": "regulatory_milestone",
+    "url": "https://www.biopharminternational.com/view/bexmarilimab-relapsed-mds-phase-3-faron-fda-type-d-meeting"
   },
   "deal": {
-    "company": "Airfield Bio",
-    "amount": "285 M$",
-    "round": "Series A",
-    "thesis": "Menée par RA Capital et le néerlandais Forbion, avec le parisien Jeito Capital, le fonds de J&J, Norwest et Abingworth, cette création finance AB-6725, un bispécifique TSLP × IL-33 licencié hors Chine auprès de Newsoara Biopharma pour la BPCO et l'asthme : deux fonds européens misent sur le modèle « actif chinois, société américaine », au lendemain du rachat par GSK de Clement, qui vise les mêmes cibles.",
-    "sector": "Immunologie",
-    "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/"
+    "company": "Biocodex",
+    "amount": "≈100 M€",
+    "round": "M&A (rachat de marques)",
+    "thesis": "Le laboratoire français indépendant reprend à Teva Santé Spasfon, Vogalène et Vogalib, avec leurs autorisations de mise sur le marché, pour environ 100 M€ et quelque 45 M€ de ventes annuelles, ce qui portera sa filiale française à environ 300 M€ de chiffre d'affaires. Le signal : pendant que Teva recentre sa filiale sur les biosimilaires et l'innovation, un acteur indépendant finance avec des marques matures fabriquées en France son autre jambe, l'innovation thérapeutique (THX Pharma, MRM Health).",
+    "sector": "Pharma",
+    "url": "https://www.sttinfo.fi/tiedote/72604788/biocodex-acquires-spasfonr-vogalener-and-vogalibr-from-teva-sante?publisherId=58763726"
   },
   "brefsEurope": [
-    { "company": "OSE Immunotherapeutics", "place": "Nantes", "country": "FR", "sector": "Immunologie", "pillar": "financement",
-      "signalType": "funding_round", "strength": 2,
-      "title": "OSE Immunotherapeutics sécurise un financement relais en fonds propres auprès d'IRIS et allonge sa trésorerie jusqu'à mi-mars 2027",
-      "summary": "La biotech nantaise, dont la trésorerie est tombée à 4,3 M€ fin novembre (perte nette semestrielle de 18,7 M€), met en place un financement relais en fonds propres avec IRIS ; elle cherche un partenariat stratégique sur un actif propriétaire et poursuit la Phase 3 ARTEMIA de Tedopi dans le cancer du poumon.",
-      "url": "https://www.abcbourse.com/marches/ose-immuno-la-tresorerie-sous-pression-malgre-un-nouveau-financement_707805" },
-    { "company": "BrainEver", "place": "Paris", "country": "FR", "sector": "Neurosciences", "pillar": "innovation",
-      "signalType": "conference_abstract", "strength": 2,
-      "title": "BrainEver prépare son entrée en clinique à Utrecht en 2027 et une levée d'environ 40 M€",
-      "summary": "De nouvelles données précliniques présentées début décembre au congrès international SLA/MND d'Amsterdam confortent l'hypothèse d'une restauration de la maintenance des motoneurones par EN1 (Engrailed-1) ; le CEO Bernard Gilly prépare un tour d'environ 40 M€ au premier semestre, avec le soutien de ses investisseurs historiques.",
-      "url": "https://biotech-finances.com/en/articles/brainever-2027-grand-saut-vers-clinique-2267dd69" },
-    { "company": "Atonco", "place": "Nantes", "country": "FR", "sector": "Oncologie", "pillar": "innovation",
-      "signalType": "clinical_update", "strength": 2,
-      "title": "Atonco vise une Phase I début 2027 pour sa radiothérapie alpha instillée dans la vessie",
-      "summary": "La biotech nantaise cible les cancers de la vessie qui ne répondent plus au BCG, souvent condamnés à l'ablation de la vessie, avec des premiers résultats attendus début 2028 ; elle estime à 25 M€ le financement nécessaire pour mener les Phases I et II.",
-      "url": "https://biotech-finances.com/en/articles/atonco-mise-alpha-contre-cancer-vessie-df5d73af" },
-    { "company": "Oxford Drug Design", "place": "Oxford", "country": "GB", "sector": "IA drug discovery", "pillar": "marche",
-      "signalType": "early_partnership", "strength": 3,
-      "title": "Oxford Drug Design licencie à Basilea un antibiotique préclinique à large spectre contre les bactéries Gram négatif, jusqu'à 115 M$ de jalons",
-      "summary": "Le composé, issu de la plateforme d'IA et d'apprentissage automatique d'ODD, pourrait être développé en oral et en intraveineux contre les infections nosocomiales graves ; upfront non communiqué, redevances échelonnées, et 1,5 M$ initiaux de CARB-X pour l'optimisation : le premier projet du partenariat Basilea-CARB-X.",
-      "url": "https://www.rttnews.com/3723906/basilea-licenses-experimental-antibiotic-program-from-oxford-drug-design-with-carb-x-funding.aspx" },
-    { "company": "G.L. Pharma", "place": "Autriche", "country": "AT", "sector": "Neurosciences", "pillar": "marche",
-      "signalType": "early_partnership", "strength": 3,
-      "title": "L'autrichien G.L. Pharma prend les droits européens d'un donépézil injectable mensuel de G2GBio, jusqu'à 92 M€",
-      "summary": "GB-5001, formulation à libération prolongée du donépézil contre la maladie d'Alzheimer issue de la plateforme InnoLAMP du coréen G2GBio, a terminé sa Phase 1 en Corée et prépare son essai d'enregistrement ; upfront non dévoilé.",
-      "url": "https://en.sedaily.com/market/2026/12/17/g2gbio-licenses-long-acting-alzheimers-drug-in-1326-billion" },
-    { "company": "CordenPharma", "place": "Bâle", "country": "CH", "sector": "Vaccins", "pillar": "marche",
-      "signalType": "early_partnership", "strength": 2,
-      "title": "CordenPharma rejoint FAR-M100, le consortium France Vaccins qui veut concevoir un vaccin ARNm en 100 jours",
-      "summary": "Co-piloté par le Vaccine Research Institute (Pr Yves Lévy) et InTheRNA (Inserm / Université d'Orléans, Pr Chantal Pichon) et doté de 7,7 M€, le projet bénéficiera des lipides et de l'approvisionnement compatible GMP du façonnier suisse pour ses nanoparticules lipidiques.",
-      "url": "https://www.biospace.com/press-releases/cordenpharma-joins-far-m100-french-consortium-to-advance-lipid-supply-for-accelerated-mrna-vaccine-development" },
-    { "company": "EMA", "place": "Amsterdam", "country": "NL", "sector": "Réglementaire", "pillar": "marche",
-      "signalType": "leadership_hire", "strength": 3,
-      "title": "María Lamas, patronne de l'agence espagnole du médicament, désignée pour diriger l'EMA",
-      "summary": "Directrice de l'AEMPS depuis 2018, elle doit encore être auditionnée par la commission santé (SANT) du Parlement européen, a priori en janvier 2027, avant de succéder à Emer Cooke dont le mandat s'achève fin avril 2027.",
-      "url": "https://pharmaphorum.com/news/maria-lamas-nominated-emas-next-executive-director" }
+    {
+      "company": "Nanobiotix",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Oncologie",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Nanobiotix repousse au quatrième trimestre 2028 la fin de NANORAY-312, la Phase 3 de JNJ-1900 dans les cancers ORL",
+      "summary": "Dans un point opérationnel du 17 décembre, la société situe désormais la date d'achèvement primaire de la Phase 3 mondiale, sponsorisée par J&J chez des patients inéligibles au cisplatine, au T4 2028, selon le rythme de recrutement et d'événements ; l'analyse de la Phase 2 CONVERGE dans le poumon de stade III reste attendue au premier semestre 2027, et les prochaines indications sur les essais J&J viendront de J&J.",
+      "url": "https://www.biospace.com/press-releases/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program"
+    },
+    {
+      "company": "RNAlead",
+      "place": "Toulouse",
+      "country": "FR",
+      "sector": "ARN",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 3,
+      "title": "RNAlead, née en 2025 sur les cendres de Flash Therapeutics, administre FlashRNA à un premier patient et cherche 2 M€",
+      "summary": "La jeune pousse toulousaine, qui vend sous licence une plateforme capable d'embarquer jusqu'à quatre ARN distincts dans une même particule, alternative aux nanoparticules lipidiques, revendique une première administration à un patient au CHU de Toulouse dans l'essai LymphARN sur le lymphœdème, plus de 500 lots produits et plus de 30 projets ; elle prépare un deuxième tour de 2 M€.",
+      "url": "https://www.lejournaldesentreprises.com/article/rnalead-veut-lever-deux-millions-deuros-pour-sa-technologie-de-transport-darn-2149084"
+    },
+    {
+      "company": "Sanofi",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Pharma",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 4,
+      "title": "Sanofi signe la cession de 20 médicaments matures et de trois usines, dont Ploërmel, à Cheplapharm pour 3 Md€",
+      "summary": "Signé le 17 décembre après consultation des représentants du personnel, l'accord transfère aussi les sites de Csanyikvölgy (Hongrie) et Jurong (Singapour) ; Sanofi reçoit 26,4 % du capital de l'allemand et des paiements étalés sur cinq ans, avec un transfert commercial à partir du T1 2027 et une finalisation attendue au T3 2027 : de quoi libérer des ressources pour sa R&D resserrée.",
+      "url": "https://www.sanofi.com/fr/media-room/communiques-de-presse/2026/2026-12-17-17-00-00-3423931"
+    },
+    {
+      "company": "Novo Nordisk",
+      "place": "Bagsværd",
+      "country": "DK",
+      "sector": "Métabolisme",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 5,
+      "title": "La FDA approuve Glemway (CagriSema), première association GLP-1 et amyline contre l'obésité",
+      "summary": "Le duo sémaglutide et cagrilintide a fait perdre environ 23 % du poids à 68 semaines dans REDEFINE 1 (3 417 patients), mais n'a pas montré sa non-infériorité face au Zepbound de Lilly dans REDEFINE 4 ; Novo le lancera aux États-Unis en janvier 2027 à 149 $ la dose initiale puis 299 $, un prix d'attaque qui pèsera sur toute la classe.",
+      "url": "https://www.biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss"
+    },
+    {
+      "company": "Zealand Pharma",
+      "place": "Søborg",
+      "country": "DK",
+      "sector": "Métabolisme",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Zealand suspend la Phase 1 de ZP6590, son agoniste du GIP à longue durée d'action, après de nouvelles données animales",
+      "summary": "L'essai lancé en juillet, destiné à un produit co-formulé avec d'autres peptides, est mis en pause pour « raisons stratégiques » sur ClinicalTrials.gov, Zealand citant la revue de nouvelles données non cliniques ; un nouveau coup après les résultats jugés décevants du survodutide et du pétrélintide cet automne.",
+      "url": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons"
+    },
+    {
+      "company": "Menarini",
+      "place": "Florence",
+      "country": "IT",
+      "sector": "Gastro-entérologie",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 4,
+      "title": "Menarini prend sous licence pour 47 pays, dont l'Europe, le tégoprazan du coréen HK inno.N, dans un accord chiffré à 763,1 milliards de wons (environ 565 M$)",
+      "summary": "Le groupe italien commercialisera K-CAB, inhibiteur potassium-compétitif de l'acide gastrique déjà approuvé dans 26 pays, sur un territoire qui couvre notamment l'Italie, l'Espagne, la France, le Royaume-Uni, l'Allemagne et la Turquie ; aucun P-CAB n'étant encore autorisé en Europe, il pourrait être le premier de la classe sur le continent.",
+      "url": "https://biz.heraldcorp.com/article/10972817"
+    }
   ],
-  "brefsIntl": [],
+  "brefsIntl": [
+    {
+      "company": "Kriya Therapeutics",
+      "place": "Research Triangle Park",
+      "sector": "Thérapie génique",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 3,
+      "title": "Kriya dose le premier patient au monde avec une thérapie génique in vivo contre le diabète de type 1",
+      "summary": "KRIYA.288, un AAV injecté dans le muscle pour lui faire exprimer la glucokinase et capter le glucose indépendamment du pancréas, sans immunosuppression, est testé dans la Phase 1/2 RELIEVE chez des adultes mal équilibrés malgré une boucle fermée d'insuline.",
+      "url": "https://www.biospace.com/press-releases/kriya-announces-worlds-first-participant-dosed-with-in-vivo-gene-therapy-for-type-1-diabetes"
+    },
+    {
+      "company": "Enveda",
+      "place": "Boulder",
+      "sector": "IA drug discovery",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "La FDA valide sans réserve l'IND d'Enveda pour ENV-096, rédigé en premier jet par une IA",
+      "summary": "La brochure investigateur a été rédigée par Claude à partir des rapports de toxicologie et de pharmacocinétique, puis relue par les équipes (une erreur mineure corrigée) ; ENV-096, petite molécule orale qui freine l'inflammasome NLRP3 dans l'hépatopathie alcoolique, est le quatrième candidat issu de la plateforme PRISM à entrer en clinique depuis octobre 2024.",
+      "url": "https://www.biospace.com/press-releases/fda-clears-envedas-ai-drafted-ind-for-env-096-its-fourth-asset-to-enter-clinical-trials"
+    }
+  ],
   "word": {
-    "term": "Treg",
-    "full": "Regulatory T cell",
-    "fr": "Lymphocyte T régulateur",
-    "field": "Immunologie / auto-immunité",
-    "definition": "Un lymphocyte T « gardien de la paix » qui freine les autres cellules immunitaires et empêche le système immunitaire d'attaquer l'organisme ; le renforcer pourrait soigner les maladies auto-immunes sans affaiblir toute l'immunité.",
+    "term": "Synthetic Lethality",
+    "full": "Synthetic Lethality",
+    "fr": "Létalité synthétique",
+    "field": "Oncologie de précision",
+    "definition": "Principe selon lequel la perte simultanée de deux gènes tue une cellule alors que la perte de l'un ou de l'autre est tolérée : en bloquant le partenaire d'un gène déjà cassé dans la tumeur, on tue les cellules cancéreuses en épargnant les cellules saines.",
     "parts": [
-      { "label": "FOXP3", "role": "le facteur de transcription qui définit l'identité du Treg et assure sa stabilité" },
-      { "label": "CD25", "role": "la chaîne alpha du récepteur de l'IL-2, très exprimée : elle rend le Treg ultra-sensible à l'IL-2" },
-      { "label": "Mécanismes suppresseurs", "role": "contact cellulaire et cytokines inhibitrices (IL-10, TGF-β, IL-35) qui calment l'inflammation" }
+      {
+        "label": "Défaut tumoral",
+        "role": "le talon d'Achille (BRCA, ATM, MTAP…)"
+      },
+      {
+        "label": "Gène partenaire",
+        "role": "la cible du médicament (PARP, ATR, PRMT5, CTPS1…)"
+      },
+      {
+        "label": "Biomarqueur",
+        "role": "la sélection des patients porteurs du défaut"
+      }
     ],
     "how": [
-      { "n": "1", "h": "Amplifier in vivo", "t": "De l'IL-2 à faible dose ou une IL-2 modifiée (mutéine) qui se lie de préférence à CD25 multiplie les Treg du patient en épargnant les lymphocytes effecteurs et les NK." },
-      { "n": "2", "h": "Transférer", "t": "Les Treg du patient sont prélevés, multipliés en laboratoire puis réinjectés, approche testée dans le diabète de type 1, le lupus cutané ou la maladie de Crohn." },
-      { "n": "3", "h": "Rediriger", "t": "Un récepteur CAR guide les Treg vers le tissu malade (par exemple vers les lymphocytes B via CD19) pour y exercer une suppression locale, « calmer plutôt que tuer »." }
+      {
+        "n": "1",
+        "h": "Repérer la dépendance",
+        "t": "Des cribles génétiques identifient les paires de gènes dont la double perte est mortelle, par exemple BRCA1/2 et PARP, ou ATM et ATR."
+      },
+      {
+        "n": "2",
+        "h": "Bloquer le partenaire",
+        "t": "Un inhibiteur neutralise la protéine dont la tumeur est devenue dépendante ; les cellules saines, qui ont encore le gène intact, survivent."
+      },
+      {
+        "n": "3",
+        "h": "Sélectionner les bons patients",
+        "t": "Un test vérifie que le défaut est bien présent, idéalement sur les deux copies du gène : c'est la perte biallélique qui prédit les réponses fortes."
+      }
     ],
-    "why": "Les traitements actuels de l'auto-immunité suppriment l'immunité de façon large ; restaurer la tolérance via les Treg promet un effet plus ciblé et durable. Le champ est relancé par des succès d'IL-2 sélectives dans l'eczéma, mais la sélectivité préclinique ne s'est pas toujours traduite en efficacité clinique (plusieurs mutéines arrêtées) : les données patients de 2027 (Egle, Quell) seront décisives pour les valorisations.",
+    "why": "Les inhibiteurs de PARP comme l'olaparib, actifs dans les tumeurs BRCA, ont validé le concept ; la deuxième vague vise ATR, WRN, PRMT5 dans les tumeurs privées de MTAP ou CTPS1. Pour un investisseur, l'attrait tient à des essais plus petits et ciblés grâce au biomarqueur, avec un diagnostic compagnon à la clé ; les écueils sont connus : résistances par mutation de réversion et bénéfice modeste quand le défaut ne touche qu'une copie du gène. L'IPO d'Artios au Nasdaq dira ce que le marché paie pour cette deuxième génération.",
     "startups": [
-      { "name": "Egle Therapeutics", "use": "Mutéine d'IL-2 biaisée CD25 (EGL-003) qui amplifie les Treg ; Phase 1b dans la dermatite atopique, environ 20 M€ levés en décembre 2026", "place": "Suresnes, France" },
-      { "name": "Quell Therapeutics", "use": "CAR-Treg autologues « Phenotype Locked » ; Phase 1/2 CHILL (QEL-005, anti-CD19) dans la polyarthrite et la sclérodermie, partenariat AstraZeneca", "place": "Londres, Royaume-Uni" },
-      { "name": "PolTREG", "use": "Thérapie cellulaire par Treg dans le diabète de type 1 ; Phase 2 de prévention chez l'enfant à risque, avec rituximab", "place": "Gdańsk, Pologne" }
+      {
+        "name": "Artios Pharma",
+        "use": "Inhibiteur oral d'ATR (alnodesertib) dans les tumeurs déficientes en ATM, Phase 3 colorectale prévue en 2027 ; IPO au Nasdaq déposée le 18 décembre 2026",
+        "place": "Cambridge, Royaume-Uni"
+      },
+      {
+        "name": "Step Pharma",
+        "use": "Inhibiteur de CTPS1 (dencatistat) contre les cancers de l'ovaire et de l'endomètre ayant perdu CTPS2 ; subvention EIC Accelerator de 2,5 M€ en 2026",
+        "place": "France"
+      },
+      {
+        "name": "Tango Therapeutics",
+        "use": "Vopimetostat, inhibiteur de PRMT5 coopératif avec le MTA, dans les cancers délétés en MTAP ; essai d'enregistrement prévu avec le daraxonrasib dans le pancréas",
+        "place": "Boston, États-Unis"
+      }
     ],
     "sources": [
-      { "publisher": "Nature Immunology (PMC)", "title": "Regulatory T cells in autoimmune diseases", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7882196" },
-      { "publisher": "Genes and Immunity (PMC)", "title": "IL-2 immunotherapy for targeting regulatory T cells in autoimmunity", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10575774" },
-      { "publisher": "BioSpace", "title": "Quell Therapeutics Initiates CHILL Phase 1/2 Trial of Novel QEL-005 CAR-Treg Therapy in Refractory Rheumatoid Arthritis and Systemic Sclerosis Following UK CTA Approval", "url": "https://www.biospace.com/press-releases/quell-therapeutics-initiates-chill-phase-1-2-trial-of-novel-qel-005-car-treg-therapy-in-refractory-rheumatoid-arthritis-and-systemic-sclerosis-following-uk-cta-approval" },
-      { "publisher": "Dealroom", "title": "Egle raises €20M to push EGL-003 into first patient study", "url": "https://dealroom.co/news/182973-egle-raises-20m-to-push-egl-003-into-first-patient-study/" }
+      {
+        "publisher": "Cancer Discovery (PMC)",
+        "title": "Synthetic Lethality in Cancer Therapeutics: The Next Generation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8295179"
+      },
+      {
+        "publisher": "Science (PubMed)",
+        "title": "PARP inhibitors: Synthetic lethality in the clinic",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28302823/"
+      },
+      {
+        "publisher": "Renaissance Capital",
+        "title": "UK-based cancer biotech Artios Pharma files for a $100 million US IPO",
+        "url": "https://www.renaissancecapital.com/IPO-Center/News/123186/uk-based-cancer-biotech-artios-pharma-files-for-a-100-million-us-ipo"
+      },
+      {
+        "publisher": "Pulse 2.0",
+        "title": "Step Pharma Secures €2.5 Million EIC Grant To Advance Dencatistat In CTPS2 Null Gynaecological Cancers",
+        "url": "https://pulse2.com/step-pharma-secures-e2-5-million-eic-grant-to-advance-dencatistat-in-ctps2-null-gynaecological-cancers/amp/"
+      }
     ]
   }
 }
