@@ -1,6 +1,251 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-21",
   "words": [
+    {
+      "term": "Clinical NLP",
+      "full": "Clinical Natural Language Processing",
+      "fr": "Traitement automatique du langage clinique",
+      "field": "IA clinique · Données de santé",
+      "definition": "Des algorithmes qui lisent le texte libre des dossiers médicaux (comptes rendus, courriers, notes) pour en extraire des données structurées et codées, exploitables par les logiciels, les registres et la recherche.",
+      "parts": [
+        {
+          "label": "Le texte libre",
+          "role": "la matière première : comptes rendus opératoires, lettres de sortie, notes"
+        },
+        {
+          "label": "L'extraction",
+          "role": "repérer diagnostics, actes, traitements, valeurs biologiques et leur contexte (nié, antécédent familial…)"
+        },
+        {
+          "label": "La normalisation",
+          "role": "coder ces concepts dans des terminologies standard (SNOMED CT, CIM-10, LOINC) pour les rendre interopérables"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Lecture",
+          "t": "Le modèle découpe le document et reconnaît les entités cliniques, en distinguant un diagnostic confirmé d'un diagnostic écarté ou d'un antécédent familial."
+        },
+        {
+          "n": "2",
+          "h": "Codage",
+          "t": "Chaque entité est rattachée à un code de terminologie standard (SNOMED CT, CIM-10, UMLS), étape que peu de systèmes réalisent complètement selon la revue systématique de référence."
+        },
+        {
+          "n": "3",
+          "h": "Restitution",
+          "t": "Les données structurées alimentent le dossier patient, un registre, un entrepôt de données ou une requête en langage naturel, après validation humaine."
+        }
+      ],
+      "why": "Plus de la moitié de l'information des dossiers patients est du texte libre, largement inexploité pour la recherche, la qualité et le codage : c'est le gisement que visent les entrepôts de données hospitaliers et l'EHDS. Les méthodes neuronales surpassent désormais les systèmes à règles, mais la normalisation complète dans les terminologies reste rare : la différence se joue sur la précision mesurée et la validation humaine. Pour un VC, ce sont les cas d'usage qui paient (registres, codage, intégration documentaire dans le dossier patient) qui départagent les équipes.",
+      "startups": [
+        {
+          "name": "Lifen",
+          "use": "IA documentaire entraînée sur plus de 75 millions de documents médicaux, qui identifie le patient et classe automatiquement les documents dans les dossiers patients d'hôpitaux français",
+          "place": "Paris, France"
+        },
+        {
+          "name": "MAGE-X",
+          "use": "Extrait et structure les données des dossiers patients pour pré-remplir les registres de chirurgie cardiaque (pilote Epicard à l'Hôpital Saint-Joseph)",
+          "place": "Marseille, France"
+        },
+        {
+          "name": "Amorphous",
+          "use": "Data Engine transforme le texte libre des dossiers hospitaliers en données structurées ; pre-seed de 2,3 M$ co-menée par Specialist VC et Calm/Storm Ventures",
+          "place": "Oxford, Royaume-Uni"
+        },
+        {
+          "name": "Averbis",
+          "use": "Plateforme Health Discovery de text mining clinique en allemand et en anglais, utilisée pour alimenter les registres du cancer et dans un consortium de dix CHU allemands",
+          "place": "Fribourg-en-Brisgau, Allemagne"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Biomedical Informatics (PMC)",
+          "title": "Natural language processing systems for capturing and standardizing unstructured clinical information: A systematic review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6864736"
+        },
+        {
+          "publisher": "arXiv",
+          "title": "Neural Natural Language Processing for Unstructured Data in Electronic Health Records: a Review",
+          "url": "https://arxiv.org/abs/2107.02975"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Amorphous raises $2.3M to analyse hospital patient data using AI",
+          "url": "https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/"
+        },
+        {
+          "publisher": "mySIH",
+          "title": "L'Hôpital Saint-Joseph de Marseille et MAGE-X s'associent pour accélérer la recherche en chirurgie cardiaque grâce à l'IA",
+          "url": "https://www.mysih.fr/lhopital-saint-joseph-de-marseille-et-mage-x-sassocient-pour-accelerer-la-recherche-en-chirurgie-cardiaque-grace-a-lia/"
+        }
+      ],
+      "date": "2026-12-21",
+      "dateLong": "21 déc. 2026"
+    },
+    {
+      "term": "Synthetic Lethality",
+      "full": "Synthetic Lethality",
+      "fr": "Létalité synthétique",
+      "field": "Oncologie de précision",
+      "definition": "Principe selon lequel la perte simultanée de deux gènes tue une cellule alors que la perte de l'un ou de l'autre est tolérée : en bloquant le partenaire d'un gène déjà cassé dans la tumeur, on tue les cellules cancéreuses en épargnant les cellules saines.",
+      "parts": [
+        {
+          "label": "Défaut tumoral",
+          "role": "le talon d'Achille (BRCA, ATM, MTAP…)"
+        },
+        {
+          "label": "Gène partenaire",
+          "role": "la cible du médicament (PARP, ATR, PRMT5, CTPS1…)"
+        },
+        {
+          "label": "Biomarqueur",
+          "role": "la sélection des patients porteurs du défaut"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Repérer la dépendance",
+          "t": "Des cribles génétiques identifient les paires de gènes dont la double perte est mortelle, par exemple BRCA1/2 et PARP, ou ATM et ATR."
+        },
+        {
+          "n": "2",
+          "h": "Bloquer le partenaire",
+          "t": "Un inhibiteur neutralise la protéine dont la tumeur est devenue dépendante ; les cellules saines, qui ont encore le gène intact, survivent."
+        },
+        {
+          "n": "3",
+          "h": "Sélectionner les bons patients",
+          "t": "Un test vérifie que le défaut est bien présent, idéalement sur les deux copies du gène : c'est la perte biallélique qui prédit les réponses fortes."
+        }
+      ],
+      "why": "Les inhibiteurs de PARP comme l'olaparib, actifs dans les tumeurs BRCA, ont validé le concept ; la deuxième vague vise ATR, WRN, PRMT5 dans les tumeurs privées de MTAP ou CTPS1. Pour un investisseur, l'attrait tient à des essais plus petits et ciblés grâce au biomarqueur, avec un diagnostic compagnon à la clé ; les écueils sont connus : résistances par mutation de réversion et bénéfice modeste quand le défaut ne touche qu'une copie du gène. L'IPO d'Artios au Nasdaq dira ce que le marché paie pour cette deuxième génération.",
+      "startups": [
+        {
+          "name": "Artios Pharma",
+          "use": "Inhibiteur oral d'ATR (alnodesertib) dans les tumeurs déficientes en ATM, Phase 3 colorectale prévue en 2027 ; IPO au Nasdaq déposée le 18 décembre 2026",
+          "place": "Cambridge, Royaume-Uni"
+        },
+        {
+          "name": "Step Pharma",
+          "use": "Inhibiteur de CTPS1 (dencatistat) contre les cancers de l'ovaire et de l'endomètre ayant perdu CTPS2 ; subvention EIC Accelerator de 2,5 M€ en 2026",
+          "place": "France"
+        },
+        {
+          "name": "Tango Therapeutics",
+          "use": "Vopimetostat, inhibiteur de PRMT5 coopératif avec le MTA, dans les cancers délétés en MTAP ; essai d'enregistrement prévu avec le daraxonrasib dans le pancréas",
+          "place": "Boston, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cancer Discovery (PMC)",
+          "title": "Synthetic Lethality in Cancer Therapeutics: The Next Generation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8295179"
+        },
+        {
+          "publisher": "Science (PubMed)",
+          "title": "PARP inhibitors: Synthetic lethality in the clinic",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28302823/"
+        },
+        {
+          "publisher": "Renaissance Capital",
+          "title": "UK-based cancer biotech Artios Pharma files for a $100 million US IPO",
+          "url": "https://www.renaissancecapital.com/IPO-Center/News/123186/uk-based-cancer-biotech-artios-pharma-files-for-a-100-million-us-ipo"
+        },
+        {
+          "publisher": "Pulse 2.0",
+          "title": "Step Pharma Secures €2.5 Million EIC Grant To Advance Dencatistat In CTPS2 Null Gynaecological Cancers",
+          "url": "https://pulse2.com/step-pharma-secures-e2-5-million-eic-grant-to-advance-dencatistat-in-ctps2-null-gynaecological-cancers/amp/"
+        }
+      ],
+      "date": "2026-12-21",
+      "dateLong": "21 déc. 2026"
+    },
+    {
+      "term": "LDCT",
+      "full": "Low-Dose Computed Tomography",
+      "fr": "Scanner thoracique à faible dose",
+      "field": "Imagerie · Dépistage du cancer du poumon",
+      "definition": "Un scanner du thorax réalisé sans injection et avec une dose de rayons X réduite, pour repérer chez des personnes très exposées au tabac des nodules pulmonaires avant tout symptôme.",
+      "parts": [
+        {
+          "label": "Scanner faible dose",
+          "role": "l'acquisition, sans produit de contraste"
+        },
+        {
+          "label": "Logiciel d'analyse des nodules",
+          "role": "la détection et la mesure (volume, texture)"
+        },
+        {
+          "label": "Parcours de suivi",
+          "role": "la décision : contrôle, bilan ou biopsie"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Sélection",
+          "t": "On cible les personnes à haut risque : dans le programme français IMPULSION, 50 à 74 ans, fumeurs ou ex-fumeurs depuis moins de 15 ans, ayant fumé au moins 1 paquet par jour pendant 20 ans (ou 2 paquets pendant 10 ans)."
+        },
+        {
+          "n": "2",
+          "h": "Scanner et lecture",
+          "t": "Le scanner thoracique faible dose sans injection est lu par le radiologue, de plus en plus aidé par l'IA : qCT Lung de Qure.ai, autorisé par la FDA, détecte les nodules dès 4 mm et en mesure volume, texture, calcification et spiculation."
+        },
+        {
+          "n": "3",
+          "h": "Suivi",
+          "t": "Deux scanners à un an d'intervalle puis un tous les deux ans ; un nodule suspect déclenche un bilan, avec des logiciels comme LungQ de Thirona pour planifier l'accès mini-invasif aux petits nodules périphériques."
+        }
+      ],
+      "why": "La HAS a recommandé en 2022 un programme pilote, estimant qu'environ 5 vies sont sauvées pour 1 000 personnes dépistées ; IMPULSION tourne désormais dans 5 régions avec des scanners pris en charge à 100 % par l'Assurance maladie. Un dépistage de masse fait exploser le volume de scanners et de nodules à trier, d'où l'appétit pour l'IA de lecture, de stratification du risque et de guidage des biopsies, qui commence à être facturable aux États-Unis (codes CPT 0721T et 0722T pour qCT Lung).",
+      "startups": [
+        {
+          "name": "Optellum",
+          "use": "IA d'aide au diagnostic du cancer du poumon qui identifie, priorise et gère les nodules à haut risque ; plus de 250 sites cliniques et 3 millions de cas analysés (juin 2026)",
+          "place": "Oxford, Royaume-Uni"
+        },
+        {
+          "name": "Qure.ai",
+          "use": "qCT Lung, autorisé par la FDA le 30 nov. 2026 pour détecter et caractériser les nodules pulmonaires au scanner thoracique",
+          "place": "Inde"
+        },
+        {
+          "name": "Thirona",
+          "use": "LungQ 5, marqué CE classe IIb, cartographie voies aériennes et nodules pour planifier les procédures mini-invasives sur les petits nodules périphériques",
+          "place": "Pays-Bas"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Haute Autorité de santé",
+          "title": "Dépistage du cancer du poumon : la HAS recommande l’engagement d’un programme pilote",
+          "url": "https://www.has-sante.fr/jcms/p_3312901/fr/depistage-du-cancer-du-poumon-la-has-recommande-l-engagement-d-un-programme-pilote"
+        },
+        {
+          "publisher": "Service-Public.fr",
+          "title": "Un programme de dépistage précoce du cancer du poumon déployé dans certaines régions",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18960"
+        },
+        {
+          "publisher": "Diagnostic Imaging",
+          "title": "FDA Clears Chest CT AI Software for Lung Nodule and Coronary Artery Calcium Assessments",
+          "url": "https://www.diagnosticimaging.com/view/fda-chest-ct-ai-software-lung-nodule-coronary-artery-calcium-assessments"
+        },
+        {
+          "publisher": "AAP / Cision",
+          "title": "Optellum Celebrates Accelerating Impact in Lung Cancer Care; Now at Over 250 Sites and Growing",
+          "url": "https://www.aap.com.au/aapreleases/cision20260604ae76198/"
+        }
+      ],
+      "date": "2026-12-21",
+      "dateLong": "21 déc. 2026"
+    },
     {
       "term": "Treg",
       "full": "Regulatory T cell",

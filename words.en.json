@@ -1,6 +1,251 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-21",
   "words": [
+    {
+      "term": "Clinical NLP",
+      "full": "Clinical Natural Language Processing",
+      "fr": "Clinical language processing",
+      "field": "Clinical AI · Health data",
+      "definition": "Algorithms that read the free text in medical records (reports, letters, notes) and extract structured, coded data that software, registries and research can use.",
+      "parts": [
+        {
+          "label": "Free text",
+          "role": "the raw material: operative reports, discharge letters, notes"
+        },
+        {
+          "label": "Extraction",
+          "role": "spotting diagnoses, procedures, drugs, lab values and their context (negated, family history…)"
+        },
+        {
+          "label": "Normalisation",
+          "role": "coding those concepts in standard terminologies (SNOMED CT, ICD-10, LOINC) so they are interoperable"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Reading",
+          "t": "The model segments the document and recognises clinical entities, telling a confirmed diagnosis apart from a ruled-out one or a family history."
+        },
+        {
+          "n": "2",
+          "h": "Coding",
+          "t": "Each entity is mapped to a standard terminology code (SNOMED CT, ICD-10, UMLS), a step few systems fully perform according to the reference systematic review."
+        },
+        {
+          "n": "3",
+          "h": "Output",
+          "t": "The structured data feeds the patient record, a registry, a data warehouse or a natural-language query, after human validation."
+        }
+      ],
+      "why": "Well over half of the information in patient records is free text, largely untapped for research, quality and coding: it is the seam that hospital data warehouses and the EHDS are after. Neural methods now beat rule-based systems, but full normalisation into terminologies remains rare: the edge lies in measured accuracy and human validation. For a VC, the use cases that pay (registries, coding, document integration into the patient record) are what separate the teams.",
+      "startups": [
+        {
+          "name": "Lifen",
+          "use": "Document AI trained on more than 75 million medical documents that identifies the patient and automatically files documents into French hospitals' patient records",
+          "place": "Paris, France"
+        },
+        {
+          "name": "MAGE-X",
+          "use": "Extracts and structures patient-record data to pre-fill cardiac surgery registries (Epicard pilot at Hôpital Saint-Joseph)",
+          "place": "Marseille, France"
+        },
+        {
+          "name": "Amorphous",
+          "use": "Data Engine turns free-text hospital records into structured data; $2.3M pre-seed co-led by Specialist VC and Calm/Storm Ventures",
+          "place": "Oxford, UK"
+        },
+        {
+          "name": "Averbis",
+          "use": "Health Discovery clinical text-mining platform for German and English, used to feed cancer registries and in a consortium of ten German university hospitals",
+          "place": "Freiburg, Germany"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Journal of Biomedical Informatics (PMC)",
+          "title": "Natural language processing systems for capturing and standardizing unstructured clinical information: A systematic review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6864736"
+        },
+        {
+          "publisher": "arXiv",
+          "title": "Neural Natural Language Processing for Unstructured Data in Electronic Health Records: a Review",
+          "url": "https://arxiv.org/abs/2107.02975"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Amorphous raises $2.3M to analyse hospital patient data using AI",
+          "url": "https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/"
+        },
+        {
+          "publisher": "mySIH",
+          "title": "L'Hôpital Saint-Joseph de Marseille et MAGE-X s'associent pour accélérer la recherche en chirurgie cardiaque grâce à l'IA",
+          "url": "https://www.mysih.fr/lhopital-saint-joseph-de-marseille-et-mage-x-sassocient-pour-accelerer-la-recherche-en-chirurgie-cardiaque-grace-a-lia/"
+        }
+      ],
+      "date": "2026-12-21",
+      "dateLong": "Dec 21, 2026"
+    },
+    {
+      "term": "Synthetic Lethality",
+      "full": "Synthetic Lethality",
+      "fr": "Synthetic lethality",
+      "field": "Precision oncology",
+      "definition": "The principle that losing two genes at once kills a cell while losing either one alone is tolerated: by blocking the partner of a gene already broken in the tumor, you kill cancer cells while sparing healthy ones.",
+      "parts": [
+        {
+          "label": "Tumor defect",
+          "role": "the Achilles' heel (BRCA, ATM, MTAP…)"
+        },
+        {
+          "label": "Partner gene",
+          "role": "the drug target (PARP, ATR, PRMT5, CTPS1…)"
+        },
+        {
+          "label": "Biomarker",
+          "role": "selecting patients who carry the defect"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Find the dependency",
+          "t": "Genetic screens identify gene pairs whose double loss is lethal, for example BRCA1/2 and PARP, or ATM and ATR."
+        },
+        {
+          "n": "2",
+          "h": "Block the partner",
+          "t": "An inhibitor shuts down the protein the tumor has become dependent on; healthy cells, which still have the intact gene, survive."
+        },
+        {
+          "n": "3",
+          "h": "Select the right patients",
+          "t": "A test confirms the defect is present, ideally on both copies of the gene: biallelic loss is what predicts strong responses."
+        }
+      ],
+      "why": "PARP inhibitors such as olaparib, active in BRCA tumors, validated the concept; the second wave targets ATR, WRN, PRMT5 in MTAP-deleted tumors, or CTPS1. For investors, the appeal is smaller, targeted trials thanks to the biomarker, with a companion diagnostic attached; the pitfalls are known: resistance through reversion mutations and modest benefit when the defect hits only one copy of the gene. Artios's Nasdaq IPO will show what the market pays for this second generation.",
+      "startups": [
+        {
+          "name": "Artios Pharma",
+          "use": "Oral ATR inhibitor (alnodesertib) in ATM-deficient tumors, colorectal Phase 3 planned for 2027; Nasdaq IPO filed on December 18, 2026",
+          "place": "Cambridge, UK"
+        },
+        {
+          "name": "Step Pharma",
+          "use": "CTPS1 inhibitor (dencatistat) for ovarian and endometrial cancers that have lost CTPS2; €2.5M EIC Accelerator grant in 2026",
+          "place": "France"
+        },
+        {
+          "name": "Tango Therapeutics",
+          "use": "Vopimetostat, an MTA-cooperative PRMT5 inhibitor, in MTAP-deleted cancers; registrational trial planned with daraxonrasib in pancreatic cancer",
+          "place": "Boston, USA"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cancer Discovery (PMC)",
+          "title": "Synthetic Lethality in Cancer Therapeutics: The Next Generation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8295179"
+        },
+        {
+          "publisher": "Science (PubMed)",
+          "title": "PARP inhibitors: Synthetic lethality in the clinic",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28302823/"
+        },
+        {
+          "publisher": "Renaissance Capital",
+          "title": "UK-based cancer biotech Artios Pharma files for a $100 million US IPO",
+          "url": "https://www.renaissancecapital.com/IPO-Center/News/123186/uk-based-cancer-biotech-artios-pharma-files-for-a-100-million-us-ipo"
+        },
+        {
+          "publisher": "Pulse 2.0",
+          "title": "Step Pharma Secures €2.5 Million EIC Grant To Advance Dencatistat In CTPS2 Null Gynaecological Cancers",
+          "url": "https://pulse2.com/step-pharma-secures-e2-5-million-eic-grant-to-advance-dencatistat-in-ctps2-null-gynaecological-cancers/amp/"
+        }
+      ],
+      "date": "2026-12-21",
+      "dateLong": "Dec 21, 2026"
+    },
+    {
+      "term": "LDCT",
+      "full": "Low-Dose Computed Tomography",
+      "fr": "Low-dose chest CT scan",
+      "field": "Imaging · Lung cancer screening",
+      "definition": "A chest CT scan performed without contrast and with a reduced X-ray dose, used to spot lung nodules in heavy smokers before any symptoms appear.",
+      "parts": [
+        {
+          "label": "Low-dose scanner",
+          "role": "acquisition, with no contrast agent"
+        },
+        {
+          "label": "Nodule analysis software",
+          "role": "detection and measurement (volume, texture)"
+        },
+        {
+          "label": "Follow-up pathway",
+          "role": "the decision: repeat scan, work-up or biopsy"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Selection",
+          "t": "Screening targets high-risk people: in France's IMPULSION programme, those aged 50 to 74, current smokers or ex-smokers who quit less than 15 years ago, who smoked at least 1 pack a day for 20 years (or 2 packs for 10 years)."
+        },
+        {
+          "n": "2",
+          "h": "Scan and read",
+          "t": "The non-contrast low-dose chest CT is read by a radiologist, increasingly helped by AI: Qure.ai's FDA-cleared qCT Lung detects nodules from 4 mm and measures their volume, texture, calcification and spiculation."
+        },
+        {
+          "n": "3",
+          "h": "Follow-up",
+          "t": "Two scans one year apart, then one every two years; a suspicious nodule triggers a work-up, with software such as Thirona's LungQ used to plan minimally invasive access to small peripheral nodules."
+        }
+      ],
+      "why": "France's HAS recommended a pilot programme in 2022, estimating about 5 lives saved per 1,000 people screened; IMPULSION now runs in 5 regions with scans fully covered by national health insurance. Mass screening sharply increases the volume of scans and nodules to triage, hence the appetite for AI reading, risk stratification and biopsy guidance, which is starting to be billable in the US (CPT codes 0721T and 0722T for qCT Lung).",
+      "startups": [
+        {
+          "name": "Optellum",
+          "use": "AI lung cancer diagnostics that identify, prioritise and manage high-risk nodules; over 250 clinical sites and 3 million cases analysed (June 2026)",
+          "place": "Oxford, UK"
+        },
+        {
+          "name": "Qure.ai",
+          "use": "qCT Lung, FDA-cleared on Nov 30, 2026 to detect and characterise lung nodules on chest CT",
+          "place": "India"
+        },
+        {
+          "name": "Thirona",
+          "use": "LungQ 5, CE-marked Class IIb, maps airways and nodules to plan minimally invasive procedures on small peripheral nodules",
+          "place": "Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Haute Autorité de santé",
+          "title": "Dépistage du cancer du poumon : la HAS recommande l’engagement d’un programme pilote",
+          "url": "https://www.has-sante.fr/jcms/p_3312901/fr/depistage-du-cancer-du-poumon-la-has-recommande-l-engagement-d-un-programme-pilote"
+        },
+        {
+          "publisher": "Service-Public.fr",
+          "title": "Un programme de dépistage précoce du cancer du poumon déployé dans certaines régions",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18960"
+        },
+        {
+          "publisher": "Diagnostic Imaging",
+          "title": "FDA Clears Chest CT AI Software for Lung Nodule and Coronary Artery Calcium Assessments",
+          "url": "https://www.diagnosticimaging.com/view/fda-chest-ct-ai-software-lung-nodule-coronary-artery-calcium-assessments"
+        },
+        {
+          "publisher": "AAP / Cision",
+          "title": "Optellum Celebrates Accelerating Impact in Lung Cancer Care; Now at Over 250 Sites and Growing",
+          "url": "https://www.aap.com.au/aapreleases/cision20260604ae76198/"
+        }
+      ],
+      "date": "2026-12-21",
+      "dateLong": "Dec 21, 2026"
+    },
     {
       "term": "Treg",
       "full": "Regulatory T cell",
