@@ -1,110 +1,246 @@
 {
-  "dateLong": "Dec 21, 2026",
+  "dateLong": "Dec 22, 2026",
   "ticker": [
-    { "company": "VOLTA MEDICAL", "amount": "US launch", "kind": "tech" },
-    { "company": "BPIFRANCE", "amount": "New head of innovation", "kind": "new" },
-    { "company": "LYNCEADX", "amount": "Spin-off", "kind": "new" },
-    { "company": "SAINT-JOSEPH", "amount": "World first", "kind": "tech" },
-    { "company": "THIRONA", "amount": "CE", "kind": "reg" },
-    { "company": "NYRA MEDICAL", "amount": "$77M", "kind": "lev" }
+    {
+      "company": "NEUROBELL",
+      "amount": "FDA",
+      "kind": "reg"
+    },
+    {
+      "company": "CHU TOULOUSE",
+      "amount": "266-pt trial",
+      "kind": "tech"
+    },
+    {
+      "company": "DISTALMOTION",
+      "amount": "Châteauroux trial",
+      "kind": "tech"
+    },
+    {
+      "company": "DELIVRONE",
+      "amount": "Hospital pilot",
+      "kind": "tech"
+    },
+    {
+      "company": "SURGITEC",
+      "amount": "Award",
+      "kind": "new"
+    },
+    {
+      "company": "BAUSCH + LOMB",
+      "amount": "FDA",
+      "kind": "reg"
+    }
   ],
   "lead": {
-    "kicker": "US launch · Electrophysiology",
-    "title": "Volta Medical launches Organization Index in the US, an AI score that measures cardiac rhythm organisation in real time during atrial fibrillation ablation",
-    "deck": "Announced on December 17, the French medtech's new tool, already available in Europe, is built into its Volta AF-Xplorer II platform (FDA-cleared in September 2025, launched in the US in November 2025): it quantifies, live, how organised the rhythm is and how that changes over the procedure, including during pulsed field ablation (PFA), where electrophysiologists used to read it \"by eye\", according to CEO Théophile Mohr Durdez. For this Series B-funded company, it is one more software layer sold into its US installed base just as PFA reshuffles ablation, a catheter market GlobalData puts at $9.6B in 2026.",
-    "company": "Volta Medical",
-    "stage": "Series B",
-    "sector": "Cardio",
-    "pillar": "innovation",
+    "kicker": "FDA clearance · Neurotech",
+    "title": "Ireland's NeuroBell wins FDA 510(k) clearance for Luna, its wireless brain monitor that uses AI to flag seizures in newborns",
+    "deck": "Reported on December 18, the clearance (K262480) covers a portable three-part system: an EEG amplifier, a neonatal seizure detection algorithm and a headcap for newborns, which alerts the care team to suspected seizures. Six months after raising about €4.8M in a round led by Elkstone, the University College Cork spin-out will expand its US sales team: a textbook case of a young European medtech moving from the lab to the US market on little capital.",
+    "company": "NeuroBell",
+    "stage": "Seed",
+    "sector": "Neurotech",
+    "pillar": "marche",
     "signalType": "regulatory_milestone",
-    "strength": 3,
-    "url": "https://www.medicaldevice-network.com/news/volta-medical-launches-rhythm-measurement-tool-for-af-ablation/"
+    "strength": 5,
+    "url": "https://www.massdevice.com/neurobell-earns-fda-clearance-for-ai-powered-neonatal-brain-monitoring-tech/"
   },
   "milestone": {
-    "company": "Thirona",
-    "milestone": "CE mark (Class IIb)",
-    "title": "Thirona wins Class IIb CE marking under the MDR for LungQ 5, its AI software that guides the management of small lung nodules",
-    "summary": "The Dutch AI lung imaging company has certified version 5 of LungQ under the MDR; the software maps peripheral airway anatomy and nodule position to help bronchoscopists and surgeons plan minimally invasive lung cancer procedures, and a clinical study found AI-proposed navigation pathways matched manually defined ones to within a centimetre.",
-    "why": "As low-dose CT screening expands, more small peripheral nodules are found and must be reached without major surgery: Thirona, which recently raised €7.5M (including a €2.5M EIC grant) and is rolling out in Spain, the Netherlands and France, is positioning itself as the software layer on top of existing navigation platforms.",
-    "place": "Netherlands",
-    "sector": "Imaging",
-    "signalType": "regulatory_milestone",
-    "url": "https://ioplus.nl/en/posts/thironas-lungq-5-receives-ce-marking-for-lung-cancer-treatment"
-  },
-  "deal": {
-    "company": "Nyra Medical",
-    "amount": "$77M",
-    "round": "Series B",
-    "thesis": "Co-led by Norwest and Arboretum Ventures, with Medtronic among existing investors, the round funds the ENHANCE early feasibility study (patients in the US and Brazil) of the Carlen system, which treats functional mitral regurgitation by clipping onto a single leaflet to lengthen and thicken it, instead of joining both leaflets like MitraClip or Pascal. Following first-in-human data on 15 patients published in June, it is a useful comparable for European structural heart players: a major strategic is keeping an option on an alternative mitral repair approach.",
-    "sector": "Cardio",
-    "url": "https://www.medtechdive.com/news/nyra-medical-raises-77m-to-develop-mitral-valve-repair-device/886278/"
+    "company": "CHU de Toulouse",
+    "milestone": "Randomised trial launch",
+    "title": "Toulouse University Hospital launches ANT-TIPS, a 266-patient national trial of earlier TIPS stent placement in cirrhosis",
+    "summary": "Coordinated by Dr Hélène Larrue and Prof. Christophe Bureau at Rangueil hospital, the trial will compare usual care with early placement of a TIPS, a stent linking two liver vessels to lower portal pressure, from the very first complication (digestive bleeding or significant ascites). Two groups of 133 patients will be followed for two years; first enrolments are expected in early 2027.",
+    "why": "Today, TIPS can be offered after several complications. If the trial, funded with €1.4M including €324,000 of industry co-funding, is positive, the device's indication would broaden markedly, in a disease affecting nearly 400,000 people in France.",
+    "place": "Toulouse",
+    "sector": "MedTech",
+    "signalType": "clinical_update",
+    "url": "https://www.medtechfrance.fr/actualites/cirrhose-essai-ant-tips-toulouse/"
   },
   "brefsEurope": [
-    { "company": "Bpifrance", "place": "Paris", "country": "FR", "sector": "Fund", "pillar": "marche",
-      "signalType": "leadership_hire", "strength": 3,
-      "title": "Raphaël Didier succeeds Paul-François Fournier as head of innovation at Bpifrance from January 1, 2027",
-      "summary": "Announced on December 18, the appointment ends fourteen years under Paul-François Fournier, in the role since the public bank was created in 2013 and architect of the 2019 Deeptech Plan; Raphaël Didier, a former Arthur D. Little consultant who created the Bpifrance Amorçage Industriel fund, is tasked with strengthening scale-up financing for start-ups. A change French medtechs will watch closely, as many rely on the public bank's grants and seed funds.",
-      "url": "https://www.frenchweb.fr/breaking-news/paul-francois-fournier-quitte-bpifrance-apres-quatorze-ans-a-la-tete-de-l-innovation/50c7ce80-3ebf-4b86-a2a7-77875c7f1d20" },
-    { "company": "LynceaDx", "place": "France", "country": "FR", "sector": "Diagnostics", "pillar": "naissances",
-      "signalType": "company_incorporation", "strength": 3,
-      "title": "Switzerland's Ninsun Biotech spins its diagnostics business out into LynceaDx, a new France-based company",
-      "summary": "LynceaDx will focus entirely on clinical diagnostics: predicting each cancer patient's resistance to treatment so clinicians can choose the right therapy from day one; Ninsun Biotech (BioArk, Monthey) keeps the resistance-busting therapeutics and has just secured Innosuisse support for work on cancer stem cells.",
-      "url": "https://bioalps.org/ninsun-biotech-innosuisse-support-spins-off-diagnostics-lynceadx/" },
-    { "company": "Cornerstone Robotics", "place": "Marseille", "country": "FR", "sector": "Surgical robotics", "pillar": "innovation",
-      "signalType": "clinical_update", "strength": 2,
-      "title": "Hôpital Saint Joseph in Marseille performs a world first in thoracic surgery with Cornerstone Robotics' Sentire robot",
-      "summary": "On December 1, Dr Ilies Bouabdallah, head of thoracic surgery, operated on a lung cancer patient with this four-arm, 3D-vision robot from Hong Kong-based Cornerstone Robotics, certified in Europe in May for four specialties; it was also the robot's first surgical use in France. A new da Vinci challenger is entering French operating rooms.",
-      "url": "https://madeinmarseille.net/?p=216704" },
-    { "company": "MMI", "place": "Pisa", "country": "IT", "sector": "Surgical robotics", "pillar": "marche",
-      "signalType": "reimbursement", "strength": 5,
-      "title": "MMI secures new CPT codes for lymphatic surgery, which its Symani microsurgery robot can perform",
-      "summary": "From January 1, 2027, lymphovenous anastomosis (LVA) moves to a Category I CPT code, with RVUs for surgeon payment and Medicare hospital outpatient reimbursement up 14.5%, while lymph node-to-vein anastomosis (LNVA) gets a Category III code; the codes cover both manual and robot-assisted procedures. A US adoption lever for the medtech founded near Pisa.",
-      "url": "https://www.biospace.com/press-releases/mmi-announces-major-reimbursement-milestones-supporting-broader-adoption-of-robotic-assisted-lymphatic-surgery" },
-    { "company": "Qtas", "place": "Munich", "country": "DE", "sector": "Diagnostics", "pillar": "innovation",
-      "signalType": "clinical_update", "strength": 2,
-      "title": "TU Munich spin-out Qtas brings its first quantum-sensing prototypes for circulating tumour cells into the clinic",
-      "summary": "Winner of the 2026 SZ Gipfelstürmer award (Health & BioTech), the start-up shrinks MRI into a benchtop device with diamond quantum sensors that finds rare cells in blood or cerebrospinal fluid and recovers them intact for single-cell analysis; two clinical validation studies are scheduled for 2027.",
-      "url": "https://www.prnewswire.com/news-releases/qtas-named-sz-gipfelsturmer-2026-for-most-innovative-health--biotech-startup-302971058.html" },
-    { "company": "Clinical Laserthermia Systems", "place": "Lund", "country": "SE", "sector": "Neurotech", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 3,
-      "title": "CLS broadens its CE marking application for the ClearPoint Prism brain laser therapy system and now targets H1 2027",
-      "summary": "The Swedish company will submit additional data to its notified body to cover all three established brain LITT indications (tumours, radiation necrosis, drug-resistant epilepsy) and qualify an interface with Philips MR scanners; clearance, previously expected in H2 2026, slips to H1 2027 with no change to its financial outlook.",
-      "url": "https://news.cision.com/cls/r/cls-strengthens-and-broadens-its-application-for-ce-marking-of-clearpoint-prism--neuro-laser-therapy,c4437853" }
+    {
+      "company": "Distalmotion",
+      "place": "Châteauroux",
+      "country": "FR",
+      "sector": "Surgical robotics",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Châteauroux hospital joins the European study of the Dexter surgical robot in right-colon surgery",
+      "summary": "The only French site listed in the registry, CH Châteauroux - Le Blanc is recruiting alongside five Swiss and German hospitals in this 33-patient observational study sponsored by Switzerland's Distalmotion; it measures robot-related conversions and severe complications at 30 days, with completion due in March 2027. More data for a da Vinci rival that is also reaching mid-sized hospitals.",
+      "url": "https://clinicaltrials.gov/study/NCT07123051"
+    },
+    {
+      "company": "Delivrone",
+      "place": "Rouen",
+      "country": "FR",
+      "sector": "MedTech",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Delivrone tests a drone link between two Rouen University Hospital sites",
+      "summary": "Five night flights in September linked the Saint-Julien and Charles-Nicolle hospitals, 4.5 km in under ten minutes, as part of the AIRMED project led by the hospital and Normandie AeroEspace and backed by France 2030. Next step: a one-year trial with a drone made available to the hospital, which could replace up to eight daily road round trips for biological samples.",
+      "url": "https://www.lejournaldesentreprises.com/transport-logistique/delivrone-teste-une-liaison-par-drone-entre-deux-hopitaux-de-seine-maritime/"
+    },
+    {
+      "company": "Surgitec Robotics",
+      "place": "Amiens",
+      "country": "FR",
+      "sector": "Surgical robotics",
+      "pillar": "naissances",
+      "signalType": "grant_award",
+      "strength": 2,
+      "title": "Surgitec Robotics named among Hauts-de-France's 2026 innovative companies for its multi-specialty SurgOne robot",
+      "summary": "The young Amiens company is developing a single platform for orthopaedics, neurosurgery, ENT and maxillofacial surgery, where robots are often dedicated to one specialty; it is testing it with Amiens University Hospital and the University of Picardie Jules Verne. A very early signal to track ahead of a first round.",
+      "url": "https://www.hautsdefrance-id.fr/actualites/surgitec-robotics-palmares/"
+    },
+    {
+      "company": "Generative Bionics",
+      "place": "Genoa",
+      "country": "IT",
+      "sector": "Robotics",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Generative Bionics signs with two Genoa hospitals to test its humanoid robots, starting with internal logistics",
+      "summary": "The Istituto Italiano di Tecnologia spin-off has signed a memorandum of understanding with the Gaslini children's hospital and a scientific collaboration with Policlinico San Martino: moving medicines and samples, cleaning, then post-stroke rehabilitation research. Patient-facing uses will only be assessed later, once authorised.",
+      "url": "https://www.tecnelab.it/news/attualita/umanoidi-in-ospedale-generative-bionics-firma-con-gaslini-e-san-martino"
+    },
+    {
+      "company": "vVARDIS",
+      "place": "Switzerland",
+      "country": "CH",
+      "sector": "Dental",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "vVARDIS passes 30,000 US dental offices buying Curodont, its drill-free treatment for early cavities",
+      "summary": "That is up from 20,000 in June; more than 5 million teeth have been treated in the US, versus 3.5 million five months ago. Listed on the NYSE since November 13 at $18 a share, the Swiss company was trading at around $17.50: a comparable for European medtechs driven by the US market.",
+      "url": "https://www.startupticker.ch/en/news/vvardis-reports-strong-growth-for-the-second-half-of-2026"
+    },
+    {
+      "company": "Anorit Medical",
+      "place": "Copenhagen",
+      "country": "DK",
+      "stage": "Pre-seed",
+      "sector": "MedTech",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 2,
+      "title": "Denmark's Anorit Medical raises DKK 1.2M from four angel investors for its cardiac-arrest ventilation aid",
+      "summary": "The roughly €161,000 from Marie-Louise Bjerg, Gitte Stausholm, Dorte Iben Toftegaard and Gudrid Mohr Bisgaard will fund refinement of the device, designed for bystanders of out-of-hospital cardiac arrest, then bench and preclinical testing ahead of a future CE mark.",
+      "url": "https://arcticstartup.com/anorit-medical-raises-e161k/"
+    }
   ],
   "brefsIntl": [
-    { "company": "Cleveland Diagnostics", "place": "Cleveland", "sector": "Diagnostics", "pillar": "marche",
-      "signalType": "regulatory_milestone", "strength": 4,
-      "title": "Cleveland Diagnostics wins IVDR CE marking for its IsoPSA blood test for clinically significant prostate cancer",
-      "summary": "Already FDA-approved (PMA, November 2025), the test detects cancer-specific structural changes in PSA rather than its concentration; the company plans a phased rollout in selected European markets, a new entrant among pre-biopsy triage tests.",
-      "url": "https://www.medicaldevice-network.com/news/cleveland-ivdr-ce-mark-isopsa-cancer-test/" }
+    {
+      "company": "Bausch + Lomb",
+      "place": "Canada / United States",
+      "sector": "Ophthalmology",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 5,
+      "title": "Bausch + Lomb wins FDA 510(k) clearance for ELIOS, an excimer laser that treats glaucoma without an implant during cataract surgery",
+      "summary": "Already CE marked in Europe and acquired with Elios Vision in 2024, the system will launch in the US from the first quarter of 2027. In the pivotal trial, more than 75% of patients achieved at least a 20% drop in eye pressure without drops at 12 and 24 months.",
+      "url": "https://eyewire.news/news/bausch-lomb-receives-fda-clearance-for-elios-system-for-implant-free-glaucoma-intervention"
+    },
+    {
+      "company": "Samsara Vision",
+      "place": "United States",
+      "sector": "Ophthalmology",
+      "pillar": "innovation",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "FDA clears the US trial of Samsara Vision's SING IMT intraocular telescope in AMD patients who have already had cataract surgery",
+      "summary": "The IDE opens a parallel study to PERSPECTIVE, run in Europe at 12 centres in Germany, Italy and France and now nearing completion. The implant, already placed in more than 560 people in 19 countries, is only approved in CE territories for patients without prior cataract surgery.",
+      "url": "https://www.medicaldevice-network.com/news/samsara-vision-fda-sing-imt-study/"
+    },
+    {
+      "company": "Envoy Medical",
+      "place": "White Bear Lake",
+      "sector": "Hearing",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 3,
+      "title": "Envoy Medical enters the final phase of the pivotal trial of Acclaim, its fully implanted cochlear implant",
+      "summary": "The last cohort of the 56 participants is starting its 12-month visits, on which the primary endpoints are based; the company is aiming for a complete PMA filing a few months after early Q2 2027. Its rival, Austria's MED-EL, has been selling TICI UNICO in Europe since September.",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/envoy-pivotal-phase-fda-trial/"
+    }
   ],
   "word": {
-    "term": "LDCT",
-    "full": "Low-Dose Computed Tomography",
-    "fr": "Low-dose chest CT scan",
-    "field": "Imaging · Lung cancer screening",
-    "definition": "A chest CT scan performed without contrast and with a reduced X-ray dose, used to spot lung nodules in heavy smokers before any symptoms appear.",
+    "term": "TICI",
+    "full": "Totally Implantable Cochlear Implant",
+    "fr": "Totally implantable cochlear implant",
+    "field": "Hearing · Active implants",
+    "definition": "An implant that restores access to sound by directly stimulating the auditory nerve, with every part, including microphone and battery, placed under the skin: nothing is visible behind the ear.",
     "parts": [
-      { "label": "Low-dose scanner", "role": "acquisition, with no contrast agent" },
-      { "label": "Nodule analysis software", "role": "detection and measurement (volume, texture)" },
-      { "label": "Follow-up pathway", "role": "the decision: repeat scan, work-up or biopsy" }
+      {
+        "label": "Implanted sound sensor",
+        "role": "the ear: a microphone under the skin or a sensor in the middle ear"
+      },
+      {
+        "label": "Rechargeable battery",
+        "role": "the power supply, recharged through the skin"
+      },
+      {
+        "label": "Electrode array",
+        "role": "the contact with the auditory nerve, inside the cochlea"
+      }
     ],
     "how": [
-      { "n": "1", "h": "Selection", "t": "Screening targets high-risk people: in France's IMPULSION programme, those aged 50 to 74, current smokers or ex-smokers who quit less than 15 years ago, who smoked at least 1 pack a day for 20 years (or 2 packs for 10 years)." },
-      { "n": "2", "h": "Scan and read", "t": "The non-contrast low-dose chest CT is read by a radiologist, increasingly helped by AI: Qure.ai's FDA-cleared qCT Lung detects nodules from 4 mm and measures their volume, texture, calcification and spiculation." },
-      { "n": "3", "h": "Follow-up", "t": "Two scans one year apart, then one every two years; a suspicious nodule triggers a work-up, with software such as Thirona's LungQ used to plan minimally invasive access to small peripheral nodules." }
+      {
+        "n": "1",
+        "h": "Placement",
+        "t": "Under general anaesthesia, the ENT surgeon places the housing under the skin behind the ear and inserts the electrode array into the cochlea, with a robot's help in France's first case in Tours on December 4."
+      },
+      {
+        "n": "2",
+        "h": "Capture",
+        "t": "Sound is captured through the skin by an implanted microphone (MED-EL's TICI UNICO) or by a sensor in the middle ear (Envoy Medical's Acclaim), then converted into electrical signals."
+      },
+      {
+        "n": "3",
+        "h": "Stimulation",
+        "t": "The electrodes stimulate the auditory nerve, day and night and in the shower; device tuning and speech therapy then follow."
+      }
     ],
-    "why": "France's HAS recommended a pilot programme in 2022, estimating about 5 lives saved per 1,000 people screened; IMPULSION now runs in 5 regions with scans fully covered by national health insurance. Mass screening sharply increases the volume of scans and nodules to triage, hence the appetite for AI reading, risk stratification and biopsy guidance, which is starting to be billable in the US (CPT codes 0721T and 0722T for qCT Lung).",
+    "why": "The technology has just moved from trials to market: MED-EL launched the CE-marked TICI UNICO in late September 2026, and France's first implantations took place on December 4 at Tours University Hospital and the Rothschild Foundation Hospital, funded by donors in Tours. For an investor, two questions remain open: reimbursement and the US response, with Envoy Medical's PMA filing expected in 2027.",
     "startups": [
-      { "name": "Optellum", "use": "AI lung cancer diagnostics that identify, prioritise and manage high-risk nodules; over 250 clinical sites and 3 million cases analysed (June 2026)", "place": "Oxford, UK" },
-      { "name": "Qure.ai", "use": "qCT Lung, FDA-cleared on Nov 30, 2026 to detect and characterise lung nodules on chest CT", "place": "India" },
-      { "name": "Thirona", "use": "LungQ 5, CE-marked Class IIb, maps airways and nodules to plan minimally invasive procedures on small peripheral nodules", "place": "Netherlands" }
+      {
+        "name": "Envoy Medical",
+        "use": "Fully implanted Acclaim device, with a middle-ear sensor instead of a microphone; 56-patient pivotal trial in its final phase",
+        "place": "Minnesota, United States"
+      },
+      {
+        "name": "OptoGenTech",
+        "use": "Working on the next generation: an optical cochlear implant that stimulates the auditory nerve with light, EIC-funded (OptoWavePro project, €2.5M for the consortium)",
+        "place": "Göttingen, Germany"
+      },
+      {
+        "name": "iotaMotion",
+        "use": "Complementary technology: FDA-cleared iotaSOFT controls the insertion speed of the electrode array; more than 1,000 procedures reported by September 2025",
+        "place": "United States"
+      }
     ],
     "sources": [
-      { "publisher": "Haute Autorité de santé", "title": "Dépistage du cancer du poumon : la HAS recommande l’engagement d’un programme pilote", "url": "https://www.has-sante.fr/jcms/p_3312901/fr/depistage-du-cancer-du-poumon-la-has-recommande-l-engagement-d-un-programme-pilote" },
-      { "publisher": "Service-Public.fr", "title": "Un programme de dépistage précoce du cancer du poumon déployé dans certaines régions", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18960" },
-      { "publisher": "Diagnostic Imaging", "title": "FDA Clears Chest CT AI Software for Lung Nodule and Coronary Artery Calcium Assessments", "url": "https://www.diagnosticimaging.com/view/fda-chest-ct-ai-software-lung-nodule-coronary-artery-calcium-assessments" },
-      { "publisher": "AAP / Cision", "title": "Optellum Celebrates Accelerating Impact in Lung Cancer Care; Now at Over 250 Sites and Growing", "url": "https://www.aap.com.au/aapreleases/cision20260604ae76198/" }
+      {
+        "publisher": "CHU Média",
+        "title": "Un implant cochléaire totalement invisible posé pour la première fois en France",
+        "url": "https://www.chu-media.info/article/un-implant-cochleaire-totalement-invisible-pose-pour-la-premiere-fois-en-france/"
+      },
+      {
+        "publisher": "Hearing Health & Technology Matters",
+        "title": "MED-EL Launches TICI UNICO, a Fully Implanted Cochlear Implant With No External Components",
+        "url": "https://hearinghealthmatters.org/hearing-technologies/2026/med-el-launches-tici-unico-fully-implanted-ci/"
+      },
+      {
+        "publisher": "Hearing Health & Technology Matters",
+        "title": "Envoy Medical Enters Final Phase of Pivotal Trial for Fully Implanted Acclaim Cochlear Implant",
+        "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/envoy-pivotal-phase-fda-trial/"
+      },
+      {
+        "publisher": "idw",
+        "title": "European Innovation Council funds development of the optical cochlear implant with 2.5 million euros",
+        "url": "https://idw-online.de/en/news833763"
+      }
     ]
   }
 }
