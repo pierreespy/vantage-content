@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-22",
   "words": [
     {
+      "term": "pMHC",
+      "full": "Peptide–MHC Complex",
+      "fr": "Peptide–MHC complex (peptide–HLA)",
+      "field": "Immuno-oncology · Targets",
+      "definition": "The \"shop window\" on a cell's surface: an HLA molecule displays a small fragment of an internal protein, making it possible to hit targets hidden inside a cancer cell.",
+      "parts": [
+        {
+          "label": "Peptide",
+          "role": "the tumour protein fragment"
+        },
+        {
+          "label": "HLA (MHC) molecule",
+          "role": "the display stand, which differs between people"
+        },
+        {
+          "label": "Recruited T cell",
+          "role": "the executioner, brought in by the bispecific"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Presentation",
+          "t": "The tumour cell cuts up its internal proteins and displays fragments on its HLA molecules, for example MAGE-A4 on HLA-A*02:01."
+        },
+        {
+          "n": "2",
+          "h": "Recognition",
+          "t": "An engineered T-cell receptor (Immunocore's approach) or an antibody domain (CDR-Life's approach) recognises that exact peptide-HLA pair."
+        },
+        {
+          "n": "3",
+          "h": "Attack",
+          "t": "The other arm binds CD3 on T cells and brings them into contact with the tumour so they can destroy it."
+        }
+      ],
+      "why": "Targeting pMHC opens up the inside of the cell, out of reach for conventional antibodies, but each product only works in people with the right HLA type: according to Arcuria, most treatments in development target a single variant found in about one fifth of the world's population. That is both the market limit to check and the open space for new entrants, in a field where Enara Bio has just raised $117M.",
+      "startups": [
+        {
+          "name": "CDR-Life",
+          "use": "CDR404, an antibody-based bispecific targeting the MAGE-A4 peptide on HLA-A*02:01, in Phase 1 in solid tumours",
+          "place": "Zurich, Switzerland"
+        },
+        {
+          "name": "Enara Bio",
+          "use": "ENA101, a bispecific targeting the DARKFOX peptide on HLA-A*03:01; Phase 1 planned for early 2027 after a $117M Series C",
+          "place": "Oxford, United Kingdom"
+        },
+        {
+          "name": "Arcuria",
+          "use": "PanTELL platform: finds molecules against neglected HLA targets, with early safety checks; company being formed",
+          "place": "Lausanne, Switzerland"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BioSpace",
+          "title": "CDR-Life Presents Early Clinical Data Demonstrating Pharmacodynamic Activity of CDR404, a Novel Antibody-Derived T Cell Engager Targeting MAGE-A4+ Solid Tumors",
+          "url": "https://www.biospace.com/press-releases/cdr-life-presents-early-clinical-data-demonstrating-pharmacodynamic-activity-of-cdr404-a-novel-antibody-derived-t-cell-engager-targeting-mage-a4-solid-tumors"
+        },
+        {
+          "publisher": "Labiotech.eu",
+          "title": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
+          "url": "https://www.labiotech.eu/trends-news/esmo-io-2026-readouts-innovations/"
+        },
+        {
+          "publisher": "Startupticker.ch",
+          "title": "FIT supports three startup projects from UNIL, EPFL and HEIG-VD",
+          "url": "https://www.startupticker.ch/en/news/fit-supports-three-projects-from-unil-epfl-and-heig-vd"
+        },
+        {
+          "publisher": "BioPharma Dive",
+          "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+          "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/"
+        }
+      ],
+      "date": "2026-12-22",
+      "dateLong": "Dec 22, 2026"
+    },
+    {
       "term": "TICI",
       "full": "Totally Implantable Cochlear Implant",
       "fr": "Totally implantable cochlear implant",

@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-22",
   "words": [
     {
+      "term": "pMHC",
+      "full": "Peptide–MHC Complex",
+      "fr": "Complexe peptide-CMH (peptide-HLA)",
+      "field": "Immuno-oncologie · Cibles",
+      "definition": "La « vitrine » à la surface d'une cellule : une molécule HLA y présente un petit fragment d'une protéine interne, ce qui permet de viser des cibles cachées à l'intérieur d'une cellule cancéreuse.",
+      "parts": [
+        {
+          "label": "Peptide",
+          "role": "le fragment de protéine tumorale"
+        },
+        {
+          "label": "Molécule HLA (CMH)",
+          "role": "le présentoir, différent selon les personnes"
+        },
+        {
+          "label": "Lymphocyte T recruté",
+          "role": "l'exécuteur, amené par le bispécifique"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Présentation",
+          "t": "La cellule tumorale découpe ses protéines internes et en expose des fragments sur ses molécules HLA, par exemple MAGE-A4 sur HLA-A*02:01."
+        },
+        {
+          "n": "2",
+          "h": "Reconnaissance",
+          "t": "Un récepteur de lymphocyte T modifié (approche d'Immunocore) ou un domaine d'anticorps (approche de CDR-Life) reconnaît ce couple précis peptide-HLA."
+        },
+        {
+          "n": "3",
+          "h": "Attaque",
+          "t": "L'autre bras se fixe sur CD3, à la surface des lymphocytes T, et les amène au contact de la tumeur pour qu'ils la détruisent."
+        }
+      ],
+      "why": "Viser le pMHC ouvre l'intérieur de la cellule, inaccessible aux anticorps classiques, mais chaque produit ne marche que chez les porteurs du bon HLA : selon Arcuria, la plupart des traitements en développement visent un seul variant, présent chez environ un cinquième de la population mondiale. C'est à la fois la limite de marché à vérifier et l'espace libre pour les nouveaux entrants, dans un domaine où Enara Bio vient de lever 117 M$.",
+      "startups": [
+        {
+          "name": "CDR-Life",
+          "use": "CDR404, bispécifique à base d'anticorps visant le peptide MAGE-A4 sur HLA-A*02:01, en Phase 1 dans les tumeurs solides",
+          "place": "Zurich, Suisse"
+        },
+        {
+          "name": "Enara Bio",
+          "use": "ENA101, bispécifique visant le peptide DARKFOX sur HLA-A*03:01 ; Phase 1 prévue début 2027 après une Series C de 117 M$",
+          "place": "Oxford, Royaume-Uni"
+        },
+        {
+          "name": "Arcuria",
+          "use": "Plateforme PanTELL : recherche de molécules contre des cibles HLA délaissées, avec contrôle précoce de la sécurité ; société en cours de création",
+          "place": "Lausanne, Suisse"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BioSpace",
+          "title": "CDR-Life Presents Early Clinical Data Demonstrating Pharmacodynamic Activity of CDR404, a Novel Antibody-Derived T Cell Engager Targeting MAGE-A4+ Solid Tumors",
+          "url": "https://www.biospace.com/press-releases/cdr-life-presents-early-clinical-data-demonstrating-pharmacodynamic-activity-of-cdr404-a-novel-antibody-derived-t-cell-engager-targeting-mage-a4-solid-tumors"
+        },
+        {
+          "publisher": "Labiotech.eu",
+          "title": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
+          "url": "https://www.labiotech.eu/trends-news/esmo-io-2026-readouts-innovations/"
+        },
+        {
+          "publisher": "Startupticker.ch",
+          "title": "FIT supports three startup projects from UNIL, EPFL and HEIG-VD",
+          "url": "https://www.startupticker.ch/en/news/fit-supports-three-projects-from-unil-epfl-and-heig-vd"
+        },
+        {
+          "publisher": "BioPharma Dive",
+          "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+          "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/"
+        }
+      ],
+      "date": "2026-12-22",
+      "dateLong": "22 déc. 2026"
+    },
+    {
       "term": "TICI",
       "full": "Totally Implantable Cochlear Implant",
       "fr": "Implant cochléaire totalement implantable",
