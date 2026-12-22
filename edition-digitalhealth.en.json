@@ -1,105 +1,219 @@
 {
-  "dateLong": "Dec 21, 2026",
+  "dateLong": "Dec 22, 2026",
   "ticker": [
-    { "company": "MAGE-X", "amount": "Saint-Joseph pilot", "kind": "tech" },
-    { "company": "DEDALUS FRANCE", "amount": "Buys Smart RIS", "kind": "mna" },
-    { "company": "CORILUS", "amount": "Buys DOCTENA", "kind": "mna" },
-    { "company": "UKSH", "amount": "Gemini pilot", "kind": "tech" },
-    { "company": "SANTÉ QUÉBEC", "amount": "AI on 8-1-1", "kind": "tech" },
-    { "company": "BEAN", "amount": "$15M", "kind": "lev" }
+    {
+      "company": "CONSEIL D'ÉTAT",
+      "amount": "HDS",
+      "kind": "reg"
+    },
+    {
+      "company": "PARALLEL",
+      "amount": "CHU Tours",
+      "kind": "tech"
+    },
+    {
+      "company": "BEEMO",
+      "amount": "HDS v2",
+      "kind": "reg"
+    },
+    {
+      "company": "RESAH",
+      "amount": "Nantes AI test",
+      "kind": "tech"
+    },
+    {
+      "company": "CLEAN SLATE",
+      "amount": "£4.8M",
+      "kind": "lev"
+    },
+    {
+      "company": "PARTEX.AI",
+      "amount": "Buys Altibbi",
+      "kind": "mna"
+    }
   ],
   "lead": {
-    "kicker": "Hospital pilot · Clinical AI",
-    "title": "Marseille's MAGE-X hands Hôpital Saint-Joseph's cardiac surgery registries over to AI",
-    "deck": "Founded by surgeons and engineers, MAGE-X pre-fills registry fields from operative reports, anaesthesia sheets and lab results, with every data point validated by the medical team; the pilot starts in December on 20 coronary and valve surgery files feeding France's national Epicard registry, targeting at least 95% accuracy before a wider rollout in 2027 and a possible extension to the France TAVI registry. Manual entry takes 30 to 45 minutes per file, up to 150 hours for 200 patients: structuring free text is the bottleneck behind clinical research and outcome benchmarking, and a young company getting in through hospital registries is worth tracking ahead of its first round.",
-    "company": "MAGE-X",
-    "sector": "Clinical AI",
-    "pillar": "innovation",
-    "signalType": "early_partnership",
-    "strength": 2,
-    "url": "https://www.mysih.fr/lhopital-saint-joseph-de-marseille-et-mage-x-sassocient-pour-accelerer-la-recherche-en-chirurgie-cardiaque-grace-a-lia/"
+    "kicker": "Regulatory · Health data",
+    "title": "France's Conseil d'État strikes down the HDS certification exemption enjoyed by public hospital groups",
+    "deck": "Acting on a challenge by the private hospitals federation, on December 15 it annulled (no. 498542) the section of the national digital health agency's FAQ that conditionally exempted public hospital groups (GHTs) from \"health data host\" (HDS) certification: the law provides for no exception, and the pages must be corrected within a month. Lead hospitals hosting their neighbours' records will have to choose between getting certified and using a certified host, a possible tailwind for the latter, although the ruling's exact scope is still debated.",
+    "company": "Conseil d'État",
+    "sector": "Regulatory",
+    "pillar": "marche",
+    "signalType": "regulatory_milestone",
+    "strength": 4,
+    "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-15/498542"
   },
   "milestone": {
-    "company": "UKSH",
-    "milestone": "Generative AI pilot",
-    "title": "Schleswig-Holstein University Hospital opens a Gemini-based generative AI assistant on a sovereign cloud to its 2,000-plus physicians",
-    "summary": "Built by IT subsidiary UKSH ITSG with clinical departments, the assistant drafts discharge letters from notes and results, condenses lengthy histories (multiple sclerosis, Parkinson's) and looks up dose adjustments for impaired kidney function; several hundred doctors in Kiel and Lübeck already use it. It runs on the T-Systems Sovereign Cloud powered by Google Cloud, with no connection to the hospital information system, EU-only data processing and no model training.",
-    "why": "The six-month pilot, launched in October 2026 and initially funded by Google, must quantify time savings before moving into routine use: it is the 'hyperscaler plus sovereign cloud' model squaring up to Europe's specialist scribes and assistants, and UKSH positions it outside medical-device rules because the tool only makes non-binding suggestions.",
-    "place": "Kiel / Lübeck",
+    "company": "Parallel",
+    "milestone": "University hospital deployment",
+    "title": "Tours University Hospital uses Parallel's generative AI to better code and bill its hospital stays",
+    "summary": "The French start-up's agents read clinical reports and suggest codes that the medical information team accepts or rejects. In Tours, comparison with the university hospital average had revealed a €10M gap in billed activity, according to hospital management.",
+    "why": "Coding determines 80% of a hospital's funding, Parallel notes: return on investment is measured in euros, not just time saved. With around a hundred client hospitals and $20M raised in March from Index Ventures, the company illustrates the administrative AI that hospitals find easiest to buy.",
+    "place": "Tours",
+    "stage": "Series A",
     "sector": "Clinical AI",
     "signalType": "early_partnership",
-    "url": "https://www.kma-online.de/aktuelles/it-digital-health/detail/uksh-und-google-cloud-ki-assistent-fuer-aerzte-im-test-56727"
+    "url": "https://www.ticsante.com/story?ID=8583"
   },
   "deal": {
-    "company": "Doctena",
-    "amount": "Undisclosed",
-    "round": "M&A (acquired by Corilus)",
-    "thesis": "Belgian practice-software group Corilus, controlled by Rivean Capital and PSG Equity, is buying 100% of Luxembourg booking platform Doctena (founded 2013, 10,000-plus active practices, about 1.5 million appointments a month across six countries, roughly €8M in revenue), with all shareholders exiting in cash. Eleven months after merging with France's Sofia Développement, Corilus's buy-and-build adds a patient-facing layer to its practice software and opens Germany, Austria, Switzerland and the Netherlands: online booking is being folded into practice-management suites, in the face of Doctolib.",
-    "sector": "Digital Health",
-    "url": "https://en.paperjam.lu/article/belgian-firm-corilus-acquires-100-per-cent-of-luxembourg-based-doctena"
+    "company": "Clean Slate Clinic",
+    "amount": "£4.8M",
+    "round": "Series A",
+    "thesis": "Giant Leap, Rubio Impact Ventures and No Brand Holdings lead the round for this online clinic for alcohol withdrawal at home, born in Australia and active in the UK. The structure is what matters: in parallel, Innovate UK is providing £2.03M to follow 500 people referred through the NHS, with a health-economic arm. Public money pays for the evidence, private money for the service, and the first is the key to contracts for the second.",
+    "sector": "Mental health",
+    "url": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/"
   },
   "brefsEurope": [
-    { "company": "Dedalus Healthcare France", "place": "Paris", "country": "FR", "sector": "Hospital software", "pillar": "financement",
-      "signalType": "acquisition", "strength": 5,
-      "title": "Dedalus Healthcare France buys Smart RIS, IMSoftware's imaging-centre management software",
-      "summary": "Announced on 17 December for an undisclosed sum, the deal covers a radiology information system deployed at around forty sites in mainland France and overseas territories, managing the pathway from booking to secure delivery of reports. It will join Dedalus's DeepUnity suite, extending its hospital offer into private imaging.",
-      "url": "https://dsih.fr/articles/6514/dedalus-healthcare-france-dedalus-poursuit-ses-investissements-en-imagerie-avec-lacquisition-du-ris-developpe-par-imsoftware" },
-    { "company": "Simprints", "place": "Cambridge", "country": "GB", "sector": "Digital Health", "pillar": "naissances",
-      "signalType": "grant_award", "strength": 3,
-      "title": "OpenAI Foundation grants Simprints $18.6M over three years to identify young children with offline computer vision",
-      "summary": "The UK tech nonprofit will build a dataset of 25,000 under-fives in Ghana, Ethiopia, South Sudan and Bangladesh so that a low-cost smartphone can recognise a child, retrieve their care history and flag early signs of malnutrition, with parental consent and ethics approval in each country.",
-      "url": "https://dealroom.co/news/182881-simprints-wins-18-6m-openai-grant-for-offline-child-health-scans/" },
-    { "company": "Harris Health Alliance", "place": "Medway", "country": "GB", "sector": "Hospital software", "pillar": "marche",
-      "signalType": "early_partnership", "strength": 2,
-      "title": "Medway NHS Foundation Trust moves its maternity service onto Harris Health Alliance's K2 digital record",
-      "summary": "The second trust in the Kent and Medway multi-trust programme to go live on a single K2 instance (after Dartford and Gravesham in April), Medway is deploying K2 Athena and K2 INFANT-Guardian for one record from antenatal to postnatal care, with bedside documentation during labour, ending almost 18 years of hybrid paper-digital working; more than 300 staff were trained.",
-      "url": "https://htworld.co.uk/news/digital-health/medway-nhs-foundation-trust-goes-live-with-harris-health-alliances-k2-digital-maternity-software-sb26/" }
+    {
+      "company": "Beemo Technologie",
+      "place": "Pérols",
+      "country": "FR",
+      "sector": "Health data",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "Beemo obtains HDS V2 certification, opening its off-site backup to hospitals and clinics",
+      "summary": "Since May 16, 2026, only V2 certificates remain valid for hosting health data on behalf of others. The company, based near Montpellier and claiming nearly 12,000 client organisations, stores copies in Marseille and Lyon and commits to full restoration within 72 hours: a well-timed offer in the wake of the Conseil d'État ruling.",
+      "url": "https://itsocial.fr/cloud-infrastructure-it/cloud-infrastructure-it-actualites/la-certification-hds-v2-ouvre-au-francais-beemo-le-marche-de-la-sauvegarde-des-hopitaux-et-des-cliniques/"
+    },
+    {
+      "company": "Resah",
+      "place": "Nantes",
+      "country": "FR",
+      "sector": "Hospital software",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Buying AI for hospitals: Resah and Nantes University Hospital test real-world evaluation, starting with interpreting for non-French speakers",
+      "summary": "The purchasing body wants suppliers to prove their solution's value in the field, not just on paper, at the tender stage. A method to watch closely for any start-up selling AI to public hospitals.",
+      "url": "https://www.ticsante.com/story?ID=8582"
+    },
+    {
+      "company": "Assurance maladie",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "reimbursement",
+      "strength": 3,
+      "title": "Teleconsultation: €197.2M reimbursed to private-practice doctors from January to October 2026, up 20.9%",
+      "summary": "According to figures updated on December 18, specialists are growing fastest (€88.5M, +26.5%), ahead of GPs (€108.7M, +16.6%), while standard consultations slipped 0.3% to €6.70B. The line is still marginal, but growing far faster.",
+      "url": "https://www.santematin.fr/teleconsultation-medecins-liberaux-remboursements-octobre-2026"
+    },
+    {
+      "company": "Autorité de la concurrence",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "France's competition authority issues a statement of objections over suspected collusion on Sesam-Vitale pharmacy software and hardware",
+      "summary": "The adversarial phase is just beginning and does not prejudge the guilt of the companies concerned, which have not been named. It covers the manufacture and distribution of equipment essential to pharmacy billing, a market worth watching for new entrants.",
+      "url": "https://www.ticsante.com/story?ID=8581"
+    },
+    {
+      "company": "Partex.AI",
+      "place": "Frankfurt",
+      "country": "DE",
+      "sector": "Telehealth",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "Germany's Partex.AI acquires Altibbi, the largest digital health platform in the Middle East and North Africa",
+      "summary": "Terms were not disclosed. Altibbi claims more than 6 million consultations and 30 million monthly visits in Arabic; Partex.AI, a life sciences AI specialist, will add physician support and an online second-opinion service.",
+      "url": "https://bebeez.eu/2026/12/21/partex-ai-acquires-altibbi-menas-largest-digital-health-platform/"
+    }
   ],
   "brefsIntl": [
-    { "company": "Santé Québec", "place": "Quebec City", "country": "CA", "sector": "Telehealth", "pillar": "innovation",
-      "signalType": "early_partnership", "strength": 2,
-      "title": "Santé Québec rolls out Oriento, its AI pre-triage assistant for the 8-1-1 Info-Santé line, province-wide",
-      "summary": "Available everywhere since 8 December, the optional tool summarises the caller's request for the nurse without making clinical decisions; it handled nearly 4,800 requests in a week (about 10% of 6,000 daily calls), with a goal of lifting nurse throughput from 2.3 to 3 calls an hour. A direct comparable for the public AI health assistant France is preparing for spring 2027.",
-      "url": "https://www.noovo.info/nouvelles/technologie/article/lia-au-8-1-1-sante-quebec-vise-trois-appels-par-heure-par-infirmiere/" },
-    { "company": "Bean", "place": "New York", "country": "US", "sector": "Digital Health", "pillar": "financement",
-      "signalType": "funding_round", "strength": 3, "stage": "Seed",
-      "title": "Bean (formerly Hey Nouri) raises a $15M seed led by Headline for its virtual paediatric obesity clinic",
-      "summary": "Oversubscribed, with SpringTide Ventures and Mother Ventures, the round takes total funding to $17M; the insurance-covered clinic, staffed by paediatricians who can prescribe FDA-approved treatments, aims to go nationwide and extend care to children aged 2 to 8.",
-      "url": "https://hitconsultant.net/2026/12/18/bean-raises-15-million-expand-insurance-covered-childhood-obesity-care-nationwide/" },
-    { "company": "Brave Health", "place": "Miami", "country": "US", "sector": "Mental health", "pillar": "financement",
-      "signalType": "funding_round", "strength": 2,
-      "title": "Brave Health secures $9M, with Arnold Ventures joining, for virtual Medicaid behavioural health and prison reentry care",
-      "summary": "Town Hall Ventures, Union Square Ventures, City Light Capital, Brighton Health Partners and Hopelab reinvest alongside newcomer Arnold Ventures; the virtual provider, which serves Medicaid and Medicare patients with complex needs, is piloting its care-transition model for people leaving incarceration.",
-      "url": "https://hitconsultant.net/2026/12/18/brave-health-9m-strategic-investment-arnold-ventures-medicaid-reentry/" }
+    {
+      "company": "Quest Diagnostics",
+      "place": "Secaucus",
+      "sector": "Digital Health",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Quest Diagnostics sells its 50-plus biomarker blood panel directly in Apple's Health app in the US",
+      "summary": "For $119, users buy the panel, book a slot at one of more than 2,000 centres and get results in the app, redesigned with AI. Quest's consumer business is expected to grow more than 30% in 2026: a signal for European preventive check-up players, which Apple could bypass.",
+      "url": "https://www.medtechdive.com/news/quest-scales-up-consumer-push-with-lab-tests-on-apple-health/886352/"
+    }
   ],
   "word": {
-    "term": "Clinical NLP",
-    "full": "Clinical Natural Language Processing",
-    "fr": "Clinical language processing",
-    "field": "Clinical AI · Health data",
-    "definition": "Algorithms that read the free text in medical records (reports, letters, notes) and extract structured, coded data that software, registries and research can use.",
+    "term": "AI Medical Interpreting",
+    "full": "AI Medical Interpreting (Speech-to-Speech)",
+    "fr": "AI medical interpreting",
+    "field": "Access to care · Voice AI",
+    "definition": "Tools that translate aloud, almost in real time, the conversation between a caregiver and a patient who do not share a language.",
     "parts": [
-      { "label": "Free text", "role": "the raw material: operative reports, discharge letters, notes" },
-      { "label": "Extraction", "role": "spotting diagnoses, procedures, drugs, lab values and their context (negated, family history…)" },
-      { "label": "Normalisation", "role": "coding those concepts in standard terminologies (SNOMED CT, ICD-10, LOINC) so they are interoperable" }
+      {
+        "label": "Speech recognition",
+        "role": "the ear: transcribing the sentence"
+      },
+      {
+        "label": "Medical translation",
+        "role": "the brain: validated phrases or a model trained on medical vocabulary"
+      },
+      {
+        "label": "Speech synthesis",
+        "role": "the voice: delivering it in the patient's language"
+      }
     ],
     "how": [
-      { "n": "1", "h": "Reading", "t": "The model segments the document and recognises clinical entities, telling a confirmed diagnosis apart from a ruled-out one or a family history." },
-      { "n": "2", "h": "Coding", "t": "Each entity is mapped to a standard terminology code (SNOMED CT, ICD-10, UMLS), a step few systems fully perform according to the reference systematic review." },
-      { "n": "3", "h": "Output", "t": "The structured data feeds the patient record, a registry, a data warehouse or a natural-language query, after human validation." }
+      {
+        "n": "1",
+        "h": "Speak",
+        "t": "The caregiver asks a question on a phone, tablet or website; BabelDr, the tool used at Geneva University Hospitals, recommends simple, closed questions."
+      },
+      {
+        "n": "2",
+        "h": "Translate",
+        "t": "Two schools: match the sentence to a pre-validated base (30,000 medical phrases for BabelDr), safer but limited, or translate freely with AI, more flexible but in need of evaluation."
+      },
+      {
+        "n": "3",
+        "h": "Deliver",
+        "t": "The translation is spoken and displayed; a professional interpreter remains the necessary complement for sensitive or complex conversations."
+      }
     ],
-    "why": "Well over half of the information in patient records is free text, largely untapped for research, quality and coding: it is the seam that hospital data warehouses and the EHDS are after. Neural methods now beat rule-based systems, but full normalisation into terminologies remains rare: the edge lies in measured accuracy and human validation. For a VC, the use cases that pay (registries, coding, document integration into the patient record) are what separate the teams.",
+    "why": "The need is daily and the budget already exists, the one for interpreters, which US-based No Barrier claims to cut by up to 70%. But comparative studies are lacking, notes Resah, which is testing real-world evaluation with Nantes University Hospital: the winner will be whoever proves clinical reliability, not whoever covers the most languages.",
     "startups": [
-      { "name": "Lifen", "use": "Document AI trained on more than 75 million medical documents that identifies the patient and automatically files documents into French hospitals' patient records", "place": "Paris, France" },
-      { "name": "MAGE-X", "use": "Extracts and structures patient-record data to pre-fill cardiac surgery registries (Epicard pilot at Hôpital Saint-Joseph)", "place": "Marseille, France" },
-      { "name": "Amorphous", "use": "Data Engine turns free-text hospital records into structured data; $2.3M pre-seed co-led by Specialist VC and Calm/Storm Ventures", "place": "Oxford, UK" },
-      { "name": "Averbis", "use": "Health Discovery clinical text-mining platform for German and English, used to feed cancer registries and in a consortium of ten German university hospitals", "place": "Freiburg, Germany" }
+      {
+        "name": "Mabel AI",
+        "use": "Real-time voice translation running on the device or on-premise, with no external cloud; partnership with Sophienklinik Hannover",
+        "place": "Gothenburg, Sweden"
+      },
+      {
+        "name": "Care to Translate",
+        "use": "App of verified medical phrases, usable offline, with added AI voice translation",
+        "place": "Stockholm, Sweden"
+      },
+      {
+        "name": "No Barrier",
+        "use": "AI voice interpreting in 40-plus languages, integrated with patient records; more than 100 care sites and a $2.7M seed round (2025)",
+        "place": "United States"
+      }
     ],
     "sources": [
-      { "publisher": "Journal of Biomedical Informatics (PMC)", "title": "Natural language processing systems for capturing and standardizing unstructured clinical information: A systematic review", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6864736" },
-      { "publisher": "arXiv", "title": "Neural Natural Language Processing for Unstructured Data in Electronic Health Records: a Review", "url": "https://arxiv.org/abs/2107.02975" },
-      { "publisher": "Tech.eu", "title": "Amorphous raises $2.3M to analyse hospital patient data using AI", "url": "https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/" },
-      { "publisher": "mySIH", "title": "L'Hôpital Saint-Joseph de Marseille et MAGE-X s'associent pour accélérer la recherche en chirurgie cardiaque grâce à l'IA", "url": "https://www.mysih.fr/lhopital-saint-joseph-de-marseille-et-mage-x-sassocient-pour-accelerer-la-recherche-en-chirurgie-cardiaque-grace-a-lia/" }
+      {
+        "publisher": "TICsanté",
+        "title": "Le Resah travaille à une nouvelle méthodologie d'évaluation pour l'achat de solutions d'IA",
+        "url": "https://www.ticsante.com/story?ID=8582"
+      },
+      {
+        "publisher": "Hôpitaux universitaires de Genève",
+        "title": "BabelDr",
+        "url": "https://www.hug.ch/medecine-premier-recours/babel-dr"
+      },
+      {
+        "publisher": "HIT Consultant",
+        "title": "No Barrier Raises $2.7M to Scale AI-Powered Medical Translation and Access",
+        "url": "https://hitconsultant.net/2025/11/17/no-barrier-raises-2-7m-to-scale-ai-powered-medical-translation-and-access/"
+      },
+      {
+        "publisher": "Mabel AI",
+        "title": "The most secure real-time interpretation system for healthcare and the public sector",
+        "url": "https://mabel.care/"
+      }
     ]
   }
 }

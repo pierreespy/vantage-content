@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-22",
   "words": [
     {
+      "term": "AI Medical Interpreting",
+      "full": "AI Medical Interpreting (Speech-to-Speech)",
+      "fr": "Interprétation médicale par IA",
+      "field": "Accès aux soins · IA vocale",
+      "definition": "Des outils qui traduisent à voix haute, presque en direct, l'échange entre un soignant et un patient qui ne parlent pas la même langue.",
+      "parts": [
+        {
+          "label": "Reconnaissance vocale",
+          "role": "l'oreille : transcrire la phrase"
+        },
+        {
+          "label": "Traduction médicale",
+          "role": "le cerveau : phrases validées ou modèle entraîné au vocabulaire de santé"
+        },
+        {
+          "label": "Synthèse vocale",
+          "role": "la voix : restituer dans la langue du patient"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Parler",
+          "t": "Le soignant pose sa question sur un téléphone, une tablette ou un site ; l'outil des Hôpitaux universitaires de Genève, BabelDr, conseille des questions simples et fermées."
+        },
+        {
+          "n": "2",
+          "h": "Traduire",
+          "t": "Deux écoles : rattacher la phrase à une base prévalidée (30 000 phrases médicales pour BabelDr), plus sûre mais limitée, ou traduire librement par IA, plus souple mais à évaluer."
+        },
+        {
+          "n": "3",
+          "h": "Restituer",
+          "t": "La traduction est lue et affichée ; l'interprète professionnel reste le complément nécessaire pour les échanges sensibles ou complexes."
+        }
+      ],
+      "why": "Le besoin est quotidien et le budget existe déjà, celui des interprètes, que l'américain No Barrier dit réduire jusqu'à 70 %. Mais les études comparatives manquent, constate le Resah, qui teste avec le CHU de Nantes une évaluation en conditions réelles : le gagnant sera celui qui prouvera sa fiabilité clinique, pas celui qui couvrira le plus de langues.",
+      "startups": [
+        {
+          "name": "Mabel AI",
+          "use": "Traduction vocale en temps réel exécutée sur l'appareil ou sur site, sans cloud externe ; partenariat avec la Sophienklinik de Hanovre",
+          "place": "Göteborg, Suède"
+        },
+        {
+          "name": "Care to Translate",
+          "use": "Application de phrases médicales vérifiées, utilisables hors ligne, complétée par une traduction vocale par IA",
+          "place": "Stockholm, Suède"
+        },
+        {
+          "name": "No Barrier",
+          "use": "Interprétation vocale par IA en plus de 40 langues reliée au dossier patient ; plus de 100 sites de soins et 2,7 M$ levés en seed (2025)",
+          "place": "États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "TICsanté",
+          "title": "Le Resah travaille à une nouvelle méthodologie d'évaluation pour l'achat de solutions d'IA",
+          "url": "https://www.ticsante.com/story?ID=8582"
+        },
+        {
+          "publisher": "Hôpitaux universitaires de Genève",
+          "title": "BabelDr",
+          "url": "https://www.hug.ch/medecine-premier-recours/babel-dr"
+        },
+        {
+          "publisher": "HIT Consultant",
+          "title": "No Barrier Raises $2.7M to Scale AI-Powered Medical Translation and Access",
+          "url": "https://hitconsultant.net/2025/11/17/no-barrier-raises-2-7m-to-scale-ai-powered-medical-translation-and-access/"
+        },
+        {
+          "publisher": "Mabel AI",
+          "title": "The most secure real-time interpretation system for healthcare and the public sector",
+          "url": "https://mabel.care/"
+        }
+      ],
+      "date": "2026-12-22",
+      "dateLong": "22 déc. 2026"
+    },
+    {
       "term": "pMHC",
       "full": "Peptide–MHC Complex",
       "fr": "Complexe peptide-CMH (peptide-HLA)",
