@@ -1,245 +1,275 @@
 {
-  "dateLong": "Dec 22, 2026",
+  "dateLong": "Dec 23, 2026",
   "ticker": [
     {
-      "company": "NEUROBELL",
-      "amount": "FDA",
+      "company": "CARMAT",
+      "amount": "60-month cover",
       "kind": "reg"
     },
     {
-      "company": "CHU TOULOUSE",
-      "amount": "266-pt trial",
+      "company": "HCL LYON",
+      "amount": "55-pt study",
       "kind": "tech"
     },
     {
-      "company": "DISTALMOTION",
-      "amount": "Châteauroux trial",
+      "company": "HAS",
+      "amount": "NGS opinion",
+      "kind": "reg"
+    },
+    {
+      "company": "ONWARD",
+      "amount": "Garches trial",
       "kind": "tech"
     },
     {
-      "company": "DELIVRONE",
-      "amount": "Hospital pilot",
-      "kind": "tech"
+      "company": "CYTACOAT",
+      "amount": "SEK 70M",
+      "kind": "lev"
     },
     {
-      "company": "SURGITEC",
-      "amount": "Award",
-      "kind": "new"
-    },
-    {
-      "company": "BAUSCH + LOMB",
-      "amount": "FDA",
+      "company": "BONESUPPORT",
+      "amount": "FDA delay",
       "kind": "reg"
     }
   ],
   "lead": {
-    "kicker": "FDA clearance · Neurotech",
-    "title": "Ireland's NeuroBell wins FDA 510(k) clearance for Luna, its wireless brain monitor that uses AI to flag seizures in newborns",
-    "deck": "Reported on December 18, the clearance (K262480) covers a portable three-part system: an EEG amplifier, a neonatal seizure detection algorithm and a headcap for newborns, which alerts the care team to suspected seizures. Six months after raising about €4.8M in a round led by Elkstone, the University College Cork spin-out will expand its US sales team: a textbook case of a young European medtech moving from the lab to the US market on little capital.",
-    "company": "NeuroBell",
-    "stage": "Seed",
-    "sector": "Neurotech",
+    "kicker": "Reimbursement · Cardio",
+    "title": "Artificial heart: France extends its special coverage of the CARMAT TAH by a year, to 60 months",
+    "deck": "An order dated December 21 and published yesterday in France's Official Journal extends from 48 to 60 months the “forfait innovation” for the Aeson artificial heart, which pays for the implant and the hospital stay within a clinical study. As the first implant in the EFICAS study took place in December 2022, the end date would move, by our calculation, from late 2026 to late 2027: a year of visibility for the company, taken over in late 2025 by Pierre Bastid, which is seeking standard reimbursement after solid results (primary endpoint met in 40 of 55 patients at six months).",
+    "company": "CARMAT",
+    "sector": "Cardio",
     "pillar": "marche",
-    "signalType": "regulatory_milestone",
+    "signalType": "reimbursement",
     "strength": 5,
-    "url": "https://www.massdevice.com/neurobell-earns-fda-clearance-for-ai-powered-neonatal-brain-monitoring-tech/"
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309599"
   },
   "milestone": {
-    "company": "CHU de Toulouse",
-    "milestone": "Randomised trial launch",
-    "title": "Toulouse University Hospital launches ANT-TIPS, a 266-patient national trial of earlier TIPS stent placement in cirrhosis",
-    "summary": "Coordinated by Dr Hélène Larrue and Prof. Christophe Bureau at Rangueil hospital, the trial will compare usual care with early placement of a TIPS, a stent linking two liver vessels to lower portal pressure, from the very first complication (digestive bleeding or significant ascites). Two groups of 133 patients will be followed for two years; first enrolments are expected in early 2027.",
-    "why": "Today, TIPS can be offered after several complications. If the trial, funded with €1.4M including €324,000 of industry co-funding, is positive, the device's indication would broaden markedly, in a disease affecting nearly 400,000 people in France.",
-    "place": "Toulouse",
-    "sector": "MedTech",
+    "company": "Hospices Civils de Lyon",
+    "milestone": "Study registered",
+    "title": "In Lyon, a custom 3D-printed titanium orbital implant ready in under 10 days, assessed in 55 patients",
+    "summary": "Hospices Civils de Lyon yesterday registered Orbit25, a completed retrospective study in orbital floor fractures comparing the standard plate, shaped by hand in the operating room, with a titanium implant modelled on the patient's healthy orbit. Their fast-track process cuts manufacturing from about a month to under 10 days.",
+    "why": "These fractures are operated on within 15 days: until now, custom implants came too late and were kept for revision surgery. If the results, not yet published, are good, personalised implants could become a first-line option, a concrete outlet for medical 3D printing.",
+    "place": "Lyon",
+    "sector": "Biomaterials",
     "signalType": "clinical_update",
-    "url": "https://www.medtechfrance.fr/actualites/cirrhose-essai-ant-tips-toulouse/"
+    "url": "https://clinicaltrials.gov/study/NCT08007103"
+  },
+  "deal": {
+    "company": "CytaCoat",
+    "amount": "SEK 70M (≈ €6.2M)",
+    "round": "Growth financing",
+    "thesis": "Oversubscribed round: SEK 20M from existing shareholders led by Segulah Medical, SEK 50M from new investors. The Karolinska and KTH spin-off sells its LubriShield coating to makers of wound dressings and urinary catheters: it stops bacteria from settling without releasing silver or antimicrobials. A capital-light supplier model, driven by the fight against antimicrobial resistance.",
+    "sector": "Biomaterials",
+    "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/"
   },
   "brefsEurope": [
     {
-      "company": "Distalmotion",
-      "place": "Châteauroux",
+      "company": "Haute Autorité de santé",
+      "place": "Saint-Denis",
       "country": "FR",
-      "sector": "Surgical robotics",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "reimbursement",
+      "strength": 2,
+      "title": "France's HAS sets out when a genetic test should guide psychiatric and neurological treatment",
+      "summary": "Its report on targeted sequencing, posted on December 21, recommends HLA-A and HLA-B genotyping before carbamazepine and makes CYP2D6 testing mandatory above certain pimozide doses; for most antidepressants and antipsychotics it remains targeted or optional. A useful framework for labs selling gene panels, but narrower than systematic screening.",
+      "url": "https://www.has-sante.fr/jcms/p_4641713/fr/sequencage-haut-debit-cible-des-panels-de-genes-impliques-dans-la-pharmacogenetique-des-traitements-de-psychiatrie-et-de-neurologie-rapport-d-evaluation"
+    },
+    {
+      "company": "ONWARD Medical",
+      "place": "Garches",
+      "country": "FR",
+      "sector": "Neurotech",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 3,
+      "title": "Raymond-Poincaré hospital in Garches is among the sites in the pivotal trial of ONWARD's spinal cord stimulator",
+      "summary": "The Empower BP entry, updated yesterday in the registry, lists the AP-HP hospital alongside North American sites. The randomised, double-blind trial is testing the ARC-IM implant against drops in blood pressure in 60 people with spinal cord injury; 34 had been enrolled by early December and an interim analysis is due in spring 2027.",
+      "url": "https://clinicaltrials.gov/study/NCT07147296"
+    },
+    {
+      "company": "Medtronic",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Neurotech",
+      "pillar": "marche",
+      "signalType": "reimbursement",
+      "strength": 2,
+      "title": "Medtronic's InterStim II, a non-rechargeable sacral neurostimulator, comes off France's reimbursed device list",
+      "summary": "Two orders dated December 17 and published yesterday remove the code at the request of Medtronic, which has stopped selling these references; the change takes effect thirteen days after publication. A page turns in neuromodulation for urinary disorders, where newer implants are taking over.",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309519"
+    },
+    {
+      "company": "Hospices Civils de Lyon",
+      "place": "Lyon",
+      "country": "FR",
+      "sector": "Imaging",
       "pillar": "innovation",
       "signalType": "clinical_update",
       "strength": 2,
-      "title": "Châteauroux hospital joins the European study of the Dexter surgical robot in right-colon surgery",
-      "summary": "The only French site listed in the registry, CH Châteauroux - Le Blanc is recruiting alongside five Swiss and German hospitals in this 33-patient observational study sponsored by Switzerland's Distalmotion; it measures robot-related conversions and severe complications at 30 days, with completion due in March 2027. More data for a da Vinci rival that is also reaching mid-sized hospitals.",
-      "url": "https://clinicaltrials.gov/study/NCT07123051"
+      "title": "In Lyon, a swallowable video capsule to spare children with liver disease an endoscopy under anaesthesia",
+      "summary": "Femme Mère Enfant hospital yesterday registered a retrospective analysis of about 200 children screened since 2010 with an oesophageal capsule: only those with high-risk varices then undergo endoscopy. The study will check that no serious bleeding was missed within a year; completion is due in January 2027.",
+      "url": "https://clinicaltrials.gov/study/NCT08007116"
     },
     {
-      "company": "Delivrone",
-      "place": "Rouen",
-      "country": "FR",
-      "sector": "MedTech",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Delivrone tests a drone link between two Rouen University Hospital sites",
-      "summary": "Five night flights in September linked the Saint-Julien and Charles-Nicolle hospitals, 4.5 km in under ten minutes, as part of the AIRMED project led by the hospital and Normandie AeroEspace and backed by France 2030. Next step: a one-year trial with a drone made available to the hospital, which could replace up to eight daily road round trips for biological samples.",
-      "url": "https://www.lejournaldesentreprises.com/transport-logistique/delivrone-teste-une-liaison-par-drone-entre-deux-hopitaux-de-seine-maritime/"
-    },
-    {
-      "company": "Surgitec Robotics",
-      "place": "Amiens",
-      "country": "FR",
-      "sector": "Surgical robotics",
-      "pillar": "naissances",
-      "signalType": "grant_award",
-      "strength": 2,
-      "title": "Surgitec Robotics named among Hauts-de-France's 2026 innovative companies for its multi-specialty SurgOne robot",
-      "summary": "The young Amiens company is developing a single platform for orthopaedics, neurosurgery, ENT and maxillofacial surgery, where robots are often dedicated to one specialty; it is testing it with Amiens University Hospital and the University of Picardie Jules Verne. A very early signal to track ahead of a first round.",
-      "url": "https://www.hautsdefrance-id.fr/actualites/surgitec-robotics-palmares/"
-    },
-    {
-      "company": "Generative Bionics",
-      "place": "Genoa",
-      "country": "IT",
-      "sector": "Robotics",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Generative Bionics signs with two Genoa hospitals to test its humanoid robots, starting with internal logistics",
-      "summary": "The Istituto Italiano di Tecnologia spin-off has signed a memorandum of understanding with the Gaslini children's hospital and a scientific collaboration with Policlinico San Martino: moving medicines and samples, cleaning, then post-stroke rehabilitation research. Patient-facing uses will only be assessed later, once authorised.",
-      "url": "https://www.tecnelab.it/news/attualita/umanoidi-in-ospedale-generative-bionics-firma-con-gaslini-e-san-martino"
-    },
-    {
-      "company": "vVARDIS",
-      "place": "Switzerland",
-      "country": "CH",
-      "sector": "Dental",
+      "company": "Bonesupport",
+      "place": "Lund",
+      "country": "SE",
+      "sector": "Biomaterials",
       "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "vVARDIS passes 30,000 US dental offices buying Curodont, its drill-free treatment for early cavities",
-      "summary": "That is up from 20,000 in June; more than 5 million teeth have been treated in the US, versus 3.5 million five months ago. Listed on the NYSE since November 13 at $18 a share, the Swiss company was trading at around $17.50: a comparable for European medtechs driven by the US market.",
-      "url": "https://www.startupticker.ch/en/news/vvardis-reports-strong-growth-for-the-second-half-of-2026"
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "The FDA asks Bonesupport for more data on CERAMENT V, its vancomycin bone substitute: at least a year's delay",
+      "summary": "The De Novo application cannot succeed as it stands; the Swedish company expects to file the additional data in the first half of 2028. Granted Breakthrough Device status in 2023, the product was meant to follow CERAMENT G, authorised in 2022: a reminder of the regulatory risk in device-antibiotic combinations.",
+      "url": "https://nordiclifescience.org/fda-delays-bonesupports-cerament-v/"
     },
     {
-      "company": "Anorit Medical",
+      "company": "Boston Scientific",
+      "place": "Brussels",
+      "country": "BE",
+      "sector": "Cardio",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "Brussels clears Boston Scientific's $14.5B purchase of Penumbra, provided it sells its peripheral embolization coils",
+      "summary": "The Commission feared losing a direct competitor. Boston Scientific must sell this entire global business, which Merit Medical has agreed to buy for $750M; the buyer still has to be approved before closing. A weighty comparable for Europe's young vascular companies.",
+      "url": "https://www.medtechdive.com/news/boston-scientific-wins-conditional-eu-approval-for-penumbra-buy/886539/"
+    },
+    {
+      "company": "Philips",
+      "place": "Amsterdam",
+      "country": "NL",
+      "sector": "MedTech",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "Philips finalises a $335M settlement with the US Justice Department over its sleep apnoea device recall",
+      "summary": "The deal is separate from the consent decree struck with the FDA, which blocks sales of some of the group's respiratory devices in the US. One less case for the Dutch company, and a reminder of what a quality failure costs in respiratory care.",
+      "url": "https://www.medtechdive.com/news/philips-finalizes-335m-doj-settlement-over-recall-of-sleep-apnea-respirat/886580/"
+    },
+    {
+      "company": "Université de Copenhague",
       "place": "Copenhagen",
       "country": "DK",
-      "stage": "Pre-seed",
-      "sector": "MedTech",
-      "pillar": "financement",
-      "signalType": "funding_round",
+      "sector": "Diagnostics",
+      "pillar": "innovation",
+      "signalType": "publication_preprint",
       "strength": 2,
-      "title": "Denmark's Anorit Medical raises DKK 1.2M from four angel investors for its cardiac-arrest ventilation aid",
-      "summary": "The roughly €161,000 from Marie-Louise Bjerg, Gitte Stausholm, Dorte Iben Toftegaard and Gudrid Mohr Bisgaard will fund refinement of the device, designed for bystanders of out-of-hospital cardiac arrest, then bench and preclinical testing ahead of a future CE mark.",
-      "url": "https://arcticstartup.com/anorit-medical-raises-e161k/"
+      "title": "Copenhagen and Duke read a heart failure blood marker on a smartphone",
+      "summary": "A phone, a laser and a chip that amplifies fluorescence up to 485-fold detect NT-proBNP from 0.055 ng/ml, according to work published in Advanced Materials. Readings correlate with clinical platforms on stored samples; the benefit for patients at home remains to be proven.",
+      "url": "https://www.medtechfrance.fr/actualites/insuffisance-cardiaque-nt-probnp-lecteur-smartphone/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Bausch + Lomb",
-      "place": "Canada / United States",
+      "company": "GE HealthCare",
+      "place": "United States",
+      "sector": "MedTech",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 4,
+      "title": "GE HealthCare wins FDA 510(k) clearance for its Carestation 850 anaesthesia system",
+      "summary": "The anaesthesia delivery system can now be marketed in the United States. A range renewal to watch for European manufacturers present in the operating room.",
+      "url": "https://www.medicaldevice-network.com/news/fda-510k-ge-anaesthesia-system/"
+    },
+    {
+      "company": "OpZira",
+      "place": "Pennsylvania",
       "sector": "Ophthalmology",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
-      "strength": 5,
-      "title": "Bausch + Lomb wins FDA 510(k) clearance for ELIOS, an excimer laser that treats glaucoma without an implant during cataract surgery",
-      "summary": "Already CE marked in Europe and acquired with Elios Vision in 2024, the system will launch in the US from the first quarter of 2027. In the pivotal trial, more than 75% of patients achieved at least a 20% drop in eye pressure without drops at 12 and 24 months.",
-      "url": "https://eyewire.news/news/bausch-lomb-receives-fda-clearance-for-elios-system-for-implant-free-glaucoma-intervention"
+      "strength": 3,
+      "title": "OpZira files for CE marking of AdaptDx Pro, a headset that detects AMD early",
+      "summary": "The wearable device measures in under 10 minutes how fast the eye adapts to darkness, an early sign of macular degeneration. The US company is targeting a European launch in 2027 and preparing a filing with the FDA to expand its claims.",
+      "url": "https://finance.yahoo.com/healthcare/articles/opzira-inc-announces-submission-european-112300557.html"
     },
     {
-      "company": "Samsara Vision",
-      "place": "United States",
-      "sector": "Ophthalmology",
-      "pillar": "innovation",
+      "company": "MIMEDX",
+      "place": "Georgia, United States",
+      "sector": "Biomaterials",
+      "pillar": "marche",
       "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "FDA clears the US trial of Samsara Vision's SING IMT intraocular telescope in AMD patients who have already had cataract surgery",
-      "summary": "The IDE opens a parallel study to PERSPECTIVE, run in Europe at 12 centres in Germany, Italy and France and now nearing completion. The implant, already placed in more than 560 people in 19 countries, is only approved in CE territories for patients without prior cataract surgery.",
-      "url": "https://www.medicaldevice-network.com/news/samsara-vision-fda-sing-imt-study/"
-    },
-    {
-      "company": "Envoy Medical",
-      "place": "White Bear Lake",
-      "sector": "Hearing",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "Envoy Medical enters the final phase of the pivotal trial of Acclaim, its fully implanted cochlear implant",
-      "summary": "The last cohort of the 56 participants is starting its 12-month visits, on which the primary endpoints are based; the company is aiming for a complete PMA filing a few months after early Q2 2027. Its rival, Austria's MED-EL, has been selling TICI UNICO in Europe since September.",
-      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/envoy-pivotal-phase-fda-trial/"
+      "strength": 4,
+      "title": "MIMEDX wins its first 510(k) for a human placental product, AXIOFILL NXT, for chronic wounds",
+      "summary": "This particulate extracellular matrix moves into the device regime, more demanding than the human tissue route still used by placental allografts. A useful precedent for European wound-healing biomaterials.",
+      "url": "https://www.biospace.com/press-releases/mimedx-announces-fda-510k-clearance-for-axiofill-nxt"
     }
   ],
   "word": {
-    "term": "TICI",
-    "full": "Totally Implantable Cochlear Implant",
-    "fr": "Totally implantable cochlear implant",
-    "field": "Hearing · Active implants",
-    "definition": "An implant that restores access to sound by directly stimulating the auditory nerve, with every part, including microphone and battery, placed under the skin: nothing is visible behind the ear.",
+    "term": "TAH",
+    "full": "Total Artificial Heart",
+    "fr": "Total artificial heart",
+    "field": "Cardio · Active implants",
+    "definition": "A pump implanted in place of both ventricles of a failing heart: it sends blood both to the lungs and to the rest of the body, most often while waiting for a transplant.",
     "parts": [
       {
-        "label": "Implanted sound sensor",
-        "role": "the ear: a microphone under the skin or a sensor in the middle ear"
+        "label": "Implanted pump",
+        "role": "the engine: replaces the right and left ventricles"
       },
       {
-        "label": "Rechargeable battery",
-        "role": "the power supply, recharged through the skin"
+        "label": "Vascular connections",
+        "role": "the link to the atria and the great arteries"
       },
       {
-        "label": "Electrode array",
-        "role": "the contact with the auditory nerve, inside the cochlea"
+        "label": "Controller and batteries",
+        "role": "power and settings, carried outside the body"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Placement",
-        "t": "Under general anaesthesia, the ENT surgeon places the housing under the skin behind the ear and inserts the electrode array into the cochlea, with a robot's help in France's first case in Tours on December 4."
+        "h": "Implantation",
+        "t": "The surgeon removes both ventricles and connects the prosthesis. This is what sets it apart from an LVAD, a pump that only assists the left ventricle and leaves the heart in place."
       },
       {
         "n": "2",
-        "h": "Capture",
-        "t": "Sound is captured through the skin by an implanted microphone (MED-EL's TICI UNICO) or by a sensor in the middle ear (Envoy Medical's Acclaim), then converted into electrical signals."
+        "h": "Pumping",
+        "t": "In the US company BiVACOR's device, a single magnetically levitated moving part pushes blood to the lungs and the body; briefly varying its speed recreates a pulse."
       },
       {
         "n": "3",
-        "h": "Stimulation",
-        "t": "The electrodes stimulate the auditory nerve, day and night and in the shower; device tuning and speech therapy then follow."
+        "h": "Bridge to transplant",
+        "t": "Patients can go home with the device: in the French EFICAS study, 76% had left hospital at six months. Permanent use, without a transplant, remains a goal."
       }
     ],
-    "why": "The technology has just moved from trials to market: MED-EL launched the CE-marked TICI UNICO in late September 2026, and France's first implantations took place on December 4 at Tours University Hospital and the Rothschild Foundation Hospital, funded by donors in Tours. For an investor, two questions remain open: reimbursement and the US response, with Envoy Medical's PMA filing expected in 2027.",
+    "why": "Donor hearts are scarce and the most common pumps only help the left side. Evidence is building: primary endpoint met in 72.7% of the 55 EFICAS patients with Aeson, and 18 patients implanted at BiVACOR, which is aiming for a pivotal trial in 2027. The risk is as much financial as clinical: CARMAT had to be taken over in late 2025 and is still waiting for lasting reimbursement, which the December 21 order does not replace.",
     "startups": [
       {
-        "name": "Envoy Medical",
-        "use": "Fully implanted Acclaim device, with a middle-ear sensor instead of a microphone; 56-patient pivotal trial in its final phase",
-        "place": "Minnesota, United States"
+        "name": "CARMAT",
+        "use": "Aeson heart, CE marked as a bridge to transplant; 122 implants worldwide reported in late August 2026",
+        "place": "Vélizy-Villacoublay, France"
       },
       {
-        "name": "OptoGenTech",
-        "use": "Working on the next generation: an optical cochlear implant that stimulates the auditory nerve with light, EIC-funded (OptoWavePro project, €2.5M for the consortium)",
-        "place": "Göttingen, Germany"
+        "name": "BiVACOR",
+        "use": "Magnetically levitated titanium heart; 18 patients, more than 1,100 cumulative days of support, pivotal trial filing planned for early 2027",
+        "place": "United States / Australia"
       },
       {
-        "name": "iotaMotion",
-        "use": "Complementary technology: FDA-cleared iotaSOFT controls the insertion speed of the electrode array; more than 1,000 procedures reported by September 2025",
-        "place": "United States"
+        "name": "Scandinavian Real Heart",
+        "use": "Total heart still in animal testing; first human implant targeted for February 2028",
+        "place": "Sweden"
       }
     ],
     "sources": [
       {
-        "publisher": "CHU Média",
-        "title": "Un implant cochléaire totalement invisible posé pour la première fois en France",
-        "url": "https://www.chu-media.info/article/un-implant-cochleaire-totalement-invisible-pose-pour-la-premiere-fois-en-france/"
+        "publisher": "Journal officiel",
+        "title": "Arrêté du 21 décembre 2026 modifiant l'arrêté du 28 septembre 2020 modifié relatif à la prise en charge (…) du dispositif CARMAT TAH",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309599"
       },
       {
-        "publisher": "Hearing Health & Technology Matters",
-        "title": "MED-EL Launches TICI UNICO, a Fully Implanted Cochlear Implant With No External Components",
-        "url": "https://hearinghealthmatters.org/hearing-technologies/2026/med-el-launches-tici-unico-fully-implanted-ci/"
+        "publisher": "Presse Agence",
+        "title": "Cœur artificiel - L'étude EFICAS confirme les hautes performances du dispositif Aeson de CARMAT",
+        "url": "https://presseagence.fr/velizy-villacoublay-coeur-artificiel-letude-eficas-confirme-les-hautes-performances-du-dispositif-aeson-de-carmat/"
       },
       {
-        "publisher": "Hearing Health & Technology Matters",
-        "title": "Envoy Medical Enters Final Phase of Pivotal Trial for Fully Implanted Acclaim Cochlear Implant",
-        "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/envoy-pivotal-phase-fda-trial/"
+        "publisher": "Medical Product Outsourcing",
+        "title": "BiVACOR's Total Artificial Heart Surpasses 1,100 Days of Patient Support",
+        "url": "https://www.mpo-mag.com/breaking-news/bivacors-total-artificial-heart-surpasses-1100-days-of-patient-support/"
       },
       {
-        "publisher": "idw",
-        "title": "European Innovation Council funds development of the optical cochlear implant with 2.5 million euros",
-        "url": "https://idw-online.de/en/news833763"
+        "publisher": "Scandinavian Real Heart",
+        "title": "Realheart provides update on chronic TAH program and 2026 development objectives",
+        "url": "https://storage.mfn.se/066df7eb-adff-4170-a265-bb3740524207/realheart-provides-update-on-chronic-tah-program-and-2026-development-objectives.pdf"
       }
     ]
   }
