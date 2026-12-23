@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-23",
   "words": [
     {
+      "term": "Pseudonymisation",
+      "full": "Pseudonymisation (article 4(5) du RGPD)",
+      "fr": "Remplacement des identités par un code",
+      "field": "Données de santé · Vie privée",
+      "definition": "Remplacer le nom, le numéro de sécurité sociale et les autres identifiants d'un patient par un code, en gardant à part la clé qui permettrait de le retrouver : les données servent à la recherche, mais restent personnelles.",
+      "parts": [
+        {
+          "label": "Pseudonyme",
+          "role": "l'étiquette : un code à la place du nom"
+        },
+        {
+          "label": "Clé ou table de correspondance",
+          "role": "le secret, conservé à part"
+        },
+        {
+          "label": "Mesures de sécurité",
+          "role": "la serrure : qui peut utiliser la clé, et quand"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Transformer",
+          "t": "Les identifiants directs sont remplacés par un code. OASYS NOW le fait à l'intérieur de l'hôpital, y compris dans des PDF, des scans et du texte libre."
+        },
+        {
+          "n": "2",
+          "h": "Séparer",
+          "t": "La clé est gardée à part et protégée : c'est la condition posée par la définition du RGPD."
+        },
+        {
+          "n": "3",
+          "h": "Utiliser",
+          "t": "Les équipes travaillent sur les données codées ; si un patient doit être prévenu, seul le détenteur de la clé peut le retrouver."
+        }
+      ],
+      "why": "C'est le passage obligé des entrepôts de données hospitaliers, et un piège juridique : en février 2026, le Conseil d'État a confirmé que des données de santé pseudonymisées restent personnelles quand la réidentification est possible par des moyens raisonnables, validant des amendes allant jusqu'à 800 000 €. Un investisseur doit donc demander où est la clé, qui la détient et si « anonyme » veut bien dire anonyme.",
+      "startups": [
+        {
+          "name": "OASYS NOW",
+          "use": "Privacy Mirror pseudonymise les dossiers dans l'hôpital ; Seed de 3 M€ annoncé le 22 décembre 2026",
+          "place": "Delft, Pays-Bas"
+        },
+        {
+          "name": "Arkhn",
+          "use": "Construit des entrepôts de données de santé pour les hôpitaux, avec pseudonymisation et chiffrement",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Ana Healthcare",
+          "use": "Va un cran plus loin : transforme les données brutes des hôpitaux en cohortes de recherche présentées comme anonymisées ; Series A bouclée en septembre 2026",
+          "place": "Marseille, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EDPB",
+          "title": "EDPB adopts pseudonymisation guidelines and paves the way to improve cooperation with competition authorities",
+          "url": "https://www.edpb.europa.eu/news/edpb-adopts-pseudonymisation-guidelines-and-paves-the-way-to-improve-cooperation-with_en"
+        },
+        {
+          "publisher": "Hopitalex",
+          "title": "Les données de santé pseudonymisées mais non anonymisées restent soumises au respect du règlement général sur la protection des données (RGPD)",
+          "url": "https://www.hopitalex.com/donnees-juridiques?action=affichedoc&doc=14035"
+        },
+        {
+          "publisher": "EU-Startups",
+          "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+          "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/"
+        },
+        {
+          "publisher": "CFNEWS",
+          "title": "Ana Healthcare lève le voile sur ses données",
+          "url": "https://www.cfnews.net/L-actualite/Capital-innovation/Operations/1er-tour/Ana-Healthcare-leve-le-voile-sur-ses-donnees-729971"
+        }
+      ],
+      "date": "2026-12-23",
+      "dateLong": "23 déc. 2026"
+    },
+    {
       "term": "OME",
       "full": "Orphan Market Exclusivity",
       "fr": "Exclusivité commerciale orpheline",

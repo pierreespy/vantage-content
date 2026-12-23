@@ -1,218 +1,257 @@
 {
-  "dateLong": "22 déc. 2026",
+  "dateLong": "23 déc. 2026",
   "ticker": [
     {
-      "company": "CONSEIL D'ÉTAT",
-      "amount": "HDS",
-      "kind": "reg"
-    },
-    {
-      "company": "PARALLEL",
-      "amount": "CHU Tours",
-      "kind": "tech"
-    },
-    {
-      "company": "BEEMO",
-      "amount": "HDS v2",
-      "kind": "reg"
-    },
-    {
-      "company": "RESAH",
-      "amount": "Test IA Nantes",
-      "kind": "tech"
-    },
-    {
-      "company": "CLEAN SLATE",
-      "amount": "£4.8M",
+      "company": "OASYS NOW",
+      "amount": "€3M",
       "kind": "lev"
     },
     {
-      "company": "PARTEX.AI",
-      "amount": "Rachat Altibbi",
-      "kind": "mna"
+      "company": "CHU NICE",
+      "amount": "28e SAMU",
+      "kind": "tech"
+    },
+    {
+      "company": "ANS",
+      "amount": "975 dossiers",
+      "kind": "reg"
+    },
+    {
+      "company": "CHU CLERMONT",
+      "amount": "Start-up",
+      "kind": "new"
+    },
+    {
+      "company": "AIFORIA",
+      "amount": "1er client DK",
+      "kind": "tech"
+    },
+    {
+      "company": "NHS ENGLAND",
+      "amount": "£838M",
+      "kind": "reg"
     }
   ],
   "lead": {
-    "kicker": "Réglementaire · Données de santé",
-    "title": "Le Conseil d'État annule l'exemption de certification HDS dont bénéficiaient les groupements hospitaliers publics",
-    "deck": "Saisi par la fédération des cliniques privées, il a annulé le 15 décembre (n° 498542) la rubrique de la FAQ de l'Agence du numérique en santé qui dispensait, sous conditions, les GHT de la certification « hébergeur de données de santé » : la loi ne prévoit aucune exception, et les pages doivent être corrigées sous un mois. Les hôpitaux supports qui hébergent les dossiers de leurs voisins devront trancher entre se certifier et passer par un hébergeur certifié, un appel d'air possible pour ces derniers, même si la portée exacte de l'arrêt fait encore débat.",
-    "company": "Conseil d'État",
-    "sector": "Réglementaire",
-    "pillar": "marche",
-    "signalType": "regulatory_milestone",
+    "kicker": "Seed · Données de santé",
+    "title": "OASYS NOW lève 3 M€ pour faire parler les dossiers des hôpitaux sans laisser sortir l'identité des patients",
+    "deck": "Le tour de Seed de la société de Delft est mené par Royalis Investments et InnovationQuarter Capital, avec General Catalyst, présent depuis sa victoire au concours Slush 100 en 2024. Sa technologie remplace noms et numéros par des pseudonymes à l'intérieur même de l'hôpital, puis lit PDF, scans et texte libre pour repérer les patients éligibles aux essais : cinq clients payants, et un calendrier porté par l'espace européen des données de santé, qui s'imposera aux hôpitaux à partir de mars 2029.",
+    "company": "OASYS NOW",
+    "stage": "Seed",
+    "sector": "Données de santé",
+    "pillar": "financement",
+    "signalType": "funding_round",
     "strength": 4,
-    "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-15/498542"
+    "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
   },
   "milestone": {
-    "company": "Parallel",
-    "milestone": "Déploiement CHU",
-    "title": "Le CHU de Tours s'appuie sur l'IA générative de Parallel pour mieux coder et valoriser ses séjours",
-    "summary": "Les agents de la start-up française lisent les comptes rendus et proposent des codes que les équipes d'information médicale valident ou refusent. À Tours, la comparaison avec la moyenne des CHU avait fait apparaître un écart de valorisation de 10 M€, selon la direction de l'établissement.",
-    "why": "Le codage conditionne 80 % du financement d'un hôpital, rappelle Parallel : le retour sur investissement se mesure en euros, pas seulement en temps gagné. Avec une centaine d'établissements clients et 20 M$ levés en mars auprès d'Index Ventures, la société illustre l'IA administrative qui se vend le plus facilement à l'hôpital.",
-    "place": "Tours",
-    "stage": "Series A",
-    "sector": "IA clinique",
+    "company": "CHU de Nice",
+    "milestone": "Déploiement national",
+    "title": "Le SAMU de Nice devient le 28e à passer sur la téléphonie nationale SI-Samu, au-delà de l'objectif 2026",
+    "summary": "En service depuis le 10 décembre, le bandeau de communication gère et priorise les appels au 15 d'un centre qui en traite plus de 550 000 par an, avec des locaux techniques éloignés les uns des autres pour résister aux pannes. L'Agence du numérique en santé visait 27 centres fin 2026 et en veut plus de 50 fin 2028.",
+    "why": "Quand toutes les régulations partagent le même outil, elles peuvent s'entraider en cas de crise. Pour les éditeurs, c'est aussi un socle public à intégrer : Axians, NXO et Nexpublica ont participé au chantier niçois.",
+    "place": "Nice",
+    "sector": "Logiciel hospitalier",
     "signalType": "early_partnership",
-    "url": "https://www.ticsante.com/story?ID=8583"
-  },
-  "deal": {
-    "company": "Clean Slate Clinic",
-    "amount": "4,8 M£",
-    "round": "Series A",
-    "thesis": "Giant Leap, Rubio Impact Ventures et No Brand Holdings mènent le tour de cette clinique en ligne de sevrage alcoolique à domicile, née en Australie et active au Royaume-Uni. L'intérêt est dans le montage : en parallèle, Innovate UK apporte 2,03 M£ pour suivre 500 personnes orientées par le NHS, avec volet médico-économique. L'argent public paie la preuve, l'argent privé le service, et la première conditionne les contrats du second.",
-    "sector": "Santé mentale",
-    "url": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/"
+    "url": "https://dsih.fr/articles/6518/si-samu-28-centres-equipes-cap-sur-plus-de-50-dici-fin-2028"
   },
   "brefsEurope": [
     {
-      "company": "Beemo Technologie",
-      "place": "Pérols",
+      "company": "Agence du Numérique en Santé",
+      "place": "Paris",
       "country": "FR",
-      "sector": "Données de santé",
+      "sector": "Réglementaire",
       "pillar": "marche",
-      "signalType": "regulatory_milestone",
+      "signalType": "grant_award",
       "strength": 3,
-      "title": "Beemo obtient la certification HDS V2 et ouvre sa sauvegarde externalisée aux hôpitaux et cliniques",
-      "summary": "Depuis le 16 mai 2026, seuls les certificats V2 restent valides pour héberger des données de santé pour un tiers. L'éditeur héraultais, qui revendique près de 12 000 organisations clientes, stocke les copies à Marseille et à Lyon et s'engage à tout restaurer sous 72 heures : une offre bien placée au lendemain de l'arrêt du Conseil d'État.",
-      "url": "https://itsocial.fr/cloud-infrastructure-it/cloud-infrastructure-it-actualites/la-certification-hds-v2-ouvre-au-francais-beemo-le-marche-de-la-sauvegarde-des-hopitaux-et-des-cliniques/"
+      "title": "Cybersécurité : 975 dossiers déposés pour préparer les hôpitaux français à soigner sans informatique",
+      "summary": "Le deuxième volet du programme CaRE, clos le 18 novembre, atteint 85 % de dépôts et environ 38,5 M€ engagés sur 45 M€ ; les dossiers restent à instruire. Un marché tout proche pour les éditeurs de sauvegarde et de reprise d'activité.",
+      "url": "https://www.medtechfrance.fr/actualites/programme-care-continuite-soins-975-declarations/"
     },
     {
-      "company": "Resah",
-      "place": "Nantes",
+      "company": "CHU de Clermont-Ferrand",
+      "place": "Clermont-Ferrand",
       "country": "FR",
-      "sector": "Logiciel hospitalier",
+      "sector": "Digital Health",
+      "pillar": "naissances",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Le CHU de Clermont-Ferrand se donne des règles pour entrer au capital de start-up",
+      "summary": "Très peu de CHU ont franchi le pas. Présenté aux CHU Healthtech Connexion Days de Lyon, le cadre s'appuie sur l'exemple de SurgAR, spécialiste de la réalité augmentée en chirurgie né sur place, dont le code source appartenait à la fois au CHU, à l'université et au CNRS : un point à vérifier tôt pour tout investisseur en amorçage.",
+      "url": "https://www.ticsante.com/story?ID=8586"
+    },
+    {
+      "company": "Collectif Santé Numérique",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Réglementaire",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 1,
+      "title": "Doctolib, Implicity, Lifen et Resilience présenteront le 11 janvier au Sénat 15 propositions pour le prochain quinquennat",
+      "summary": "Le collectif veut faire du numérique et de l'IA une réponse au vieillissement et au déficit de l'Assurance maladie. Le contenu n'est pas encore public ; à lire comme un signal sur les règles de financement que ces acteurs chercheront à faire bouger pendant la campagne.",
+      "url": "https://toute-la.veille-acteurs-sante.fr/247377/le-collectif-sante-numerique-presente-ses-15-propositions-pour-le-prochain-quinquennat-senat/"
+    },
+    {
+      "company": "Aiforia",
+      "place": "Aabenraa",
+      "country": "DK",
+      "sector": "IA clinique",
       "pillar": "innovation",
       "signalType": "early_partnership",
       "strength": 3,
-      "title": "Achat d'IA à l'hôpital : le Resah teste avec le CHU de Nantes une évaluation en conditions réelles, sur l'interprétation pour patients allophones",
-      "summary": "La centrale d'achat veut que les fournisseurs prouvent la valeur de leur solution sur le terrain, et plus seulement sur le papier, dès l'appel d'offres. Une méthode à surveiller de près pour toute start-up qui vend de l'IA à l'hôpital public.",
-      "url": "https://www.ticsante.com/story?ID=8582"
+      "title": "L'IA du finlandais Aiforia lit les biopsies de prostate en routine dans un hôpital danois, son premier client clinique du pays",
+      "summary": "À Sygehus Sønderjylland, les résultats s'affichent directement dans la plateforme de pathologie de Sectra, déjà utilisée chaque jour. Le contrat pilote peut s'étendre aux trois autres services de la région : la preuve que l'intégration compte autant que l'algorithme.",
+      "url": "https://nordiclifescience.org/danish-hospital-brings-aiforias-prostate-cancer-ai-into-clinical-use/"
     },
     {
-      "company": "Assurance maladie",
-      "place": "Paris",
-      "country": "FR",
+      "company": "NHS England",
+      "place": "Londres",
+      "country": "GB",
       "sector": "Réglementaire",
       "pillar": "marche",
-      "signalType": "reimbursement",
+      "signalType": "early_partnership",
       "strength": 3,
-      "title": "Téléconsultation : 197,2 M€ remboursés aux médecins libéraux de janvier à octobre 2026, en hausse de 20,9 %",
-      "summary": "Selon les données mises à jour le 18 décembre, les spécialistes progressent le plus vite (88,5 M€, +26,5 %), devant les omnipraticiens (108,7 M€, +16,6 %), alors que les consultations classiques reculent de 0,3 % à 6,70 Md€. Le poste reste donc marginal, mais c'est l'un des plus dynamiques.",
-      "url": "https://www.santematin.fr/teleconsultation-medecins-liberaux-remboursements-octobre-2026"
+      "title": "NHS England fixe le calendrier de son marché de 838 M£ pour le numérique en médecine de ville",
+      "summary": "Trois lots : 649,4 M£ pour les dossiers patients, 135,3 M£ pour les outils cliniques et opérationnels, 54 M£ pour la R&D. Les contrats courront de janvier 2028 à janvier 2031, prolongeables jusqu'en 2034, et le cadre rouvrira au moins une fois : une fenêtre pour les nouveaux entrants européens.",
+      "url": "https://htn.co.uk/2026/12/21/nhse-confirms-dates-for-838m-digital-primary-care-framework-procurement/"
     },
     {
-      "company": "Autorité de la concurrence",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Réglementaire",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
+      "company": "West London NHS Trust",
+      "place": "Londres",
+      "country": "GB",
+      "sector": "IA clinique",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
       "strength": 2,
-      "title": "L'Autorité de la concurrence notifie des griefs d'entente autour des logiciels et matériels Sesam-Vitale en pharmacie",
-      "summary": "La procédure contradictoire débute et ne préjuge pas de la culpabilité des entreprises visées, dont les noms ne sont pas publiés. Elle touche la fabrication et la distribution d'équipements indispensables à la facturation en officine, un marché à surveiller pour de nouveaux entrants.",
-      "url": "https://www.ticsante.com/story?ID=8581"
+      "title": "À l'ouest de Londres, l'IA vocale réduit d'environ 58 % le temps administratif des soignants en santé mentale",
+      "summary": "Le pilote a comparé deux outils dans sept équipes, avec près de 100 cliniciens ; ces premiers résultats viennent de l'établissement lui-même. La suite testera sécurité et productivité, avec une question clé pour les vendeurs : le trust devra payer seul après mars 2028.",
+      "url": "https://htn.co.uk/2026/12/22/west-london-nhs-trust-on-avt-research-digital-financial-plan-and-patient-flow-tool/"
     },
     {
-      "company": "Partex.AI",
-      "place": "Francfort",
-      "country": "DE",
+      "company": "Central East ICB",
+      "place": "Est de l'Angleterre",
+      "country": "GB",
       "sector": "Télésanté",
-      "pillar": "financement",
-      "signalType": "acquisition",
-      "strength": 5,
-      "title": "L'allemand Partex.AI rachète Altibbi, première plateforme de santé numérique du Moyen-Orient et d'Afrique du Nord",
-      "summary": "Montant non communiqué. Altibbi revendique plus de 6 millions de consultations et 30 millions de visites par mois en arabe ; Partex.AI, spécialiste de l'IA pour les sciences de la vie, y ajoutera une aide aux médecins et un service de deuxième avis en ligne.",
-      "url": "https://bebeez.eu/2026/12/21/partex-ai-acquires-altibbi-menas-largest-digital-health-platform/"
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Un territoire anglais cherche une IA de triage à brancher dans l'application du NHS, pour 400 000 £",
+      "summary": "Le marché sert de banc d'essai national jusqu'en avril 2028, avec deux ans d'option. Seuls les fournisseurs du catalogue G-Cloud 15 peuvent candidater, avant le 25 janvier : petit montant, mais porte d'entrée vers l'application de référence du pays.",
+      "url": "https://htn.co.uk/2026/12/21/central-east-icb-looks-to-procure-nhs-app-ai-triage-and-care-navigation-solution/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Quest Diagnostics",
-      "place": "Secaucus",
-      "sector": "Digital Health",
+      "company": "Quantivly",
+      "place": "Somerville, Massachusetts",
+      "stage": "Series A",
+      "sector": "Logiciel hospitalier",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 4,
+      "title": "Quantivly lève 7,5 M$ pour ses agents IA qui remplissent mieux les plannings d'IRM",
+      "summary": "La Series A de cette spin-off du Boston Children's Hospital est menée par Health Enterprise Partners, avec le barcelonais Nina Capital. Au MD Anderson, l'analyse de 18 machines a dégagé l'équivalent de 269 créneaux d'une heure par mois : l'IA d'organisation, moins disputée que l'IA de diagnostic.",
+      "url": "https://hitconsultant.net/2026/12/21/quantivly-raises-7-5-million-series-a-radiology-operations-ai-care-traffic-control/"
+    },
+    {
+      "company": "Doximity",
+      "place": "San Francisco",
+      "sector": "IA clinique",
       "pillar": "marche",
       "signalType": "early_partnership",
       "strength": 3,
-      "title": "Quest Diagnostics vend son bilan sanguin de plus de 50 biomarqueurs directement dans l'app Santé d'Apple aux États-Unis",
-      "summary": "Pour 119 $, l'utilisateur achète le bilan, prend rendez-vous dans l'un des plus de 2 000 centres et reçoit ses résultats dans l'app, repensée avec de l'IA. L'activité grand public de Quest devrait croître de plus de 30 % en 2026 : un signal pour les acteurs européens du bilan préventif, qu'Apple peut contourner.",
-      "url": "https://www.medtechdive.com/news/quest-scales-up-consumer-push-with-lab-tests-on-apple-health/886352/"
+      "title": "Doximity ouvre UpToDate et les revues de Wolters Kluwer à son assistant IA pour médecins",
+      "summary": "L'accord pluriannuel du néerlandais ajoute des revues à comité de lecture aux réponses de Doximity Ask et donne un accès d'essai à UpToDate Expert AI. Dans l'aide à la décision, le contenu vérifié devient l'actif rare que les éditeurs européens peuvent monnayer.",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration"
+    },
+    {
+      "company": "Epic Systems",
+      "place": "Wisconsin",
+      "sector": "Logiciel hospitalier",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Epic visé par une enquête de l'inspection du ministère américain de la Santé sur le blocage de données",
+      "summary": "Selon STAT, l'inspection cherche à savoir si le géant du dossier patient empêche patients et éditeurs tiers d'accéder aux données ; une enquête ne préjuge pas d'une infraction. L'enjeu rejoint celui de l'Europe, qui veut ouvrir ces dossiers avec l'espace européen des données de santé.",
+      "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/"
     }
   ],
   "word": {
-    "term": "AI Medical Interpreting",
-    "full": "AI Medical Interpreting (Speech-to-Speech)",
-    "fr": "Interprétation médicale par IA",
-    "field": "Accès aux soins · IA vocale",
-    "definition": "Des outils qui traduisent à voix haute, presque en direct, l'échange entre un soignant et un patient qui ne parlent pas la même langue.",
+    "term": "Pseudonymisation",
+    "full": "Pseudonymisation (article 4(5) du RGPD)",
+    "fr": "Remplacement des identités par un code",
+    "field": "Données de santé · Vie privée",
+    "definition": "Remplacer le nom, le numéro de sécurité sociale et les autres identifiants d'un patient par un code, en gardant à part la clé qui permettrait de le retrouver : les données servent à la recherche, mais restent personnelles.",
     "parts": [
       {
-        "label": "Reconnaissance vocale",
-        "role": "l'oreille : transcrire la phrase"
+        "label": "Pseudonyme",
+        "role": "l'étiquette : un code à la place du nom"
       },
       {
-        "label": "Traduction médicale",
-        "role": "le cerveau : phrases validées ou modèle entraîné au vocabulaire de santé"
+        "label": "Clé ou table de correspondance",
+        "role": "le secret, conservé à part"
       },
       {
-        "label": "Synthèse vocale",
-        "role": "la voix : restituer dans la langue du patient"
+        "label": "Mesures de sécurité",
+        "role": "la serrure : qui peut utiliser la clé, et quand"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Parler",
-        "t": "Le soignant pose sa question sur un téléphone, une tablette ou un site ; l'outil des Hôpitaux universitaires de Genève, BabelDr, conseille des questions simples et fermées."
+        "h": "Transformer",
+        "t": "Les identifiants directs sont remplacés par un code. OASYS NOW le fait à l'intérieur de l'hôpital, y compris dans des PDF, des scans et du texte libre."
       },
       {
         "n": "2",
-        "h": "Traduire",
-        "t": "Deux écoles : rattacher la phrase à une base prévalidée (30 000 phrases médicales pour BabelDr), plus sûre mais limitée, ou traduire librement par IA, plus souple mais à évaluer."
+        "h": "Séparer",
+        "t": "La clé est gardée à part et protégée : c'est la condition posée par la définition du RGPD."
       },
       {
         "n": "3",
-        "h": "Restituer",
-        "t": "La traduction est lue et affichée ; l'interprète professionnel reste le complément nécessaire pour les échanges sensibles ou complexes."
+        "h": "Utiliser",
+        "t": "Les équipes travaillent sur les données codées ; si un patient doit être prévenu, seul le détenteur de la clé peut le retrouver."
       }
     ],
-    "why": "Le besoin est quotidien et le budget existe déjà, celui des interprètes, que l'américain No Barrier dit réduire jusqu'à 70 %. Mais les études comparatives manquent, constate le Resah, qui teste avec le CHU de Nantes une évaluation en conditions réelles : le gagnant sera celui qui prouvera sa fiabilité clinique, pas celui qui couvrira le plus de langues.",
+    "why": "C'est le passage obligé des entrepôts de données hospitaliers, et un piège juridique : en février 2026, le Conseil d'État a confirmé que des données de santé pseudonymisées restent personnelles quand la réidentification est possible par des moyens raisonnables, validant des amendes allant jusqu'à 800 000 €. Un investisseur doit donc demander où est la clé, qui la détient et si « anonyme » veut bien dire anonyme.",
     "startups": [
       {
-        "name": "Mabel AI",
-        "use": "Traduction vocale en temps réel exécutée sur l'appareil ou sur site, sans cloud externe ; partenariat avec la Sophienklinik de Hanovre",
-        "place": "Göteborg, Suède"
+        "name": "OASYS NOW",
+        "use": "Privacy Mirror pseudonymise les dossiers dans l'hôpital ; Seed de 3 M€ annoncé le 22 décembre 2026",
+        "place": "Delft, Pays-Bas"
       },
       {
-        "name": "Care to Translate",
-        "use": "Application de phrases médicales vérifiées, utilisables hors ligne, complétée par une traduction vocale par IA",
-        "place": "Stockholm, Suède"
+        "name": "Arkhn",
+        "use": "Construit des entrepôts de données de santé pour les hôpitaux, avec pseudonymisation et chiffrement",
+        "place": "Paris, France"
       },
       {
-        "name": "No Barrier",
-        "use": "Interprétation vocale par IA en plus de 40 langues reliée au dossier patient ; plus de 100 sites de soins et 2,7 M$ levés en seed (2025)",
-        "place": "États-Unis"
+        "name": "Ana Healthcare",
+        "use": "Va un cran plus loin : transforme les données brutes des hôpitaux en cohortes de recherche présentées comme anonymisées ; Series A bouclée en septembre 2026",
+        "place": "Marseille, France"
       }
     ],
     "sources": [
       {
-        "publisher": "TICsanté",
-        "title": "Le Resah travaille à une nouvelle méthodologie d'évaluation pour l'achat de solutions d'IA",
-        "url": "https://www.ticsante.com/story?ID=8582"
+        "publisher": "EDPB",
+        "title": "EDPB adopts pseudonymisation guidelines and paves the way to improve cooperation with competition authorities",
+        "url": "https://www.edpb.europa.eu/news/edpb-adopts-pseudonymisation-guidelines-and-paves-the-way-to-improve-cooperation-with_en"
       },
       {
-        "publisher": "Hôpitaux universitaires de Genève",
-        "title": "BabelDr",
-        "url": "https://www.hug.ch/medecine-premier-recours/babel-dr"
+        "publisher": "Hopitalex",
+        "title": "Les données de santé pseudonymisées mais non anonymisées restent soumises au respect du règlement général sur la protection des données (RGPD)",
+        "url": "https://www.hopitalex.com/donnees-juridiques?action=affichedoc&doc=14035"
       },
       {
-        "publisher": "HIT Consultant",
-        "title": "No Barrier Raises $2.7M to Scale AI-Powered Medical Translation and Access",
-        "url": "https://hitconsultant.net/2025/11/17/no-barrier-raises-2-7m-to-scale-ai-powered-medical-translation-and-access/"
+        "publisher": "EU-Startups",
+        "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+        "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/"
       },
       {
-        "publisher": "Mabel AI",
-        "title": "The most secure real-time interpretation system for healthcare and the public sector",
-        "url": "https://mabel.care/"
+        "publisher": "CFNEWS",
+        "title": "Ana Healthcare lève le voile sur ses données",
+        "url": "https://www.cfnews.net/L-actualite/Capital-innovation/Operations/1er-tour/Ana-Healthcare-leve-le-voile-sur-ses-donnees-729971"
       }
     ]
   }

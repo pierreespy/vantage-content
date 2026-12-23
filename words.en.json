@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-23",
   "words": [
     {
+      "term": "Pseudonymisation",
+      "full": "Pseudonymisation (Article 4(5) GDPR)",
+      "fr": "Replacing identities with a code",
+      "field": "Health data · Privacy",
+      "definition": "Replacing a patient's name, national ID number and other identifiers with a code, while keeping separately the key that would allow them to be found: the data can be used for research, but remain personal.",
+      "parts": [
+        {
+          "label": "Pseudonym",
+          "role": "the label: a code instead of the name"
+        },
+        {
+          "label": "Key or lookup table",
+          "role": "the secret, kept separately"
+        },
+        {
+          "label": "Security measures",
+          "role": "the lock: who can use the key, and when"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Transform",
+          "t": "Direct identifiers are replaced with a code. OASYS NOW does this inside the hospital, including in PDFs, scans and free text."
+        },
+        {
+          "n": "2",
+          "h": "Separate",
+          "t": "The key is kept apart and protected: that is the condition set by the GDPR definition."
+        },
+        {
+          "n": "3",
+          "h": "Use",
+          "t": "Teams work on the coded data; if a patient needs to be notified, only the key holder can find them."
+        }
+      ],
+      "why": "It is a must for hospital data warehouses, and a legal trap: in February 2026, France's Conseil d'État confirmed that pseudonymised health data remain personal when re-identification is possible by reasonable means, upholding fines of up to €800,000. So an investor should ask where the key is, who holds it, and whether “anonymous” really means anonymous.",
+      "startups": [
+        {
+          "name": "OASYS NOW",
+          "use": "Privacy Mirror pseudonymises records inside the hospital; €3M Seed announced on December 22, 2026",
+          "place": "Delft, Netherlands"
+        },
+        {
+          "name": "Arkhn",
+          "use": "Builds health data warehouses for hospitals, with pseudonymisation and encryption",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Ana Healthcare",
+          "use": "Goes a step further: turns raw hospital data into research cohorts presented as anonymised; Series A closed in September 2026",
+          "place": "Marseille, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EDPB",
+          "title": "EDPB adopts pseudonymisation guidelines and paves the way to improve cooperation with competition authorities",
+          "url": "https://www.edpb.europa.eu/news/edpb-adopts-pseudonymisation-guidelines-and-paves-the-way-to-improve-cooperation-with_en"
+        },
+        {
+          "publisher": "Hopitalex",
+          "title": "Les données de santé pseudonymisées mais non anonymisées restent soumises au respect du règlement général sur la protection des données (RGPD)",
+          "url": "https://www.hopitalex.com/donnees-juridiques?action=affichedoc&doc=14035"
+        },
+        {
+          "publisher": "EU-Startups",
+          "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+          "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/"
+        },
+        {
+          "publisher": "CFNEWS",
+          "title": "Ana Healthcare lève le voile sur ses données",
+          "url": "https://www.cfnews.net/L-actualite/Capital-innovation/Operations/1er-tour/Ana-Healthcare-leve-le-voile-sur-ses-donnees-729971"
+        }
+      ],
+      "date": "2026-12-23",
+      "dateLong": "Dec 23, 2026"
+    },
+    {
       "term": "OME",
       "full": "Orphan Market Exclusivity",
       "fr": "Orphan market exclusivity",
