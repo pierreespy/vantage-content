@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-24",
   "words": [
     {
+      "term": "NDA",
+      "full": "New Drug Application",
+      "fr": "The US application to market a new drug",
+      "field": "Regulatory · United States",
+      "definition": "The complete file through which a company asks the FDA for the right to sell a new drug in the United States, after years of trials.",
+      "parts": [
+        {
+          "label": "Clinical evidence",
+          "role": "the core: is the drug safe and effective?"
+        },
+        {
+          "label": "Manufacturing and quality",
+          "role": "the guarantee: is every batch the same?"
+        },
+        {
+          "label": "Proposed label",
+          "role": "the instructions: for whom, at what dose, with what risks"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Submission",
+          "t": "The company brings together trials, animal data, manufacturing and labelling. Abivax did so on December 23, 2026 for obefazimod."
+        },
+        {
+          "n": "2",
+          "h": "Acceptance",
+          "t": "The FDA first checks that the file can be reviewed. Compass has just cleared this step with COMP360."
+        },
+        {
+          "n": "3",
+          "h": "Review and decision",
+          "t": "The agency sets a target date. Under priority review it is about six months away: July 4, 2027 for Compass."
+        }
+      ],
+      "why": "This is when a biotech stops being a scientific bet and becomes a regulatory and commercial one. Three things to read in a press release: whether the file is merely submitted or already accepted, the target date, and the cash available for launch. Not to be confused with the IND, which only allows human trials to begin.",
+      "startups": [
+        {
+          "name": "Abivax",
+          "use": "First NDA filed on December 23, 2026 for obefazimod in ulcerative colitis; acceptance pending",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Compass Pathways",
+          "use": "NDA for COMP360 accepted under priority review in treatment-resistant depression; target date July 4, 2027",
+          "place": "London, UK"
+        },
+        {
+          "name": "Pharvaris",
+          "use": "NDA for deucrictibant accepted in July 2026 for hereditary angioedema attacks; target date April 23, 2027",
+          "place": "Switzerland / Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "New Drug Application (NDA)",
+          "url": "https://www.fda.gov/drugs/types-applications/new-drug-application-nda"
+        },
+        {
+          "publisher": "Abivax",
+          "title": "Abivax Submits New Drug Application to U.S. FDA for Obefazimod for the Treatment of Ulcerative Colitis",
+          "url": "https://finance.yahoo.com/healthcare/articles/abivax-submits-drug-application-u-210500343.html"
+        },
+        {
+          "publisher": "Compass Pathways",
+          "title": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
+          "url": "https://www.biospace.com/press-releases/compass-pathways-announces-fda-acceptance-of-comp360-new-drug-application-for-treatment-resistant-depression"
+        },
+        {
+          "publisher": "HCPLive",
+          "title": "FDA Accepts NDA for Oral Deucrictibant for HAE Attacks",
+          "url": "https://www.hcplive.com/view/fda-accepts-nda-oral-deucrictibant-hae-attacks"
+        }
+      ],
+      "date": "2026-12-24",
+      "dateLong": "Dec 24, 2026"
+    },
+    {
       "term": "CLE",
       "full": "Confocal Laser Endomicroscopy",
       "fr": "Laser microscopy inside the body",
