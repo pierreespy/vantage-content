@@ -1,59 +1,58 @@
 {
-  "dateLong": "Dec 23, 2026",
+  "dateLong": "Dec 24, 2026",
   "ticker": [
     {
-      "company": "OASYS NOW",
-      "amount": "€3M",
-      "kind": "lev"
+      "company": "OVIVA",
+      "amount": "Acquisition",
+      "kind": "mna"
     },
     {
-      "company": "CHU NICE",
-      "amount": "28th centre",
+      "company": "CEPHALGO",
+      "amount": "Bias corrected",
       "kind": "tech"
     },
     {
       "company": "ANS",
-      "amount": "975 filings",
+      "amount": "≈ €76M",
       "kind": "reg"
     },
     {
-      "company": "CHU CLERMONT",
-      "amount": "Startups",
-      "kind": "new"
-    },
-    {
-      "company": "AIFORIA",
-      "amount": "1st DK client",
+      "company": "UNICANCER",
+      "amount": "724-pt AI trial",
       "kind": "tech"
     },
     {
-      "company": "NHS ENGLAND",
-      "amount": "£838M",
-      "kind": "reg"
+      "company": "AP-HP",
+      "amount": "Psychiatry AI",
+      "kind": "tech"
+    },
+    {
+      "company": "LABCORP",
+      "amount": "ChatGPT",
+      "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "Seed · Health data",
-    "title": "OASYS NOW raises €3M to put hospital records to work without letting patient identities out",
-    "deck": "The Delft company's Seed round is led by Royalis Investments and InnovationQuarter Capital, with General Catalyst, a backer since its win at the 2024 Slush 100 competition. Its technology replaces names and numbers with pseudonyms inside the hospital itself, then reads PDFs, scans and free text to find patients eligible for trials: five paying customers, and a timetable driven by the European Health Data Space, whose requirements reach hospitals from March 2029.",
-    "company": "OASYS NOW",
-    "stage": "Seed",
-    "sector": "Health data",
+    "kicker": "Acquisition · Mental health",
+    "title": "Oviva buys HelloBetter, bringing together eight reimbursed digital therapies in Germany",
+    "deck": "The Swiss company, known for obesity and hypertension, adds the German firm's six mental health apps, prescribed by more than 20,000 doctors; the price is undisclosed and closing is due in the first quarter of 2027. After its €200M Series D this year, Oviva is betting that only scale can absorb the cost of clinical evidence and compliance: a sign of consolidation for the whole sector.",
+    "company": "Oviva",
+    "sector": "DTx",
     "pillar": "financement",
-    "signalType": "funding_round",
-    "strength": 4,
-    "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
+    "signalType": "acquisition",
+    "strength": 5,
+    "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/"
   },
   "milestone": {
-    "company": "CHU de Nice",
-    "milestone": "National rollout",
-    "title": "Nice's emergency call centre is the 28th to join the national SI-Samu phone system, beating the 2026 target",
-    "summary": "Live since December 10, the communication console handles and prioritises emergency calls at a centre that takes more than 550,000 a year, with technical rooms placed far apart to withstand outages. France's digital health agency was aiming for 27 centres by the end of 2026 and wants more than 50 by the end of 2028.",
-    "why": "When all dispatch centres share the same tool, they can back each other up in a crisis. For vendors it is also a public foundation to integrate with: Axians, NXO and Nexpublica took part in the Nice project.",
-    "place": "Nice",
-    "sector": "Hospital software",
-    "signalType": "early_partnership",
-    "url": "https://dsih.fr/articles/6518/si-samu-28-centres-equipes-cap-sur-plus-de-50-dici-fin-2028"
+    "company": "Cephalgo",
+    "milestone": "Preprint",
+    "title": "Strasbourg's Cephalgo shows a phone update can mimic cognitive decline, and corrects the error",
+    "summary": "On the voices of 161 people with Alzheimer's or mild impairment, a simulated update changed the classification of about one patient in three with conventional methods. In simulated 52-week trials, its recalibration removed 95 to 97% of the false trend.",
+    "why": "Drug companies want to monitor patients remotely through voice, but a technical bias can skew an entire trial. The work is not yet peer-reviewed and relies on simulations; still, it raises a good question for any supplier of smartphone measurements.",
+    "place": "Strasbourg",
+    "sector": "Clinical AI",
+    "signalType": "publication_preprint",
+    "url": "https://www.biospace.com/press-releases/simulated-software-updates-can-mimic-cognitive-change-in-alzheimers-speech-measures-cephalgos-recalibration-removed-95-to-97-of-the-false-trend-in-simulated-trials"
   },
   "brefsEurope": [
     {
@@ -63,195 +62,171 @@
       "sector": "Regulatory",
       "pillar": "marche",
       "signalType": "grant_award",
-      "strength": 3,
-      "title": "Cybersecurity: 975 filings to prepare French hospitals to deliver care without IT",
-      "summary": "The second strand of the CaRE programme, which closed on November 18, reached an 85% filing rate and about €38.5M committed out of €45M; applications still have to be reviewed. A near-term market for backup and recovery vendors.",
-      "url": "https://www.medtechfrance.fr/actualites/programme-care-continuite-soins-975-declarations/"
-    },
-    {
-      "company": "CHU de Clermont-Ferrand",
-      "place": "Clermont-Ferrand",
-      "country": "FR",
-      "sector": "Digital Health",
-      "pillar": "naissances",
-      "signalType": "early_partnership",
       "strength": 2,
-      "title": "Clermont-Ferrand university hospital sets rules for taking stakes in startups",
-      "summary": "Very few French university hospitals have taken the step. Presented at the CHU Healthtech Connexion Days in Lyon, the framework draws on the example of SurgAR, a locally born specialist in augmented reality surgery whose source code was co-owned by the hospital, the university and the CNRS: something every seed investor should check early.",
-      "url": "https://www.ticsante.com/story?ID=8586"
+      "title": "The budget of France's digital health agency could jump by a quarter in 2027, to about €76M",
+      "summary": "The social security administration is also proposing 13 more posts; the agency awaits official notification after the budget was adopted on December 18. It matters to software vendors, whose products must follow the agency's standards.",
+      "url": "https://www.ticsante.com/story?ID=8589"
     },
     {
-      "company": "Collectif Santé Numérique",
+      "company": "Unicancer",
       "place": "Paris",
       "country": "FR",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 1,
-      "title": "Doctolib, Implicity, Lifen and Resilience to present 15 proposals for the next presidential term at the French Senate on January 11",
-      "summary": "The group wants digital tools and AI to be an answer to ageing and to the health insurance deficit. The content is not yet public; read it as a signal of which funding rules these players will try to shift during the campaign.",
-      "url": "https://toute-la.veille-acteurs-sante.fr/247377/le-collectif-sante-numerique-presente-ses-15-propositions-pour-le-prochain-quinquennat-senat/"
-    },
-    {
-      "company": "Aiforia",
-      "place": "Aabenraa",
-      "country": "DK",
-      "sector": "Clinical AI",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Finland's Aiforia puts its prostate biopsy AI into clinical use at a Danish hospital, its first clinical customer there",
-      "summary": "At Sygehus Sønderjylland, results appear directly in Sectra's pathology platform, already used every day. The pilot contract can be extended to the region's three other departments: proof that integration matters as much as the algorithm.",
-      "url": "https://nordiclifescience.org/danish-hospital-brings-aiforias-prostate-cancer-ai-into-clinical-use/"
-    },
-    {
-      "company": "NHS England",
-      "place": "London",
-      "country": "GB",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "NHS England sets the timetable for its £838M digital primary care framework",
-      "summary": "Three lots: £649.4M for patient records, £135.3M for clinical and operational tools, £54M for R&D. Contracts will run from January 2028 to January 2031, extendable to 2034, and the framework will reopen at least once: a window for new European entrants.",
-      "url": "https://htn.co.uk/2026/12/21/nhse-confirms-dates-for-838m-digital-primary-care-framework-procurement/"
-    },
-    {
-      "company": "West London NHS Trust",
-      "place": "London",
-      "country": "GB",
       "sector": "Clinical AI",
       "pillar": "innovation",
       "signalType": "clinical_update",
-      "strength": 2,
-      "title": "In West London, ambient voice AI cuts mental health clinicians' admin time by about 58%",
-      "summary": "The pilot tested two tools across seven teams and close to 100 clinicians; these early findings come from the trust itself. The next phase will test safety and productivity, with a key question for vendors: the trust will have to self-fund after March 2028.",
-      "url": "https://htn.co.uk/2026/12/22/west-london-nhs-trust-on-avt-research-digital-financial-plan-and-patient-flow-tool/"
+      "strength": 3,
+      "title": "Breast cancer: Unicancer's trial of an AI that predicts arm swelling has stopped recruiting and moved into follow-up",
+      "summary": "The entry, updated on December 21, covers 724 patients treated mostly in France. One group is told the AI-calculated risk before radiotherapy, the other is not: one of the few randomised trials to measure whether a prediction really changes health, with a verdict due in 2029.",
+      "url": "https://clinicaltrials.gov/study/NCT07187726"
     },
     {
-      "company": "Central East ICB",
-      "place": "East of England",
+      "company": "AP-HP",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Mental health",
+      "pillar": "innovation",
+      "signalType": "conference_abstract",
+      "strength": 1,
+      "title": "At Saint-Antoine hospital, a study asks psychiatrists about AI that listens to consultations and suggests a diagnosis",
+      "summary": "Prof. Stéphane Mouchabac presented the work in early December at the French psychiatry congress. Experts see a way to avoid missing a sign, provided the doctor stays in control: a design requirement for mental health start-ups.",
+      "url": "https://www.ticsante.com/story?ID=8588"
+    },
+    {
+      "company": "University College London",
+      "place": "London",
       "country": "GB",
-      "sector": "Telehealth",
+      "sector": "Health data",
+      "pillar": "innovation",
+      "signalType": "grant_award",
+      "strength": 2,
+      "title": "London pools more than 750,000 heart scans to test an AI on a diverse population",
+      "summary": "The £1M CARDIO-DRIVE project links images from four hospital groups to clinical records, with research access targeted by March 2027. A valuable resource for validating an algorithm, though the number of distinct patients is not stated.",
+      "url": "https://www.medtechfrance.fr/actualites/cardio-drive-imagerie-cardiaque-ia-londres/"
+    },
+    {
+      "company": "Dedalus",
+      "place": "Cheshire",
+      "country": "GB",
+      "sector": "Hospital software",
       "pillar": "marche",
       "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Dedalus keeps North Cheshire and Mersey's patient record for £4.4M while the trust picks a replacement",
+      "summary": "The contract signed this month keeps the Lorenzo software running during a new tender. The same trust will roll out a tool that predicts missed appointments: replacing the patient record opens the door to other vendors.",
+      "url": "https://htn.co.uk/2026/12/22/north-cheshire-and-mersey-outlines-epr-and-patient-portal-plans/"
+    },
+    {
+      "company": "University Hospitals Coventry and Warwickshire",
+      "place": "Coventry",
+      "country": "GB",
+      "sector": "Clinical AI",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
       "strength": 2,
-      "title": "An English health board seeks an AI triage tool to plug into the NHS App, for £400,000",
-      "summary": "The contract serves as a national testbed until April 2028, with a two-year option. Only suppliers in the G-Cloud 15 catalogue can bid, by January 25: a small sum, but a way into the country's reference app.",
-      "url": "https://htn.co.uk/2026/12/21/central-east-icb-looks-to-procure-nhs-app-ai-triage-and-care-navigation-solution/"
+      "title": "Coventry hospital builds its own AI for clinical coding and admits a gap in oversight of the tools in use",
+      "summary": "Its board wants to separate validated tools clearly from unsupported products and to review its AI policy. For vendors, proof of validation becomes a selling point, as hospitals also build in-house.",
+      "url": "https://htn.co.uk/2026/12/23/university-hospitals-coventry-and-warwickshire-progress-with-integrated-neighbourhood-teams-and-cyber-assurance/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Quantivly",
-      "place": "Somerville, Massachusetts",
-      "stage": "Series A",
-      "sector": "Hospital software",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 4,
-      "title": "Quantivly raises $7.5M for AI agents that fill MRI schedules better",
-      "summary": "The Series A of this Boston Children's Hospital spin-off is led by Health Enterprise Partners, with Barcelona's Nina Capital. At MD Anderson, an analysis of 18 scanners unlocked the equivalent of 269 one-hour slots a month: operational AI, less crowded than diagnostic AI.",
-      "url": "https://hitconsultant.net/2026/12/21/quantivly-raises-7-5-million-series-a-radiology-operations-ai-care-traffic-control/"
-    },
-    {
-      "company": "Doximity",
-      "place": "San Francisco",
-      "sector": "Clinical AI",
+      "company": "Labcorp",
+      "place": "United States",
+      "sector": "Health data",
       "pillar": "marche",
       "signalType": "early_partnership",
       "strength": 3,
-      "title": "Doximity opens UpToDate and Wolters Kluwer journals to its AI assistant for doctors",
-      "summary": "The Dutch group's multi-year deal adds peer-reviewed journals to Doximity Ask's answers and gives users trial access to UpToDate Expert AI. In decision support, verified content is becoming the scarce asset that European publishers can monetise.",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration"
+      "title": "Labcorp connects its lab results to ChatGPT, days after a similar move by Quest",
+      "summary": "US patients can ask the assistant about their results and book appointments; Labcorp says it does not receive the content of conversations. Both lab giants are taking the same path: a question that will soon reach European laboratories.",
+      "url": "https://htn.co.uk/2026/12/23/us-laboratory-service-announces-chatgpt-integration-allowing-health-users-to-connect-lab-results/"
     },
     {
-      "company": "Epic Systems",
-      "place": "Wisconsin",
-      "sector": "Hospital software",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "Epic under investigation by the US health department's watchdog over information blocking",
-      "summary": "According to STAT, the watchdog is looking into whether the patient records giant prevents patients and third-party vendors from accessing data; an inquiry does not imply a violation. The issue echoes that of Europe, which wants to open up these records with the European Health Data Space.",
-      "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/"
+      "company": "Definitive Healthcare",
+      "place": "Massachusetts",
+      "sector": "Health data",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 4,
+      "title": "Advent takes Definitive Healthcare private at $1.15 a share, below the last closing price",
+      "summary": "The offer is 27% above the price before the first approach, but about 19% below the December 18 close, inflated by speculation. A sobering comparable for health data vendors eyeing the stock market.",
+      "url": "https://hitconsultant.net/2026/12/21/definitive-healthcare-agrees-to-be-acquired-by-advent-1-15-cash/"
     }
   ],
   "word": {
-    "term": "Pseudonymisation",
-    "full": "Pseudonymisation (Article 4(5) GDPR)",
-    "fr": "Replacing identities with a code",
-    "field": "Health data · Privacy",
-    "definition": "Replacing a patient's name, national ID number and other identifiers with a code, while keeping separately the key that would allow them to be found: the data can be used for research, but remain personal.",
+    "term": "DiGA",
+    "full": "Digitale Gesundheitsanwendung",
+    "fr": "Prescription health app (Germany)",
+    "field": "Market access · Germany",
+    "definition": "A medical app that German doctors can prescribe and that statutory health insurance reimburses, once it is listed in a public directory.",
     "parts": [
       {
-        "label": "Pseudonym",
-        "role": "the label: a code instead of the name"
+        "label": "Medical device",
+        "role": "the entry ticket: a CE-marked app of low to moderate risk"
       },
       {
-        "label": "Key or lookup table",
-        "role": "the secret, kept separately"
+        "label": "BfArM",
+        "role": "the referee: the agency that assesses and lists"
       },
       {
-        "label": "Security measures",
-        "role": "the lock: who can use the key, and when"
+        "label": "Proven positive effect",
+        "role": "the evidence: a benefit for health or for the patient's care"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Transform",
-        "t": "Direct identifiers are replaced with a code. OASYS NOW does this inside the hospital, including in PDFs, scans and free text."
+        "h": "Application",
+        "t": "The manufacturer applies to the BfArM, which assesses it within three months once the file is complete."
       },
       {
         "n": "2",
-        "h": "Separate",
-        "t": "The key is kept apart and protected: that is the condition set by the GDPR definition."
+        "h": "Provisional listing",
+        "t": "If the evidence is still thin, the app can be listed provisionally, usually for 12 months, while the study is run."
       },
       {
         "n": "3",
-        "h": "Use",
-        "t": "Teams work on the coded data; if a patient needs to be notified, only the key holder can find them."
+        "h": "Permanent listing",
+        "t": "If the effect is proven, it stays in the directory; if not, it is removed."
       }
     ],
-    "why": "It is a must for hospital data warehouses, and a legal trap: in February 2026, France's Conseil d'État confirmed that pseudonymised health data remain personal when re-identification is possible by reasonable means, upholding fines of up to €800,000. So an investor should ask where the key is, who holds it, and whether “anonymous” really means anonymous.",
+    "why": "It is a well-signposted route to market for a digital therapy, in a country where about 73 million insured people are entitled to one. But selection is tough: as of June 3, 2026, out of 249 applications, 50 apps were permanently listed, 9 were on trial and 19 had been removed. Hence the race for scale: with HelloBetter, Oviva would bring together eight DiGA and share the cost of studies.",
     "startups": [
       {
-        "name": "OASYS NOW",
-        "use": "Privacy Mirror pseudonymises records inside the hospital; €3M Seed announced on December 22, 2026",
-        "place": "Delft, Netherlands"
+        "name": "Oviva",
+        "use": "Two DiGA, for obesity and hypertension; acquisition of HelloBetter announced in December 2026",
+        "place": "Zurich, Switzerland"
       },
       {
-        "name": "Arkhn",
-        "use": "Builds health data warehouses for hospitals, with pseudonymisation and encryption",
-        "place": "Paris, France"
+        "name": "HelloBetter",
+        "use": "Six DiGA (panic, sleep, stress, chronic pain, diabetes, vaginismus); independent until the Oviva deal closes",
+        "place": "Germany"
       },
       {
-        "name": "Ana Healthcare",
-        "use": "Goes a step further: turns raw hospital data into research cohorts presented as anonymised; Series A closed in September 2026",
-        "place": "Marseille, France"
+        "name": "Kranus Health",
+        "use": "Three DiGA in urology: Edera, Lutera and Mictera",
+        "place": "Munich, Germany"
       }
     ],
     "sources": [
       {
-        "publisher": "EDPB",
-        "title": "EDPB adopts pseudonymisation guidelines and paves the way to improve cooperation with competition authorities",
-        "url": "https://www.edpb.europa.eu/news/edpb-adopts-pseudonymisation-guidelines-and-paves-the-way-to-improve-cooperation-with_en"
+        "publisher": "BfArM",
+        "title": "Interesting facts about DiGA",
+        "url": "https://www.bfarm.de/EN/Medical-devices/Tasks/DiGA-and-DiPA/Digital-Health-Applications/Interesting-facts/_node.html"
       },
       {
-        "publisher": "Hopitalex",
-        "title": "Les données de santé pseudonymisées mais non anonymisées restent soumises au respect du règlement général sur la protection des données (RGPD)",
-        "url": "https://www.hopitalex.com/donnees-juridiques?action=affichedoc&doc=14035"
+        "publisher": "Springer, Bundesgesundheitsblatt",
+        "title": "Der DiGA-Fast-Track im BfArM",
+        "url": "https://link.springer.com/article/10.1007/s00103-026-04343-2"
+      },
+      {
+        "publisher": "DiGA-Verzeichnis.de",
+        "title": "DiGA Manufacturers: All 36 Companies in the BfArM Directory",
+        "url": "https://www.diga-verzeichnis.de/en/manufacturers"
       },
       {
         "publisher": "EU-Startups",
-        "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
-        "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/"
-      },
-      {
-        "publisher": "CFNEWS",
-        "title": "Ana Healthcare lève le voile sur ses données",
-        "url": "https://www.cfnews.net/L-actualite/Capital-innovation/Operations/1er-tour/Ana-Healthcare-leve-le-voile-sur-ses-donnees-729971"
+        "title": "Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare",
+        "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/"
       }
     ]
   }

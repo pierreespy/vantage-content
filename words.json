@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-24",
   "words": [
     {
+      "term": "DiGA",
+      "full": "Digitale Gesundheitsanwendung",
+      "fr": "Application de santé sur ordonnance (Allemagne)",
+      "field": "Accès au marché · Allemagne",
+      "definition": "Une application médicale que le médecin allemand peut prescrire et que l'assurance maladie rembourse, une fois inscrite dans un répertoire public.",
+      "parts": [
+        {
+          "label": "Dispositif médical",
+          "role": "le ticket d'entrée : une application marquée CE, à risque faible ou modéré"
+        },
+        {
+          "label": "BfArM",
+          "role": "l'arbitre : l'agence qui évalue et inscrit"
+        },
+        {
+          "label": "Effet positif démontré",
+          "role": "la preuve : un bénéfice pour la santé ou le parcours du patient"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Dossier",
+          "t": "Le fabricant dépose sa demande au BfArM, qui l'évalue en trois mois une fois le dossier complet."
+        },
+        {
+          "n": "2",
+          "h": "Essai provisoire",
+          "t": "Si les preuves sont encore minces, l'application peut être inscrite à titre provisoire, en général pour 12 mois, le temps de mener l'étude."
+        },
+        {
+          "n": "3",
+          "h": "Inscription durable",
+          "t": "Si l'effet est prouvé, elle reste dans le répertoire ; sinon, elle en sort."
+        }
+      ],
+      "why": "C'est une porte d'entrée bien balisée pour une thérapie numérique, dans un pays où environ 73 millions d'assurés y ont droit. Mais le tri est sévère : au 3 juin 2026, sur 249 demandes, 50 applications étaient inscrites durablement, 9 à l'essai et 19 avaient été retirées. D'où la course à la taille : avec HelloBetter, Oviva réunirait huit DiGA et partagerait le coût des études.",
+      "startups": [
+        {
+          "name": "Oviva",
+          "use": "Deux DiGA, contre l'obésité et l'hypertension ; rachat de HelloBetter annoncé en décembre 2026",
+          "place": "Zurich, Suisse"
+        },
+        {
+          "name": "HelloBetter",
+          "use": "Six DiGA (panique, sommeil, stress, douleur chronique, diabète, vaginisme) ; reste indépendante jusqu'à la clôture du rachat par Oviva",
+          "place": "Allemagne"
+        },
+        {
+          "name": "Kranus Health",
+          "use": "Trois DiGA en urologie : Edera, Lutera et Mictera",
+          "place": "Munich, Allemagne"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BfArM",
+          "title": "Interesting facts about DiGA",
+          "url": "https://www.bfarm.de/EN/Medical-devices/Tasks/DiGA-and-DiPA/Digital-Health-Applications/Interesting-facts/_node.html"
+        },
+        {
+          "publisher": "Springer, Bundesgesundheitsblatt",
+          "title": "Der DiGA-Fast-Track im BfArM",
+          "url": "https://link.springer.com/article/10.1007/s00103-026-04343-2"
+        },
+        {
+          "publisher": "DiGA-Verzeichnis.de",
+          "title": "DiGA Manufacturers: All 36 Companies in the BfArM Directory",
+          "url": "https://www.diga-verzeichnis.de/en/manufacturers"
+        },
+        {
+          "publisher": "EU-Startups",
+          "title": "Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare",
+          "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/"
+        }
+      ],
+      "date": "2026-12-24",
+      "dateLong": "24 déc. 2026"
+    },
+    {
       "term": "NDA",
       "full": "New Drug Application",
       "fr": "Demande d'autorisation de mise sur le marché américaine",
