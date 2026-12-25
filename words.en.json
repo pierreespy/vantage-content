@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "words": [
+    {
+      "term": "AI Fetal Ultrasound",
+      "full": "AI-Assisted Fetal Ultrasound",
+      "fr": "AI-assisted fetal ultrasound",
+      "field": "Imaging · Women's health",
+      "definition": "Software that analyses the image during a pregnancy scan, recognises the fetus's organs and warns if a view is missing or a detail deserves the doctor's attention.",
+      "parts": [
+        {
+          "label": "Ultrasound system",
+          "role": "the eye: it provides the live image"
+        },
+        {
+          "label": "AI model",
+          "role": "the spotter: it recognises views and organs"
+        },
+        {
+          "label": "Checklist",
+          "role": "the safeguard: it says whether the exam is complete"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Capture",
+          "t": "The practitioner moves the probe; a tablet connected to the ultrasound system receives the images."
+        },
+        {
+          "n": "2",
+          "h": "Recognition",
+          "t": "The AI identifies the expected views. For its 2024 clearance, Diagnoly tested it on 2,288 images from 480 cases, with about 98% sensitivity on heart views."
+        },
+        {
+          "n": "3",
+          "h": "Alert",
+          "t": "The software saves the right images and flags what is missing; the diagnosis remains with the doctor."
+        }
+      ],
+      "why": "Prenatal ultrasound depends heavily on the hand holding the probe, so standardised assistance has immediate value. The market is taking shape fast, with several FDA clearances since 2024 and a shared gateway, the app store on GE HealthCare's Voluson ultrasound systems. A question for investors: who keeps the customer relationship, the start-up or the equipment maker?",
+      "startups": [
+        {
+          "name": "Diagnoly",
+          "use": "Fetoly, real-time AI for the fetal heart and brain; new 510(k) on December 18, 2026",
+          "place": "Lyon, France"
+        },
+        {
+          "name": "BrightHeart",
+          "use": "B-Right platform to spot heart defects; €11M Series A in January 2026, CE mark announced in July",
+          "place": "Paris, France"
+        },
+        {
+          "name": "BioticsAI",
+          "use": "Reading and reporting assistance software; FDA clearance announced in January 2026",
+          "place": "California, US"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Innolitics (base FDA)",
+          "title": "FETOLY-HEART K241380",
+          "url": "https://fda.innolitics.com/device/K241380"
+        },
+        {
+          "publisher": "Diagnoly",
+          "title": "Frequently Asked Questions",
+          "url": "https://www.diagnoly.com/faqs/"
+        },
+        {
+          "publisher": "BrightHeart",
+          "title": "Press",
+          "url": "https://www.brightheart.ai/press"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "BioticsAI gains FDA approval for its AI-powered fetal ultrasound product",
+          "url": "https://techcrunch.com/2026/01/19/biotics-ai-battlefield-2023-gains-fda-approval-for-its-ai-powered-fetal-ultrasound-product/"
+        }
+      ],
+      "date": "2026-12-25",
+      "dateLong": "Dec 25, 2026"
+    },
     {
       "term": "DiGA",
       "full": "Digitale Gesundheitsanwendung",

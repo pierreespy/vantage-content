@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "words": [
+    {
+      "term": "AI Fetal Ultrasound",
+      "full": "AI-Assisted Fetal Ultrasound (échographie fœtale assistée par IA)",
+      "fr": "Échographie fœtale assistée par IA",
+      "field": "Imagerie · Santé des femmes",
+      "definition": "Un logiciel qui analyse l'image pendant l'échographie de grossesse, reconnaît les organes du fœtus et prévient si une vue manque ou si un détail mérite l'attention du médecin.",
+      "parts": [
+        {
+          "label": "Échographe",
+          "role": "l'œil : il fournit l'image en direct"
+        },
+        {
+          "label": "Modèle d'IA",
+          "role": "le repérage : il reconnaît coupes et organes"
+        },
+        {
+          "label": "Liste de contrôle",
+          "role": "le garde-fou : elle dit si l'examen est complet"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Capture",
+          "t": "Le praticien passe la sonde ; une tablette reliée à l'échographe reçoit les images."
+        },
+        {
+          "n": "2",
+          "h": "Reconnaissance",
+          "t": "L'IA identifie les vues attendues. Pour l'autorisation de 2024, Diagnoly l'a testée sur 2 288 images de 480 dossiers, avec une sensibilité d'environ 98 % sur les vues du cœur."
+        },
+        {
+          "n": "3",
+          "h": "Alerte",
+          "t": "Le logiciel enregistre les bonnes images et signale ce qui manque ; le diagnostic reste au médecin."
+        }
+      ],
+      "why": "L'échographie prénatale dépend beaucoup de la main qui tient la sonde : une aide standard a donc une valeur immédiate. Le marché se structure vite, avec plusieurs feux verts FDA depuis 2024 et une même porte d'entrée, la boutique d'applications des échographes Voluson de GE HealthCare. Question à poser pour un investisseur : qui garde le lien avec le client, la start-up ou le fabricant de l'appareil ?",
+      "startups": [
+        {
+          "name": "Diagnoly",
+          "use": "Fetoly, IA en temps réel pour le cœur et le cerveau du fœtus ; nouveau 510(k) le 18 décembre 2026",
+          "place": "Lyon, France"
+        },
+        {
+          "name": "BrightHeart",
+          "use": "Plateforme B-Right de repérage des malformations du cœur ; Series A de 11 M€ en janvier 2026, marquage CE annoncé en juillet",
+          "place": "Paris, France"
+        },
+        {
+          "name": "BioticsAI",
+          "use": "Logiciel d'aide à la lecture et au compte rendu ; autorisation FDA annoncée en janvier 2026",
+          "place": "Californie, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Innolitics (base FDA)",
+          "title": "FETOLY-HEART K241380",
+          "url": "https://fda.innolitics.com/device/K241380"
+        },
+        {
+          "publisher": "Diagnoly",
+          "title": "Frequently Asked Questions",
+          "url": "https://www.diagnoly.com/faqs/"
+        },
+        {
+          "publisher": "BrightHeart",
+          "title": "Press",
+          "url": "https://www.brightheart.ai/press"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "BioticsAI gains FDA approval for its AI-powered fetal ultrasound product",
+          "url": "https://techcrunch.com/2026/01/19/biotics-ai-battlefield-2023-gains-fda-approval-for-its-ai-powered-fetal-ultrasound-product/"
+        }
+      ],
+      "date": "2026-12-25",
+      "dateLong": "25 déc. 2026"
+    },
     {
       "term": "DiGA",
       "full": "Digitale Gesundheitsanwendung",
