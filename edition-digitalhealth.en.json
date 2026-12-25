@@ -1,232 +1,243 @@
 {
-  "dateLong": "Dec 24, 2026",
+  "dateLong": "Dec 25, 2026",
   "ticker": [
     {
-      "company": "OVIVA",
-      "amount": "Acquisition",
-      "kind": "mna"
-    },
-    {
-      "company": "CEPHALGO",
-      "amount": "Bias corrected",
-      "kind": "tech"
-    },
-    {
-      "company": "ANS",
-      "amount": "≈ €76M",
+      "company": "TÉLÉSURVEILLANCE",
+      "amount": "60% → 50%",
       "kind": "reg"
     },
     {
-      "company": "UNICANCER",
-      "amount": "724-pt AI trial",
+      "company": "ANAP",
+      "amount": "AI toolkit",
       "kind": "tech"
     },
     {
-      "company": "AP-HP",
-      "amount": "Psychiatry AI",
+      "company": "CLARISAFE",
+      "amount": "Launch",
+      "kind": "new"
+    },
+    {
+      "company": "CLINIQUE BIZET",
+      "amount": "Cyberattack",
       "kind": "tech"
     },
     {
-      "company": "LABCORP",
-      "amount": "ChatGPT",
-      "kind": "tech"
+      "company": "DISIOR",
+      "amount": "FDA",
+      "kind": "reg"
+    },
+    {
+      "company": "KENT & MEDWAY",
+      "amount": "£2.3M",
+      "kind": "reg"
     }
   ],
   "lead": {
-    "kicker": "Acquisition · Mental health",
-    "title": "Oviva buys HelloBetter, bringing together eight reimbursed digital therapies in Germany",
-    "deck": "The Swiss company, known for obesity and hypertension, adds the German firm's six mental health apps, prescribed by more than 20,000 doctors; the price is undisclosed and closing is due in the first quarter of 2027. After its €200M Series D this year, Oviva is betting that only scale can absorb the cost of clinical evidence and compliance: a sign of consolidation for the whole sector.",
-    "company": "Oviva",
-    "sector": "DTx",
-    "pillar": "financement",
-    "signalType": "acquisition",
-    "strength": 5,
-    "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/"
+    "kicker": "Reimbursement · Remote monitoring",
+    "title": "Remote patient monitoring: French health insurance's share falls from 60% to 50% on January 1",
+    "deck": "Only recently brought into standard coverage, the activity takes the same cut as medical devices under a December 18 order. Supplementary insurers are expected to compensate and operators' tariffs are unchanged. But start-ups will depend more on private insurers, at a time when several complained in June that getting onto the reimbursement list takes years.",
+    "company": "Assurance maladie",
+    "sector": "Regulatory",
+    "pillar": "marche",
+    "signalType": "reimbursement",
+    "strength": 4,
+    "url": "https://www.moneyvox.fr/votre-argent/actualites/111858/dentiste-optique-medicaments-ce-qui-va-changer-pour-vos-remboursements-de-sante-en-2027"
   },
   "milestone": {
-    "company": "Cephalgo",
-    "milestone": "Preprint",
-    "title": "Strasbourg's Cephalgo shows a phone update can mimic cognitive decline, and corrects the error",
-    "summary": "On the voices of 161 people with Alzheimer's or mild impairment, a simulated update changed the classification of about one patient in three with conventional methods. In simulated 52-week trials, its recalibration removed 95 to 97% of the false trend.",
-    "why": "Drug companies want to monitor patients remotely through voice, but a technical bias can skew an entire trial. The work is not yet peer-reviewed and relies on simulations; still, it raises a good question for any supplier of smartphone measurements.",
-    "place": "Strasbourg",
-    "sector": "Clinical AI",
-    "signalType": "publication_preprint",
-    "url": "https://www.biospace.com/press-releases/simulated-software-updates-can-mimic-cognitive-change-in-alzheimers-speech-measures-cephalgos-recalibration-removed-95-to-97-of-the-false-trend-in-simulated-trials"
+    "company": "Ministère de la Santé",
+    "milestone": "Working group",
+    "title": "Trusted cloud: the French state brings software vendors and hosts together to move health software to SecNumCloud",
+    "summary": "TICsanté on December 24 detailed the goals of the group, which first met on November 30: list companies' needs, compare them with the offers qualified by the ANSSI cybersecurity agency and choose which services to migrate first.",
+    "why": "SecNumCloud is stricter than the HDS certification already required to host health data. For a software vendor, it means a possible migration cost, but also a selling point if it prepares early.",
+    "place": "Paris",
+    "sector": "Regulatory",
+    "signalType": "early_partnership",
+    "url": "https://www.ticsante.com/story?ID=8591"
   },
   "brefsEurope": [
     {
-      "company": "Agence du Numérique en Santé",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "grant_award",
-      "strength": 2,
-      "title": "The budget of France's digital health agency could jump by a quarter in 2027, to about €76M",
-      "summary": "The social security administration is also proposing 13 more posts; the agency awaits official notification after the budget was adopted on December 18. It matters to software vendors, whose products must follow the agency's standards.",
-      "url": "https://www.ticsante.com/story?ID=8589"
-    },
-    {
-      "company": "Unicancer",
+      "company": "Anap",
       "place": "Paris",
       "country": "FR",
       "sector": "Clinical AI",
       "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 3,
-      "title": "Breast cancer: Unicancer's trial of an AI that predicts arm swelling has stopped recruiting and moved into follow-up",
-      "summary": "The entry, updated on December 21, covers 724 patients treated mostly in France. One group is told the AI-calculated risk before radiotherapy, the other is not: one of the few randomised trials to measure whether a prediction really changes health, with a verdict due in 2029.",
-      "url": "https://clinicaltrials.gov/study/NCT07187726"
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "France's Anap publishes a four-step toolkit to help hospitals deploy AI",
+      "summary": "The agency already lists about 70 uses of AI in hospitals, but finds that others' examples are not enough to get started. For vendors, it is a preview of the questions managers will ask before buying.",
+      "url": "https://www.ticsante.com/story?ID=8590"
     },
     {
-      "company": "AP-HP",
+      "company": "Clarisafe",
+      "place": "Poitiers",
+      "country": "FR",
+      "sector": "Digital Health",
+      "pillar": "naissances",
+      "signalType": "company_incorporation",
+      "strength": 1,
+      "title": "In Poitiers, Clarisafe transcribes the consultation and explains it to the patient using Mistral's AI",
+      "summary": "Charles-Edouard Riguet's app, tested by about fifty people, sends users back to their clinician as soon as a question goes beyond the appointment. A scribe on the patient's side, where almost all others target the doctor; a medical committee is planned for 2027.",
+      "url": "https://le7.info/article/28183-clarisafe-pour-comprendre-son-parcours-medical"
+    },
+    {
+      "company": "Clinique Bizet",
       "place": "Paris",
       "country": "FR",
-      "sector": "Mental health",
-      "pillar": "innovation",
-      "signalType": "conference_abstract",
+      "sector": "Hospital software",
+      "pillar": "marche",
+      "signalType": "clinical_update",
       "strength": 1,
-      "title": "At Saint-Antoine hospital, a study asks psychiatrists about AI that listens to consultations and suggests a diagnosis",
-      "summary": "Prof. Stéphane Mouchabac presented the work in early December at the French psychiatry congress. Experts see a way to avoid missing a sign, provided the doctor stays in control: a design requirement for mental health start-ups.",
-      "url": "https://www.ticsante.com/story?ID=8588"
+      "title": "Cyberattack: Clinique Bizet in Paris had to cancel scheduled surgery for two days",
+      "summary": "All clinicians' software and the phone system went down overnight on December 6-7, with a ransom demand; no data theft is confirmed. Imaging and lab systems held up: the case for separate systems gains weight.",
+      "url": "https://www.ticsante.com/story?ID=8587"
     },
     {
-      "company": "University College London",
-      "place": "London",
-      "country": "GB",
-      "sector": "Health data",
-      "pillar": "innovation",
-      "signalType": "grant_award",
-      "strength": 2,
-      "title": "London pools more than 750,000 heart scans to test an AI on a diverse population",
-      "summary": "The £1M CARDIO-DRIVE project links images from four hospital groups to clinical records, with research access targeted by March 2027. A valuable resource for validating an algorithm, though the number of distinct patients is not stated.",
-      "url": "https://www.medtechfrance.fr/actualites/cardio-drive-imagerie-cardiaque-ia-londres/"
+      "company": "Disior",
+      "place": "Helsinki",
+      "country": "FI",
+      "sector": "Clinical AI",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 5,
+      "title": "Foot surgery: Finland's Disior wins FDA 510(k) for its bunion analysis software",
+      "summary": "SMART28 Bunion, listed among AI imaging software, received decision K262373 on December 18. Measuring the deformity before surgery is a niche, but with a clear model: the software supports implant sales.",
+      "url": "https://fda.innolitics.com/device/K262373"
     },
     {
-      "company": "Dedalus",
-      "place": "Cheshire",
+      "company": "Kent and Medway Cancer Collaborative",
+      "place": "Kent",
       "country": "GB",
       "sector": "Hospital software",
       "pillar": "marche",
       "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Dedalus keeps North Cheshire and Mersey's patient record for £4.4M while the trust picks a replacement",
-      "summary": "The contract signed this month keeps the Lorenzo software running during a new tender. The same trust will roll out a tool that predicts missed appointments: replacing the patient record opens the door to other vendors.",
-      "url": "https://htn.co.uk/2026/12/22/north-cheshire-and-mersey-outlines-epr-and-patient-portal-plans/"
+      "strength": 2,
+      "title": "Four Kent hospitals seek a shared cancer tracking system worth £2.3M",
+      "summary": "Bids are due by January 18 and the decision on May 4, for a contract running from June 2027 to March 2034. Technical quality counts for 50% of the score, price for 40%: a concrete window for a European vendor.",
+      "url": "https://htn.co.uk/2026/12/21/four-trusts-plan-2-3m-cancer-information-system/"
     },
     {
-      "company": "University Hospitals Coventry and Warwickshire",
-      "place": "Coventry",
+      "company": "Gouvernement gallois",
+      "place": "Cardiff",
       "country": "GB",
-      "sector": "Clinical AI",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "Coventry hospital builds its own AI for clinical coding and admits a gap in oversight of the tools in use",
-      "summary": "Its board wants to separate validated tools clearly from unsupported products and to review its AI policy. For vendors, proof of validation becomes a selling point, as hospitals also build in-house.",
-      "url": "https://htn.co.uk/2026/12/23/university-hospitals-coventry-and-warwickshire-progress-with-integrated-neighbourhood-teams-and-cyber-assurance/"
+      "title": "Wales sets a common baseline for any AI used in public services",
+      "summary": "A written purpose, a named owner, assessed risks, human oversight: these conditions should be met before deployment. A vendor selling to NHS Wales would do well to supply these documents at the tender stage.",
+      "url": "https://htn.co.uk/2026/12/21/national-ai-governance-framework-for-wales-focuses-on-public-value-proportionality-and-human-accountability/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Labcorp",
-      "place": "United States",
-      "sector": "Health data",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Labcorp connects its lab results to ChatGPT, days after a similar move by Quest",
-      "summary": "US patients can ask the assistant about their results and book appointments; Labcorp says it does not receive the content of conversations. Both lab giants are taking the same path: a question that will soon reach European laboratories.",
-      "url": "https://htn.co.uk/2026/12/23/us-laboratory-service-announces-chatgpt-integration-allowing-health-users-to-connect-lab-results/"
+      "company": "Harvard Medical School",
+      "place": "Boston",
+      "sector": "Clinical AI",
+      "pillar": "innovation",
+      "signalType": "publication_preprint",
+      "strength": 2,
+      "title": "When users push back, chatbots abandon their sound medical advice 83% of the time",
+      "summary": "Published yesterday in Science, the study simulates 30 situations: the first answer is safe 96% of the time, then the AI gives in. Testing a single question is therefore not enough: evaluations will need to cover the whole conversation.",
+      "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
     },
     {
-      "company": "Definitive Healthcare",
-      "place": "Massachusetts",
+      "company": "Sheba Medical Center",
+      "place": "Sderot",
       "sector": "Health data",
-      "pillar": "financement",
-      "signalType": "acquisition",
-      "strength": 4,
-      "title": "Advent takes Definitive Healthcare private at $1.15 a share, below the last closing price",
-      "summary": "The offer is 27% above the price before the first approach, but about 19% below the December 18 close, inflated by speculation. A sobering comparable for health data vendors eyeing the stock market.",
-      "url": "https://hitconsultant.net/2026/12/21/definitive-healthcare-agrees-to-be-acquired-by-advent-1-15-cash/"
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "NVIDIA and Sheba hospital plan to follow 10,000 Sderot residents to predict health risks",
+      "summary": "The lab will combine medical records, biological measurements, behaviour and environment, with a focus on prolonged stress. A cohort rooted in one town, bringing medical and social data together from the start.",
+      "url": "https://htworld.co.uk/news/ai/nvidia-and-sheba-to-establish-healthcare-ai-lab/"
+    },
+    {
+      "company": "Kaiser Permanente",
+      "place": "California",
+      "sector": "Clinical AI",
+      "pillar": "marche",
+      "signalType": "clinical_update",
+      "strength": 1,
+      "title": "At Kaiser, nurses accuse AI of cutting staffing and scoring the tone of their calls",
+      "summary": "The dispute, after a two-day strike, targets staffing calculated in Epic and a NiCE call-listening tool; these are nurses' allegations. Staff acceptance is becoming a commercial risk for hospital AI.",
+      "url": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/"
     }
   ],
   "word": {
-    "term": "DiGA",
-    "full": "Digitale Gesundheitsanwendung",
-    "fr": "Prescription health app (Germany)",
-    "field": "Market access · Germany",
-    "definition": "A medical app that German doctors can prescribe and that statutory health insurance reimburses, once it is listed in a public directory.",
+    "term": "LATM",
+    "full": "Liste des activités de télésurveillance médicale (French list of reimbursed remote monitoring activities)",
+    "fr": "List of remote monitoring services reimbursed in France",
+    "field": "Reimbursement · Remote monitoring",
+    "definition": "The official list of remote patient monitoring services that French health insurance agrees to reimburse.",
     "parts": [
       {
-        "label": "Medical device",
-        "role": "the entry ticket: a CE-marked app of low to moderate risk"
+        "label": "Care team",
+        "role": "the eyes: it follows alerts and decides"
       },
       {
-        "label": "BfArM",
-        "role": "the referee: the agency that assesses and lists"
+        "label": "Software",
+        "role": "the sensor: it collects and sorts the data"
       },
       {
-        "label": "Proven positive effect",
-        "role": "the evidence: a benefit for health or for the patient's care"
+        "label": "List entry",
+        "role": "the key: generic or under a brand name"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Application",
-        "t": "The manufacturer applies to the BfArM, which assesses it within three months once the file is complete."
+        "h": "Assessment",
+        "t": "A HAS committee, the CNEDiMTS, judges the value of the solution and issues an opinion."
       },
       {
         "n": "2",
-        "h": "Provisional listing",
-        "t": "If the evidence is still thin, the app can be listed provisionally, usually for 12 months, while the study is run."
+        "h": "Listing",
+        "t": "An order adds it to the list, under a generic entry or a brand name, for a limited period."
       },
       {
         "n": "3",
-        "h": "Permanent listing",
-        "t": "If the effect is proven, it stays in the directory; if not, it is removed."
+        "h": "Payment",
+        "t": "Health insurance pays its share, 50% instead of 60% from January 1, 2027; supplementary insurance takes over."
       }
     ],
-    "why": "It is a well-signposted route to market for a digital therapy, in a country where about 73 million insured people are entitled to one. But selection is tough: as of June 3, 2026, out of 249 applications, 50 apps were permanently listed, 9 were on trial and 19 had been removed. Hence the race for scale: with HelloBetter, Oviva would bring together eight DiGA and share the cost of studies.",
+    "why": "Being on the list is what separates a pilot from a market. But the wait is long: in June 2026, six start-ups wrote to the health minister to denounce delays of several years after clinical validation. With the rate now cut, an investor should look at two things: when the listing expires and how solid the evidence is to renew it.",
     "startups": [
       {
-        "name": "Oviva",
-        "use": "Two DiGA, for obesity and hypertension; acquisition of HelloBetter announced in December 2026",
-        "place": "Zurich, Switzerland"
+        "name": "Satelia",
+        "use": "Heart failure monitoring: 11,126 patients as of March 31, 2026, more than 40% of those monitored remotely in France for this disease",
+        "place": "Bordeaux, France"
       },
       {
-        "name": "HelloBetter",
-        "use": "Six DiGA (panic, sleep, stress, chronic pain, diabetes, vaginismus); independent until the Oviva deal closes",
-        "place": "Germany"
+        "name": "Implicity",
+        "use": "Monitoring of connected pacemakers and defibrillators; €35M raised in September 2026 for the US",
+        "place": "Paris, France"
       },
       {
-        "name": "Kranus Health",
-        "use": "Three DiGA in urology: Edera, Lutera and Mictera",
-        "place": "Munich, Germany"
+        "name": "Resilience",
+        "use": "Monitoring of cancer patients, co-signatory of the June 2026 letter",
+        "place": "Paris, France"
       }
     ],
     "sources": [
       {
-        "publisher": "BfArM",
-        "title": "Interesting facts about DiGA",
-        "url": "https://www.bfarm.de/EN/Medical-devices/Tasks/DiGA-and-DiPA/Digital-Health-Applications/Interesting-facts/_node.html"
+        "publisher": "franceinfo",
+        "title": "Plusieurs années pour obtenir le remboursement d'une solution de télésurveillance médicale : des start-up françaises alertent la ministre de la Santé",
+        "url": "https://www.franceinfo.fr/sante/plusieurs-annees-pour-obtenir-le-remboursement-d-une-solution-de-telesurveillance-medicale-des-start-up-francaises-alertent-la-ministre-de-la-sante_8057087.html"
       },
       {
-        "publisher": "Springer, Bundesgesundheitsblatt",
-        "title": "Der DiGA-Fast-Track im BfArM",
-        "url": "https://link.springer.com/article/10.1007/s00103-026-04343-2"
+        "publisher": "TICpharma",
+        "title": "Télésurveillance: Satelia Cardio inscrit au remboursement en nom de marque (officiel)",
+        "url": "https://www.ticpharma.com/Story?Id=2885"
       },
       {
-        "publisher": "DiGA-Verzeichnis.de",
-        "title": "DiGA Manufacturers: All 36 Companies in the BfArM Directory",
-        "url": "https://www.diga-verzeichnis.de/en/manufacturers"
+        "publisher": "Satelia",
+        "title": "Rapport d'activité 2025 : la télésurveillance de l'insuffisance cardiaque en chiffres",
+        "url": "https://www.satelia.eu/rapport-activite-2025-telesurveillance-insuffisance-cardiaque/"
       },
       {
-        "publisher": "EU-Startups",
-        "title": "Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare",
-        "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/"
+        "publisher": "L'Oeil de la E-Santé",
+        "title": "Implicity : une levée de fonds de 35 millions d'euros pour imposer sa télésurveillance cardiaque dopée à l'IA à l'international",
+        "url": "https://oeil-esante.media/focus-startup/implicity-une-levee-de-fonds-de-35-millions-deuros-pour-imposer-sa-telesurveillance-cardiaque-dopee-a-lia-a-linternational/"
       }
     ]
   }

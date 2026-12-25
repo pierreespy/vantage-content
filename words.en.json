@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-25",
   "words": [
     {
+      "term": "LATM",
+      "full": "Liste des activités de télésurveillance médicale (French list of reimbursed remote monitoring activities)",
+      "fr": "List of remote monitoring services reimbursed in France",
+      "field": "Reimbursement · Remote monitoring",
+      "definition": "The official list of remote patient monitoring services that French health insurance agrees to reimburse.",
+      "parts": [
+        {
+          "label": "Care team",
+          "role": "the eyes: it follows alerts and decides"
+        },
+        {
+          "label": "Software",
+          "role": "the sensor: it collects and sorts the data"
+        },
+        {
+          "label": "List entry",
+          "role": "the key: generic or under a brand name"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Assessment",
+          "t": "A HAS committee, the CNEDiMTS, judges the value of the solution and issues an opinion."
+        },
+        {
+          "n": "2",
+          "h": "Listing",
+          "t": "An order adds it to the list, under a generic entry or a brand name, for a limited period."
+        },
+        {
+          "n": "3",
+          "h": "Payment",
+          "t": "Health insurance pays its share, 50% instead of 60% from January 1, 2027; supplementary insurance takes over."
+        }
+      ],
+      "why": "Being on the list is what separates a pilot from a market. But the wait is long: in June 2026, six start-ups wrote to the health minister to denounce delays of several years after clinical validation. With the rate now cut, an investor should look at two things: when the listing expires and how solid the evidence is to renew it.",
+      "startups": [
+        {
+          "name": "Satelia",
+          "use": "Heart failure monitoring: 11,126 patients as of March 31, 2026, more than 40% of those monitored remotely in France for this disease",
+          "place": "Bordeaux, France"
+        },
+        {
+          "name": "Implicity",
+          "use": "Monitoring of connected pacemakers and defibrillators; €35M raised in September 2026 for the US",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Resilience",
+          "use": "Monitoring of cancer patients, co-signatory of the June 2026 letter",
+          "place": "Paris, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "franceinfo",
+          "title": "Plusieurs années pour obtenir le remboursement d'une solution de télésurveillance médicale : des start-up françaises alertent la ministre de la Santé",
+          "url": "https://www.franceinfo.fr/sante/plusieurs-annees-pour-obtenir-le-remboursement-d-une-solution-de-telesurveillance-medicale-des-start-up-francaises-alertent-la-ministre-de-la-sante_8057087.html"
+        },
+        {
+          "publisher": "TICpharma",
+          "title": "Télésurveillance: Satelia Cardio inscrit au remboursement en nom de marque (officiel)",
+          "url": "https://www.ticpharma.com/Story?Id=2885"
+        },
+        {
+          "publisher": "Satelia",
+          "title": "Rapport d'activité 2025 : la télésurveillance de l'insuffisance cardiaque en chiffres",
+          "url": "https://www.satelia.eu/rapport-activite-2025-telesurveillance-insuffisance-cardiaque/"
+        },
+        {
+          "publisher": "L'Oeil de la E-Santé",
+          "title": "Implicity : une levée de fonds de 35 millions d'euros pour imposer sa télésurveillance cardiaque dopée à l'IA à l'international",
+          "url": "https://oeil-esante.media/focus-startup/implicity-une-levee-de-fonds-de-35-millions-deuros-pour-imposer-sa-telesurveillance-cardiaque-dopee-a-lia-a-linternational/"
+        }
+      ],
+      "date": "2026-12-25",
+      "dateLong": "Dec 25, 2026"
+    },
+    {
       "term": "CRL",
       "full": "Complete Response Letter",
       "fr": "Complete response letter (FDA rejection in current form)",
