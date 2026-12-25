@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-25",
   "words": [
     {
+      "term": "CRL",
+      "full": "Complete Response Letter",
+      "fr": "Complete response letter (FDA rejection in current form)",
+      "field": "Regulatory · United States",
+      "definition": "The letter in which the FDA tells a company that it will not approve its drug in its current form, listing what must be fixed.",
+      "parts": [
+        {
+          "label": "Finding",
+          "role": "the verdict: no approval as it stands"
+        },
+        {
+          "label": "List of deficiencies",
+          "role": "the diagnosis: trials, factory or label"
+        },
+        {
+          "label": "Resubmission",
+          "role": "the second chance: the corrected file"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Reasoned refusal",
+          "t": "The FDA completes its review and sends the letter. Camurus received it on December 18, 2026, over a manufacturing issue."
+        },
+        {
+          "n": "2",
+          "h": "Correction",
+          "t": "The company addresses each point, withdraws its file or requests a hearing. After a year without action, the FDA may consider the application withdrawn."
+        },
+        {
+          "n": "3",
+          "h": "New review",
+          "t": "The clock restarts: two months for minor corrections (class 1), six months for everything else (class 2)."
+        }
+      ],
+      "why": "Not all letters are equal. A factory problem can often be fixed in months; doubts over efficacy may require another trial and another fundraising. Before reacting to a falling share price, an investor should therefore read the reason, the remaining cash and the class of the resubmission.",
+      "startups": [
+        {
+          "name": "Camurus",
+          "use": "CRL on December 18, 2026 for CAM2029, resubmitted on the 22nd with a US manufacturer",
+          "place": "Lund, Sweden"
+        },
+        {
+          "name": "Hansa Biopharma",
+          "use": "CRL on December 18, 2026 for imlifidase, after the inspection of a contractor's plant",
+          "place": "Lund, Sweden"
+        },
+        {
+          "name": "Zealand Pharma",
+          "use": "CRL in December 2024 for glepaglutide, evidence deemed insufficient; positive European opinion in September 2026",
+          "place": "Copenhagen, Denmark"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cornell Law School (LII)",
+          "title": "21 CFR § 314.110 - Complete response letter to the applicant",
+          "url": "https://www.law.cornell.edu/cfr/text/21/314.110"
+        },
+        {
+          "publisher": "Camurus",
+          "title": "Camurus resubmits NDA to the FDA for CAM2029 in acromegaly in the US",
+          "url": "https://news.cision.com/camurus-ab/r/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us,c4440449"
+        },
+        {
+          "publisher": "Hansa Biopharma",
+          "title": "Press releases",
+          "url": "https://www.hansabiopharma.com/media/press-releases/"
+        },
+        {
+          "publisher": "Zealand Pharma",
+          "title": "Zealand Pharma receives positive CHMP opinion for Zeydovio™ (glepaglutide) for the treatment of short bowel syndrome",
+          "url": "https://www.biospace.com/press-releases/zealand-pharma-receives-positive-chmp-opinion-for-zeydovio-glepaglutide-for-the-treatment-of-short-bowel-syndrome"
+        }
+      ],
+      "date": "2026-12-25",
+      "dateLong": "Dec 25, 2026"
+    },
+    {
       "term": "AI Fetal Ultrasound",
       "full": "AI-Assisted Fetal Ultrasound",
       "fr": "AI-assisted fetal ultrasound",

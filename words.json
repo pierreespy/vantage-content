@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-25",
   "words": [
     {
+      "term": "CRL",
+      "full": "Complete Response Letter",
+      "fr": "Lettre de réponse complète (refus en l’état de la FDA)",
+      "field": "Réglementaire · États-Unis",
+      "definition": "La lettre par laquelle la FDA dit à un laboratoire qu'elle n'autorise pas son médicament en l'état, en listant ce qu'il doit corriger.",
+      "parts": [
+        {
+          "label": "Constat",
+          "role": "le verdict : pas d'autorisation en l'état"
+        },
+        {
+          "label": "Liste des défauts",
+          "role": "le diagnostic : essais, usine ou notice"
+        },
+        {
+          "label": "Nouveau dépôt",
+          "role": "la seconde chance : le dossier corrigé"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Refus motivé",
+          "t": "La FDA termine son examen et envoie la lettre. Camurus l'a reçue le 18 décembre 2026, pour une question de fabrication."
+        },
+        {
+          "n": "2",
+          "h": "Correction",
+          "t": "La société répond à chaque point, retire son dossier ou demande une audience. Sans réaction pendant un an, la FDA peut considérer la demande comme retirée."
+        },
+        {
+          "n": "3",
+          "h": "Nouvel examen",
+          "t": "Le délai repart : deux mois pour des corrections mineures (classe 1), six mois pour le reste (classe 2)."
+        }
+      ],
+      "why": "Toutes les lettres ne se valent pas. Un défaut d'usine se répare souvent en quelques mois ; un doute sur l'efficacité peut imposer un essai de plus et une nouvelle levée. Avant de réagir à la chute d'un titre, un investisseur doit donc lire le motif, la trésorerie restante et la classe du nouveau dépôt.",
+      "startups": [
+        {
+          "name": "Camurus",
+          "use": "CRL le 18 décembre 2026 sur CAM2029, nouveau dépôt dès le 22 avec un fabricant américain",
+          "place": "Lund, Suède"
+        },
+        {
+          "name": "Hansa Biopharma",
+          "use": "CRL le 18 décembre 2026 sur l'imlifidase, après l'inspection d'une usine sous-traitante",
+          "place": "Lund, Suède"
+        },
+        {
+          "name": "Zealand Pharma",
+          "use": "CRL en décembre 2024 sur le glépaglutide, preuves jugées insuffisantes ; avis européen favorable en septembre 2026",
+          "place": "Copenhague, Danemark"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cornell Law School (LII)",
+          "title": "21 CFR § 314.110 - Complete response letter to the applicant",
+          "url": "https://www.law.cornell.edu/cfr/text/21/314.110"
+        },
+        {
+          "publisher": "Camurus",
+          "title": "Camurus resubmits NDA to the FDA for CAM2029 in acromegaly in the US",
+          "url": "https://news.cision.com/camurus-ab/r/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us,c4440449"
+        },
+        {
+          "publisher": "Hansa Biopharma",
+          "title": "Press releases",
+          "url": "https://www.hansabiopharma.com/media/press-releases/"
+        },
+        {
+          "publisher": "Zealand Pharma",
+          "title": "Zealand Pharma receives positive CHMP opinion for Zeydovio™ (glepaglutide) for the treatment of short bowel syndrome",
+          "url": "https://www.biospace.com/press-releases/zealand-pharma-receives-positive-chmp-opinion-for-zeydovio-glepaglutide-for-the-treatment-of-short-bowel-syndrome"
+        }
+      ],
+      "date": "2026-12-25",
+      "dateLong": "25 déc. 2026"
+    },
+    {
       "term": "AI Fetal Ultrasound",
       "full": "AI-Assisted Fetal Ultrasound (échographie fœtale assistée par IA)",
       "fr": "Échographie fœtale assistée par IA",
