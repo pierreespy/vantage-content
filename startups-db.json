@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "profiles": {
     "Xeltis": {
       "name": "Xeltis",
@@ -58281,6 +58281,877 @@
       ],
       "createdAt": "2026-12-24",
       "updatedAt": "2026-12-24"
+    },
+    "Diagnoly": {
+      "name": "Diagnoly",
+      "country": "France",
+      "countryEn": "France",
+      "founded": 2020,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": "Amorçage",
+      "stageEn": "Seed",
+      "lastRound": {
+        "round": "Amorçage",
+        "roundEn": "Seed",
+        "amount": "5,5 M€",
+        "amountEn": "€5.5M",
+        "date": "2025-04",
+        "lead": "Mutuelles Impact, Newfund HEKA"
+      },
+      "linkedin": "https://www.linkedin.com/company/diagnoly-ai",
+      "evidence": 4,
+      "sources": [
+        "https://www.diagnoly.com/team/",
+        "https://fda.innolitics.com/device/K262811",
+        "https://polesocietes.com/actualites/levee-de-fonds/diagnoly-leve-5-5-millions-pour-fiabiliser-l-echographie-prenatale-grace-a-l-ia"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "fitInputs": [
+        {
+          "fund": "newfund",
+          "vehicle": "HEKA",
+          "criteria": {
+            "technology": 90,
+            "indication": 70,
+            "clinicalNeed": 75,
+            "businessModel": 75,
+            "regulatoryPath": 80,
+            "marketSize": 60,
+            "aiData": 90,
+            "impact": 65,
+            "scalability": 75,
+            "portfolioSimilarity": 80,
+            "synergies": 70,
+            "coInvestors": 85,
+            "exitPath": 60,
+            "team": 75,
+            "ecosystem": 65
+          },
+          "competitors": [],
+          "peers": [
+            "Raidium",
+            "Omnidoc"
+          ],
+          "invested": true,
+          "why": "Déjà actionnaire via HEKA ; IA d'imagerie du cerveau et du cœur du fœtus, proche de Raidium.",
+          "whyEn": "Already a shareholder through HEKA; imaging AI for the fetal brain and heart, close to Raidium."
+        },
+        {
+          "fund": "mutuelles-impact",
+          "vehicle": "Mutuelles Impact",
+          "criteria": {
+            "technology": 80,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 75,
+            "regulatoryPath": 75,
+            "marketSize": 60,
+            "aiData": 75,
+            "impact": 90,
+            "scalability": 70,
+            "portfolioSimilarity": 70,
+            "synergies": 65,
+            "coInvestors": 85,
+            "exitPath": 55,
+            "team": 70,
+            "ecosystem": 70
+          },
+          "competitors": [],
+          "peers": [
+            "Synapse Medicine"
+          ],
+          "invested": true,
+          "why": "Déjà au capital ; dépistage prénatal plus fiable, impact patient direct, comme Synapse Medicine côté logiciel médical.",
+          "whyEn": "Already a shareholder; more reliable prenatal screening with direct patient impact, alongside Synapse Medicine in medical software."
+        },
+        {
+          "fund": "xange",
+          "vehicle": "XAnge 5",
+          "criteria": {
+            "technology": 82,
+            "indication": 65,
+            "clinicalNeed": 72,
+            "businessModel": 75,
+            "regulatoryPath": 72,
+            "marketSize": 60,
+            "aiData": 85,
+            "impact": 65,
+            "scalability": 75,
+            "portfolioSimilarity": 80,
+            "synergies": 65,
+            "coInvestors": 80,
+            "exitPath": 60,
+            "team": 72,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Gleamer",
+            "Implicity"
+          ],
+          "invested": true,
+          "why": "IA d'aide à la lecture d'images, proche de Gleamer en portefeuille ; participation déjà gérée par l'équipe XAnge.",
+          "whyEn": "Image-reading AI, close to portfolio company Gleamer; the holding is already managed by the XAnge team."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "Prévention Numérique",
+          "criteria": {
+            "technology": 80,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 65,
+            "regulatoryPath": 75,
+            "marketSize": 60,
+            "aiData": 80,
+            "impact": 85,
+            "scalability": 65,
+            "portfolioSimilarity": 65,
+            "synergies": 60,
+            "coInvestors": 65,
+            "exitPath": 50,
+            "team": 70,
+            "ecosystem": 70
+          },
+          "competitors": [],
+          "peers": [
+            "Incepto Medical"
+          ],
+          "invested": false,
+          "why": "Dépistage prénatal assisté par logiciel, dans l'esprit prévention du fonds ; Incepto Medical est la participation la plus proche.",
+          "whyEn": "Software-assisted prenatal screening, in line with the fund's prevention focus; Incepto Medical is the closest holding."
+        },
+        {
+          "fund": "lbo-france",
+          "vehicle": "Digital Health 2",
+          "criteria": {
+            "technology": 85,
+            "indication": 65,
+            "clinicalNeed": 72,
+            "businessModel": 75,
+            "regulatoryPath": 75,
+            "marketSize": 60,
+            "aiData": 85,
+            "impact": 60,
+            "scalability": 72,
+            "portfolioSimilarity": 80,
+            "synergies": 75,
+            "coInvestors": 55,
+            "exitPath": 65,
+            "team": 68,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Incepto Medical",
+            "Mediaire"
+          ],
+          "invested": false,
+          "why": "IA d'imagerie vendue aux cliniciens, comme Mediaire et Incepto Medical, sans concurrence sur l'échographie fœtale.",
+          "whyEn": "Imaging AI sold to clinicians, like Mediaire and Incepto Medical, with no overlap in fetal ultrasound."
+        },
+        {
+          "fund": "supernova-invest",
+          "vehicle": "Supernova Innovation 3",
+          "criteria": {
+            "technology": 78,
+            "indication": 60,
+            "clinicalNeed": 72,
+            "businessModel": 68,
+            "regulatoryPath": 75,
+            "marketSize": 60,
+            "aiData": 80,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 75,
+            "synergies": 60,
+            "coInvestors": 55,
+            "exitPath": 65,
+            "team": 70,
+            "ecosystem": 68
+          },
+          "competitors": [],
+          "peers": [
+            "Gleamer"
+          ],
+          "invested": false,
+          "why": "Deeptech d'IA médicale autorisée par la FDA, proche de Gleamer ; le stade commercial dépasse l'amorçage visé.",
+          "whyEn": "FDA-cleared medical AI deeptech, close to Gleamer; its commercial stage is beyond the seed focus."
+        },
+        {
+          "fund": "karista",
+          "vehicle": "Karista Fund V",
+          "criteria": {
+            "technology": 82,
+            "indication": 65,
+            "clinicalNeed": 75,
+            "businessModel": 75,
+            "regulatoryPath": 75,
+            "marketSize": 60,
+            "aiData": 80,
+            "impact": 75,
+            "scalability": 70,
+            "portfolioSimilarity": 78,
+            "synergies": 70,
+            "coInvestors": 60,
+            "exitPath": 62,
+            "team": 68,
+            "ecosystem": 65
+          },
+          "competitors": [],
+          "peers": [
+            "Incepto Medical",
+            "Implicity"
+          ],
+          "invested": false,
+          "why": "Logiciel médical qui fait gagner du temps aux soignants, dans la lignée d'Incepto Medical et d'Implicity.",
+          "whyEn": "Medical software that saves clinicians time, in line with Incepto Medical and Implicity."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Diagnostics II",
+          "criteria": {
+            "technology": 85,
+            "indication": 65,
+            "clinicalNeed": 75,
+            "businessModel": 72,
+            "regulatoryPath": 75,
+            "marketSize": 60,
+            "aiData": 82,
+            "impact": 60,
+            "scalability": 70,
+            "portfolioSimilarity": 78,
+            "synergies": 68,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 68,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Raidium",
+            "Cardiologs"
+          ],
+          "invested": false,
+          "why": "Diagnostic numérique par IA au cœur du véhicule, proche de Raidium et de Cardiologs.",
+          "whyEn": "AI digital diagnostics at the core of the vehicle, close to Raidium and Cardiologs."
+        },
+        {
+          "fund": "cathay-capital",
+          "vehicle": "Cathay Innovation Fund III",
+          "criteria": {
+            "technology": 70,
+            "indication": 50,
+            "clinicalNeed": 65,
+            "businessModel": 72,
+            "regulatoryPath": 65,
+            "marketSize": 65,
+            "aiData": 82,
+            "impact": 55,
+            "scalability": 75,
+            "portfolioSimilarity": 60,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 65,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Owkin"
+          ],
+          "invested": false,
+          "why": "IA verticale en santé avec une présence américaine ; pas de participation directe en imagerie prénatale.",
+          "whyEn": "Vertical AI in healthcare with a US presence; no direct holding in prenatal imaging."
+        },
+        {
+          "fund": "ui-investissement",
+          "vehicle": "Pertinence Invest 3",
+          "criteria": {
+            "technology": 75,
+            "indication": 60,
+            "clinicalNeed": 72,
+            "businessModel": 68,
+            "regulatoryPath": 72,
+            "marketSize": 58,
+            "aiData": 78,
+            "impact": 60,
+            "scalability": 68,
+            "portfolioSimilarity": 75,
+            "synergies": 60,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 70,
+            "ecosystem": 70
+          },
+          "competitors": [],
+          "peers": [
+            "Gleamer",
+            "AdEchoTech"
+          ],
+          "invested": false,
+          "why": "Imagerie et échographie déjà représentées avec Gleamer et AdEchoTech, sans produit fœtal concurrent.",
+          "whyEn": "Imaging and ultrasound already represented by Gleamer and AdEchoTech, with no competing fetal product."
+        },
+        {
+          "fund": "elaia",
+          "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+          "criteria": {
+            "technology": 75,
+            "indication": 50,
+            "clinicalNeed": 62,
+            "businessModel": 65,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 85,
+            "impact": 50,
+            "scalability": 70,
+            "portfolioSimilarity": 72,
+            "synergies": 55,
+            "coInvestors": 45,
+            "exitPath": 58,
+            "team": 68,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Gleamer"
+          ],
+          "invested": false,
+          "why": "IA de vision proche de Gleamer, mais la société a dépassé le stade d'amorçage visé.",
+          "whyEn": "Vision AI close to Gleamer, though the company is past the seed stage targeted."
+        },
+        {
+          "fund": "50-partners",
+          "vehicle": "50 Partners Capital Health",
+          "criteria": {
+            "technology": 78,
+            "indication": 62,
+            "clinicalNeed": 72,
+            "businessModel": 72,
+            "regulatoryPath": 70,
+            "marketSize": 58,
+            "aiData": 80,
+            "impact": 72,
+            "scalability": 66,
+            "portfolioSimilarity": 75,
+            "synergies": 62,
+            "coInvestors": 50,
+            "exitPath": 55,
+            "team": 68,
+            "ecosystem": 62
+          },
+          "competitors": [],
+          "peers": [
+            "Primaa"
+          ],
+          "invested": false,
+          "why": "IA d'aide au diagnostic comme Primaa, appliquée à l'échographie et non à la pathologie.",
+          "whyEn": "Diagnostic support AI like Primaa, applied to ultrasound rather than pathology."
+        },
+        {
+          "fund": "seventure-partners",
+          "vehicle": "Health for Life Capital III",
+          "criteria": {
+            "technology": 55,
+            "indication": 45,
+            "clinicalNeed": 65,
+            "businessModel": 62,
+            "regulatoryPath": 65,
+            "marketSize": 58,
+            "aiData": 60,
+            "impact": 55,
+            "scalability": 65,
+            "portfolioSimilarity": 50,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 62,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "CardioSecur"
+          ],
+          "invested": false,
+          "why": "Santé numérique présente dans la thèse, mais le fonds reste centré sur le microbiome et la nutrition.",
+          "whyEn": "Digital health is part of the thesis, but the fund remains focused on the microbiome and nutrition."
+        }
+      ],
+      "fit": {
+        "today": [
+          {
+            "fund": "Mutuelles Impact",
+            "fundId": "mutuelles-impact",
+            "vehicle": "Mutuelles Impact",
+            "score": 84,
+            "invested": true,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Déjà au capital ; dépistage prénatal plus fiable, impact patient direct, comme Synapse Medicine côté logiciel médical.",
+            "whyEn": "Already a shareholder; more reliable prenatal screening with direct patient impact, alongside Synapse Medicine in medical software."
+          },
+          {
+            "fund": "Newfund",
+            "fundId": "newfund",
+            "vehicle": "HEKA",
+            "score": 80,
+            "invested": true,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Déjà actionnaire via HEKA ; IA d'imagerie du cerveau et du cœur du fœtus, proche de Raidium.",
+            "whyEn": "Already a shareholder through HEKA; imaging AI for the fetal brain and heart, close to Raidium."
+          },
+          {
+            "fund": "Karista",
+            "fundId": "karista",
+            "vehicle": "Karista Fund V",
+            "score": 79,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Logiciel médical qui fait gagner du temps aux soignants, dans la lignée d'Incepto Medical et d'Implicity.",
+            "whyEn": "Medical software that saves clinicians time, in line with Incepto Medical and Implicity."
+          },
+          {
+            "fund": "50 Partners",
+            "fundId": "50-partners",
+            "vehicle": "50 Partners Capital Health",
+            "score": 79,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA d'aide au diagnostic comme Primaa, appliquée à l'échographie et non à la pathologie.",
+            "whyEn": "Diagnostic support AI like Primaa, applied to ultrasound rather than pathology."
+          },
+          {
+            "fund": "XAnge",
+            "fundId": "xange",
+            "vehicle": "XAnge 5",
+            "score": 77,
+            "invested": true,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA d'aide à la lecture d'images, proche de Gleamer en portefeuille ; participation déjà gérée par l'équipe XAnge.",
+            "whyEn": "Image-reading AI, close to portfolio company Gleamer; the holding is already managed by the XAnge team."
+          },
+          {
+            "fund": "Supernova Invest",
+            "fundId": "supernova-invest",
+            "vehicle": "Supernova Innovation 3",
+            "score": 77,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Deeptech d'IA médicale autorisée par la FDA, proche de Gleamer ; le stade commercial dépasse l'amorçage visé.",
+            "whyEn": "FDA-cleared medical AI deeptech, close to Gleamer; its commercial stage is beyond the seed focus."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Diagnostics II",
+            "score": 76,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Diagnostic numérique par IA au cœur du véhicule, proche de Raidium et de Cardiologs.",
+            "whyEn": "AI digital diagnostics at the core of the vehicle, close to Raidium and Cardiologs."
+          },
+          {
+            "fund": "Elaia",
+            "fundId": "elaia",
+            "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+            "score": 74,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA de vision proche de Gleamer, mais la société a dépassé le stade d'amorçage visé.",
+            "whyEn": "Vision AI close to Gleamer, though the company is past the seed stage targeted."
+          },
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "Prévention Numérique",
+            "score": 73,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Dépistage prénatal assisté par logiciel, dans l'esprit prévention du fonds ; Incepto Medical est la participation la plus proche.",
+            "whyEn": "Software-assisted prenatal screening, in line with the fund's prevention focus; Incepto Medical is the closest holding."
+          },
+          {
+            "fund": "UI Investissement",
+            "fundId": "ui-investissement",
+            "vehicle": "Pertinence Invest 3",
+            "score": 73,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Imagerie et échographie déjà représentées avec Gleamer et AdEchoTech, sans produit fœtal concurrent.",
+            "whyEn": "Imaging and ultrasound already represented by Gleamer and AdEchoTech, with no competing fetal product."
+          }
+        ],
+        "watch": [
+          {
+            "fund": "LBO France",
+            "fundId": "lbo-france",
+            "vehicle": "Digital Health 2",
+            "score": 73,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA d'imagerie vendue aux cliniciens, comme Mediaire et Incepto Medical, sans concurrence sur l'échographie fœtale.",
+            "whyEn": "Imaging AI sold to clinicians, like Mediaire and Incepto Medical, with no overlap in fetal ultrasound."
+          },
+          {
+            "fund": "Cathay Capital",
+            "fundId": "cathay-capital",
+            "vehicle": "Cathay Innovation Fund III",
+            "score": 61,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "IA verticale en santé avec une présence américaine ; pas de participation directe en imagerie prénatale.",
+            "whyEn": "Vertical AI in healthcare with a US presence; no direct holding in prenatal imaging."
+          }
+        ]
+      },
+      "fitAt": "2026-12-25",
+      "fitVersion": 3
+    },
+    "EssilorLuxottica": {
+      "name": "EssilorLuxottica",
+      "country": "France",
+      "countryEn": "France",
+      "founded": null,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://www.actusante.net/pr/essilorluxottica-signe-un-accord-en-vue-dacquerir-le-groupe-vision-new-look-en-amerique-du-nord"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Icare Finland": {
+      "name": "Icare Finland",
+      "country": "Finlande",
+      "countryEn": "Finland",
+      "founded": null,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 3,
+      "sources": [
+        "https://fda.innolitics.com/device/K263322"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Batea Oncology": {
+      "name": "Batea Oncology",
+      "country": "Espagne",
+      "countryEn": "Spain",
+      "founded": null,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 0,
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07725640",
+        "https://www.asebio.com/en/actually/news/batea-oncology-dsm-firmenich-partner-support-clinical-development-gliohook-gliobastoma"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Moroxite": {
+      "name": "Moroxite",
+      "country": "Suède",
+      "countryEn": "Sweden",
+      "founded": null,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 0,
+      "sources": [
+        "https://news.cision.com/moroxite-ab/r/preclinical-study-of-moroxite-s-xerafuse--published-in-north-american-spine-society-journal,c4439745"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Implantica": {
+      "name": "Implantica",
+      "country": "Liechtenstein",
+      "countryEn": "Liechtenstein",
+      "founded": null,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": null,
+      "sources": [
+        "https://news.cision.com/implantica/r/implantica-proposes-to-move-its-legal-domicile-to-jersey-and-its-tax-residence-to-the-united-kingdom,c4440357"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Cortigent": {
+      "name": "Cortigent",
+      "country": "États-Unis",
+      "countryEn": "United States",
+      "founded": null,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 1,
+      "sources": [
+        "https://www.biospace.com/press-releases/clearone-and-vivani-medical-announce-issuance-of-cortical-stimulator-patent-to-vivani-subsidiary-cortigent"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Camurus": {
+      "name": "Camurus",
+      "country": "Suède",
+      "countryEn": "Sweden",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://news.cision.com/camurus-ab/r/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us,c4440449"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Curasight": {
+      "name": "Curasight",
+      "country": "Danemark",
+      "countryEn": "Denmark",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": null,
+      "sources": [
+        "https://news.cision.com/curasight/r/curasight-completes-phase-2-trial-with-utrace--in-prostate-cancer,c4439862"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "SERB Pharmaceuticals": {
+      "name": "SERB Pharmaceuticals",
+      "country": "France",
+      "countryEn": "France",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://finance.yahoo.com/healthcare/articles/hansa-biopharma-announce-successful-ema-004100100.html"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "UCB": {
+      "name": "UCB",
+      "country": "Belgique",
+      "countryEn": "Belgium",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://www.biospace.com/press-releases/antengene-triggers-the-full-usd-20-million-near-term-milestone-payments-under-the-global-license-agreement-with-ucb-for-atg-201"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "IRLAB Therapeutics": {
+      "name": "IRLAB Therapeutics",
+      "country": "Suède",
+      "countryEn": "Sweden",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": null,
+      "sources": [
+        "https://www.biospace.com/press-releases/irlab-appoints-jenny-sundqvist-as-new-ceo"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Pharming": {
+      "name": "Pharming",
+      "country": "Pays-Bas",
+      "countryEn": "Netherlands",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://www.biospace.com/press-releases/pharming-provides-update-on-ruconest-manufacturing-and-u-s-supply"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Roche": {
+      "name": "Roche",
+      "country": "Suisse",
+      "countryEn": "Switzerland",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Ionis Pharmaceuticals": {
+      "name": "Ionis Pharmaceuticals",
+      "country": "États-Unis",
+      "countryEn": "United States",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://www.tradingview.com/news/tradingview:0f2f3927015bb:0-ionis-amendment-sets-374-million-astrazeneca-payment-and-eplontersen-royalties/"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Oak Hill Bio": {
+      "name": "Oak Hill Bio",
+      "country": "États-Unis",
+      "countryEn": "United States",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": {
+        "round": "Entrée en Bourse (SPAC)",
+        "roundEn": "Public listing (SPAC)",
+        "amount": "176 M$",
+        "amountEn": "$176M",
+        "date": "2026-12",
+        "lead": "RA Capital Management"
+      },
+      "linkedin": null,
+      "evidence": null,
+      "sources": [
+        "https://medcitynews.com/2026/12/oak-hill-bio-spac-merger-angelman-syndrome-rugonersen-aso-racc-oakh/"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Tessera Therapeutics": {
+      "name": "Tessera Therapeutics",
+      "country": "États-Unis",
+      "countryEn": "United States",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": null,
+      "sources": [
+        "https://www.biospace.com/press-releases/tessera-therapeutics-announces-publication-in-cell-highlighting-new-approach-to-in-vivo-car-t-cell-generation-using-gene-writers"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Clarisafe": {
+      "name": "Clarisafe",
+      "country": "France",
+      "countryEn": "France",
+      "founded": null,
+      "sector": "E-santé",
+      "sectorEn": "Digital Health",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": null,
+      "sources": [
+        "https://le7.info/article/28183-clarisafe-pour-comprendre-son-parcours-medical"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "Disior": {
+      "name": "Disior",
+      "country": "Finlande",
+      "countryEn": "Finland",
+      "founded": null,
+      "sector": "MedTech",
+      "sectorEn": "MedTech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 3,
+      "sources": [
+        "https://fda.innolitics.com/device/K262373"
+      ],
+      "createdAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
     }
   }
 }
