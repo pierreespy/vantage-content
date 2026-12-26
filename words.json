@@ -1,6 +1,246 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "words": [
+    {
+      "term": "DTx",
+      "full": "Digital Therapeutics",
+      "fr": "Thérapie numérique",
+      "field": "Remboursement · Logiciel de soin",
+      "definition": "Un logiciel, souvent une application, qui vise à traiter une maladie ou à mieux la gérer, et qui doit le prouver comme un dispositif médical.",
+      "parts": [
+        {
+          "label": "Logiciel",
+          "role": "le soin : exercices, conseils, suivi"
+        },
+        {
+          "label": "Prescription",
+          "role": "la porte d'entrée : un soignant l'indique"
+        },
+        {
+          "label": "Étude clinique",
+          "role": "la preuve : elle ouvre le remboursement"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Prescrire",
+          "t": "Le soignant propose l'application en complément du traitement habituel."
+        },
+        {
+          "n": "2",
+          "h": "Utiliser",
+          "t": "Le patient suit un programme chez lui. Poppins, par exemple, mêle jeux de rythme et de lecture pour les enfants dyslexiques."
+        },
+        {
+          "n": "3",
+          "h": "Rembourser",
+          "t": "En France, la voie rapide PECAN couvre un an ; la liste ordinaire (LPPR) prend ensuite le relais, preuves à l'appui."
+        }
+      ],
+      "why": "L'écart entre pays fait la valeur : l'Allemagne rembourse des dizaines de ces logiciels, la France un seul par la voie rapide. Une étude sans groupe de comparaison ne suffit pas, Qolibri vient de le vérifier deux fois. Pour un investisseur, la bonne question n'est pas le nombre d'utilisateurs, mais la qualité de l'essai et la date à laquelle le remboursement provisoire expire.",
+      "startups": [
+        {
+          "name": "Poppins",
+          "use": "Lecture chez les enfants dyslexiques ; remboursé par la voie PECAN depuis le 3 août 2026",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Ludocare",
+          "use": "Joe, robot compagnon et application contre l'asthme de l'enfant ; avis favorable en avril 2026, prix à négocier",
+          "place": "Lyon, France"
+        },
+        {
+          "name": "Kranus Health",
+          "use": "Applications d'urologie, dont Kranus Lutera, inscrite au répertoire allemand des DiGA",
+          "place": "Munich, Allemagne"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "TICpharma",
+          "title": "Pour les DTx, les avis de la Cnedimts continuent de se suivre et de se ressembler",
+          "url": "https://www.ticpharma.com/Edito?id=3467"
+        },
+        {
+          "publisher": "Concours pluripro",
+          "title": "L'Assurance maladie ouvre le remboursement de Poppins Clinical pour la rééducation numérique des troubles de la lecture",
+          "url": "https://www.concourspluripro.fr/parcours-de-soin/patients/lassurance-maladie-ouvre-le-remboursement-de-poppins-clinical-pour-la"
+        },
+        {
+          "publisher": "DSIH",
+          "title": "Premier avis favorable au remboursement d'une thérapie numérique",
+          "url": "https://dsih.fr/articles/6226/premier-avis-favorable-au-remboursement-dune-therapie-numerique"
+        },
+        {
+          "publisher": "BfArM",
+          "title": "Kranus Lutera",
+          "url": "https://diga.bfarm.de/de/verzeichnis/01644"
+        }
+      ],
+      "date": "2026-12-26",
+      "dateLong": "26 déc. 2026"
+    },
+    {
+      "term": "mRNA Replacement Therapy",
+      "full": "mRNA Protein Replacement Therapy",
+      "fr": "Remplacement de protéine par ARN messager",
+      "field": "ARN · Maladies rares",
+      "definition": "Donner aux cellules le mode d'emploi, sous forme d'ARN messager, pour qu'elles fabriquent elles-mêmes la protéine qui leur manque.",
+      "parts": [
+        {
+          "label": "ARN messager",
+          "role": "le mode d'emploi de la protéine"
+        },
+        {
+          "label": "Enveloppe de graisse",
+          "role": "le transporteur qui protège et livre"
+        },
+        {
+          "label": "Cellule du patient",
+          "role": "l'usine qui produit"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Livraison",
+          "t": "L'ARN est perfusé ou inhalé selon l'organe visé. Pour le mRNA-3927, c'est une perfusion toutes les deux semaines."
+        },
+        {
+          "n": "2",
+          "h": "Production",
+          "t": "La cellule lit le message et fabrique la protéine, y compris à l'intérieur d'elle-même, là où une enzyme injectée n'accède pas facilement."
+        },
+        {
+          "n": "3",
+          "h": "Répétition",
+          "t": "L'ARN disparaît sans toucher à l'ADN : l'effet est réversible, mais il faut redoser."
+        }
+      ],
+      "why": "C'est l'entre-deux de la thérapie génique : pas de modification définitive, mais un traitement à vie. L'essai pivot de Moderna et Recordati est le premier succès de ce type annoncé pour une protéine intracellulaire. Pour un investisseur, deux questions dominent : l'organe atteint, le foie étant plus accessible que le poumon, et la tolérance de doses répétées pendant des années.",
+      "startups": [
+        {
+          "name": "Ethris",
+          "use": "ETH42, un ARN à inhaler contre la dyskinésie ciliaire primitive, encore préclinique",
+          "place": "Munich, Allemagne"
+        },
+        {
+          "name": "ReCode Therapeutics",
+          "use": "RCT2100, ARN inhalé contre la mucoviscidose ; recrutement de la phase 2a terminé",
+          "place": "Californie, États-Unis"
+        },
+        {
+          "name": "Arcturus Therapeutics",
+          "use": "ARCT-810 contre le déficit en OTC, une maladie du foie ; recrutement de la phase 2 terminé",
+          "place": "Californie, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "PubMed Central",
+          "title": "Clinical development of therapeutic mRNA applications",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12172183/"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia",
+          "url": "https://www.biospace.com/press-releases/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia"
+        },
+        {
+          "publisher": "ReCode Therapeutics",
+          "title": "ReCode Therapeutics Announces New Funding from the Cystic Fibrosis Foundation, Collaboration with a Leading Gene Editing Company and Leadership Transition",
+          "url": "https://finance.yahoo.com/healthcare/articles/recode-therapeutics-announces-funding-cystic-120000167.html"
+        },
+        {
+          "publisher": "Arcturus Therapeutics",
+          "title": "Arcturus Therapeutics Announces Third Quarter 2026 Financial Results and Pipeline Progress",
+          "url": "https://ir.arcturusrx.com/news-releases/news-release-details/arcturus-therapeutics-announces-third-quarter-2026-financial"
+        }
+      ],
+      "date": "2026-12-26",
+      "dateLong": "26 déc. 2026"
+    },
+    {
+      "term": "NTNT",
+      "full": "Non-Thermal, Non-Tumescent vein ablation",
+      "fr": "Fermeture de veine sans chaleur ni anesthésie étendue",
+      "field": "Vasculaire · Mini-invasif",
+      "definition": "Une façon de fermer une veine malade de l'intérieur sans la chauffer, donc sans injecter d'anesthésiant tout le long de la jambe.",
+      "parts": [
+        {
+          "label": "Cathéter",
+          "role": "l'accès : il entre par un seul point de piqûre"
+        },
+        {
+          "label": "Action mécanique",
+          "role": "la préparation : elle rend la paroi réceptive"
+        },
+        {
+          "label": "Agent sclérosant",
+          "role": "la fermeture : il fait se refermer la veine"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Accès",
+          "t": "Un cathéter fin est glissé dans la veine après une seule anesthésie locale, au point d'entrée."
+        },
+        {
+          "n": "2",
+          "h": "Préparation",
+          "t": "Chez InVera, une spirale prépare la paroi ; chez VVT Med, le sang est aspiré pendant l'injection."
+        },
+        {
+          "n": "3",
+          "h": "Fermeture",
+          "t": "Le produit ferme la veine. Dans l'étude pilote d'InVera, 90 % des veines répondaient encore à douze mois."
+        }
+      ],
+      "why": "La chaleur (laser, radiofréquence) reste la référence. Mais une revue relève moins de 2,5 % d'effets indésirables sans chaleur, contre 6,8 % avec. Autre atout : ni générateur à acheter, ni bloc à réserver, donc un geste possible en cabinet. La question pour un investisseur est celle du tarif : sans code de remboursement favorable, une technique plus simple ne se diffuse pas seule.",
+      "startups": [
+        {
+          "name": "InVera Medical",
+          "use": "Cathéter à spirale ; CE et 510(k) en 2026, six premiers patients commerciaux en décembre",
+          "place": "Galway, Irlande"
+        },
+        {
+          "name": "VVT Med",
+          "use": "ScleroSafe, injection et aspiration simultanées ; 92 % de veines fermées à 90 jours chez 30 patients",
+          "place": "Vancouver, Canada"
+        },
+        {
+          "name": "Theraclion",
+          "use": "L'alternative rivale : des ultrasons focalisés, thermiques mais sans cathéter ; autorisation De Novo de la FDA annoncée en novembre 2026",
+          "place": "Malakoff, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cardiac Vascular News",
+          "title": "InVera Medical Announces First Commercial Procedures in Europe, Marking Transition to Clinical Adoption",
+          "url": "https://cardiacvascularnews.com/77292-2/"
+        },
+        {
+          "publisher": "PubMed Central",
+          "title": "Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical stripping in varicose vein management: a systematic review",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12817718/"
+        },
+        {
+          "publisher": "Venous News",
+          "title": "VVT Med announces positive clinical data for ScleroSafe published",
+          "url": "https://venousnews.com/vvt-med-announces-positive-clinical-data-for-sclerosafe-published/"
+        },
+        {
+          "publisher": "Endovascular Today",
+          "title": "Theraclion's Sonovein Receives FDA De Novo Authorization for Superficial Venous Reflux",
+          "url": "https://evtoday.com/news/theraclions-sonovein-receives-fda-de-novo-authorization-for-superficial-venous-reflux"
+        }
+      ],
+      "date": "2026-12-26",
+      "dateLong": "26 déc. 2026"
+    },
     {
       "term": "LATM",
       "full": "Liste des activités de télésurveillance médicale",
@@ -11389,86 +11629,6 @@
           "publisher": "CDR-Life",
           "title": "CDR-Life, T cell engager therapies",
           "url": "https://www.cdr-life.com/"
-        }
-      ],
-      "date": "2026-10-24",
-      "dateLong": "24 oct. 2026"
-    },
-    {
-      "term": "DTx",
-      "full": "Digital Therapeutics",
-      "fr": "Thérapeutique numérique",
-      "field": "Santé numérique · Thérapeutiques logicielles",
-      "definition": "Un logiciel, souvent une application, dont l'effet thérapeutique est la fonction principale et qui est prescrit comme un traitement.",
-      "parts": [
-        {
-          "label": "Contenu clinique",
-          "role": "le principe actif (TCC, rééducation, éducation)"
-        },
-        {
-          "label": "Logiciel",
-          "role": "le vecteur : application, suivi, rappels"
-        },
-        {
-          "label": "Preuve",
-          "role": "l'essai clinique qui justifie l'usage et le remboursement"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Conception",
-          "t": "Une équipe transpose un protocole thérapeutique validé (par exemple une thérapie cognitivo-comportementale) en programme numérique."
-        },
-        {
-          "n": "2",
-          "h": "Preuve et marquage",
-          "t": "Le logiciel est marqué CE comme dispositif médical (classe I ou IIa pour une DiGA allemande) et testé en essai randomisé."
-        },
-        {
-          "n": "3",
-          "h": "Prescription et remboursement",
-          "t": "Une fois inscrit au répertoire (DiGA en Allemagne), il est prescrit par le médecin et pris en charge par l'assurance maladie."
-        }
-      ],
-      "why": "Angle VC : revenus récurrents adossés à un payeur et barrière réglementaire réelle, mais la preuve clinique et l'accès au remboursement restent le goulot d'étranglement ; les jeunes pousses comme Cerebella ciblent des besoins peu couverts avant de viser ce parcours.",
-      "startups": [
-        {
-          "name": "Kaia Health",
-          "use": "Kaia Rückenschmerzen, programme numérique contre le mal de dos, inscrit de façon définitive au répertoire DiGA en mars 2023 sur la base d'un essai de plus de 1 200 patients",
-          "place": "Munich, Allemagne"
-        },
-        {
-          "name": "Big Health",
-          "use": "Sleepio, TCC numérique de l'insomnie, premier DTx à recevoir un avis du NICE (2022) ; marqué CE",
-          "place": "Royaume-Uni"
-        },
-        {
-          "name": "Cerebella",
-          "use": "Cerebella Foundations, programme de 10 séances contre le brouillard cérébral de la ménopause ; en cours de levée pré-seed",
-          "place": "Royaume-Uni"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "Bundesministerium für Gesundheit (gesund.bund.de)",
-          "title": "Digitale Gesundheitsanwendungen (DiGA)",
-          "url": "https://gesund.bund.de/en/digitale-gesundheitsanwendungen-diga"
-        },
-        {
-          "publisher": "Kaia Health",
-          "title": "World's most broadly covered back pain offering in Germany",
-          "url": "https://kaiahealth.com/newsroom/press-releases/worlds-most-broadly-covered-back-pain-offering-in-germany"
-        },
-        {
-          "publisher": "Big Health",
-          "title": "Sleepio is the first-ever digital therapeutic to receive NICE guidance",
-          "url": "https://www.bighealth.com/news/sleepio-is-the-first-ever-digital-therapeutic-to-receive-nice-guidance-confirming-clinical-and-cost-effectiveness"
-        },
-        {
-          "publisher": "Tech.eu",
-          "title": "Brain fog, missed diagnoses, and lost careers: the menopause gap Cerebella wants to close",
-          "url": "https://tech.eu/2026/10/23/brain-fog-missed-diagnoses-and-lost-careers-the-menopause-gap-cerebella-wants-to-close/"
         }
       ],
       "date": "2026-10-24",
