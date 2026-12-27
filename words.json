@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-27",
   "words": [
     {
+      "term": "Matched Pair",
+      "full": "Theranostic Matched Pair (paire théranostique)",
+      "fr": "Un même élément radioactif, une version pour voir et une pour traiter",
+      "field": "Médecine nucléaire · Oncologie",
+      "definition": "Deux versions radioactives du même élément chimique : l'une rend la tumeur visible à l'imagerie, l'autre la détruit, avec la même molécule de guidage.",
+      "parts": [
+        {
+          "label": "Guide",
+          "role": "l'adresse : il s'accroche à la tumeur"
+        },
+        {
+          "label": "Isotope d'imagerie",
+          "role": "le repérage : cuivre-61 ou plomb-203"
+        },
+        {
+          "label": "Isotope de traitement",
+          "role": "la destruction : cuivre-67 ou plomb-212"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Voir",
+          "t": "On injecte la version d'imagerie pour vérifier que la tumeur capte bien le guide."
+        },
+        {
+          "n": "2",
+          "h": "Doser",
+          "t": "L'image aide à estimer la dose que recevront la tumeur et les organes sains."
+        },
+        {
+          "n": "3",
+          "h": "Traiter",
+          "t": "La version de traitement suit le même chemin, car la chimie est identique."
+        }
+      ],
+      "why": "L'image choisit les patients avant de payer le traitement : l'essai est mieux ciblé. Avec le même élément des deux côtés, elle prédit mieux la dose. Le point faible est la logistique : le plomb-212 perd la moitié de son activité en 10,6 heures. D'où l'accord de Nuclidium avec Siemens Healthineers ; ici, sécuriser l'approvisionnement compte autant que la molécule.",
+      "startups": [
+        {
+          "name": "Nuclidium",
+          "use": "Cuivre-61 pour l'image, cuivre-67 pour le traitement ; prostate et sein, Series B de 79 M CHF en 2025",
+          "place": "Bâle, Suisse"
+        },
+        {
+          "name": "Perspective Therapeutics",
+          "use": "Plomb-203 pour l'image et plomb-212 pour le traitement, avec la même molécule",
+          "place": "États-Unis (cotée)"
+        },
+        {
+          "name": "Clarity Pharmaceuticals",
+          "use": "Cuivre-64 et cuivre-67 dans le cancer de la prostate ; essai SECuRE en cours",
+          "place": "Australie (cotée)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Theranostics",
+          "title": "Lead radionuclides for theranostic applications in nuclear medicine: from atom to bedside",
+          "url": "https://thno.org/v16p2887.htm"
+        },
+        {
+          "publisher": "VC Magazin",
+          "title": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership",
+          "url": "https://www.vc-magazin.de/blog/2026/12/21/nuclidium-and-siemens-healthineers-establish-copper-61-supply-partnership/"
+        },
+        {
+          "publisher": "Investing.com",
+          "title": "Perspective Therapeutics at Morgan Stanley conference: alpha-drug push",
+          "url": "https://www.investing.com/news/transcripts/perspective-therapeutics-at-morgan-stanley-conference-alphadrug-push-93CH-4904169"
+        },
+        {
+          "publisher": "Kalkine",
+          "title": "Clarity Pharmaceuticals (ASX:CU6) Advances a Matched Copper Path Through Prostate Cancer",
+          "url": "https://kalkine.com.au/news/healthcare/clarity-pharmaceuticals-asxcu6-advances-a-matched-copper-path-through-prostate-cancer"
+        }
+      ],
+      "date": "2026-12-27",
+      "dateLong": "27 déc. 2026"
+    },
+    {
       "term": "Nerve Cuff",
       "full": "Nerve Cuff Electrode (électrode manchon)",
       "fr": "Manchon d'électrodes autour d'un nerf",

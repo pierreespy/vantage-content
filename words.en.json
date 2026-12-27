@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-27",
   "words": [
     {
+      "term": "Matched Pair",
+      "full": "Theranostic Matched Pair",
+      "fr": "One radioactive element, one version to see and one to treat",
+      "field": "Nuclear medicine · Oncology",
+      "definition": "Two radioactive versions of the same chemical element: one makes the tumor visible on a scan, the other destroys it, using the same guiding molecule.",
+      "parts": [
+        {
+          "label": "Guide",
+          "role": "the address: it latches onto the tumor"
+        },
+        {
+          "label": "Imaging isotope",
+          "role": "the locating: copper-61 or lead-203"
+        },
+        {
+          "label": "Therapy isotope",
+          "role": "the destruction: copper-67 or lead-212"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "See",
+          "t": "The imaging version is injected to check that the tumor takes up the guide."
+        },
+        {
+          "n": "2",
+          "h": "Dose",
+          "t": "The image helps estimate the dose that the tumor and healthy organs will receive."
+        },
+        {
+          "n": "3",
+          "h": "Treat",
+          "t": "The therapy version follows the same path, because the chemistry is identical."
+        }
+      ],
+      "why": "The image selects patients before anyone pays for treatment, so the trial is better targeted. With the same element on both sides, it predicts dose better. The weak point is logistics: lead-212 loses half its activity in 10.6 hours. Hence Nuclidium's agreement with Siemens Healthineers; here, securing supply matters as much as the molecule.",
+      "startups": [
+        {
+          "name": "Nuclidium",
+          "use": "Copper-61 for imaging, copper-67 for therapy; prostate and breast, CHF 79M Series B in 2025",
+          "place": "Basel, Switzerland"
+        },
+        {
+          "name": "Perspective Therapeutics",
+          "use": "Lead-203 for imaging and lead-212 for therapy, with the same molecule",
+          "place": "United States (listed)"
+        },
+        {
+          "name": "Clarity Pharmaceuticals",
+          "use": "Copper-64 and copper-67 in prostate cancer; SECuRE trial under way",
+          "place": "Australia (listed)"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Theranostics",
+          "title": "Lead radionuclides for theranostic applications in nuclear medicine: from atom to bedside",
+          "url": "https://thno.org/v16p2887.htm"
+        },
+        {
+          "publisher": "VC Magazin",
+          "title": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership",
+          "url": "https://www.vc-magazin.de/blog/2026/12/21/nuclidium-and-siemens-healthineers-establish-copper-61-supply-partnership/"
+        },
+        {
+          "publisher": "Investing.com",
+          "title": "Perspective Therapeutics at Morgan Stanley conference: alpha-drug push",
+          "url": "https://www.investing.com/news/transcripts/perspective-therapeutics-at-morgan-stanley-conference-alphadrug-push-93CH-4904169"
+        },
+        {
+          "publisher": "Kalkine",
+          "title": "Clarity Pharmaceuticals (ASX:CU6) Advances a Matched Copper Path Through Prostate Cancer",
+          "url": "https://kalkine.com.au/news/healthcare/clarity-pharmaceuticals-asxcu6-advances-a-matched-copper-path-through-prostate-cancer"
+        }
+      ],
+      "date": "2026-12-27",
+      "dateLong": "Dec 27, 2026"
+    },
+    {
       "term": "Nerve Cuff",
       "full": "Nerve Cuff Electrode",
       "fr": "Sleeve of electrodes around a nerve",
