@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-27",
   "words": [
     {
+      "term": "AI Triage",
+      "full": "AI-Assisted Clinical Triage (tri clinique assisté par IA)",
+      "fr": "Tri des patients assisté par IA",
+      "field": "IA clinique · Urgences",
+      "definition": "Un logiciel qui interroge ou observe le patient, estime l'urgence de son cas et propose où l'orienter, un soignant gardant la décision.",
+      "parts": [
+        {
+          "label": "Recueil",
+          "role": "les symptômes, les constantes ou une image"
+        },
+        {
+          "label": "Modèle",
+          "role": "le calcul du niveau d'urgence"
+        },
+        {
+          "label": "Soignant",
+          "role": "la validation et l'orientation"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Interroger",
+          "t": "Le patient décrit ses symptômes ; les questions suivantes s'adaptent à ses réponses."
+        },
+        {
+          "n": "2",
+          "h": "Estimer",
+          "t": "Le modèle calcule des probabilités et propose un niveau d'urgence."
+        },
+        {
+          "n": "3",
+          "h": "Orienter",
+          "t": "Le soignant relit le résumé, puis choisit : conseil, rendez-vous ou urgences."
+        }
+      ],
+      "why": "Le manque de soignants crée la demande, comme le montre le Lot-et-Garonne. Mais une erreur peut tuer : en Europe, ces logiciels sont des dispositifs médicaux. La certification devient donc une barrière à l'entrée : chez Infermedica, le questionnaire est certifié en classe IIb, pas encore la version vocale ou par chat. À vérifier avant d'investir : quelle version exacte est certifiée, et sur quels patients elle a été testée.",
+      "startups": [
+        {
+          "name": "Infermedica",
+          "use": "Questionnaire de tri marqué CE en classe IIb ; versions chat et voix en cours d'évaluation",
+          "place": "Pologne"
+        },
+        {
+          "name": "Visiba",
+          "use": "Tri par probabilités, marqué CE en classe IIa, utilisé en Suède, Norvège, Finlande et au Royaume-Uni",
+          "place": "Suède"
+        },
+        {
+          "name": "Klinik Healthcare Solutions",
+          "use": "Trie les demandes en ligne et au téléphone pour les cabinets de généralistes, notamment du NHS",
+          "place": "Finlande"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Infermedica",
+          "title": "Clinical AI Triage: Chat, Voice & Form",
+          "url": "https://infermedica.com/solutions/triage"
+        },
+        {
+          "publisher": "Visiba",
+          "title": "AI-enabled triage",
+          "url": "https://www.visibagroup.com/en/visiba-triage"
+        },
+        {
+          "publisher": "Visiba",
+          "title": "Visiba's AI triage solution CE-marked as Class IIa Medical Device",
+          "url": "https://www.visibagroup.com/news/ce-marked-medical-device"
+        },
+        {
+          "publisher": "Klinik Healthcare Solutions",
+          "title": "Online Triage Software",
+          "url": "https://klinikhealthcaresolutions.com/"
+        }
+      ],
+      "date": "2026-12-27",
+      "dateLong": "27 déc. 2026"
+    },
+    {
       "term": "Matched Pair",
       "full": "Theranostic Matched Pair (paire théranostique)",
       "fr": "Un même élément radioactif, une version pour voir et une pour traiter",

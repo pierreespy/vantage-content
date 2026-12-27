@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-27",
   "words": [
     {
+      "term": "AI Triage",
+      "full": "AI-Assisted Clinical Triage",
+      "fr": "AI-assisted patient sorting",
+      "field": "Clinical AI · Emergency care",
+      "definition": "Software that questions or observes the patient, estimates how urgent the case is and suggests where to send them, with a clinician keeping the decision.",
+      "parts": [
+        {
+          "label": "Intake",
+          "role": "symptoms, vital signs or an image"
+        },
+        {
+          "label": "Model",
+          "role": "the calculation of urgency"
+        },
+        {
+          "label": "Clinician",
+          "role": "validation and referral"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Ask",
+          "t": "The patient describes symptoms; the next questions adapt to the answers."
+        },
+        {
+          "n": "2",
+          "h": "Estimate",
+          "t": "The model calculates probabilities and suggests a level of urgency."
+        },
+        {
+          "n": "3",
+          "h": "Direct",
+          "t": "The clinician reviews the summary, then chooses: advice, appointment or emergency department."
+        }
+      ],
+      "why": "A shortage of clinicians creates the demand, as Lot-et-Garonne shows. But a mistake can kill: in Europe, this software counts as a medical device. Certification therefore becomes a barrier to entry: at Infermedica, the questionnaire is certified as Class IIb, but not yet the voice or chat version. Check before investing: which exact version is certified, and on which patients it was tested.",
+      "startups": [
+        {
+          "name": "Infermedica",
+          "use": "Triage questionnaire CE-marked as Class IIb; chat and voice versions under assessment",
+          "place": "Poland"
+        },
+        {
+          "name": "Visiba",
+          "use": "Probability-based triage, CE-marked as Class IIa, used in Sweden, Norway, Finland and the UK",
+          "place": "Sweden"
+        },
+        {
+          "name": "Klinik Healthcare Solutions",
+          "use": "Sorts online and phone requests for GP practices, notably in the NHS",
+          "place": "Finland"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Infermedica",
+          "title": "Clinical AI Triage: Chat, Voice & Form",
+          "url": "https://infermedica.com/solutions/triage"
+        },
+        {
+          "publisher": "Visiba",
+          "title": "AI-enabled triage",
+          "url": "https://www.visibagroup.com/en/visiba-triage"
+        },
+        {
+          "publisher": "Visiba",
+          "title": "Visiba's AI triage solution CE-marked as Class IIa Medical Device",
+          "url": "https://www.visibagroup.com/news/ce-marked-medical-device"
+        },
+        {
+          "publisher": "Klinik Healthcare Solutions",
+          "title": "Online Triage Software",
+          "url": "https://klinikhealthcaresolutions.com/"
+        }
+      ],
+      "date": "2026-12-27",
+      "dateLong": "Dec 27, 2026"
+    },
+    {
       "term": "Matched Pair",
       "full": "Theranostic Matched Pair",
       "fr": "One radioactive element, one version to see and one to treat",

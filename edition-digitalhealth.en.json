@@ -1,221 +1,197 @@
 {
-  "dateLong": "Dec 26, 2026",
+  "dateLong": "Dec 27, 2026",
   "ticker": [
     {
-      "company": "NOVESIA",
-      "amount": "PECAN denied",
-      "kind": "reg"
-    },
-    {
-      "company": "CARTE VITALE",
-      "amount": "3.8M apps",
+      "company": "HUG GENÈVE",
+      "amount": "49 surgeries postponed",
       "kind": "tech"
     },
     {
-      "company": "E-SANTÉ FRANCE",
-      "amount": "€188.2M",
-      "kind": "lev"
+      "company": "EQUASENS",
+      "amount": "AI mobile app",
+      "kind": "tech"
     },
     {
-      "company": "HOPIA",
-      "amount": "1st prize",
+      "company": "JŒUF",
+      "amount": "Teleconsultation",
       "kind": "new"
     },
     {
-      "company": "POPPINS",
-      "amount": "DTx reform",
+      "company": "LOT-ET-GARONNE",
+      "amount": "Mandatory call",
       "kind": "reg"
     },
     {
-      "company": "INSELSPITAL",
-      "amount": "VR trial",
+      "company": "UNIV. COPENHAGUE",
+      "amount": "28,000 photos",
+      "kind": "tech"
+    },
+    {
+      "company": "ORLANDO HEALTH",
+      "amount": "Attack contained",
       "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "Reimbursement · Digital therapeutic",
-    "title": "Chronic pain: France's HAS turns down Qolibri, Novesia's digital therapeutic, for a second time",
-    "deck": "The Clermont-Ferrand company had narrowed its target and added two studies. But the real-world one, with no comparison group, \"suggests at best a modest effect\" at three months. Of seven digital therapeutics that sought early coverage, only Poppins got through: in France comparative evidence comes before the market, and must be budgeted before the round.",
-    "company": "Novesia",
-    "sector": "DTx",
-    "pillar": "marche",
-    "signalType": "reimbursement",
-    "strength": 3,
-    "url": "https://www.ticpharma.com/story?ID=3463"
+    "kicker": "Continuity of care · Hospital",
+    "title": "Geneva University Hospitals: the backup data center failed to take over, 49 surgeries postponed",
+    "deck": "The digital director of Geneva University Hospitals (HUG) has explained the December 21 outage: a storage system failed, but the failover software still saw activity and triggered nothing. There was no cyberattack, and 23 emergency surgeries went ahead anyway, with pen and paper. The lesson holds for every hospital and vendor: redundancy never proven in real conditions is only a promise.",
+    "company": "Hôpitaux universitaires de Genève",
+    "sector": "Hospital software",
+    "pillar": "innovation",
+    "signalType": "clinical_update",
+    "strength": 2,
+    "url": "https://www.rts.ch/info/regions/geneve/2026/article/hug-du-materiel-defectueux-a-l-origine-de-la-panne-29458550.html"
   },
   "milestone": {
-    "company": "GIE SESAM-Vitale",
-    "milestone": "3.8 million users",
-    "title": "France's Carte Vitale app reaches 3.8 million users and will add top-up insurers in 2027",
-    "summary": "A year after its nationwide launch, nearly 100,000 professionals use it, mostly pharmacists, according to the consortium's chief executive Anthony Gomez de Carvalho. More than 2 million claims have already gone through it.",
-    "why": "The app is turning into an identity wallet: it can already be used to log in to a teleconsultation or a pre-admission service. For software vendors it is a public building block to integrate rather than compete with.",
-    "place": "Le Mans",
-    "sector": "Health data",
+    "company": "Equasens",
+    "milestone": "Mobile launch",
+    "title": "AI note-taking: France's Equasens puts its Loquii voice assistant in clinicians' pockets",
+    "summary": "The app, on iPhone and Android, records the consultation from the phone, with no need to stay at a computer. According to the vendor, it keeps working when the network drops.",
+    "why": "Mobile opens up home visits and poorly covered areas, where desktop tools stop. Equasens already sells software to healthcare professionals: against voice-AI start-ups, its edge is distribution more than technology.",
+    "place": "Villers-lès-Nancy",
+    "sector": "Clinical AI",
     "signalType": "early_partnership",
-    "url": "https://oeil-esante.media/interview/appli-carte-vitale-comment-le-gie-sesam-vitale-batit-lidentite-numerique-de-confiance-en-sante/"
+    "url": "https://www.lagazettefrance.fr/article/villers-les-nancy-equasens-lance-l-application-mobile-de-son-ia-vocale"
   },
   "brefsEurope": [
     {
-      "company": "Poppins",
-      "place": "Paris",
+      "company": "CPTS du Territoire de Briey",
+      "place": "Jœuf",
       "country": "FR",
-      "sector": "DTx",
+      "sector": "Telehealth",
       "pillar": "marche",
-      "signalType": "reimbursement",
+      "signalType": "early_partnership",
       "strength": 2,
-      "title": "Digital therapeutics: the French sector asks for more predictable assessment rules",
-      "summary": "Marion Cassiau of Poppins presented proposals from the Giens workshops, which bring together industry, institutions and academics. The diagnosis is candid: some thirty single-product companies, still inexperienced at generating evidence.",
-      "url": "https://www.ticpharma.com/story?ID=3466"
+      "title": "Medical deserts: in Jœuf, a nurse will accompany patients during teleconsultations from January 5",
+      "summary": "The service is for residents with no regular doctor, or whose doctor is not available within 48 to 72 hours. A dedicated room and a clinician on site: this model addresses the main limit of a screen alone, examining the patient.",
+      "url": "https://www.ville-joeuf.fr/teleconsultation-assistee-au-cabinet-de-garde/"
     },
     {
-      "company": "Health & Tech Intelligence",
-      "place": "Paris",
+      "company": "SAMU de Lot-et-Garonne",
+      "place": "Agen",
       "country": "FR",
-      "sector": "Fund",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 4,
-      "title": "Digital health: French companies raised €188.2M in the fourth quarter, three times more than a year ago",
-      "summary": "The count, closed on December 10, covers 13 deals, against 12 worth €60M in late 2025. Money is back, but in large cheques: six rounds exceed €10M, and oncology takes nearly half of the total.",
-      "url": "https://healthandtech.fr/post_ci/levees-de-fonds-1882-me-pour-le-numerique-en-sante-francais-au-t4-2026/"
-    },
-    {
-      "company": "Hopia",
-      "place": "France",
-      "country": "FR",
-      "sector": "Hospital software",
-      "pillar": "naissances",
-      "signalType": "grant_award",
-      "strength": 2,
-      "title": "Hospital rosters: Hopia wins the start-up contest at the Health & Tech Summit in Nice",
-      "summary": "Its software uses AI to schedule care teams. Behind it came two hospital-born projects: KanopyMed, from Montpellier, for heart failure follow-up, and UrgencIA, founded by two emergency doctors in Nice.",
-      "url": "https://healthandtech.fr/brief/health-tech-summit-2026-hopia-remporte-le-startup-challenge-devant-kanopymed-et-urgencia/"
-    },
-    {
-      "company": "Ministère de la Santé",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Regulatory",
+      "sector": "Medical dispatch",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "Hospitals: a decree sets out how activity data are sent and checked, with possible penalties",
-      "summary": "In force since December 20, it puts regional agencies in charge of calculating and verifying amounts. Poorly coded data can prove costly: a direct selling point for medical coding software.",
-      "url": "https://healthandtech.fr/brief/hopitaux-un-decret-du-16-decembre-2026-encadre-le-controle-des-donnees-dactivite/"
+      "title": "Emergency care: all of Lot-et-Garonne moves to mandatory calls to 15, day and night, from December 28",
+      "summary": "Planned until January 17, the measure responds to a shortage of doctors and beds. Triage therefore happens over the phone: a full-scale test for dispatch tools, whose quality will bear directly on patient safety.",
+      "url": "https://www.hitfmradio.fr/news/lot-et-garonne-il-faudra-obligatoirement-appeler-le-15-avant-de-se-rendre-aux-urgences-6345"
     },
     {
-      "company": "Inselspital",
-      "place": "Bern",
-      "country": "CH",
-      "sector": "DTx",
+      "company": "University of Copenhagen",
+      "place": "Copenhagen",
+      "country": "DK",
+      "sector": "Clinical AI",
       "pillar": "innovation",
-      "signalType": "clinical_update",
+      "signalType": "publication_preprint",
       "strength": 2,
-      "title": "Stress in the emergency room: Bern's hospital will compare virtual reality with a plain tablet",
-      "summary": "The trial, registered on December 21, plans 261 adults in three groups for a 20-minute session. The question is well framed: does the headset add anything over the same content on a screen?",
-      "url": "https://clinicaltrials.gov/study/NCT08005725"
+      "title": "Emergency care: a Danish AI estimates the risk of death from a photo of the face",
+      "summary": "Trained on nearly 28,000 photos from Herlev Hospital, it is said to do 34% better than the usual clinical score. The study was back in the news at Christmas, but its authors do not consider it ready for hospitals; since skin tone feeds the analysis, the risk of bias needs checking.",
+      "url": "https://www.24matins.fr/une-photo-a-lhopital-et-lia-repere-un-risque-vital-invisible-1426504"
     },
     {
-      "company": "Ministère allemand de la Santé",
-      "place": "Berlin",
-      "country": "DE",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
+      "company": "M&I/Partners",
+      "place": "Netherlands",
+      "country": "NL",
+      "sector": "Administrative AI",
+      "pillar": "innovation",
+      "signalType": "publication_preprint",
       "strength": 2,
-      "title": "Online pharmacies: Berlin looks to keep its discount ban despite Brussels' legal action",
-      "summary": "Health minister Carsten Linnemann is having legal options reviewed against foreign mail-order pharmacies. Germany has two months to reply, and the outcome will weigh on growth across the sector.",
-      "url": "https://www.aerzteblatt.de/news/apotheken-sollen-vor-online-konkurrenz-aus-der-europaischen-union-geschutzt-werden-d487e39b-9a64-4a8c-b810-4cdb9a68c52c"
+      "title": "Elderly and disability care: in the Netherlands, AI is almost everywhere, its benefit almost nowhere",
+      "summary": "Of 42 organizations surveyed, only one in ten does without it, but 24% have an approved strategy and the effect remains largely undemonstrated. Answers are self-reported. For a vendor, the next sale will hinge on proof of time saved.",
+      "url": "https://www.icthealth.nl/nieuws/ai-in-de-langdurige-zorg-hoge-ambities-beperkt-rendement"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Calm Health",
-      "place": "United States",
-      "sector": "Mental health",
+      "company": "Orlando Health",
+      "place": "Florida",
+      "sector": "Cybersecurity",
       "pillar": "marche",
-      "signalType": "early_partnership",
+      "signalType": "clinical_update",
       "strength": 2,
-      "title": "Gambling addiction: Calm Health teams up with Birches Health for an in-app programme",
-      "summary": "Five audio sessions will be available from January 2027, with a path to remote therapists. A model for Europe to watch: the consumer app identifies, the insurance-covered specialist treats.",
-      "url": "https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/"
+      "title": "Cyberattack: Orlando Health, with 28 hospitals, says it has contained an attack carried out with an AI tool",
+      "summary": "The group blames ARTEX, a free tool that automates each step of a hack, but has published no technical evidence. The Epic patient record is not back: consultants must first certify that everything is clean. European hospitals face the same kind of threat.",
+      "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
     }
   ],
   "word": {
-    "term": "DTx",
-    "full": "Digital Therapeutics",
-    "fr": "Software used as a treatment",
-    "field": "Reimbursement · Care software",
-    "definition": "Software, often an app, that aims to treat a disease or manage it better, and must prove it as a medical device.",
+    "term": "AI Triage",
+    "full": "AI-Assisted Clinical Triage",
+    "fr": "AI-assisted patient sorting",
+    "field": "Clinical AI · Emergency care",
+    "definition": "Software that questions or observes the patient, estimates how urgent the case is and suggests where to send them, with a clinician keeping the decision.",
     "parts": [
       {
-        "label": "Software",
-        "role": "the care: exercises, advice, follow-up"
+        "label": "Intake",
+        "role": "symptoms, vital signs or an image"
       },
       {
-        "label": "Prescription",
-        "role": "the way in: a clinician recommends it"
+        "label": "Model",
+        "role": "the calculation of urgency"
       },
       {
-        "label": "Clinical study",
-        "role": "the proof: it opens reimbursement"
+        "label": "Clinician",
+        "role": "validation and referral"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Prescribe",
-        "t": "The clinician offers the app alongside usual treatment."
+        "h": "Ask",
+        "t": "The patient describes symptoms; the next questions adapt to the answers."
       },
       {
         "n": "2",
-        "h": "Use",
-        "t": "The patient follows a programme at home. Poppins, for example, mixes rhythm and reading games for dyslexic children."
+        "h": "Estimate",
+        "t": "The model calculates probabilities and suggests a level of urgency."
       },
       {
         "n": "3",
-        "h": "Reimburse",
-        "t": "In France the PECAN fast track covers one year; the ordinary list (LPPR) then takes over, if the evidence holds."
+        "h": "Direct",
+        "t": "The clinician reviews the summary, then chooses: advice, appointment or emergency department."
       }
     ],
-    "why": "The gap between countries drives value: Germany reimburses dozens of these products, France just one through its fast track. A study without a comparison group is not enough, as Qolibri has now found twice. For an investor, the right question is not user numbers but trial quality, and the date on which provisional coverage expires.",
+    "why": "A shortage of clinicians creates the demand, as Lot-et-Garonne shows. But a mistake can kill: in Europe, this software counts as a medical device. Certification therefore becomes a barrier to entry: at Infermedica, the questionnaire is certified as Class IIb, but not yet the voice or chat version. Check before investing: which exact version is certified, and on which patients it was tested.",
     "startups": [
       {
-        "name": "Poppins",
-        "use": "Reading in dyslexic children; reimbursed through PECAN since August 3, 2026",
-        "place": "Paris, France"
+        "name": "Infermedica",
+        "use": "Triage questionnaire CE-marked as Class IIb; chat and voice versions under assessment",
+        "place": "Poland"
       },
       {
-        "name": "Ludocare",
-        "use": "Joe, a companion robot and app for childhood asthma; favourable opinion in April 2026, price still to be negotiated",
-        "place": "Lyon, France"
+        "name": "Visiba",
+        "use": "Probability-based triage, CE-marked as Class IIa, used in Sweden, Norway, Finland and the UK",
+        "place": "Sweden"
       },
       {
-        "name": "Kranus Health",
-        "use": "Urology apps, including Kranus Lutera, listed in Germany's DiGA directory",
-        "place": "Munich, Germany"
+        "name": "Klinik Healthcare Solutions",
+        "use": "Sorts online and phone requests for GP practices, notably in the NHS",
+        "place": "Finland"
       }
     ],
     "sources": [
       {
-        "publisher": "TICpharma",
-        "title": "Pour les DTx, les avis de la Cnedimts continuent de se suivre et de se ressembler",
-        "url": "https://www.ticpharma.com/Edito?id=3467"
+        "publisher": "Infermedica",
+        "title": "Clinical AI Triage: Chat, Voice & Form",
+        "url": "https://infermedica.com/solutions/triage"
       },
       {
-        "publisher": "Concours pluripro",
-        "title": "L'Assurance maladie ouvre le remboursement de Poppins Clinical pour la rééducation numérique des troubles de la lecture",
-        "url": "https://www.concourspluripro.fr/parcours-de-soin/patients/lassurance-maladie-ouvre-le-remboursement-de-poppins-clinical-pour-la"
+        "publisher": "Visiba",
+        "title": "AI-enabled triage",
+        "url": "https://www.visibagroup.com/en/visiba-triage"
       },
       {
-        "publisher": "DSIH",
-        "title": "Premier avis favorable au remboursement d'une thérapie numérique",
-        "url": "https://dsih.fr/articles/6226/premier-avis-favorable-au-remboursement-dune-therapie-numerique"
+        "publisher": "Visiba",
+        "title": "Visiba's AI triage solution CE-marked as Class IIa Medical Device",
+        "url": "https://www.visibagroup.com/news/ce-marked-medical-device"
       },
       {
-        "publisher": "BfArM",
-        "title": "Kranus Lutera",
-        "url": "https://diga.bfarm.de/de/verzeichnis/01644"
+        "publisher": "Klinik Healthcare Solutions",
+        "title": "Online Triage Software",
+        "url": "https://klinikhealthcaresolutions.com/"
       }
     ]
   }
