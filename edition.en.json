@@ -1,205 +1,196 @@
 {
-  "dateLong": "Dec 26, 2026",
+  "dateLong": "Dec 27, 2026",
   "ticker": [
     {
-      "company": "INVERA",
-      "amount": "6 patients",
+      "company": "QUANTUM SURGICAL",
+      "amount": "1st AP-HP patient",
       "kind": "tech"
     },
     {
-      "company": "LEYDE · LUMC",
-      "amount": "696 patients",
+      "company": "CAMBRIDGE",
+      "amount": "Animal proof",
       "kind": "tech"
     },
     {
-      "company": "ANDOCOR",
-      "amount": "EU waiver",
+      "company": "CH MÂCON",
+      "amount": "1st in France",
+      "kind": "tech"
+    },
+    {
+      "company": "TESTS RAPIDES",
+      "amount": "Traceability",
       "kind": "reg"
     },
     {
-      "company": "SANTÉ PUBLIQUE FRANCE",
-      "amount": "BP pilot",
+      "company": "MÁXIMA MC",
+      "amount": "2.5mm camera",
       "kind": "tech"
     },
     {
-      "company": "AMS",
-      "amount": "£659M",
-      "kind": "mna"
-    },
-    {
-      "company": "SENCURE",
-      "amount": "€8.5M",
-      "kind": "lev"
+      "company": "NEURALINK",
+      "amount": "1st pivotal patient",
+      "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "First patients · Vascular",
-    "title": "Varicose veins: Ireland's InVera Medical treats its first six commercial patients in Europe, without heat or extensive anaesthesia",
-    "deck": "All six procedures, performed at Roscommon University Hospital by Professor Stewart Walsh, were technically successful with no acute adverse events, the company says. Its catheter mechanically prepares the vein wall before the closing agent is injected. With CE mark and FDA clearance both secured in 2026 and first US patients due in January, the Galway start-up now enters the phase where adoption, not technology, is what gets measured.",
-    "company": "InVera Medical",
-    "sector": "Vascular",
+    "kicker": "First patient · Robotics",
+    "title": "Liver cancer: Montpellier-based Quantum Surgical's Epione robot treats its first patient at Paris public hospitals group AP-HP",
+    "deck": "At Beaujon hospital in Clichy, it was used on November 23 to destroy three liver tumors, a first for AP-HP reported on December 26 by Actu.fr. The robot positions the arm from a 3D plan, but the radiologist inserts the needle. At about €1 million per unit for some 120 procedures a year, the hospital plans to share it with Bichat: actual use will show whether the model holds.",
+    "company": "Quantum Surgical",
+    "sector": "Surgical robotics",
     "pillar": "innovation",
     "signalType": "clinical_update",
     "strength": 3,
-    "url": "https://cardiacvascularnews.com/77292-2/"
+    "url": "https://actu.fr/ile-de-france/clichy_92024/cancer-un-robot-a-pres-d-un-million-d-euros-pour-detruire-les-tumeurs-une-premiere-a-l-ap-hp-pres-de-paris_65222776.html"
   },
   "milestone": {
-    "company": "Leiden University Medical Center",
-    "milestone": "Randomized trial",
-    "title": "Heart failure: in Leiden, 696 patients will show whether early alerts from their implant keep them out of hospital",
-    "summary": "The MAGICAL trial, registered on December 21 and already recruiting, switches HeartLogic on or leaves it off. This Boston Scientific algorithm sits in cardiac implants patients already carry and combines several sensors to spot deterioration before symptoms.",
-    "why": "No new surgery is needed, so the software alone is on trial, judged on hospital admissions and quality of life. A positive result, expected around late 2029, would hand a reimbursement argument to remote heart monitoring as a whole.",
-    "place": "Leiden",
-    "sector": "Cardio",
-    "signalType": "clinical_update",
-    "url": "https://clinicaltrials.gov/study/NCT08005920"
-  },
-  "deal": {
-    "company": "Advanced Medical Solutions",
-    "amount": "£659M",
-    "round": "Acquisition completed",
-    "thesis": "US industrial adhesives giant H.B. Fuller closed its purchase of the British maker of surgical glues, sutures and dressings on December 22. It becomes a medical division worth about 10% of group revenue and EBITDA, with $55M in synergies targeted by 2031. The lesson: buyers from outside healthcare will pay for profitable consumables already embedded in hospitals.",
-    "sector": "Biomaterials",
-    "url": "https://finance.yahoo.com/healthcare/articles/h-b-fuller-completes-acquisition-133000301.html"
+    "company": "University of Cambridge",
+    "milestone": "Animal proof of concept",
+    "title": "Spinal cord injury: a cuff around a single nerve empties paralyzed rats' bladders at the right time",
+    "summary": "Published in Science on December 24 with Houston Methodist, the implant wraps 32 electrodes around the pudendal nerve. It recognizes the signal of a full bladder, then triggers emptying. A scaled-up version was also tested in pigs.",
+    "why": "People with paralysis often rank this control above walking, and the implant requires no brain surgery. Nothing is proven in humans: safety tests and long trials lie ahead, so this is a research bet, not yet an investment case.",
+    "place": "Cambridge",
+    "sector": "Neurotech",
+    "signalType": "publication_preprint",
+    "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury"
   },
   "brefsEurope": [
     {
-      "company": "Santé publique France",
-      "place": "Saint-Maurice",
+      "company": "Centre hospitalier de Mâcon",
+      "place": "Mâcon",
+      "country": "FR",
+      "sector": "Imaging",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Cardiology: Mâcon hospital is the first in France with Siemens' ARTIS icono.explore imaging suite",
+      "summary": "Announced on December 23, the system overlays CT images on artery images during the procedure. A mid-sized hospital getting there before the university hospitals is a reminder that first customers are not always the largest.",
+      "url": "https://www.ch-macon.fr/actualites/equipement-cardiologie-radio/"
+    },
+    {
+      "company": "Ministère de la Santé",
+      "place": "Paris",
       "country": "FR",
       "sector": "Regulatory",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 1,
-      "title": "Hypertension: France's public health agency details its pharmacy screening pilot, with a loaned home blood-pressure monitor",
-      "summary": "Run from September 14 to October 16 in four areas of northern and eastern France, it adds three days of self-measurement when readings are abnormal. No figures yet; they will decide whether it continues.",
-      "url": "https://www.santematin.fr/hypertension-ta-tension-depistage-pharmacie-experimentation-2026"
-    },
-    {
-      "company": "Andocor",
-      "place": "Belgium",
-      "country": "BE",
-      "sector": "Cardio",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "Heart surgery: Brussels lets Andocor sell its cannulae without a CE mark until July 2027 to avoid shortages",
-      "summary": "On December 18 the Commission extended EU-wide the waivers already granted by ten countries. Only existing hospital customers are covered, with reporting every three months: an exception that shows the price of the move to MDR.",
-      "url": "https://synergenmedtech.com/whats-new-this-week-in-european-medtech-16-to-23-december-2026/"
+      "strength": 2,
+      "title": "Rapid tests: flu, Covid, RSV and HIV must be traced patient by patient from January 1",
+      "summary": "An order dated December 6 requires pharmacies and community clinicians to record both the person's identity and the test's. The aim is to be able to recall a faulty batch: manufacturers have every reason to supply an identifier that scans easily.",
+      "url": "https://www.caducee.net/actualite-medicale/17037/tracabilite-des-trod-et-autotests-en-pharmacie-au-1er-janvier-2027.html"
     },
     {
-      "company": "Sencure",
-      "place": "Enschede",
+      "company": "Máxima MC",
+      "place": "Veldhoven",
       "country": "NL",
-      "sector": "Diagnostics",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 4,
-      "title": "Wearable sensors: Dutch company Sencure raises €8.5M to produce chips that read the heart, brain and muscles",
-      "summary": "Waves Capital Partners and Cottonwood Technology Fund lead this first Series B tranche, announced on December 17, with at least €4M more hoped for in early 2027. Selling the chip rather than the device is a bet on the whole sector at once.",
-      "url": "https://ioplus.nl/en/posts/dutch-chipmaker-sencure-raises-85m-for-health-wearables",
-      "stage": "Series B"
+      "sector": "Minimally invasive",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Liver and bile ducts: a Dutch hospital operates with a 2.5mm camera slid into the ducts",
+      "summary": "The first patients have been treated at Máxima MC, mainly for gallstones or cancer. Seeing and treating in one session could avoid a second procedure, but the hospital has not yet published figures on duration or complications.",
+      "url": "https://www.icthealth.nl/nieuws/microcamera-brengt-galwegen-tijdens-operatie-in-beeld"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Microbot Medical",
-      "place": "Massachusetts",
-      "sector": "Surgical robotics",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Vascular robotics: Microbot Medical books its first order outside the US, for several LIBERTY systems",
-      "summary": "It comes from Israeli distributor Medtechnica, with first procedures expected in the first quarter of 2027. The company says it is also looking at Europe: one more rival for the continent's endovascular robots to watch.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426749/0/en/microbot-medical-announces-first-international-purchase-order-for-multiple-liberty-systems-expanding-commercial-presence-beyond-the-u-s.html"
-    },
-    {
-      "company": "Kessler Foundation",
-      "place": "New Jersey",
+      "company": "Neuralink",
+      "place": "Miami",
       "sector": "Neurotech",
       "pillar": "innovation",
-      "signalType": "publication_preprint",
+      "signalType": "clinical_update",
+      "strength": 4,
+      "title": "Brain-computer interface: Neuralink implants the first patient in its pivotal ALS trial",
+      "summary": "Announced on December 23, the surgery took place at the University of Miami; the trial targets up to 20 patients. This is the stage that supports a marketing application, and a yardstick for Europe's brain-implant projects.",
+      "url": "https://www.basenor.com/blogs/news/neuralink-implants-first-patient-in-link-pivotal-als-trial"
+    },
+    {
+      "company": "Nano-X Imaging",
+      "place": "Israel",
+      "sector": "Imaging",
+      "pillar": "marche",
+      "signalType": "leadership_hire",
       "strength": 2,
-      "title": "Paralysis: 47 out of 47 patients regain voluntary movement with a spinal cord stimulator",
-      "summary": "Published in PNAS in early December and widely reported in recent days, the study sees the effect without prior training. Movements were made lying or reclined, so independence is unproven, but the result supports a path pursued in Europe by ONWARD Medical.",
-      "url": "https://www.sciencealert.com/breakthrough-treatment-restores-voluntary-movement-in-47-patients-with-severe-spinal-cord-injuries"
+      "title": "Low-cost imaging: Nanox shuts down its ARC scanner and loses its CEO",
+      "summary": "On December 23 the board confirmed the end of the business for lack of cash and sufficient sales; Erez Meltzer has resigned. Shares fell more than 35%: cleared technology is worth little without hospital adoption.",
+      "url": "https://www.rttnews.com/3725480/nano-x-plunges-over-35-as-core-business-winds-down-and-ceo-meltzer-departs.aspx"
     }
   ],
   "word": {
-    "term": "NTNT",
-    "full": "Non-Thermal, Non-Tumescent vein ablation",
-    "fr": "Closing a vein without heat or extensive anaesthesia",
-    "field": "Vascular · Minimally invasive",
-    "definition": "A way to close a diseased vein from the inside without heating it, so without injecting anaesthetic all along the leg.",
+    "term": "Nerve Cuff",
+    "full": "Nerve Cuff Electrode",
+    "fr": "Sleeve of electrodes around a nerve",
+    "field": "Neurotech · Implants",
+    "definition": "A small flexible sleeve lined with electrodes that wraps around a nerve to listen to its signals or stimulate it, without touching the brain.",
     "parts": [
       {
-        "label": "Catheter",
-        "role": "the access: it goes in through a single puncture"
+        "label": "Sleeve",
+        "role": "the support: it hugs the nerve without piercing it"
       },
       {
-        "label": "Mechanical action",
-        "role": "the preparation: it makes the wall receptive"
+        "label": "Electrodes",
+        "role": "listening and command: the more there are, the finer the targeting"
       },
       {
-        "label": "Sclerosing agent",
-        "role": "the closure: it makes the vein shut"
+        "label": "Controller",
+        "role": "the decision: it chooses when to stimulate"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Access",
-        "t": "A thin catheter is slid into the vein after a single local anaesthetic at the entry point."
+        "h": "Placement",
+        "t": "The surgeon wraps the sleeve around the chosen nerve, for example in the arm or pelvis."
       },
       {
         "n": "2",
-        "h": "Preparation",
-        "t": "InVera uses a helical coil to prepare the wall; VVT Med aspirates blood while injecting."
+        "h": "Listening",
+        "t": "The electrodes identify where the signal comes from. In Cambridge, they tell bladder, rectum and skin apart."
       },
       {
         "n": "3",
-        "h": "Closure",
-        "t": "The agent closes the vein. In InVera's pilot study, the closure response was 90% at twelve months."
+        "h": "Stimulation",
+        "t": "A brief current activates the desired part of the nerve: emptying a rat's bladder, or closing a patient's hand."
       }
     ],
-    "why": "Heat (laser, radiofrequency) remains the standard. But one review finds under 2.5% adverse events without heat, against 6.8% with it. Another plus: no generator to buy and no operating room to book, so the procedure can move to the office. For an investor the question is price: without a favourable reimbursement code, a simpler technique does not spread by itself.",
+    "why": "Acting on a nerve avoids opening the skull, making the procedure easier to accept. Human evidence already exists on a small scale: four people with tetraplegia wore two cuffs for 28 days. What remains is lasting years in the body and passing a pivotal trial, the costliest step. An investor should look at implant duration before electrode count.",
     "startups": [
       {
-        "name": "InVera Medical",
-        "use": "Helical-coil catheter; CE mark and 510(k) in 2026, first six commercial patients in December",
-        "place": "Galway, Ireland"
+        "name": "Neurinnov",
+        "use": "Cuffs around two arm nerves to restore grasp in people with tetraplegia; pivotal trial targeted for early 2027",
+        "place": "Montpellier, France"
       },
       {
-        "name": "VVT Med",
-        "use": "ScleroSafe, simultaneous injection and aspiration; 92% of veins closed at 90 days in 30 patients",
-        "place": "Vancouver, Canada"
+        "name": "CorTec",
+        "use": "Makes precision cuffs and cables, including those in imec's selective stimulation solution",
+        "place": "Germany"
       },
       {
-        "name": "Theraclion",
-        "use": "The rival route: focused ultrasound, thermal but catheter-free; FDA De Novo authorization announced in November 2026",
-        "place": "Malakoff, France"
+        "name": "Amber Therapeutics",
+        "use": "Same pudendal nerve as Cambridge, but using two electrode leads rather than a cuff; AURA-4X incontinence trial recruiting",
+        "place": "United Kingdom"
       }
     ],
     "sources": [
       {
-        "publisher": "Cardiac Vascular News",
-        "title": "InVera Medical Announces First Commercial Procedures in Europe, Marking Transition to Clinical Adoption",
-        "url": "https://cardiacvascularnews.com/77292-2/"
+        "publisher": "University of Cambridge",
+        "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
+        "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury"
       },
       {
-        "publisher": "PubMed Central",
-        "title": "Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical stripping in varicose vein management: a systematic review",
-        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12817718/"
+        "publisher": "Journal of NeuroEngineering and Rehabilitation",
+        "title": "Restoring hand grasping for patients with a complete tetraplegia with selective epineural stimulation: a parsimonious thus relevant clinical approach",
+        "url": "https://link.springer.com/article/10.1186/s12984-025-01857-9"
       },
       {
-        "publisher": "Venous News",
-        "title": "VVT Med announces positive clinical data for ScleroSafe published",
-        "url": "https://venousnews.com/vvt-med-announces-positive-clinical-data-for-sclerosafe-published/"
+        "publisher": "Faire Face",
+        "title": "Grâce à son implant, Neurinnov restaure la préhension",
+        "url": "https://www.faire-face.fr/2026/04/09/grace-a-son-implant-neurinnov-restaure-la-prehension/"
       },
       {
-        "publisher": "Endovascular Today",
-        "title": "Theraclion's Sonovein Receives FDA De Novo Authorization for Superficial Venous Reflux",
-        "url": "https://evtoday.com/news/theraclions-sonovein-receives-fda-de-novo-authorization-for-superficial-venous-reflux"
+        "publisher": "ClinicalTrials.gov",
+        "title": "Augmenting Urinary Reflex Activity Study 4 (Including eXtended Indications)",
+        "url": "https://clinicaltrials.gov/study/NCT06885931"
       }
     ]
   }
