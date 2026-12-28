@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-28",
   "words": [
     {
+      "term": "Cuffless BP",
+      "full": "Cuffless Blood Pressure Monitoring (mesure de la tension sans brassard)",
+      "fr": "Tension mesurée sans brassard",
+      "field": "Wearables · Hypertension",
+      "definition": "Estimer la tension artérielle à partir du pouls, avec un capteur au poignet, sur la poitrine ou la caméra du téléphone, sans gonfler de brassard.",
+      "parts": [
+        {
+          "label": "Capteur optique",
+          "role": "l'œil : il suit le passage du sang sous la peau"
+        },
+        {
+          "label": "Algorithme",
+          "role": "le calcul : il traduit la forme du pouls en tension"
+        },
+        {
+          "label": "Calibration",
+          "role": "le repère : souvent un vrai brassard, à refaire régulièrement"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Réglage",
+          "t": "Beaucoup d'appareils partent d'une mesure classique au brassard, qui sert de point de départ."
+        },
+        {
+          "n": "2",
+          "h": "Suivi",
+          "t": "Le capteur relève le pouls jour et nuit. Le patch de Biobeat prend 96 mesures en 24 heures."
+        },
+        {
+          "n": "3",
+          "h": "Lecture",
+          "t": "Le médecin voit une tendance, y compris la nuit, plutôt qu'un chiffre isolé pris au cabinet."
+        }
+      ],
+      "why": "Le marché est immense, mais la confiance médicale manque : la Société européenne d'hypertension ne recommande pas ces appareils pour le diagnostic ou le suivi, faute de méthodes de validation adaptées. La montre vendue par Krys contourne le problème en gardant un vrai brassard. Un investisseur cherchera les études de précision avant le nombre de bracelets vendus.",
+      "startups": [
+        {
+          "name": "Aktiia (Hilo)",
+          "use": "Bracelet optique autorisé par la FDA en 2025 pour la vente sans ordonnance ; Série B de 42 M$",
+          "place": "Neuchâtel, Suisse"
+        },
+        {
+          "name": "Biospectal",
+          "use": "Application OptiBP : le doigt posé sur la caméra du téléphone suffit ; marquage CE obtenu fin 2023",
+          "place": "Lausanne, Suisse"
+        },
+        {
+          "name": "Biobeat",
+          "use": "Patch de poitrine jetable pour le suivi sur 24 heures, autorisé par la FDA",
+          "place": "Israël"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Macquarie University",
+          "title": "Cuffless blood pressure measuring devices: review and statement by the European Society of Hypertension",
+          "url": "https://researchers.mq.edu.au/en/publications/cuffless-blood-pressure-measuring-devices-review-and-statement-by/"
+        },
+        {
+          "publisher": "Greater Geneva Bern area",
+          "title": "Aktiia's Hilo band becomes first cuffless blood pressure monitor cleared by FDA",
+          "url": "https://ggba.swiss/en/aktiias-hilo-band-becomes-first-cuffless-blood-pressure-monitor-cleared-by-fda/"
+        },
+        {
+          "publisher": "Innovaud",
+          "title": "Biospectal: blood pressure monitoring at your fingertips",
+          "url": "https://www.innovaud.ch/en/general/news/2022/biospectal-blood-pressure-monitoring-at-your-fingertips"
+        },
+        {
+          "publisher": "PR Newswire",
+          "title": "Biobeat Brings Leading Hypertension Voices to AHA Hypertension Scientific Sessions as Conversation Shifts to Cuffless 24-Hour Ambulatory Blood Pressure Monitoring",
+          "url": "https://www.prnewswire.com/il/news-releases/biobeat-brings-leading-hypertension-voices-to-aha-hypertension-scientific-sessions-as-conversation-shifts-to-cuffless-24-hour-ambulatory-blood-pressure-monitoring-302900111.html"
+        }
+      ],
+      "date": "2026-12-28",
+      "dateLong": "28 déc. 2026"
+    },
+    {
       "term": "VHH",
       "full": "Variable Heavy domain of Heavy-chain antibody (nanocorps)",
       "fr": "Nanocorps, ou mini-anticorps",

@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-28",
   "words": [
     {
+      "term": "Cuffless BP",
+      "full": "Cuffless Blood Pressure Monitoring",
+      "fr": "Blood pressure measured without a cuff",
+      "field": "Wearables · Hypertension",
+      "definition": "Estimating blood pressure from the pulse, with a sensor on the wrist, on the chest or a phone camera, without inflating a cuff.",
+      "parts": [
+        {
+          "label": "Optical sensor",
+          "role": "the eye: it follows blood flowing under the skin"
+        },
+        {
+          "label": "Algorithm",
+          "role": "the calculation: it turns the pulse shape into a pressure"
+        },
+        {
+          "label": "Calibration",
+          "role": "the reference: often a real cuff, to be repeated regularly"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Setup",
+          "t": "Many devices start from a standard cuff reading, which serves as the baseline."
+        },
+        {
+          "n": "2",
+          "h": "Tracking",
+          "t": "The sensor records the pulse day and night. Biobeat's patch takes 96 measurements in 24 hours."
+        },
+        {
+          "n": "3",
+          "h": "Reading",
+          "t": "The doctor sees a trend, including at night, rather than a single number taken in the office."
+        }
+      ],
+      "why": "The market is huge, but medical confidence is lacking: the European Society of Hypertension does not recommend these devices for diagnosis or management, for want of suitable validation methods. The watch sold by Krys sidesteps the problem by keeping a real cuff. An investor will look for accuracy studies before the number of bands sold.",
+      "startups": [
+        {
+          "name": "Aktiia (Hilo)",
+          "use": "Optical wristband cleared by the FDA in 2025 for over-the-counter sale; $42M Series B",
+          "place": "Neuchâtel, Switzerland"
+        },
+        {
+          "name": "Biospectal",
+          "use": "OptiBP app: a finger on the phone camera is enough; CE mark obtained in late 2023",
+          "place": "Lausanne, Switzerland"
+        },
+        {
+          "name": "Biobeat",
+          "use": "Disposable chest patch for 24-hour monitoring, cleared by the FDA",
+          "place": "Israel"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Macquarie University",
+          "title": "Cuffless blood pressure measuring devices: review and statement by the European Society of Hypertension",
+          "url": "https://researchers.mq.edu.au/en/publications/cuffless-blood-pressure-measuring-devices-review-and-statement-by/"
+        },
+        {
+          "publisher": "Greater Geneva Bern area",
+          "title": "Aktiia's Hilo band becomes first cuffless blood pressure monitor cleared by FDA",
+          "url": "https://ggba.swiss/en/aktiias-hilo-band-becomes-first-cuffless-blood-pressure-monitor-cleared-by-fda/"
+        },
+        {
+          "publisher": "Innovaud",
+          "title": "Biospectal: blood pressure monitoring at your fingertips",
+          "url": "https://www.innovaud.ch/en/general/news/2022/biospectal-blood-pressure-monitoring-at-your-fingertips"
+        },
+        {
+          "publisher": "PR Newswire",
+          "title": "Biobeat Brings Leading Hypertension Voices to AHA Hypertension Scientific Sessions as Conversation Shifts to Cuffless 24-Hour Ambulatory Blood Pressure Monitoring",
+          "url": "https://www.prnewswire.com/il/news-releases/biobeat-brings-leading-hypertension-voices-to-aha-hypertension-scientific-sessions-as-conversation-shifts-to-cuffless-24-hour-ambulatory-blood-pressure-monitoring-302900111.html"
+        }
+      ],
+      "date": "2026-12-28",
+      "dateLong": "Dec 28, 2026"
+    },
+    {
       "term": "VHH",
       "full": "Variable Heavy domain of Heavy-chain antibody (nanobody)",
       "fr": "Nanobody, or mini-antibody",
