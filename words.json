@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "words": [
+    {
+      "term": "MRD",
+      "full": "Minimal Residual Disease (maladie résiduelle minimale)",
+      "fr": "Maladie résiduelle minimale",
+      "field": "Diagnostic · Cancer",
+      "definition": "Les quelques cellules cancéreuses qui restent après un traitement, trop rares pour être vues à l'imagerie mais que l'on cherche à repérer dans une prise de sang.",
+      "parts": [
+        {
+          "label": "Prise de sang",
+          "role": "la matière : on la répète facilement après l'opération"
+        },
+        {
+          "label": "Trace tumorale",
+          "role": "la cible : fragments d'ADN ou d'ARN libérés par la tumeur"
+        },
+        {
+          "label": "Seuil de détection",
+          "role": "le juge : plus il est bas, plus l'alerte est précoce"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Prélèvement",
+          "t": "Après la chirurgie ou la chimiothérapie, on prélève du sang. Les cellules mortes y laissent des fragments d'ADN."
+        },
+        {
+          "n": "2",
+          "h": "Recherche",
+          "t": "Soit on cherche les mutations déjà connues de la tumeur du patient, soit on utilise un panel fixe, en général moins sensible."
+        },
+        {
+          "n": "3",
+          "h": "Décision",
+          "t": "Un signal positif peut annoncer une rechute avant l'imagerie. Reste à prouver que traiter plus tôt change la survie."
+        }
+      ],
+      "why": "Un test de suivi se répète, donc il crée un revenu récurrent, à l'inverse d'un diagnostic fait une seule fois. Mais la FDA cite deux freins : une sensibilité encore modeste et le coût des tests personnalisés. Un investisseur regardera d'abord les données cliniques, puis qui accepte de payer.",
+      "startups": [
+        {
+          "name": "Methys Dx",
+          "use": "Tests sanguins pour suivre les cancers, avec un partenariat avec la fédération française de cancérologie digestive (FFCD)",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Flomics",
+          "use": "Pilote LUMINA, projet européen de trois ans qui combine ADN et ARN du sang pour repérer les rechutes du cancer du poumon",
+          "place": "Espagne"
+        },
+        {
+          "name": "Cyclomics",
+          "use": "Amplifie l'ADN tumoral du sang avant séquençage pour suivre les cancers ; tour d'environ 2,6 M€",
+          "place": "Pays-Bas"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "Integrative liquid biopsy approaches to capture minimal residual disease and inform therapeutic decisions for patients with resectable cancers",
+          "url": "https://www.fda.gov/science-research/advancing-regulatory-science/integrative-liquid-biopsy-approaches-capture-minimal-residual-disease-and-inform-therapeutic"
+        },
+        {
+          "publisher": "Flomics",
+          "title": "Flomics Tackles Lung Cancer Relapse Detection with RNA-Based Liquid Biopsy in European Project LUMINA",
+          "url": "https://www.flomics.com/2026/06/09/flomics-tackles-lung-cancer-relapse-detection-with-rna-based-liquid-biopsy-in-european-project-lumina/"
+        },
+        {
+          "publisher": "Methys Dx",
+          "title": "News",
+          "url": "https://methysdx.com/en/news/"
+        },
+        {
+          "publisher": "GenomeWeb",
+          "title": "Liquid Biopsy Startup Cyclomics Aims for EU, US Cancer Test Approvals After €2.6M Raise",
+          "url": "https://www.genomeweb.com/cancer/liquid-biopsy-startup-cyclomics-aims-eu-us-cancer-test-approvals-after-eu26m-raise"
+        }
+      ],
+      "date": "2026-12-28",
+      "dateLong": "28 déc. 2026"
+    },
     {
       "term": "AI Triage",
       "full": "AI-Assisted Clinical Triage (tri clinique assisté par IA)",

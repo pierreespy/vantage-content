@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "words": [
+    {
+      "term": "MRD",
+      "full": "Minimal Residual Disease",
+      "fr": "The few cancer cells left after treatment",
+      "field": "Diagnostics · Cancer",
+      "definition": "The few cancer cells that remain after treatment, too rare to be seen on imaging but which tests try to detect in a blood sample.",
+      "parts": [
+        {
+          "label": "Blood sample",
+          "role": "the material: easy to repeat after surgery"
+        },
+        {
+          "label": "Tumor trace",
+          "role": "the target: DNA or RNA fragments shed by the tumor"
+        },
+        {
+          "label": "Detection limit",
+          "role": "the judge: the lower it is, the earlier the alert"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Sampling",
+          "t": "After surgery or chemotherapy, blood is drawn. Dying cells leave DNA fragments in it."
+        },
+        {
+          "n": "2",
+          "h": "Search",
+          "t": "Either the test looks for mutations already known from the patient's tumor, or it uses a fixed panel, which is generally less sensitive."
+        },
+        {
+          "n": "3",
+          "h": "Decision",
+          "t": "A positive signal can flag a relapse before imaging does. What remains to be proven is that treating earlier changes survival."
+        }
+      ],
+      "why": "A monitoring test is repeated, so it creates recurring revenue, unlike a one-off diagnosis. But the FDA cites two obstacles: still-modest sensitivity and the cost of personalized tests. An investor will look first at clinical data, then at who agrees to pay.",
+      "startups": [
+        {
+          "name": "Methys Dx",
+          "use": "Blood tests to monitor cancer, with a partnership with France's digestive oncology federation (FFCD)",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Flomics",
+          "use": "Leads LUMINA, a three-year European project combining blood DNA and RNA to spot lung cancer relapse",
+          "place": "Spain"
+        },
+        {
+          "name": "Cyclomics",
+          "use": "Amplifies tumor DNA from blood before sequencing to monitor cancers; round of about €2.6M",
+          "place": "Netherlands"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "Integrative liquid biopsy approaches to capture minimal residual disease and inform therapeutic decisions for patients with resectable cancers",
+          "url": "https://www.fda.gov/science-research/advancing-regulatory-science/integrative-liquid-biopsy-approaches-capture-minimal-residual-disease-and-inform-therapeutic"
+        },
+        {
+          "publisher": "Flomics",
+          "title": "Flomics Tackles Lung Cancer Relapse Detection with RNA-Based Liquid Biopsy in European Project LUMINA",
+          "url": "https://www.flomics.com/2026/06/09/flomics-tackles-lung-cancer-relapse-detection-with-rna-based-liquid-biopsy-in-european-project-lumina/"
+        },
+        {
+          "publisher": "Methys Dx",
+          "title": "News",
+          "url": "https://methysdx.com/en/news/"
+        },
+        {
+          "publisher": "GenomeWeb",
+          "title": "Liquid Biopsy Startup Cyclomics Aims for EU, US Cancer Test Approvals After €2.6M Raise",
+          "url": "https://www.genomeweb.com/cancer/liquid-biopsy-startup-cyclomics-aims-eu-us-cancer-test-approvals-after-eu26m-raise"
+        }
+      ],
+      "date": "2026-12-28",
+      "dateLong": "Dec 28, 2026"
+    },
     {
       "term": "AI Triage",
       "full": "AI-Assisted Clinical Triage",

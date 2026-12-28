@@ -1,196 +1,217 @@
 {
-  "dateLong": "Dec 27, 2026",
+  "dateLong": "Dec 28, 2026",
   "ticker": [
     {
-      "company": "QUANTUM SURGICAL",
-      "amount": "1st AP-HP patient",
+      "company": "METHYS DX",
+      "amount": "Regional prize",
       "kind": "tech"
     },
     {
-      "company": "CAMBRIDGE",
-      "amount": "Animal proof",
-      "kind": "tech"
-    },
-    {
-      "company": "CH MÂCON",
-      "amount": "1st in France",
-      "kind": "tech"
-    },
-    {
-      "company": "TESTS RAPIDES",
-      "amount": "Traceability",
+      "company": "DIXI MEDICAL",
+      "amount": "Safety action",
       "kind": "reg"
     },
     {
-      "company": "MÁXIMA MC",
-      "amount": "2.5mm camera",
+      "company": "ICSM JOSSIGNY",
+      "amount": "1st private site",
       "kind": "tech"
     },
     {
-      "company": "NEURALINK",
-      "amount": "1st pivotal patient",
+      "company": "CH CHALLANS",
+      "amount": "2nd CT scanner",
       "kind": "tech"
+    },
+    {
+      "company": "MAASTRICHT UMC+",
+      "amount": "3 valves repaired",
+      "kind": "tech"
+    },
+    {
+      "company": "ELSE SOLUTIONS",
+      "amount": "Buyout",
+      "kind": "mna"
     }
   ],
   "lead": {
-    "kicker": "First patient · Robotics",
-    "title": "Liver cancer: Montpellier-based Quantum Surgical's Epione robot treats its first patient at Paris public hospitals group AP-HP",
-    "deck": "At Beaujon hospital in Clichy, it was used on November 23 to destroy three liver tumors, a first for AP-HP reported on December 26 by Actu.fr. The robot positions the arm from a 3D plan, but the radiologist inserts the needle. At about €1 million per unit for some 120 procedures a year, the hospital plans to share it with Bichat: actual use will show whether the model holds.",
-    "company": "Quantum Surgical",
-    "sector": "Surgical robotics",
+    "kicker": "Regional prize · Diagnostics",
+    "title": "Cancer recurrence: in Paris, the technology behind Methys Dx reads ten microRNAs in a single test",
+    "deck": "Guillaume Gines, a CNRS researcher and co-founder of the startup, received €25,000 from the Île-de-France region on December 8, an award detailed yesterday by Actu.fr. His method, DigiPlex, isolates molecules in droplets to spot very small quantities. The sum is modest and the technique is still at the research stage: the next proof to look for is a trial in patients.",
+    "company": "Methys Dx",
+    "sector": "Diagnostics",
     "pillar": "innovation",
-    "signalType": "clinical_update",
+    "signalType": "grant_award",
     "strength": 3,
-    "url": "https://actu.fr/ile-de-france/clichy_92024/cancer-un-robot-a-pres-d-un-million-d-euros-pour-detruire-les-tumeurs-une-premiere-a-l-ap-hp-pres-de-paris_65222776.html"
+    "url": "https://actu.fr/ile-de-france/paris_75056/cancer-a-paris-25-000-euros-pour-un-chercheur-qui-veut-anticiper-les-recidives-grace-a-une-prise-de-sang_65223516.html"
   },
   "milestone": {
-    "company": "University of Cambridge",
-    "milestone": "Animal proof of concept",
-    "title": "Spinal cord injury: a cuff around a single nerve empties paralyzed rats' bladders at the right time",
-    "summary": "Published in Science on December 24 with Houston Methodist, the implant wraps 32 electrodes around the pudendal nerve. It recognizes the signal of a full bladder, then triggers emptying. A scaled-up version was also tested in pigs.",
-    "why": "People with paralysis often rank this control above walking, and the implant requires no brain surgery. Nothing is proven in humans: safety tests and long trials lie ahead, so this is a research bet, not yet an investment case.",
-    "place": "Cambridge",
-    "sector": "Neurotech",
-    "signalType": "publication_preprint",
-    "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury"
+    "company": "Maastricht UMC+",
+    "milestone": "First 3 patients",
+    "title": "Mitral valve: Maastricht repairs three hearts with the da Vinci 5 robot, without opening the chest",
+    "summary": "The three operations took place in the week of December 14, and each patient kept their own valve. Instruments go in through tubes about 8 mm wide, after the team rehearsed on a simulator using a 3D model of the patient.",
+    "why": "The heart is one of the most demanding areas for robotic surgery. The hospital says so itself: more experience is needed to know whether patients recover better than with current minimally invasive techniques. That comparison will decide whether the robot is worth its price.",
+    "place": "Maastricht",
+    "sector": "Surgical robotics",
+    "signalType": "clinical_update",
+    "url": "https://www.icthealth.nl/nieuws/maastricht-umc-repareert-hartklep-met-da-vinci-5-robot"
+  },
+  "deal": {
+    "company": "Else Solutions",
+    "amount": "Undisclosed",
+    "round": "Acquisition",
+    "thesis": "Italy's Else Solutions, controlled by 21 Invest's healthcare fund, is buying Faster, a Milan-area maker of sterile hoods and isolators (€22M in 2025 sales). The group reaches about €60M in revenue, three times its size a year ago. The bet: equipping nuclear medicine, where every radioactive dose is prepared inside a shielded enclosure.",
+    "sector": "MedTech",
+    "url": "https://www.21invest.com/en/else-solutions-to-acquire-faster/"
   },
   "brefsEurope": [
     {
-      "company": "Centre hospitalier de Mâcon",
-      "place": "Mâcon",
+      "company": "Institut de cancérologie de Seine-et-Marne",
+      "place": "Jossigny",
       "country": "FR",
-      "sector": "Imaging",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Cardiology: Mâcon hospital is the first in France with Siemens' ARTIS icono.explore imaging suite",
-      "summary": "Announced on December 23, the system overlays CT images on artery images during the procedure. A mid-sized hospital getting there before the university hospitals is a reminder that first customers are not always the largest.",
-      "url": "https://www.ch-macon.fr/actualites/equipement-cardiologie-radio/"
-    },
-    {
-      "company": "Ministère de la Santé",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "Rapid tests: flu, Covid, RSV and HIV must be traced patient by patient from January 1",
-      "summary": "An order dated December 6 requires pharmacies and community clinicians to record both the person's identity and the test's. The aim is to be able to recall a faulty batch: manufacturers have every reason to supply an identifier that scans easily.",
-      "url": "https://www.caducee.net/actualite-medicale/17037/tracabilite-des-trod-et-autotests-en-pharmacie-au-1er-janvier-2027.html"
-    },
-    {
-      "company": "Máxima MC",
-      "place": "Veldhoven",
-      "country": "NL",
-      "sector": "Minimally invasive",
+      "sector": "Radiotherapy",
       "pillar": "innovation",
       "signalType": "clinical_update",
       "strength": 2,
-      "title": "Liver and bile ducts: a Dutch hospital operates with a 2.5mm camera slid into the ducts",
-      "summary": "The first patients have been treated at Máxima MC, mainly for gallstones or cancer. Seeing and treating in one session could avoid a second procedure, but the hospital has not yet published figures on duration or complications.",
-      "url": "https://www.icthealth.nl/nieuws/microcamera-brengt-galwegen-tijdens-operatie-in-beeld"
+      "title": "Skin cancer: in Jossigny, X-rays applied right at the tumor to avoid major surgery",
+      "summary": "The institute is the first private center in the Paris region equipped for contact radiotherapy, with a machine acquired in May. The technique is old and surgery remains the standard, but it spares often elderly patients facial scarring.",
+      "url": "https://actu.fr/ile-de-france/jossigny_77237/la-peau-est-indemne-cet-institut-de-seine-et-marne-sequipe-dune-nouvelle-arme-contre-les-cancers-de-la-peau_65221255.html"
+    },
+    {
+      "company": "Dixi Medical",
+      "place": "Besançon",
+      "country": "FR",
+      "sector": "Neurotech",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Epilepsy: Dixi Medical launches a safety action on its Microdeep brain electrodes",
+      "summary": "France's medicines agency ANSM published it on December 23 under no. R2639773, and the hospitals concerned were notified by letter. The agency's page does not describe the defect: read the details before drawing any conclusion about the manufacturer.",
+      "url": "https://ansm.sante.fr/informations-de-securite/eeg-electrode-microdeep-depth-electrode-dixi-medical"
+    },
+    {
+      "company": "Centre hospitalier de Challans",
+      "place": "Challans",
+      "country": "FR",
+      "sector": "Imaging",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 1,
+      "title": "CT scans: Challans doubles its equipment to halve a three-month wait",
+      "summary": "The second scanner goes live in early January and should allow 9,000 more exams a year, for €627,000. The hospital then plans to add imaging of the heart's arteries.",
+      "url": "https://my-angers.info/12/25/challans-un-deuxieme-scanner-a-lhopital-pour-reduire-lattente/205773"
+    },
+    {
+      "company": "Centre hospitalier Alès-Cévennes",
+      "place": "Alès",
+      "country": "FR",
+      "sector": "Imaging",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 1,
+      "title": "MRI: Alès installs a Philips scanner that runs on 7 liters of helium instead of 1,500",
+      "summary": "The project costs €2M, including €1.5M in leasing. Some exams could be up to 50% faster, with the goal of round-the-clock access for stroke. Leasing rather than buying: a model imaging manufacturers would do well to watch.",
+      "url": "https://www.objectifsud.fr/sante/ales-une-nouvelle-irm-a-lhopital-pour-reduire-les-delais-dattente-174095.php"
+    },
+    {
+      "company": "Servicio Murciano de Salud",
+      "place": "Murcia",
+      "country": "ES",
+      "sector": "Surgical robotics",
+      "pillar": "marche",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Robotic surgery: Spain's Murcia region passes 6,400 operations with four da Vinci robots",
+      "summary": "Figures published on December 27 show 1,405 procedures in 2026, versus 94 in the first three months in 2021. With about €10M invested, that is roughly 350 operations per robot per year: a useful benchmark against rivals' promises.",
+      "url": "https://www.murcia.com/region/noticias/2026/12/27-la-comunidad-supera-las-6400-intervenciones-de-cirugia-robotica-en-cinco-anos.asp"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Neuralink",
-      "place": "Miami",
+      "company": "Gravity Medical Technology",
+      "place": "United States",
       "sector": "Neurotech",
-      "pillar": "innovation",
-      "signalType": "clinical_update",
-      "strength": 4,
-      "title": "Brain-computer interface: Neuralink implants the first patient in its pivotal ALS trial",
-      "summary": "Announced on December 23, the surgery took place at the University of Miami; the trial targets up to 20 patients. This is the stage that supports a marketing application, and a yardstick for Europe's brain-implant projects.",
-      "url": "https://www.basenor.com/blogs/news/neuralink-implants-first-patient-in-link-pivotal-als-trial"
-    },
-    {
-      "company": "Nano-X Imaging",
-      "place": "Israel",
-      "sector": "Imaging",
       "pillar": "marche",
-      "signalType": "leadership_hire",
-      "strength": 2,
-      "title": "Low-cost imaging: Nanox shuts down its ARC scanner and loses its CEO",
-      "summary": "On December 23 the board confirmed the end of the business for lack of cash and sufficient sales; Erez Meltzer has resigned. Shares fell more than 35%: cleared technology is worth little without hospital adoption.",
-      "url": "https://www.rttnews.com/3725480/nano-x-plunges-over-35-as-core-business-winds-down-and-ceo-meltzer-departs.aspx"
+      "signalType": "regulatory_milestone",
+      "strength": 4,
+      "title": "Stroke: US-based Gravity wins the CE mark for Supernova, which removes clots from the brain",
+      "summary": "Announced on December 23, the Class III certificate is supported by the multicenter GRASSROOT trial. It opens up sales in Europe, in a market already held by large manufacturers: distribution deals will show whether the entry is real.",
+      "url": "https://www.einpresswire.com/article/964327390/gravity-medical-technology-secures-ce-mark-for-supernova-stent-retriever-accelerating-global-commercial-expansion"
     }
   ],
   "word": {
-    "term": "Nerve Cuff",
-    "full": "Nerve Cuff Electrode",
-    "fr": "Sleeve of electrodes around a nerve",
-    "field": "Neurotech · Implants",
-    "definition": "A small flexible sleeve lined with electrodes that wraps around a nerve to listen to its signals or stimulate it, without touching the brain.",
+    "term": "MRD",
+    "full": "Minimal Residual Disease",
+    "fr": "The few cancer cells left after treatment",
+    "field": "Diagnostics · Cancer",
+    "definition": "The few cancer cells that remain after treatment, too rare to be seen on imaging but which tests try to detect in a blood sample.",
     "parts": [
       {
-        "label": "Sleeve",
-        "role": "the support: it hugs the nerve without piercing it"
+        "label": "Blood sample",
+        "role": "the material: easy to repeat after surgery"
       },
       {
-        "label": "Electrodes",
-        "role": "listening and command: the more there are, the finer the targeting"
+        "label": "Tumor trace",
+        "role": "the target: DNA or RNA fragments shed by the tumor"
       },
       {
-        "label": "Controller",
-        "role": "the decision: it chooses when to stimulate"
+        "label": "Detection limit",
+        "role": "the judge: the lower it is, the earlier the alert"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Placement",
-        "t": "The surgeon wraps the sleeve around the chosen nerve, for example in the arm or pelvis."
+        "h": "Sampling",
+        "t": "After surgery or chemotherapy, blood is drawn. Dying cells leave DNA fragments in it."
       },
       {
         "n": "2",
-        "h": "Listening",
-        "t": "The electrodes identify where the signal comes from. In Cambridge, they tell bladder, rectum and skin apart."
+        "h": "Search",
+        "t": "Either the test looks for mutations already known from the patient's tumor, or it uses a fixed panel, which is generally less sensitive."
       },
       {
         "n": "3",
-        "h": "Stimulation",
-        "t": "A brief current activates the desired part of the nerve: emptying a rat's bladder, or closing a patient's hand."
+        "h": "Decision",
+        "t": "A positive signal can flag a relapse before imaging does. What remains to be proven is that treating earlier changes survival."
       }
     ],
-    "why": "Acting on a nerve avoids opening the skull, making the procedure easier to accept. Human evidence already exists on a small scale: four people with tetraplegia wore two cuffs for 28 days. What remains is lasting years in the body and passing a pivotal trial, the costliest step. An investor should look at implant duration before electrode count.",
+    "why": "A monitoring test is repeated, so it creates recurring revenue, unlike a one-off diagnosis. But the FDA cites two obstacles: still-modest sensitivity and the cost of personalized tests. An investor will look first at clinical data, then at who agrees to pay.",
     "startups": [
       {
-        "name": "Neurinnov",
-        "use": "Cuffs around two arm nerves to restore grasp in people with tetraplegia; pivotal trial targeted for early 2027",
-        "place": "Montpellier, France"
+        "name": "Methys Dx",
+        "use": "Blood tests to monitor cancer, with a partnership with France's digestive oncology federation (FFCD)",
+        "place": "Paris, France"
       },
       {
-        "name": "CorTec",
-        "use": "Makes precision cuffs and cables, including those in imec's selective stimulation solution",
-        "place": "Germany"
+        "name": "Flomics",
+        "use": "Leads LUMINA, a three-year European project combining blood DNA and RNA to spot lung cancer relapse",
+        "place": "Spain"
       },
       {
-        "name": "Amber Therapeutics",
-        "use": "Same pudendal nerve as Cambridge, but using two electrode leads rather than a cuff; AURA-4X incontinence trial recruiting",
-        "place": "United Kingdom"
+        "name": "Cyclomics",
+        "use": "Amplifies tumor DNA from blood before sequencing to monitor cancers; round of about €2.6M",
+        "place": "Netherlands"
       }
     ],
     "sources": [
       {
-        "publisher": "University of Cambridge",
-        "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
-        "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury"
+        "publisher": "FDA",
+        "title": "Integrative liquid biopsy approaches to capture minimal residual disease and inform therapeutic decisions for patients with resectable cancers",
+        "url": "https://www.fda.gov/science-research/advancing-regulatory-science/integrative-liquid-biopsy-approaches-capture-minimal-residual-disease-and-inform-therapeutic"
       },
       {
-        "publisher": "Journal of NeuroEngineering and Rehabilitation",
-        "title": "Restoring hand grasping for patients with a complete tetraplegia with selective epineural stimulation: a parsimonious thus relevant clinical approach",
-        "url": "https://link.springer.com/article/10.1186/s12984-025-01857-9"
+        "publisher": "Flomics",
+        "title": "Flomics Tackles Lung Cancer Relapse Detection with RNA-Based Liquid Biopsy in European Project LUMINA",
+        "url": "https://www.flomics.com/2026/06/09/flomics-tackles-lung-cancer-relapse-detection-with-rna-based-liquid-biopsy-in-european-project-lumina/"
       },
       {
-        "publisher": "Faire Face",
-        "title": "Grâce à son implant, Neurinnov restaure la préhension",
-        "url": "https://www.faire-face.fr/2026/04/09/grace-a-son-implant-neurinnov-restaure-la-prehension/"
+        "publisher": "Methys Dx",
+        "title": "News",
+        "url": "https://methysdx.com/en/news/"
       },
       {
-        "publisher": "ClinicalTrials.gov",
-        "title": "Augmenting Urinary Reflex Activity Study 4 (Including eXtended Indications)",
-        "url": "https://clinicaltrials.gov/study/NCT06885931"
+        "publisher": "GenomeWeb",
+        "title": "Liquid Biopsy Startup Cyclomics Aims for EU, US Cancer Test Approvals After €2.6M Raise",
+        "url": "https://www.genomeweb.com/cancer/liquid-biopsy-startup-cyclomics-aims-eu-us-cancer-test-approvals-after-eu26m-raise"
       }
     ]
   }
