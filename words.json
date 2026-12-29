@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-29",
   "words": [
     {
+      "term": "Tele-ultrasound",
+      "full": "Tele-ultrasound (télé-échographie)",
+      "fr": "Échographie à distance",
+      "field": "Télésanté · Imagerie",
+      "definition": "Une échographie où le patient et le spécialiste ne sont pas au même endroit : l'expert guide le geste ou lit les images à distance.",
+      "parts": [
+        {
+          "label": "Opérateur sur place",
+          "role": "les mains : il tient la sonde ou installe le robot"
+        },
+        {
+          "label": "Liaison",
+          "role": "le lien : elle transmet l'image et la voix"
+        },
+        {
+          "label": "Expert à distance",
+          "role": "l'œil : il guide, interprète et conclut"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Acquisition",
+          "t": "Un soignant pose la sonde sur le patient, aidé par la voix de l'expert, un logiciel ou un bras robotisé."
+        },
+        {
+          "n": "2",
+          "h": "Transmission",
+          "t": "Les images partent en direct, ou sont enregistrées puis envoyées pour une lecture différée."
+        },
+        {
+          "n": "3",
+          "h": "Lecture",
+          "t": "Le spécialiste juge la qualité des images, pose son diagnostic et oriente le patient."
+        }
+      ],
+      "why": "Le manque de spécialistes crée la demande, et l'examen évite des transferts. Les revues concluent à une précision souvent comparable à l'examen classique, mais la sensibilité varie : 43 % seulement pour un rétrécissement modéré de la valve aortique dans une analyse. Un investisseur demandera donc des preuves maladie par maladie.",
+      "startups": [
+        {
+          "name": "AdEchoTech",
+          "use": "Robot MELODY : le médecin pilote la sonde à distance ; marqué CE (MDR) depuis 2023, installé à l'hôpital de Redon",
+          "place": "France"
+        },
+        {
+          "name": "Predict",
+          "use": "Plateforme OPTIP : lunettes connectées qui montrent à l'expert le geste et l'image ; commande de 185 000 € pour Salerne",
+          "place": "Bari, Italie"
+        },
+        {
+          "name": "ThinkSono",
+          "use": "Logiciel d'IA qui guide un soignant non formé pour chercher une phlébite, avec relecture à distance ; autorisé par la FDA en juillet 2026",
+          "place": "Londres, Royaume-Uni"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NCBI Bookshelf",
+          "title": "Asynchronous Teleultrasound and In-Person Ultrasound: Comparing Diagnostic Accuracy",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK620227/"
+        },
+        {
+          "publisher": "PubMed Central",
+          "title": "Identifying enablers and barriers to teleultrasound use for remote settings: A scoping review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11761447/"
+        },
+        {
+          "publisher": "Venous News",
+          "title": "US FDA clears ThinkSono's ultrasound AI software for deep vein thrombosis",
+          "url": "https://venousnews.com/us-fda-clears-thinksonos-ultrasound-ai-software-for-deep-vein-thrombosis/"
+        },
+        {
+          "publisher": "AdEchoTech",
+          "title": "Robotic tele-ultrasound: what technology is behind it?",
+          "url": "https://www.adechotech.com/en/articles/robotic-tele-ultrasound-technology/"
+        }
+      ],
+      "date": "2026-12-29",
+      "dateLong": "29 déc. 2026"
+    },
+    {
       "term": "Subretinal Injection",
       "full": "Subretinal Injection (injection sous-rétinienne)",
       "fr": "Injection sous la rétine",

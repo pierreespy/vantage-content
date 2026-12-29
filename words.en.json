@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-29",
   "words": [
     {
+      "term": "Tele-ultrasound",
+      "full": "Tele-ultrasound",
+      "fr": "Remote ultrasound",
+      "field": "Telehealth · Imaging",
+      "definition": "An ultrasound exam where patient and specialist are in different places: the expert guides the scan or reads the images remotely.",
+      "parts": [
+        {
+          "label": "On-site operator",
+          "role": "the hands: holds the probe or sets up the robot"
+        },
+        {
+          "label": "Link",
+          "role": "the connection: it carries image and voice"
+        },
+        {
+          "label": "Remote expert",
+          "role": "the eye: guides, interprets and concludes"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Acquisition",
+          "t": "A clinician places the probe on the patient, helped by the expert's voice, software or a robotic arm."
+        },
+        {
+          "n": "2",
+          "h": "Transmission",
+          "t": "Images are streamed live, or recorded and sent for later reading."
+        },
+        {
+          "n": "3",
+          "h": "Reading",
+          "t": "The specialist checks image quality, makes the diagnosis and directs the patient."
+        }
+      ],
+      "why": "A shortage of specialists drives demand, and the exam avoids patient transfers. Reviews find accuracy often comparable to a standard scan, but sensitivity varies: only 43% for moderate narrowing of the aortic valve in one analysis. Investors should ask for evidence disease by disease.",
+      "startups": [
+        {
+          "name": "AdEchoTech",
+          "use": "MELODY robot: the doctor steers the probe remotely; CE marked (MDR) since 2023, installed at Redon hospital",
+          "place": "France"
+        },
+        {
+          "name": "Predict",
+          "use": "OPTIP platform: smart glasses that show the expert both the scan and the image; €185,000 order for Salerno",
+          "place": "Bari, Italy"
+        },
+        {
+          "name": "ThinkSono",
+          "use": "AI software that guides untrained staff scanning for deep vein thrombosis, with remote review; FDA cleared in July 2026",
+          "place": "London, UK"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NCBI Bookshelf",
+          "title": "Asynchronous Teleultrasound and In-Person Ultrasound: Comparing Diagnostic Accuracy",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK620227/"
+        },
+        {
+          "publisher": "PubMed Central",
+          "title": "Identifying enablers and barriers to teleultrasound use for remote settings: A scoping review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11761447/"
+        },
+        {
+          "publisher": "Venous News",
+          "title": "US FDA clears ThinkSono's ultrasound AI software for deep vein thrombosis",
+          "url": "https://venousnews.com/us-fda-clears-thinksonos-ultrasound-ai-software-for-deep-vein-thrombosis/"
+        },
+        {
+          "publisher": "AdEchoTech",
+          "title": "Robotic tele-ultrasound: what technology is behind it?",
+          "url": "https://www.adechotech.com/en/articles/robotic-tele-ultrasound-technology/"
+        }
+      ],
+      "date": "2026-12-29",
+      "dateLong": "Dec 29, 2026"
+    },
+    {
       "term": "Subretinal Injection",
       "full": "Subretinal Injection",
       "fr": "Injection under the retina",
