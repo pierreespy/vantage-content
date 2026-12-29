@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-29",
   "words": [
     {
+      "term": "Subretinal Injection",
+      "full": "Subretinal Injection (injection sous-rétinienne)",
+      "fr": "Injection sous la rétine",
+      "field": "Thérapie génique · Œil",
+      "definition": "Un geste chirurgical qui dépose une thérapie génique juste sous la rétine, au contact des cellules à réparer.",
+      "parts": [
+        {
+          "label": "Vecteur AAV",
+          "role": "le transporteur : un virus inoffensif qui porte le gène"
+        },
+        {
+          "label": "Canule",
+          "role": "l'outil : un tube très fin qui passe sous la rétine"
+        },
+        {
+          "label": "Bulle",
+          "role": "la zone traitée : le liquide soulève la rétine, puis se résorbe"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Accès",
+          "t": "Sous anesthésie, le chirurgien retire le gel qui remplit l'œil pour atteindre la rétine."
+        },
+        {
+          "n": "2",
+          "h": "Injection",
+          "t": "La canule libère une infime quantité de produit sous la rétine, qui se décolle un court moment."
+        },
+        {
+          "n": "3",
+          "h": "Expression",
+          "t": "Le liquide se résorbe en un à deux jours. Les cellules reçoivent le gène et fabriquent la protéine manquante."
+        }
+      ],
+      "why": "Une seule injection peut suffire, ce qui change le modèle économique, mais il faut un bloc et un chirurgien rompu au geste. Une revue de 31 essais a relevé des effets graves dans 11,6 % des yeux traités par cette voie, contre 3,2 % par injection simple dans l'œil. Un investisseur comparera donc d'abord la voie d'administration.",
+      "startups": [
+        {
+          "name": "Axovia Therapeutics",
+          "use": "AXV-101 contre la cécité du syndrome de Bardet-Biedl ; premier patient traité en décembre 2026",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "SpliceBio",
+          "use": "SB-007 contre la maladie de Stargardt, avec deux vecteurs pour un gène trop grand ; essai de Phase 1/2 ASTRA",
+          "place": "Barcelone, Espagne"
+        },
+        {
+          "name": "AAVantgarde Bio",
+          "use": "Deux programmes, dont AAVB-081 dans le syndrome d'Usher 1B ; Series B de 141 M$ fin 2025",
+          "place": "Italie"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "PubMed Central",
+          "title": "Retinal Viral Gene Therapy: Impact of Route of Administration on Serious Adverse Events—A Systematic Review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12596463/"
+        },
+        {
+          "publisher": "Eye (Nature)",
+          "title": "Technique of retinal gene therapy: delivery of viral vector into the subretinal space",
+          "url": "https://www.nature.com/articles/eye2017158"
+        },
+        {
+          "publisher": "SpliceBio",
+          "title": "SpliceBio Initiates Dose-Expansion Portion of Phase 1/2 ASTRA Clinical Trial for SB-007",
+          "url": "https://splice.bio/splicebio-initiates-dose-expansion-portion-of-phase-1-2-astra-for-sb-007/"
+        },
+        {
+          "publisher": "AAVantgarde",
+          "title": "AAVantgarde Closes $141 Million Series B Financing",
+          "url": "https://www.aavantgarde.com/en/news/aavantgarde-closes-141-million-series-b-financing/"
+        }
+      ],
+      "date": "2026-12-29",
+      "dateLong": "29 déc. 2026"
+    },
+    {
       "term": "CRT",
       "full": "Cardiac Resynchronization Therapy (thérapie de resynchronisation cardiaque)",
       "fr": "Resynchronisation cardiaque",
