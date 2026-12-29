@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "words": [
+    {
+      "term": "CRT",
+      "full": "Cardiac Resynchronization Therapy (thérapie de resynchronisation cardiaque)",
+      "fr": "Resynchronisation cardiaque",
+      "field": "Cardiologie · Implants",
+      "definition": "Un appareil implanté envoie de petites impulsions électriques pour que les deux ventricules du cœur se contractent de nouveau en même temps.",
+      "parts": [
+        {
+          "label": "Boîtier",
+          "role": "la source : il produit les impulsions, et parfois le choc"
+        },
+        {
+          "label": "Sonde",
+          "role": "le câble : elle porte le courant jusqu'au muscle"
+        },
+        {
+          "label": "Point de stimulation",
+          "role": "le réglage clé : il décide de la qualité de la contraction"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Repérage",
+          "t": "L'électrocardiogramme montre que le signal est bloqué d'un côté : le ventricule gauche se contracte en retard."
+        },
+        {
+          "n": "2",
+          "h": "Pose",
+          "t": "La méthode de référence stimule les deux ventricules. La voie plus récente vise la branche gauche, le câblage naturel du cœur."
+        },
+        {
+          "n": "3",
+          "h": "Réglage",
+          "t": "On ajuste les délais entre impulsions, puis on suit le patient pour vérifier que le cœur se vide mieux."
+        }
+      ],
+      "why": "La bataille porte sur l'endroit où stimuler. Dans l'essai randomisé LEFT-BUNDLE-CRT, la branche gauche a obtenu 89,7 % de bonnes réponses contre 94,6 % pour la méthode classique, sans démontrer sa non-infériorité. Les grands fabricants tiennent les sondes ; les jeunes sociétés se placent sur le guidage, la planification et la stimulation sans fil.",
+      "startups": [
+        {
+          "name": "Corify Care",
+          "use": "Gilet d'électrodes ACORYS qui cartographie le cœur sans scanner ; utilisé dans des études de pose sur la branche gauche ; autorisé par la FDA en 2026",
+          "place": "Madrid, Espagne"
+        },
+        {
+          "name": "XSpline",
+          "use": "Logiciel d'IA qui reconstruit le cœur en 3D à partir du scanner pour choisir où poser la sonde gauche ; certifié MDR en 2025",
+          "place": "Bolzano, Italie"
+        },
+        {
+          "name": "EBR Systems",
+          "use": "Système WiSE : électrode sans fil posée dans le ventricule gauche pour les patients que les sondes classiques n'aident pas",
+          "place": "Sunnyvale, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "European Heart Journal",
+          "title": "Left bundle branch area vs biventricular pacing for cardiac resynchronization therapy: the LEFT-BUNDLE-CRT trial",
+          "url": "https://academic.oup.com/eurheartj/advance-article-abstract/doi/10.1093/eurheartj/ehag225/8541847"
+        },
+        {
+          "publisher": "Cardiac Rhythm News",
+          "title": "Abbott gains US FDA approval and CE mark for UltiSynq defibrillation lead",
+          "url": "https://cardiacrhythmnews.com/abbott-gains-us-fda-approval-and-ce-mark-for-ultisynq-defibrillation-lead/"
+        },
+        {
+          "publisher": "Pacing and Clinical Electrophysiology",
+          "title": "Electrocardiographic Imaging: A New Tool to Ensure Cardiac Resynchronization During Left Bundle Branch Pacing Implant",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/pace.15172"
+        },
+        {
+          "publisher": "EIN Presswire",
+          "title": "XSpline SPA Achieves MDR Certification for N.I.C.E., its AI-Powered Cardiac Mapping Software",
+          "url": "https://www.cbs42.com/business/press-releases/ein-presswire/812524396/xspline-spa-achieves-mdr-certification-for-n-i-c-e-its-ai-powered-cardiac-mapping-software/"
+        }
+      ],
+      "date": "2026-12-29",
+      "dateLong": "29 déc. 2026"
+    },
     {
       "term": "Cuffless BP",
       "full": "Cuffless Blood Pressure Monitoring (mesure de la tension sans brassard)",

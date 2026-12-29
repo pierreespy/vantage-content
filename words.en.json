@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "words": [
+    {
+      "term": "CRT",
+      "full": "Cardiac Resynchronization Therapy",
+      "fr": "Resynchronising the heart",
+      "field": "Cardiology · Implants",
+      "definition": "An implanted device sends small electrical pulses so that the heart's two ventricles contract together again.",
+      "parts": [
+        {
+          "label": "Generator",
+          "role": "the source: it produces the pulses, and sometimes the shock"
+        },
+        {
+          "label": "Lead",
+          "role": "the wire: it carries current to the muscle"
+        },
+        {
+          "label": "Pacing site",
+          "role": "the key choice: it determines how well the heart contracts"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Selection",
+          "t": "An ECG shows the signal is blocked on one side, so the left ventricle contracts late."
+        },
+        {
+          "n": "2",
+          "h": "Implant",
+          "t": "The standard method paces both ventricles. The newer route targets the left bundle branch, the heart's own wiring."
+        },
+        {
+          "n": "3",
+          "h": "Tuning",
+          "t": "Clinicians adjust the timing between pulses, then follow the patient to check the heart is pumping better."
+        }
+      ],
+      "why": "The battle is over where to pace. In the randomised LEFT-BUNDLE-CRT trial, left bundle pacing reached an 89.7% response rate versus 94.6% for the standard method and did not show non-inferiority. Large manufacturers own the leads; younger companies are positioning themselves in guidance, planning and wireless pacing.",
+      "startups": [
+        {
+          "name": "Corify Care",
+          "use": "ACORYS electrode vest maps the heart without a scan; used in studies of left bundle implants; FDA cleared in 2026",
+          "place": "Madrid, Spain"
+        },
+        {
+          "name": "XSpline",
+          "use": "AI software that rebuilds the heart in 3D from CT to choose where to place the left lead; MDR certified in 2025",
+          "place": "Bolzano, Italy"
+        },
+        {
+          "name": "EBR Systems",
+          "use": "WiSE system: a wireless electrode placed inside the left ventricle for patients conventional leads do not help",
+          "place": "Sunnyvale, US"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "European Heart Journal",
+          "title": "Left bundle branch area vs biventricular pacing for cardiac resynchronization therapy: the LEFT-BUNDLE-CRT trial",
+          "url": "https://academic.oup.com/eurheartj/advance-article-abstract/doi/10.1093/eurheartj/ehag225/8541847"
+        },
+        {
+          "publisher": "Cardiac Rhythm News",
+          "title": "Abbott gains US FDA approval and CE mark for UltiSynq defibrillation lead",
+          "url": "https://cardiacrhythmnews.com/abbott-gains-us-fda-approval-and-ce-mark-for-ultisynq-defibrillation-lead/"
+        },
+        {
+          "publisher": "Pacing and Clinical Electrophysiology",
+          "title": "Electrocardiographic Imaging: A New Tool to Ensure Cardiac Resynchronization During Left Bundle Branch Pacing Implant",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/pace.15172"
+        },
+        {
+          "publisher": "EIN Presswire",
+          "title": "XSpline SPA Achieves MDR Certification for N.I.C.E., its AI-Powered Cardiac Mapping Software",
+          "url": "https://www.cbs42.com/business/press-releases/ein-presswire/812524396/xspline-spa-achieves-mdr-certification-for-n-i-c-e-its-ai-powered-cardiac-mapping-software/"
+        }
+      ],
+      "date": "2026-12-29",
+      "dateLong": "Dec 29, 2026"
+    },
     {
       "term": "Cuffless BP",
       "full": "Cuffless Blood Pressure Monitoring",
