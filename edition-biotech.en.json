@@ -1,193 +1,264 @@
 {
-  "dateLong": "Dec 29, 2026",
+  "dateLong": "Dec 30, 2026",
   "ticker": [
     {
-      "company": "SEQENS",
-      "amount": "5-year orders",
+      "company": "INSERM",
+      "amount": "Immune lead",
       "kind": "tech"
     },
     {
-      "company": "BIOGEN",
-      "amount": "Access ends",
+      "company": "MNEXSPIKE",
+      "amount": "Backed",
       "kind": "reg"
     },
     {
-      "company": "AXOVIA",
-      "amount": "1st patient",
-      "kind": "tech"
-    },
-    {
-      "company": "GENMAB",
-      "amount": "1st plant",
-      "kind": "tech"
-    },
-    {
-      "company": "LUNDBECK",
-      "amount": "Japan orphan",
+      "company": "REDEMPLO",
+      "amount": "Restricted",
       "kind": "reg"
     },
     {
-      "company": "J&J / OLLIN",
-      "amount": "$2.2B",
-      "kind": "mna"
+      "company": "OROKEN",
+      "amount": "Short supply",
+      "kind": "reg"
+    },
+    {
+      "company": "GAZYVARO",
+      "amount": "EU: lupus",
+      "kind": "reg"
+    },
+    {
+      "company": "AMBROS",
+      "amount": "$150M",
+      "kind": "lev"
     }
   ],
   "lead": {
-    "kicker": "Sovereignty · Manufacturing",
-    "title": "Paracetamol: UPSA and Opella commit to Seqens for five years, with first French-made boxes due in July",
-    "deck": "Announced on December 28 by France's industry ministry, the deal guarantees buyers for the Roussillon plant in Isère, which has €42M in state support. In return, the price of French-made boxes rises by six cents, at no extra cost to patients. The lesson: reshoring depends above all on long-term orders.",
-    "company": "Seqens",
-    "sector": "Pharma",
-    "pillar": "marche",
-    "signalType": "early_partnership",
-    "strength": 3,
-    "url": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html"
+    "kicker": "Research · Immunology",
+    "title": "Autism: Inserm and AP-HP explore an immune lead and launch a trial",
+    "deck": "Presented on December 28, the work involves mice whose mothers had inflammation during pregnancy: boosting certain white blood cells with low-dose interleukin-2 improved some behaviours. Two treated children progressed, but with no control group, so efficacy is not proven. Paris-based ILTOO Pharma holds the licence.",
+    "company": "ILTOO Pharma",
+    "sector": "Neurosciences",
+    "pillar": "innovation",
+    "signalType": "publication_preprint",
+    "strength": 2,
+    "url": "https://www.santematin.fr/autisme-piste-immunitaire-inserm-limites-etude-decembre-2026"
   },
   "milestone": {
-    "company": "Axovia Therapeutics",
-    "milestone": "1st patient dosed",
-    "title": "Childhood blindness: Moorfields starts the first gene therapy trial in Bardet-Biedl syndrome",
-    "summary": "AXV-101, developed by Axovia, delivers a healthy copy of the BBS1 gene in a single injection under the retina. The first patient was treated in early December in London; up to 12 children aged 4 to 17 will be followed for five years.",
-    "why": "No treatment is approved for this sight loss, which often comes before age 20. The untreated eye serves as the comparison, making a small trial readable. Next step: safety data from the first group, in the first quarter of 2027.",
-    "place": "London",
-    "sector": "Gene therapy",
-    "signalType": "clinical_update",
-    "url": "https://www.ophthalmologytimes.com/view/moorfields-begins-first-gene-therapy-phase-1-axis-clinical-trial-for-children-with-bardet-biedl-syndrome"
+    "company": "Clínica Universidad de Navarra",
+    "milestone": "Trial authorised",
+    "title": "Marrow transplant: Spain authorises a trial of engineered cells against graft-versus-host disease",
+    "summary": "Five hospitals will test donor fat-tissue cells engineered to reach damaged areas and calm inflammation there. The phase 1/2a trial targets patients for whom steroids and ruxolitinib do not work.",
+    "why": "In this disease the transplanted cells attack the patient's body, and options run out after two failures. The trial is publicly funded and a licence has already gone to Kiji Therapeutics: a model where the hospital takes the first clinical risk.",
+    "place": "Pamplona",
+    "sector": "Cell therapy",
+    "signalType": "regulatory_milestone",
+    "url": "https://www.immedicohospitalario.es/noticia/59599/autorizan-un-ensayo-clinico-con-celulas-modificadas-geneticamente-p.html"
   },
   "deal": {
-    "company": "Ollin Biosciences",
-    "amount": "$2.2B",
-    "round": "Acquisition",
-    "thesis": "Johnson & Johnson closed its purchase of Ollin on December 28, for $2.2B upfront plus milestones. It gains OLN324, a Phase 3 drug for wet AMD that blocks two targets at once. The bet: fewer eye injections, the weak spot of current treatments.",
+    "company": "Ambros Therapeutics",
+    "amount": "$150M",
+    "round": "Merger and private placement",
+    "thesis": "Ambros reaches Nasdaq by merging with Werewolf, in a round co-led by RA Capital and Janus Henderson. Its drug, neridronate from Italy's Abiogen, is already sold in Italy for a rare chronic pain condition: the bet is to bring it to the US, where no treatment is approved. Phase 3 results are due in 2028.",
     "sector": "Biotech",
-    "url": "https://eyewire.news/news/johnson-johnson-completes-22-billion-acquisition-of-ollin-biosciences"
+    "url": "https://www.biospace.com/press-releases/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million"
   },
   "brefsEurope": [
     {
-      "company": "Biogen",
-      "place": "Grenoble",
+      "company": "Haute Autorité de santé",
+      "place": "Saint-Denis",
       "country": "FR",
-      "sector": "Neuroscience",
+      "sector": "Regulatory",
       "pillar": "marche",
       "signalType": "reimbursement",
       "strength": 3,
-      "title": "Friedreich's ataxia: Biogen will not renew early access to Skyclarys in France, worrying 500 patients",
-      "summary": "According to patient group AFAF, no new patients could start after February 2027, and ongoing treatment would stop in February 2028. The price is still to be agreed with the state: early access does not mean lasting access.",
-      "url": "https://www.ici.fr/emissions/l-info-d-ici-matin-ici-isere/atteinte-de-l-ataxie-de-friedreich-une-iseroise-se-bat-pour-conserver-son-traitement-9468463"
+      "title": "Covid: French HTA body backs reimbursement of the mNEXSPIKE vaccine from age 30",
+      "summary": "The opinion, posted on December 24, sees no progress over Spikevax, Moderna's other vaccine. The age-30 threshold reflects the risk of heart inflammation in young men. With no recognised added benefit, Moderna has little leverage on price.",
+      "url": "https://europepharmatoday.com/news/has-mnexspike-mrna-1283-reimbursement-december-2026"
     },
     {
-      "company": "Genmab",
-      "place": "Copenhagen",
-      "country": "DK",
-      "sector": "Oncology",
+      "company": "Haute Autorité de santé",
+      "place": "Saint-Denis",
+      "country": "FR",
+      "sector": "Regulatory",
       "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Genmab leases Seagen's never-opened US plant for 21 years to make its own antibodies",
-      "summary": "The Danish group confirmed the move on December 28. The site near Seattle, dropped by Pfizer in 2024, will be its first in-house plant. It is preparing to launch new cancer drugs from 2027, including Rina-S.",
-      "url": "https://www.geekwire.com/2026/mystery-solved-whos-taking-over-the-big-seagen-drug-plant-left-empty-by-pfizer/"
+      "signalType": "reimbursement",
+      "strength": 2,
+      "title": "Rare lipid disease: French HTA body limits Redemplo to 75 patients at most",
+      "summary": "The Arrowhead treatment would be reimbursed only for adults who have already had acute pancreatitis. It cuts triglycerides by about 80%, but HAS finds the evidence on pancreatitis itself too thin.",
+      "url": "https://europepharmatoday.com/news/has-redemplo-plozasiran-fcs-restricted-december-2026"
     },
     {
-      "company": "Lundbeck",
-      "place": "Copenhagen",
-      "country": "DK",
-      "sector": "Neuroscience",
+      "company": "Haute Autorité de santé",
+      "place": "Saint-Denis",
+      "country": "FR",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "reimbursement",
+      "strength": 2,
+      "title": "Fabry disease: after a 2023 refusal, French HTA body half-opens the door to Elfabrio",
+      "summary": "Only adults who cannot tolerate the two current treatments would be covered. For Italy's Chiesi the lesson is clear: without a solid comparison with existing drugs, access to the French market stays narrow.",
+      "url": "https://europepharmatoday.com/news/has-elfabrio-pegunigalsidase-fabry-restricted-december-2026"
+    },
+    {
+      "company": "ANSM",
+      "place": "Saint-Denis",
+      "country": "FR",
+      "sector": "Regulatory",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Antibiotics: Oroken syrup for children in short supply until March",
+      "summary": "The French drug agency is rationing deliveries to pharmacies and banning wholesaler exports. The cause: rising sales and too little production. Arrow's generic is also affected; hospitals are not.",
+      "url": "https://pharmactu.fr/articles/cefixime-enfants-oroken-tension-ville-mars-2027-contingentement"
+    },
+    {
+      "company": "Roche",
+      "place": "Basel",
+      "country": "CH",
+      "sector": "Immunology",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 5,
+      "title": "Lupus: Brussels approves Roche's Gazyvaro, first used in blood cancers",
+      "summary": "In the ALLEGORY trial, 76.7% of patients responded after a year, versus 53.5% on placebo. Lupus affects up to 270,000 people in Europe. The approval raises the bar for biotechs going after the same B cells.",
+      "url": "https://www.immedicohospitalario.es/noticia/59598/la-comision-europea-aprueba-obinutuzumab-para-el-tratamiento-del-lupu.html"
+    },
+    {
+      "company": "SynAct Pharma",
+      "place": "Lund",
+      "country": "SE",
+      "sector": "Immunology",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Dengue: an encouraging signal for SynAct, but in only 21 patients",
+      "summary": "In Brazil, 9 of 11 patients on resomelagon recovered within 100 hours, versus 4 of 10 on placebo. The Swedish company itself says no conclusion can be drawn yet. The trial is due to reach 120 patients in 2027.",
+      "url": "https://www.biospace.com/press-releases/synact-pharma-reports-strong-supportive-data-on-resomelagons-potential-in-treating-dengue"
+    },
+    {
+      "company": "NICE",
+      "place": "London",
+      "country": "GB",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "reimbursement",
       "strength": 3,
-      "title": "Severe childhood epilepsies: Lundbeck's bexicaserin wins orphan status in Japan",
-      "summary": "Announced on December 28, the status may speed up a future filing in Japan. A first Phase 3 was reported positive on December 1; the second, in Dravet syndrome, is due in the first quarter of 2027.",
-      "url": "https://www.prnewswire.com/apac/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975225.html"
+      "title": "Eye infection: England will fund Akantior, the first licensed drop for the contact-lens amoeba",
+      "summary": "The NHS has 90 days to fund this treatment from Italy's SIFI, listed at £5,960 for 30 vials before a discount. In the trial 85% of patients were cured: a textbook rare-disease drug built from an old molecule.",
+      "url": "https://europepharmatoday.com/news/nice-ta1217-akantior-polihexanide-keratitis-december-2026"
+    },
+    {
+      "company": "Lægemiddelstyrelsen",
+      "place": "Copenhagen",
+      "country": "DK",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Shortages: in Denmark, six weeks of mandatory stock did not push prices up",
+      "summary": "Serious shortages fell in 2026, says the Danish agency, which does not credit the rule alone. Drugmakers had feared price rises and market exits; neither happened. A strong argument for other countries.",
+      "url": "https://europepharmatoday.com/news/denmark-mandatory-medicine-stocks-evaluation-december-2026"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Eli Lilly",
-      "place": "Japan",
-      "sector": "Biotech",
+      "company": "Samsung Bioepis",
+      "place": "Incheon",
+      "sector": "Oncology",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
-      "strength": 4,
-      "title": "Obesity: Japan approves Foundayo, Lilly's pill discovered by Chugai",
-      "summary": "The approval came on December 24 and covers obesity in adults. Chugai discovered the molecule, then licensed global rights to Lilly. It is one more oral rival for Denmark's Novo Nordisk.",
-      "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261224173000_1324.html"
+      "strength": 3,
+      "title": "Cancer: FDA reviews Samsung Bioepis's copy of Keytruda",
+      "summary": "In a phase 3 trial of 555 lung cancer patients, the SB27 copy matched the original. European companies testing their drugs alongside Keytruda would gain a cheaper partner.",
+      "url": "https://www.biospace.com/press-releases/u-s-fda-accepts-for-review-bla-for-sb27-samsung-bioepis-proposed-biosimilar-to-keytruda-pembrolizumab"
+    },
+    {
+      "company": "MD Anderson Cancer Center",
+      "place": "Houston",
+      "sector": "Cell therapy",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Colorectal cancer: cord-blood NK cells miss their goal in phase 1b",
+      "summary": "Combined with cetuximab, they were meant to clear the last traces of tumour from the blood. Only 13% of patients stayed negative for 6 to 8 months: one dose is not enough. The team is betting on better-armed cells.",
+      "url": "https://www.immedicohospitalario.es/noticia/59585/exploran-el-impacto-de-una-terapia-celular-mas-cetuximab-en-cancer-c.html"
     }
   ],
   "word": {
-    "term": "Subretinal Injection",
-    "full": "Subretinal Injection",
-    "fr": "Injection under the retina",
-    "field": "Gene therapy · Eye",
-    "definition": "A surgical procedure that places a gene therapy just under the retina, next to the cells that need repair.",
+    "term": "MSC",
+    "full": "Mesenchymal Stromal Cells",
+    "fr": "Mesenchymal stromal cells",
+    "field": "Cell therapy · Immunology",
+    "definition": "Cells taken from a donor's bone marrow, fat or umbilical cord and infused to calm an overactive immune response.",
     "parts": [
       {
-        "label": "AAV vector",
-        "role": "the carrier: a harmless virus that holds the gene"
+        "label": "Source",
+        "role": "the origin: marrow, fat or cord from a healthy donor"
       },
       {
-        "label": "Cannula",
-        "role": "the tool: a very fine tube that reaches under the retina"
+        "label": "Culture",
+        "role": "the factory: a few cells become millions"
       },
       {
-        "label": "Bleb",
-        "role": "the treated area: fluid lifts the retina, then is absorbed"
+        "label": "Infusion",
+        "role": "the delivery: the cells travel through the blood"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Access",
-        "t": "Under anaesthesia, the surgeon removes the gel that fills the eye to reach the retina."
+        "h": "Collection",
+        "t": "Cells are collected from a healthy donor; one donation can serve several patients."
       },
       {
         "n": "2",
-        "h": "Injection",
-        "t": "The cannula releases a tiny amount of product under the retina, which briefly detaches."
+        "h": "Expansion",
+        "t": "They are grown in a pharmaceutical facility and sometimes engineered to better target diseased tissue."
       },
       {
         "n": "3",
-        "h": "Expression",
-        "t": "The fluid is absorbed within a day or two. Cells take up the gene and make the missing protein."
+        "h": "Treatment",
+        "t": "For Ryoncil, the first product approved in the US, two infusions a week for four weeks."
       }
     ],
-    "why": "One injection may be enough, which changes the business model, but it needs an operating room and an experienced surgeon. A review of 31 trials found serious adverse events in 11.6% of eyes treated this way, versus 3.2% with a simple injection into the eye. Investors should compare the route of delivery first.",
+    "why": "The FDA approved the first therapy of this kind in December 2024, in children: 70% responded by day 28, in 54 patients. The bottleneck is now industrial: making a lot, at constant quality, for less. That is where several European companies are positioning themselves.",
     "startups": [
       {
-        "name": "Axovia Therapeutics",
-        "use": "AXV-101 for blindness in Bardet-Biedl syndrome; first patient dosed in December 2026",
-        "place": "London, UK"
+        "name": "Cellcolabs",
+        "use": "Large-scale production from donor marrow; $12M raised in 2025",
+        "place": "Solna, Sweden"
       },
       {
-        "name": "SpliceBio",
-        "use": "SB-007 for Stargardt disease, using two vectors for an oversized gene; Phase 1/2 ASTRA trial",
-        "place": "Barcelona, Spain"
+        "name": "StemInov",
+        "use": "Umbilical cord cells against septic shock; €10.6M raised in 2025",
+        "place": "Nancy, France"
       },
       {
-        "name": "AAVantgarde Bio",
-        "use": "Two programmes, including AAVB-081 in Usher 1B syndrome; $141M Series B in late 2025",
-        "place": "Italy"
+        "name": "Cell-Easy",
+        "use": "Contract manufacturer of fat-derived cells; pharmaceutical site authorised by ANSM in 2020",
+        "place": "Toulouse, France"
       }
     ],
     "sources": [
       {
-        "publisher": "PubMed Central",
-        "title": "Retinal Viral Gene Therapy: Impact of Route of Administration on Serious Adverse Events—A Systematic Review",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12596463/"
+        "publisher": "FDA",
+        "title": "FDA Approves First Mesenchymal Stromal Cell Therapy to Treat Steroid-refractory Acute Graft-versus-host Disease",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-mesenchymal-stromal-cell-therapy-treat-steroid-refractory-acute-graft-versus-host"
       },
       {
-        "publisher": "Eye (Nature)",
-        "title": "Technique of retinal gene therapy: delivery of viral vector into the subretinal space",
-        "url": "https://www.nature.com/articles/eye2017158"
+        "publisher": "Tech.eu",
+        "title": "Cellcolabs secures $12M to drive technical development",
+        "url": "https://tech.eu/2025/10/27/cellcolabs-secures-12m-to-drive-technical-development/"
       },
       {
-        "publisher": "SpliceBio",
-        "title": "SpliceBio Initiates Dose-Expansion Portion of Phase 1/2 ASTRA Clinical Trial for SB-007",
-        "url": "https://splice.bio/splicebio-initiates-dose-expansion-portion-of-phase-1-2-astra-for-sb-007/"
+        "publisher": "France Biotech / StemInov",
+        "title": "StemInov : communiqué de presse, levée de fonds",
+        "url": "https://france-biotech.fr/wp-content/uploads/2025/09/StemInov_CP_Levee_de_fonds_VDEF.pdf"
       },
       {
-        "publisher": "AAVantgarde",
-        "title": "AAVantgarde Closes $141 Million Series B Financing",
-        "url": "https://www.aavantgarde.com/en/news/aavantgarde-closes-141-million-series-b-financing/"
+        "publisher": "Business Wire",
+        "title": "Cell-Easy devient le 1er établissement pharmaceutique privé pour la production de cellules souches en France",
+        "url": "https://www.businesswire.com/news/home/20200609005566/fr"
       }
     ]
   }
