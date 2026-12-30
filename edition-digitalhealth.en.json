@@ -1,197 +1,233 @@
 {
-  "dateLong": "Dec 29, 2026",
+  "dateLong": "Dec 30, 2026",
   "ticker": [
     {
-      "company": "ARAGON",
-      "amount": "150 clinics",
-      "kind": "tech"
-    },
-    {
-      "company": "PADOA",
-      "amount": "8,000 staff",
-      "kind": "tech"
-    },
-    {
-      "company": "CH PERPIGNAN",
-      "amount": "Suspect on trial",
+      "company": "FRANCE BIOTECH",
+      "amount": "Decree awaited",
       "kind": "reg"
     },
     {
-      "company": "POSITIVE BUTTON",
-      "amount": "Launch",
-      "kind": "new"
-    },
-    {
-      "company": "PREDICT",
-      "amount": "€185K",
+      "company": "EDL / AP-HP",
+      "amount": "Selected",
       "kind": "tech"
     },
     {
-      "company": "DIGIZORG",
-      "amount": "Single app",
+      "company": "DMP",
+      "amount": "Work access",
+      "kind": "reg"
+    },
+    {
+      "company": "ANS (DRIMBOX)",
+      "amount": "9 solutions",
+      "kind": "reg"
+    },
+    {
+      "company": "OLVG",
+      "amount": "56 pathways",
+      "kind": "tech"
+    },
+    {
+      "company": "CATALOGNE",
+      "amount": "64 hospitals",
       "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "Rollout · AI scribe",
-    "title": "Aragon puts an AI scribe in 150 consulting rooms and targets all primary care by summer",
-    "deck": "The Spanish region launched a tool on December 28 that listens to consultations and drafts a clinical note for the doctor to review. It was developed with Microsoft and is linked to the patient record. But only 487 recordings have been made so far: daily use will be the real test.",
-    "company": "Servicio Aragonés de Salud",
-    "sector": "Clinical AI",
-    "pillar": "innovation",
-    "signalType": "early_partnership",
+    "kicker": "Reimbursement · Prescribing support",
+    "title": "Prescribing software: the decree that would pay vendors from the savings made is hoped for in early 2027",
+    "deck": "The head of France Biotech says he has received the draft, a year after the law was passed. The model is new: a start-up fee, then a share of the savings for the vendor. Expected savings were €18.5M in 2026 and €92.5M in 2028. Every month of delay pushes that revenue back.",
+    "company": "France Biotech",
+    "sector": "Regulatory",
+    "pillar": "marche",
+    "signalType": "reimbursement",
     "strength": 3,
-    "url": "https://www.redaccionmedica.com/autonomias/20261228/aragon-despliega-el-escriba-medico-con-ia-en-consultas-de-la-region/369280_0.html"
+    "url": "https://www.ticsante.com/story?ID=8593"
   },
   "milestone": {
-    "company": "Padoa",
-    "milestone": "Mayotte rollout",
-    "title": "Occupational health: Padoa replaces Excel sheets for more than 8,000 public staff in Mayotte",
-    "summary": "From January 1, the island's public staff management centre will track medical check-ups on the French company's platform. Employers will submit requests there, and staff will find their appointments and documents.",
-    "why": "Occupational health is a quiet but steady market: monitoring is mandatory and the software stays in place for years. US fund Thoma Bravo invested in Padoa in 2026, a sign the sector now attracts major software investors.",
-    "place": "Mayotte",
-    "sector": "Digital Health",
+    "company": "EDL",
+    "milestone": "Chosen by AP-HP",
+    "title": "Imaging: Paris hospitals pick French vendor EDL's gateway to share X-rays and scans",
+    "summary": "The Xplore gateway will connect the Paris hospitals' image archives to DRIM-M, the national network for sharing between clinicians and with patients. EDL announced the choice in mid-December; the value is not known.",
+    "why": "Every radiology department needs such a gateway, and nine products are on the official list. France's largest hospital group is a strong reference for winning the next ones.",
+    "place": "Paris",
+    "sector": "Hospital software",
     "signalType": "early_partnership",
-    "url": "https://la1ere.franceinfo.fr/mayotte/une-plateforme-numerique-remplace-les-tableaux-excel-pour-le-suivi-de-la-sante-au-travail-des-plus-de-8-000-fonctionnaires-territoriaux-a-mayotte-1771037.html"
+    "url": "https://www.ticsante.com/story?ID=8594"
   },
   "brefsEurope": [
     {
-      "company": "Positive Button",
-      "place": "Grand Est",
+      "company": "Ministère de la Santé",
+      "place": "Paris",
       "country": "FR",
-      "sector": "Mental health",
-      "pillar": "naissances",
-      "signalType": "company_incorporation",
-      "strength": 2,
-      "title": "Young people's wellbeing: a teacher launches Positive Button, a support app built on Mistral's AI",
-      "summary": "Norman Mechri, 25, has nearly 500 regular users in the Grand Est region and Paris. The app is free for those aged 15 to 29, and a psychologist reviews anonymised chats. No study of its effect has been cited so far.",
-      "url": "https://www.ici.fr/grand-est/moselle-57/metz/positive-button-une-appli-ethique-et-100-francaise-pour-prendre-soin-du-moral-des-jeunes-du-grand-est-7481357"
-    },
-    {
-      "company": "Centre hospitalier de Perpignan",
-      "place": "Perpignan",
-      "country": "FR",
-      "sector": "Cybersecurity",
+      "sector": "Regulatory",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "Cyberattack: a 22-year-old suspect linked to the Perpignan hospital hack goes on trial on January 8",
-      "summary": "The trial concerns another target, but investigators also link him to the hospital. The hackers got in through a paramedic service employee's cloud account, not the internal network: staff accounts matter for security too.",
-      "url": "https://www.ici.fr/occitanie/pyrenees-orientales-66/perpignan/soupconne-d-etre-lie-a-une-cyberattaque-contre-l-hopital-de-perpignan-un-hacker-de-22-ans-bientot-juge-a-paris-7635145"
+      "strength": 3,
+      "title": "Shared medical record: occupational doctors can now view it, with the worker's consent",
+      "summary": "The decree creates an occupational health section and requires each request to be approved in Mon espace santé, the national patient portal. Occupational health software vendors have a new connection to build. School medicine was dropped from the text.",
+      "url": "https://www.ticsante.com/story?ID=8592"
     },
     {
-      "company": "BeterDichtbij",
-      "place": "Rotterdam",
+      "company": "Fundació TIC Salut Social",
+      "place": "Barcelona",
+      "country": "ES",
+      "sector": "Telehealth",
+      "pillar": "innovation",
+      "signalType": "publication_preprint",
+      "strength": 2,
+      "title": "Catalonia: all 64 public hospitals offer online services, but telemonitoring slips",
+      "summary": "Only 76% did in 2024. Appointments can be changed online in 73% of them, up from 48%. The contrast is telling: admin goes digital fast, remote medical follow-up far less so.",
+      "url": "https://www.immedicohospitalario.es/noticia/59596/todos-los-hospitales-publicos-catalanes-ya-ofrecen-servicios-digitale.html"
+    },
+    {
+      "company": "OLVG",
+      "place": "Amsterdam",
       "country": "NL",
-      "sector": "Hospital software",
+      "sector": "Telehealth",
       "pillar": "innovation",
       "signalType": "early_partnership",
       "strength": 2,
-      "title": "Netherlands: BeterDichtbij and Digizorg link their apps, so one is enough to message the hospital",
-      "summary": "Franciscus hospital, in the Rotterdam area, is the first to go live, with others to follow. Patients had been juggling two tools, one for messages and one for results. For a vendor, connecting can beat competing.",
-      "url": "https://www.icthealth.nl/nieuws/beterdichtbij-en-digizorg-voortaan-gezamenlijk-te-gebruiken"
+      "title": "Amsterdam: OLVG hospital now runs 56 pathways mixing home monitoring and visits",
+      "summary": "Gestational diabetes, asthma, broken ankles or stroke: a nurse follows readings remotely. An in-house AI also flags patients who will need support after discharge. The hospital publishes neither costs nor outcomes.",
+      "url": "https://www.icthealth.nl/nieuws/olvg-breidt-digitale-zorg-uit-met-ai-en-56-hybride-zorgpaden"
     },
     {
-      "company": "Predict",
-      "place": "Bari",
-      "country": "IT",
-      "sector": "Telehealth",
+      "company": "Radboudumc",
+      "place": "Nijmegen",
+      "country": "NL",
+      "sector": "Cybersecurity",
       "pillar": "marche",
       "signalType": "early_partnership",
       "strength": 2,
-      "title": "Remote ultrasound: Italy's Predict sells 35 smart-glasses kits for the Salerno area",
-      "summary": "The €185,000 order, announced on December 28, includes six control rooms. A specialist sees the live image and guides the clinician on site. At under €5,300 per kit, it is a light investment for a rural area.",
-      "url": "https://www.teleborsa.it/News/2026/12/28/predict-commessa-da-185-mila-euro-per-piattaforma-optip-per-la-tele-ecografia-137.html"
+      "title": "Cyberattacks: Nijmegen hospital will shut down first and investigate later",
+      "summary": "On strong suspicion, a system can be isolated immediately. A flaw can now be exploited within hours, rather than weeks. In one month the hospital blocked nearly 130,000 phishing emails.",
+      "url": "https://www.icthealth.nl/nieuws/radboudumc-gaat-sneller-ingrijpen-bij-dreigende-cyberaanvallen"
+    },
+    {
+      "company": "Carmenda",
+      "place": "Nijmegen",
+      "country": "NL",
+      "sector": "Health data",
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Care data: a free Dutch tool masks names in seconds, with no internet connection",
+      "summary": "Masking a few hundred reports by hand takes a full day. The tool runs on site, so data never leaves. Its authors warn that it misses some items: a human check is still needed.",
+      "url": "https://www.icthealth.nl/nieuws/privacytool-moet-hergebruik-zorgdata-vereenvoudigen"
+    },
+    {
+      "company": "Complejo Hospitalario Universitario de Ourense",
+      "place": "Ourense",
+      "country": "ES",
+      "sector": "Health data",
+      "pillar": "innovation",
+      "signalType": "grant_award",
+      "strength": 2,
+      "title": "Cancer: in Ourense, the FARO network aims to link hospitals without moving data",
+      "summary": "Each hospital keeps its records and shares only pooled results. The project won the innovation prize of Spain's hospital pharmacists. It has only run in one department so far: the pilot will show whether it scales.",
+      "url": "https://diariofarma.com/2026/12/28/faro-una-iniciativa-para-conectar-hospitalesy-generar-evidencia-real-en-oncologia-sin-mover-datos"
+    },
+    {
+      "company": "gematik",
+      "place": "Berlin",
+      "country": "DE",
+      "sector": "Health data",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Germany: the electronic patient record gets a search engine from January",
+      "summary": "Doctors will be able to search for a word without opening documents one by one. Rollout will be gradual over the first half, at the pace of practice software updates. More than 100 million documents had been uploaded by April.",
+      "url": "https://www.netz-trends.de/elektronische-patientenakte-volltextsuche-januar-2027/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Mass General Brigham",
-      "place": "United States",
-      "sector": "Clinical AI",
+      "company": "NHG Health",
+      "place": "Singapore",
+      "sector": "Cybersecurity",
       "pillar": "marche",
-      "signalType": "clinical_update",
+      "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "AI scribes: in the US, a free check-up turns into a $700 bill",
-      "summary": "The AI recorded everything, including plans for a baby, and a test was billed. The hospital group is cancelling the charge but defends the tool. A warning for Europe as it rolls out this software: what AI writes down can end up billed.",
-      "url": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us"
+      "title": "Singapore: 1.1 million people hit by a leak outside the medical record",
+      "summary": "The breach at NHG Health may have come through an outside supplier. Medical records, stored separately, were not accessed. The lesson applies in Europe too: administrative tools have become the way in.",
+      "url": "https://www.icthealth.org/news/singapore-healthcare-cyber-incidents-reveal-risks-beyond-clinical-it"
     }
   ],
   "word": {
-    "term": "Tele-ultrasound",
-    "full": "Tele-ultrasound",
-    "fr": "Remote ultrasound",
-    "field": "Telehealth · Imaging",
-    "definition": "An ultrasound exam where patient and specialist are in different places: the expert guides the scan or reads the images remotely.",
+    "term": "PACS",
+    "full": "Picture Archiving and Communication System",
+    "fr": "Medical image archive",
+    "field": "Imaging · Hospital software",
+    "definition": "The software that stores all of a hospital's X-rays, MRIs and CT scans and displays them on the doctor's screen.",
     "parts": [
       {
-        "label": "On-site operator",
-        "role": "the hands: holds the probe or sets up the robot"
+        "label": "Scanners",
+        "role": "the source: they produce images in a common format, DICOM"
       },
       {
-        "label": "Link",
-        "role": "the connection: it carries image and voice"
+        "label": "Archive",
+        "role": "the memory: it files and keeps the exams"
       },
       {
-        "label": "Remote expert",
-        "role": "the eye: guides, interprets and concludes"
+        "label": "Workstation",
+        "role": "the window: where the radiologist reads and compares"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Acquisition",
-        "t": "A clinician places the probe on the patient, helped by the expert's voice, software or a robotic arm."
+        "h": "Intake",
+        "t": "The CT or MRI scanner sends its images to the archive over the hospital network."
       },
       {
         "n": "2",
-        "h": "Transmission",
-        "t": "Images are streamed live, or recorded and sent for later reading."
+        "h": "Filing",
+        "t": "The system compresses them, files them and links them to the patient's record."
       },
       {
         "n": "3",
-        "h": "Reading",
-        "t": "The specialist checks image quality, makes the diagnosis and directs the patient."
+        "h": "Sharing",
+        "t": "The doctor opens them at a workstation; a gateway can send them to an outside network."
       }
     ],
-    "why": "A shortage of specialists drives demand, and the exam avoids patient transfers. Reviews find accuracy often comparable to a standard scan, but sensitivity varies: only 43% for moderate narrowing of the aortic valve in one analysis. Investors should ask for evidence disease by disease.",
+    "why": "It is the mandatory checkpoint for imaging AI: an algorithm not connected to the PACS does not get used. In France, the DRIM-M network is pushing every department to install a gateway. Young companies are focusing on cloud, sharing between sites and bundled access to AI tools.",
     "startups": [
       {
-        "name": "AdEchoTech",
-        "use": "MELODY robot: the doctor steers the probe remotely; CE marked (MDR) since 2023, installed at Redon hospital",
+        "name": "Incepto Medical",
+        "use": "Platform giving access to several imaging AIs from the radiologist's tools; partnership renewed with Elsan in 2026",
         "place": "France"
       },
       {
-        "name": "Predict",
-        "use": "OPTIP platform: smart glasses that show the expert both the scan and the image; €185,000 order for Salerno",
-        "place": "Bari, Italy"
+        "name": "Medicai",
+        "use": "Cloud PACS connected to CT, MRI and X-ray machines; expanding in the US",
+        "place": "Romania"
       },
       {
-        "name": "ThinkSono",
-        "use": "AI software that guides untrained staff scanning for deep vein thrombosis, with remote review; FDA cleared in July 2026",
-        "place": "London, UK"
+        "name": "Collective Minds Radiology",
+        "use": "Image-sharing platform for hospitals and clinical trials; direct transfer launched in November 2026",
+        "place": "Stockholm area, Sweden"
       }
     ],
     "sources": [
       {
-        "publisher": "NCBI Bookshelf",
-        "title": "Asynchronous Teleultrasound and In-Person Ultrasound: Comparing Diagnostic Accuracy",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK620227/"
+        "publisher": "TechTarget",
+        "title": "Picture archiving and communication system (PACS)",
+        "url": "https://www.techtarget.com/searchhealthit/definition/picture-archiving-and-communication-system-PACS"
       },
       {
-        "publisher": "PubMed Central",
-        "title": "Identifying enablers and barriers to teleultrasound use for remote settings: A scoping review",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11761447/"
+        "publisher": "Elsan",
+        "title": "IA en santé : le groupe Elsan renouvelle son partenariat avec la start-up française Incepto",
+        "url": "https://www.elsan.care/fr/presse/ia-en-sante-le-groupe-elsan-renouvelle-son-partenariat-avec-la-start-francaise-incepto"
       },
       {
-        "publisher": "Venous News",
-        "title": "US FDA clears ThinkSono's ultrasound AI software for deep vein thrombosis",
-        "url": "https://venousnews.com/us-fda-clears-thinksonos-ultrasound-ai-software-for-deep-vein-thrombosis/"
+        "publisher": "Romania Insider",
+        "title": "Romanian-born health-tech startup Medicai plans rapid growth in the United States",
+        "url": "https://www.romania-insider.com/romanian-startup-medicai-plans-growth-usa-2025"
       },
       {
-        "publisher": "AdEchoTech",
-        "title": "Robotic tele-ultrasound: what technology is behind it?",
-        "url": "https://www.adechotech.com/en/articles/robotic-tele-ultrasound-technology/"
+        "publisher": "Radiology Business",
+        "title": "Collective Minds introduces Instant Data Access to reduce manual work in image upload for clinical trial sites",
+        "url": "https://radiologybusiness.com/press-release/collective-minds-introduces-instant-data-access-reduce-manual-work-image-upload-clinical-trial-sites"
       }
     ]
   }
