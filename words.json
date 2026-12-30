@@ -1,6 +1,246 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "words": [
+    {
+      "term": "PACS",
+      "full": "Picture Archiving and Communication System (système d'archivage et de partage d'images)",
+      "fr": "Archive d'images médicales",
+      "field": "Imagerie · Logiciel hospitalier",
+      "definition": "Le logiciel qui range toutes les radios, IRM et scanners d'un hôpital et les affiche sur l'écran du médecin.",
+      "parts": [
+        {
+          "label": "Appareils",
+          "role": "la source : ils produisent les images dans un format commun, DICOM"
+        },
+        {
+          "label": "Archive",
+          "role": "la mémoire : elle classe et conserve les examens"
+        },
+        {
+          "label": "Poste de lecture",
+          "role": "la fenêtre : le radiologue y lit et compare"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Réception",
+          "t": "Le scanner ou l'IRM envoie ses images à l'archive par le réseau de l'hôpital."
+        },
+        {
+          "n": "2",
+          "h": "Classement",
+          "t": "Le système les compresse, les range et les relie au dossier du patient."
+        },
+        {
+          "n": "3",
+          "h": "Partage",
+          "t": "Le médecin les ouvre sur son poste ; une passerelle peut les envoyer vers un réseau extérieur."
+        }
+      ],
+      "why": "C'est le point de passage obligé de l'IA en imagerie : un algorithme qui n'est pas relié au PACS n'est pas utilisé. En France, le réseau DRIM-M pousse tous les services à s'équiper d'une passerelle. Les jeunes sociétés se placent sur le cloud, le partage entre sites et l'accès groupé aux IA.",
+      "startups": [
+        {
+          "name": "Incepto Medical",
+          "use": "Plateforme qui donne accès à plusieurs IA d'imagerie depuis les outils du radiologue ; partenariat renouvelé avec Elsan en 2026",
+          "place": "France"
+        },
+        {
+          "name": "Medicai",
+          "use": "PACS dans le cloud, relié aux scanners, IRM et radios ; se développe aux États-Unis",
+          "place": "Roumanie"
+        },
+        {
+          "name": "Collective Minds Radiology",
+          "use": "Plateforme de partage d'images pour hôpitaux et essais cliniques ; transfert direct lancé en novembre 2026",
+          "place": "Région de Stockholm, Suède"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "TechTarget",
+          "title": "Picture archiving and communication system (PACS)",
+          "url": "https://www.techtarget.com/searchhealthit/definition/picture-archiving-and-communication-system-PACS"
+        },
+        {
+          "publisher": "Elsan",
+          "title": "IA en santé : le groupe Elsan renouvelle son partenariat avec la start-up française Incepto",
+          "url": "https://www.elsan.care/fr/presse/ia-en-sante-le-groupe-elsan-renouvelle-son-partenariat-avec-la-start-francaise-incepto"
+        },
+        {
+          "publisher": "Romania Insider",
+          "title": "Romanian-born health-tech startup Medicai plans rapid growth in the United States",
+          "url": "https://www.romania-insider.com/romanian-startup-medicai-plans-growth-usa-2025"
+        },
+        {
+          "publisher": "Radiology Business",
+          "title": "Collective Minds introduces Instant Data Access to reduce manual work in image upload for clinical trial sites",
+          "url": "https://radiologybusiness.com/press-release/collective-minds-introduces-instant-data-access-reduce-manual-work-image-upload-clinical-trial-sites"
+        }
+      ],
+      "date": "2026-12-30",
+      "dateLong": "30 déc. 2026"
+    },
+    {
+      "term": "MSC",
+      "full": "Mesenchymal Stromal Cells (cellules stromales mésenchymateuses)",
+      "fr": "Cellules stromales mésenchymateuses",
+      "field": "Thérapie cellulaire · Immunologie",
+      "definition": "Des cellules prélevées dans la moelle osseuse, la graisse ou le cordon ombilical d'un donneur, que l'on perfuse pour calmer une réaction immunitaire trop forte.",
+      "parts": [
+        {
+          "label": "Source",
+          "role": "l'origine : moelle, graisse ou cordon d'un donneur sain"
+        },
+        {
+          "label": "Culture",
+          "role": "la fabrique : quelques cellules en deviennent des millions"
+        },
+        {
+          "label": "Perfusion",
+          "role": "la livraison : les cellules passent par le sang"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Prélèvement",
+          "t": "On recueille les cellules d'un donneur sain ; un même don peut servir à plusieurs patients."
+        },
+        {
+          "n": "2",
+          "h": "Multiplication",
+          "t": "Elles sont cultivées en laboratoire pharmaceutique, et parfois modifiées pour mieux viser les tissus malades."
+        },
+        {
+          "n": "3",
+          "h": "Traitement",
+          "t": "Pour Ryoncil, premier produit approuvé aux États-Unis, deux perfusions par semaine pendant quatre semaines."
+        }
+      ],
+      "why": "La FDA a approuvé la première thérapie de ce type en décembre 2024, chez l'enfant : 70 % de réponses au 28e jour, sur 54 patients. Le verrou est désormais industriel : produire beaucoup, toujours à la même qualité, et moins cher. C'est là que se placent plusieurs sociétés européennes.",
+      "startups": [
+        {
+          "name": "Cellcolabs",
+          "use": "Production à grande échelle à partir de moelle de donneurs ; 12 M$ réunis en 2025",
+          "place": "Solna, Suède"
+        },
+        {
+          "name": "StemInov",
+          "use": "Cellules de cordon ombilical contre le choc septique ; 10,6 M€ levés en 2025",
+          "place": "Nancy, France"
+        },
+        {
+          "name": "Cell-Easy",
+          "use": "Fabrique pour des tiers des cellules issues de la graisse ; site pharmaceutique autorisé par l'ANSM en 2020",
+          "place": "Toulouse, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "FDA Approves First Mesenchymal Stromal Cell Therapy to Treat Steroid-refractory Acute Graft-versus-host Disease",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-mesenchymal-stromal-cell-therapy-treat-steroid-refractory-acute-graft-versus-host"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Cellcolabs secures $12M to drive technical development",
+          "url": "https://tech.eu/2025/10/27/cellcolabs-secures-12m-to-drive-technical-development/"
+        },
+        {
+          "publisher": "France Biotech / StemInov",
+          "title": "StemInov : communiqué de presse, levée de fonds",
+          "url": "https://france-biotech.fr/wp-content/uploads/2025/09/StemInov_CP_Levee_de_fonds_VDEF.pdf"
+        },
+        {
+          "publisher": "Business Wire",
+          "title": "Cell-Easy devient le 1er établissement pharmaceutique privé pour la production de cellules souches en France",
+          "url": "https://www.businesswire.com/news/home/20200609005566/fr"
+        }
+      ],
+      "date": "2026-12-30",
+      "dateLong": "30 déc. 2026"
+    },
+    {
+      "term": "Ingestible Capsule",
+      "full": "Ingestible Sampling Capsule (capsule de prélèvement ingérable)",
+      "fr": "Capsule ingérable",
+      "field": "Gastro-entérologie · Diagnostic",
+      "definition": "Une gélule que l'on avale et qui prélève du liquide dans l'intestin grêle, une zone difficile à atteindre par endoscopie.",
+      "parts": [
+        {
+          "label": "Enveloppe",
+          "role": "la protection : elle résiste à l'acidité de l'estomac"
+        },
+        {
+          "label": "Ouverture",
+          "role": "la porte : elle laisse entrer le liquide au bon endroit"
+        },
+        {
+          "label": "Chambre",
+          "role": "le coffre : elle se referme et garde l'échantillon"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Avaler",
+          "t": "Le patient prend la capsule comme un comprimé, sans anesthésie."
+        },
+        {
+          "n": "2",
+          "h": "Prélever",
+          "t": "L'enveloppe se dissout selon l'acidité de l'intestin ; le liquide entre, puis la chambre se ferme."
+        },
+        {
+          "n": "3",
+          "h": "Analyser",
+          "t": "La capsule est récupérée après évacuation, et son contenu est analysé en laboratoire."
+        }
+      ],
+      "why": "Le marché n'a pas encore de gagnant : une revue de 2024 juge qu'aucun prototype de prélèvement n'a apporté les données cliniques décisives. Trois points font la différence : un échantillon non contaminé, un lieu de prélèvement connu et une récupération facile. Une société qui les prouve sur des patients prend une vraie avance.",
+      "startups": [
+        {
+          "name": "Pelican Health",
+          "use": "Capsule sans électronique qui prélève dans l'intestin grêle ; tour d'amorçage de 1,3 M€ en 2026",
+          "place": "La Tronche, France"
+        },
+        {
+          "name": "Nimble Science",
+          "use": "Capsule SIMBA, qui s'ouvre et se ferme selon l'acidité ; comparée à l'endoscopie dans une étude",
+          "place": "Calgary, Canada"
+        },
+        {
+          "name": "Microvitality",
+          "use": "Capsule issue de l'université Tufts, à valve auto-obturante ; prépare sa première étude chez l'humain",
+          "place": "Massachusetts, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Alimentary Pharmacology & Therapeutics",
+          "title": "Review article: Current status and future directions of ingestible electronic devices in gastroenterology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952964"
+        },
+        {
+          "publisher": "NutraIngredients",
+          "title": "Tech start-up seeks to address 'data blind spot' in small intestine sampling",
+          "url": "https://www.nutraingredients.com/Article/2026/01/15/microvitality-unveils-ingestible-capsule-to-unlock-small-intestine-data"
+        },
+        {
+          "publisher": "medRxiv",
+          "title": "Clinical sampling of small intestine luminal content for microbiome multi-omics analysis: a performance analysis of the SIMBA capsule and benchmarking against endoscopy",
+          "url": "https://www.medrxiv.org/content/10.1101/2024.04.04.24305299.full.pdf"
+        },
+        {
+          "publisher": "Licorne Society",
+          "title": "Levées de fonds des startups en France 2025 & 2026",
+          "url": "https://www.licornesociety.com/levees-de-fonds"
+        }
+      ],
+      "date": "2026-12-30",
+      "dateLong": "30 déc. 2026"
+    },
     {
       "term": "Tele-ultrasound",
       "full": "Tele-ultrasound (télé-échographie)",

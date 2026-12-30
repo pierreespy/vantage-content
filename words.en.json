@@ -1,6 +1,246 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "words": [
+    {
+      "term": "PACS",
+      "full": "Picture Archiving and Communication System",
+      "fr": "Medical image archive",
+      "field": "Imaging · Hospital software",
+      "definition": "The software that stores all of a hospital's X-rays, MRIs and CT scans and displays them on the doctor's screen.",
+      "parts": [
+        {
+          "label": "Scanners",
+          "role": "the source: they produce images in a common format, DICOM"
+        },
+        {
+          "label": "Archive",
+          "role": "the memory: it files and keeps the exams"
+        },
+        {
+          "label": "Workstation",
+          "role": "the window: where the radiologist reads and compares"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Intake",
+          "t": "The CT or MRI scanner sends its images to the archive over the hospital network."
+        },
+        {
+          "n": "2",
+          "h": "Filing",
+          "t": "The system compresses them, files them and links them to the patient's record."
+        },
+        {
+          "n": "3",
+          "h": "Sharing",
+          "t": "The doctor opens them at a workstation; a gateway can send them to an outside network."
+        }
+      ],
+      "why": "It is the mandatory checkpoint for imaging AI: an algorithm not connected to the PACS does not get used. In France, the DRIM-M network is pushing every department to install a gateway. Young companies are focusing on cloud, sharing between sites and bundled access to AI tools.",
+      "startups": [
+        {
+          "name": "Incepto Medical",
+          "use": "Platform giving access to several imaging AIs from the radiologist's tools; partnership renewed with Elsan in 2026",
+          "place": "France"
+        },
+        {
+          "name": "Medicai",
+          "use": "Cloud PACS connected to CT, MRI and X-ray machines; expanding in the US",
+          "place": "Romania"
+        },
+        {
+          "name": "Collective Minds Radiology",
+          "use": "Image-sharing platform for hospitals and clinical trials; direct transfer launched in November 2026",
+          "place": "Stockholm area, Sweden"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "TechTarget",
+          "title": "Picture archiving and communication system (PACS)",
+          "url": "https://www.techtarget.com/searchhealthit/definition/picture-archiving-and-communication-system-PACS"
+        },
+        {
+          "publisher": "Elsan",
+          "title": "IA en santé : le groupe Elsan renouvelle son partenariat avec la start-up française Incepto",
+          "url": "https://www.elsan.care/fr/presse/ia-en-sante-le-groupe-elsan-renouvelle-son-partenariat-avec-la-start-francaise-incepto"
+        },
+        {
+          "publisher": "Romania Insider",
+          "title": "Romanian-born health-tech startup Medicai plans rapid growth in the United States",
+          "url": "https://www.romania-insider.com/romanian-startup-medicai-plans-growth-usa-2025"
+        },
+        {
+          "publisher": "Radiology Business",
+          "title": "Collective Minds introduces Instant Data Access to reduce manual work in image upload for clinical trial sites",
+          "url": "https://radiologybusiness.com/press-release/collective-minds-introduces-instant-data-access-reduce-manual-work-image-upload-clinical-trial-sites"
+        }
+      ],
+      "date": "2026-12-30",
+      "dateLong": "Dec 30, 2026"
+    },
+    {
+      "term": "MSC",
+      "full": "Mesenchymal Stromal Cells",
+      "fr": "Mesenchymal stromal cells",
+      "field": "Cell therapy · Immunology",
+      "definition": "Cells taken from a donor's bone marrow, fat or umbilical cord and infused to calm an overactive immune response.",
+      "parts": [
+        {
+          "label": "Source",
+          "role": "the origin: marrow, fat or cord from a healthy donor"
+        },
+        {
+          "label": "Culture",
+          "role": "the factory: a few cells become millions"
+        },
+        {
+          "label": "Infusion",
+          "role": "the delivery: the cells travel through the blood"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Collection",
+          "t": "Cells are collected from a healthy donor; one donation can serve several patients."
+        },
+        {
+          "n": "2",
+          "h": "Expansion",
+          "t": "They are grown in a pharmaceutical facility and sometimes engineered to better target diseased tissue."
+        },
+        {
+          "n": "3",
+          "h": "Treatment",
+          "t": "For Ryoncil, the first product approved in the US, two infusions a week for four weeks."
+        }
+      ],
+      "why": "The FDA approved the first therapy of this kind in December 2024, in children: 70% responded by day 28, in 54 patients. The bottleneck is now industrial: making a lot, at constant quality, for less. That is where several European companies are positioning themselves.",
+      "startups": [
+        {
+          "name": "Cellcolabs",
+          "use": "Large-scale production from donor marrow; $12M raised in 2025",
+          "place": "Solna, Sweden"
+        },
+        {
+          "name": "StemInov",
+          "use": "Umbilical cord cells against septic shock; €10.6M raised in 2025",
+          "place": "Nancy, France"
+        },
+        {
+          "name": "Cell-Easy",
+          "use": "Contract manufacturer of fat-derived cells; pharmaceutical site authorised by ANSM in 2020",
+          "place": "Toulouse, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "FDA",
+          "title": "FDA Approves First Mesenchymal Stromal Cell Therapy to Treat Steroid-refractory Acute Graft-versus-host Disease",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-mesenchymal-stromal-cell-therapy-treat-steroid-refractory-acute-graft-versus-host"
+        },
+        {
+          "publisher": "Tech.eu",
+          "title": "Cellcolabs secures $12M to drive technical development",
+          "url": "https://tech.eu/2025/10/27/cellcolabs-secures-12m-to-drive-technical-development/"
+        },
+        {
+          "publisher": "France Biotech / StemInov",
+          "title": "StemInov : communiqué de presse, levée de fonds",
+          "url": "https://france-biotech.fr/wp-content/uploads/2025/09/StemInov_CP_Levee_de_fonds_VDEF.pdf"
+        },
+        {
+          "publisher": "Business Wire",
+          "title": "Cell-Easy devient le 1er établissement pharmaceutique privé pour la production de cellules souches en France",
+          "url": "https://www.businesswire.com/news/home/20200609005566/fr"
+        }
+      ],
+      "date": "2026-12-30",
+      "dateLong": "Dec 30, 2026"
+    },
+    {
+      "term": "Ingestible Capsule",
+      "full": "Ingestible Sampling Capsule",
+      "fr": "Swallowable capsule",
+      "field": "Gastroenterology · Diagnostics",
+      "definition": "A pill you swallow that collects fluid from the small intestine, an area that endoscopy struggles to reach.",
+      "parts": [
+        {
+          "label": "Coating",
+          "role": "the shield: it survives stomach acid"
+        },
+        {
+          "label": "Inlet",
+          "role": "the door: it lets fluid in at the right place"
+        },
+        {
+          "label": "Chamber",
+          "role": "the vault: it seals and keeps the sample"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Swallow",
+          "t": "The patient takes the capsule like a tablet, without anaesthesia."
+        },
+        {
+          "n": "2",
+          "h": "Sample",
+          "t": "The coating dissolves according to intestinal acidity; fluid enters, then the chamber closes."
+        },
+        {
+          "n": "3",
+          "h": "Analyse",
+          "t": "The capsule is recovered after it is passed, and its content is analysed in the lab."
+        }
+      ],
+      "why": "The market has no winner yet: a 2024 review found that no sampling prototype had delivered the decisive clinical data. Three things set companies apart: an uncontaminated sample, a known sampling site and easy recovery. A company that proves them in patients gains a real lead.",
+      "startups": [
+        {
+          "name": "Pelican Health",
+          "use": "Electronics-free capsule that samples the small intestine; €1.3M seed round in 2026",
+          "place": "La Tronche, France"
+        },
+        {
+          "name": "Nimble Science",
+          "use": "SIMBA capsule, which opens and closes with acidity; benchmarked against endoscopy in a study",
+          "place": "Calgary, Canada"
+        },
+        {
+          "name": "Microvitality",
+          "use": "Tufts University spin-out capsule with a self-sealing valve; preparing its first human study",
+          "place": "Massachusetts, United States"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Alimentary Pharmacology & Therapeutics",
+          "title": "Review article: Current status and future directions of ingestible electronic devices in gastroenterology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952964"
+        },
+        {
+          "publisher": "NutraIngredients",
+          "title": "Tech start-up seeks to address 'data blind spot' in small intestine sampling",
+          "url": "https://www.nutraingredients.com/Article/2026/01/15/microvitality-unveils-ingestible-capsule-to-unlock-small-intestine-data"
+        },
+        {
+          "publisher": "medRxiv",
+          "title": "Clinical sampling of small intestine luminal content for microbiome multi-omics analysis: a performance analysis of the SIMBA capsule and benchmarking against endoscopy",
+          "url": "https://www.medrxiv.org/content/10.1101/2024.04.04.24305299.full.pdf"
+        },
+        {
+          "publisher": "Licorne Society",
+          "title": "Levées de fonds des startups en France 2025 & 2026",
+          "url": "https://www.licornesociety.com/levees-de-fonds"
+        }
+      ],
+      "date": "2026-12-30",
+      "dateLong": "Dec 30, 2026"
+    },
     {
       "term": "Tele-ultrasound",
       "full": "Tele-ultrasound",
