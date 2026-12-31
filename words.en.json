@@ -2,6 +2,86 @@
   "generatedAt": "2026-12-31",
   "words": [
     {
+      "term": "HDS",
+      "full": "Hébergeur de Données de Santé (French health data hosting certification)",
+      "fr": "Certified health data hosting",
+      "field": "Health data · Regulation",
+      "definition": "The certificate required in France for any company that stores health data on someone else's behalf.",
+      "parts": [
+        {
+          "label": "Host",
+          "role": "the keeper: it stores and backs up the data"
+        },
+        {
+          "label": "Framework",
+          "role": "the rulebook: ISO 27001 security plus health-specific requirements"
+        },
+        {
+          "label": "Auditor",
+          "role": "the check: an accredited body issues the certificate"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Choose",
+          "t": "The company gets certified or rents from a host that already is, a common startup route."
+        },
+        {
+          "n": "2",
+          "h": "Audit",
+          "t": "An auditor checks up to six activities, from the data center to backups."
+        },
+        {
+          "n": "3",
+          "h": "Renew",
+          "t": "The certificate lasts three years, with a check every year."
+        }
+      ],
+      "why": "Without HDS there is no contract with a French hospital, so it is one of the first questions to ask a startup. On December 15, France's top administrative court ruled the exemption for public hospital groups illegal, which could send customers to certified hosts. The exact scope of the ruling is still debated.",
+      "startups": [
+        {
+          "name": "Beemo Technologie",
+          "use": "Off-site backup of hospital and clinic data; HDS V2 certified in its own name, announced in December 2026",
+          "place": "Pérols, France"
+        },
+        {
+          "name": "Clever Cloud",
+          "use": "Hosts health data in France; selected in 2026 for the EU institutions' sovereign cloud",
+          "place": "Nantes, France"
+        },
+        {
+          "name": "Lifen",
+          "use": "Medical document exchange; relies on an HDS-certified host rather than its own data center",
+          "place": "Paris, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Clever Cloud",
+          "title": "Health Data Hosting",
+          "url": "https://www.clever.cloud/health-data-hosting/"
+        },
+        {
+          "publisher": "IT Social",
+          "title": "La certification HDS V2 ouvre au français Beemo le marché de la sauvegarde des établissements de santé",
+          "url": "https://itsocial.fr/cloud-infrastructure-it/cloud-infrastructure-it-actualites/la-certification-hds-v2-ouvre-au-francais-beemo-le-marche-de-la-sauvegarde-des-hopitaux-et-des-cliniques/"
+        },
+        {
+          "publisher": "Application Santé Numérique",
+          "title": "Le Conseil d'État annule l'exemption HDS des GHT : ce que change la décision du 15 décembre 2026",
+          "url": "https://application-sante-numerique.fr/blog/conseil-etat-annule-exemption-hds-ght-hebergement-donnees-sante/"
+        },
+        {
+          "publisher": "AWS",
+          "title": "AWS accompagne les solutions d'échanges de données médicales proposées par Lifen",
+          "url": "https://aws.amazon.com/fr/solutions/case-studies/lifen"
+        }
+      ],
+      "date": "2026-12-31",
+      "dateLong": "Dec 31, 2026"
+    },
+    {
       "term": "Biosimilar",
       "full": "Biosimilar",
       "fr": "Biosimilar",
@@ -7763,86 +7843,6 @@
       ],
       "date": "2026-11-25",
       "dateLong": "Nov 25, 2026"
-    },
-    {
-      "term": "HDS",
-      "full": "Hébergeur de Données de Santé (French health data hosting certification)",
-      "fr": "Health data host",
-      "field": "Cybersecurity & health data",
-      "definition": "A mandatory French certification for any organisation that hosts or operates personal health data on behalf of a third party: without it, a health software product cannot store its customers' records.",
-      "parts": [
-        {
-          "label": "ANS framework",
-          "role": "the security specification"
-        },
-        {
-          "label": "COFRAC-accredited body",
-          "role": "the auditor that issues the certificate"
-        },
-        {
-          "label": "Six activities",
-          "role": "the scope, from data centre to backup"
-        }
-      ],
-      "how": [
-        {
-          "n": "1",
-          "h": "Scope",
-          "t": "The host picks which of six activities it certifies: physical sites, hardware infrastructure, virtual infrastructure, application hosting platform, system administration and operation, outsourced backup."
-        },
-        {
-          "n": "2",
-          "h": "Audit",
-          "t": "A COFRAC-accredited certification body audits it against the framework drawn up by the ANS; data must stay within the European Economic Area, and encryption does not exempt anyone from certification."
-        },
-        {
-          "n": "3",
-          "h": "Upkeep",
-          "t": "The certificate lasts three years and carries ongoing duties, such as keeping for each customer an up-to-date health-professional contact that can be handed to the authorities without delay."
-        }
-      ],
-      "why": "For a digital health startup, HDS is the entry ticket to the French market: most lean on a certified host rather than certifying themselves, which makes the choice of host and the exact scope of the certificate a key due-diligence point. With the Softway Medical breach and the ANS 2027 doctrine folding in HDS requirements, hosting security and sovereignty are becoming a sales argument as much as a compliance box.",
-      "startups": [
-        {
-          "name": "Scalingo",
-          "use": "Cloud platform HDS-certified since September 2022, renewed in 2025 under the v2 framework across all six activities (certificate valid until 2028)",
-          "place": "France"
-        },
-        {
-          "name": "Clever Cloud",
-          "use": "Cloud host HDS-certified in January 2025 across all six framework activities, alongside ISO 27001, and working towards SecNumCloud",
-          "place": "France"
-        },
-        {
-          "name": "Nabla",
-          "use": "AI clinical documentation assistant whose application is hosted on Google Cloud, described as HDS-certified in its legal notice",
-          "place": "Paris"
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "G_NIUS (Agence du numérique en santé)",
-          "title": "Simplific'Action: Understanding HDS Certification",
-          "url": "https://gnius.esante.gouv.fr/en/whats-new/news/simplificaction-understanding-hds-certification"
-        },
-        {
-          "publisher": "Scalingo",
-          "title": "Health Data Hosting Provider - Hébergeur de Données de Santé - Scalingo",
-          "url": "https://doc.scalingo.com/compliance/hds"
-        },
-        {
-          "publisher": "Clever Cloud",
-          "title": "Clever Cloud obtains HDS (Health Data Hosting) certification",
-          "url": "https://clever.cloud/blog/press/2025/01/15/clever-cloud-obtains-hds-certification"
-        },
-        {
-          "publisher": "Nabla",
-          "title": "Avis légal",
-          "url": "https://nabla.com/fr/legal-notice"
-        }
-      ],
-      "date": "2026-11-24",
-      "dateLong": "Nov 24, 2026"
     },
     {
       "term": "AntimiR",

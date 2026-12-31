@@ -1,233 +1,253 @@
 {
-  "dateLong": "Dec 30, 2026",
+  "dateLong": "Dec 31, 2026",
   "ticker": [
     {
-      "company": "FRANCE BIOTECH",
-      "amount": "Decree awaited",
+      "company": "PRO SANTÉ CONNECT",
+      "amount": "Order published",
       "kind": "reg"
     },
     {
-      "company": "EDL / AP-HP",
-      "amount": "Selected",
-      "kind": "tech"
-    },
-    {
-      "company": "DMP",
-      "amount": "Work access",
+      "company": "COVID LONG",
+      "amount": "Decree",
       "kind": "reg"
     },
     {
-      "company": "ANS (DRIMBOX)",
-      "amount": "9 solutions",
-      "kind": "reg"
-    },
-    {
-      "company": "OLVG",
-      "amount": "56 pathways",
+      "company": "STĒTO / SANOFI",
+      "amount": "Exclusive deal",
       "kind": "tech"
     },
     {
-      "company": "CATALOGNE",
-      "amount": "64 hospitals",
+      "company": "SYNLAB",
+      "amount": "Data breach",
       "kind": "tech"
+    },
+    {
+      "company": "SYSTEM C",
+      "amount": "Carlyle invests",
+      "kind": "lev"
+    },
+    {
+      "company": "AGILEMD",
+      "amount": "≤ $100M",
+      "kind": "mna"
     }
   ],
   "lead": {
-    "kicker": "Reimbursement · Prescribing support",
-    "title": "Prescribing software: the decree that would pay vendors from the savings made is hoped for in early 2027",
-    "deck": "The head of France Biotech says he has received the draft, a year after the law was passed. The model is new: a start-up fee, then a share of the savings for the vendor. Expected savings were €18.5M in 2026 and €92.5M in 2028. Every month of delay pushes that revenue back.",
-    "company": "France Biotech",
+    "kicker": "Regulation · Software access",
+    "title": "Health software: Pro Santé Connect login becomes unavoidable in France, with a first deadline in June",
+    "deck": "Published on December 30, the order requires every digital health service to accept this login for care professionals, in principle with two proofs of identity. Those that manage their own accounts must certify compliance by June 30, 2027. For a young software company it is a cost, but also a selling point against slower rivals.",
+    "company": "Ministère de la Santé",
     "sector": "Regulatory",
     "pillar": "marche",
-    "signalType": "reimbursement",
+    "signalType": "regulatory_milestone",
     "strength": 3,
-    "url": "https://www.ticsante.com/story?ID=8593"
+    "url": "https://www.dpo-partage.fr/pro-sante-connect-identification-electronique-arrete-2026/"
   },
   "milestone": {
-    "company": "EDL",
-    "milestone": "Chosen by AP-HP",
-    "title": "Imaging: Paris hospitals pick French vendor EDL's gateway to share X-rays and scans",
-    "summary": "The Xplore gateway will connect the Paris hospitals' image archives to DRIM-M, the national network for sharing between clinicians and with patients. EDL announced the choice in mid-December; the value is not known.",
-    "why": "Every radiology department needs such a gateway, and nine products are on the official list. France's largest hospital group is a strong reference for winning the next ones.",
+    "company": "Mon espace santé",
+    "milestone": "Decree published",
+    "title": "Long Covid: patients in France can finally register through Mon espace santé",
+    "summary": "The decree published on December 29 lets people declare their symptoms, then fill in a questionnaire on their care and treatments. The law dates from January 2022, and France's top administrative court had to order the state to act.",
+    "why": "This is a real-life test: a public health record that collects what patients say, not just documents. If it works, other chronic diseases could follow. But a long questionnaire needs motivated patients.",
     "place": "Paris",
+    "sector": "Health data",
+    "signalType": "regulatory_milestone",
+    "url": "https://www.jim.fr/viewarticle/plateforme-r%C3%A9f%C3%A9rencement-des-covid-longs-enfin-2026a1001e8a"
+  },
+  "deal": {
+    "company": "System C",
+    "amount": "Undisclosed",
+    "round": "Debt and equity",
+    "thesis": "Carlyle is investing in this UK patient-record supplier, but CVC keeps the majority after six years. Rather than sell, the fund is buying time and fresh money for AI that writes consultation notes. Its medicines tools serve more than 350 hospital sites. Regulatory clearance is still needed.",
     "sector": "Hospital software",
-    "signalType": "early_partnership",
-    "url": "https://www.ticsante.com/story?ID=8594"
+    "url": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/"
   },
   "brefsEurope": [
     {
-      "company": "Ministère de la Santé",
+      "company": "Stēto",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Telehealth",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Diabetes: Stēto teams up with Sanofi to monitor insulin patients remotely",
+      "summary": "The exclusive deal, announced in December, first targets office-based endocrinologists. Patients share readings from their phone and clinicians spot anomalies. For the young company, Sanofi mainly brings sales reach.",
+      "url": "https://presseagence.fr/paris-sante-diabete-sous-insuline-sanofi-et-steto-misent-sur-le-suivi-a-distance/"
+    },
+    {
+      "company": "Assurance maladie",
       "place": "Paris",
       "country": "FR",
       "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 3,
-      "title": "Shared medical record: occupational doctors can now view it, with the worker's consent",
-      "summary": "The decree creates an occupational health section and requires each request to be approved in Mon espace santé, the national patient portal. Occupational health software vendors have a new connection to build. School medicine was dropped from the text.",
-      "url": "https://www.ticsante.com/story?ID=8592"
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "AI and health: France's Assurance maladie plans a public assistant, open to all by spring",
+      "summary": "It will answer with cited sources, without making diagnoses, and will redirect emergencies to medical services. A version linked to the medical record is targeted for 2028. Private health-advice apps will face a free rival.",
+      "url": "https://dubasque.org/un-assistant-de-sante-public-bientot-a-portee-de-main-ce-que-lassurance-maladie-prepare-pour-chacun-dentre-nous/"
     },
     {
-      "company": "Fundació TIC Salut Social",
-      "place": "Barcelona",
-      "country": "ES",
+      "company": "Synlab",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Cybersecurity",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Data breach: Synlab hit by the hacking of an old tool supplied by Cegedim",
+      "summary": "The network of nearly 400 labs announced it on December 29. Social security numbers and health data were sitting in old support tickets. The lesson: a tool that is retired but never emptied is still an open door.",
+      "url": "https://www.cyberattaque.org/les-laboratoires-synlab-alertent-leurs-patients-apres-une-fuite-de-donnees/"
+    },
+    {
+      "company": "Centre hospitalier de Chaumont",
+      "place": "Chaumont",
+      "country": "FR",
+      "sector": "Cybersecurity",
+      "pillar": "innovation",
+      "signalType": "publication_preprint",
+      "strength": 2,
+      "title": "Cyberattack: Chaumont hospital explains how one weak login opened everything",
+      "summary": "Hackers got in through remote access that had no second check. The alarm was raised within fifteen minutes, but rebuilding the user directory took nearly three months. A useful account for every hospital.",
+      "url": "https://www.dpo-partage.fr/cyberattaque-etablissement-de-sante-retex-cert-sante-chaumont-chu-bordeaux/"
+    },
+    {
+      "company": "Ideas Lab",
+      "place": "Meuse",
+      "country": "FR",
+      "sector": "Digital Health",
+      "pillar": "naissances",
+      "signalType": "early_partnership",
+      "strength": 1,
+      "title": "Independent living: Basil, a box with no camera or microphone, is being tested in eastern France",
+      "summary": "Sensors on doors or the fridge flag a change in routine to caregivers and family. The project comes from the Ideas Lab incubator, inside a disability charity. It is still a prototype.",
+      "url": "https://presseagence.fr/chaumont-autonomie-le-numerique-au-service-des-soignants-de-demain/"
+    },
+    {
+      "company": "Amsterdam UMC",
+      "place": "Amsterdam",
+      "country": "NL",
+      "sector": "Health data",
+      "pillar": "innovation",
+      "signalType": "grant_award",
+      "strength": 3,
+      "title": "Digital twins: the Netherlands funds virtual copies of hearts, aortas and daily life with dementia",
+      "summary": "Three health projects are among six selected, for €16.3M in total. Amsterdam UMC leads two, to predict treatment length and aortic disease progression. This is research: nothing reaches the bedside tomorrow.",
+      "url": "https://www.icthealth.nl/nieuws/nwo-steunt-drie-medische-onderzoeksprojecten-met-digital-twins"
+    },
+    {
+      "company": "Syddansk Universitet",
+      "place": "Odense",
+      "country": "DK",
       "sector": "Telehealth",
       "pillar": "innovation",
       "signalType": "publication_preprint",
       "strength": 2,
-      "title": "Catalonia: all 64 public hospitals offer online services, but telemonitoring slips",
-      "summary": "Only 76% did in 2024. Appointments can be changed online in 73% of them, up from 48%. The contrast is telling: admin goes digital fast, remote medical follow-up far less so.",
-      "url": "https://www.immedicohospitalario.es/noticia/59596/todos-los-hospitales-publicos-catalanes-ya-ofrecen-servicios-digitale.html"
+      "title": "Online rehab: Danish researchers warn that the sickest patients are being left out",
+      "summary": "Writing in The BMJ, they note that studies almost always look at one disease at a time. Yet Denmark wants a third of municipal post-hospital programs to be mostly digital by 2028. That is evidence waiting to be produced, and so a market.",
+      "url": "https://www.consalud.es/profesionales/la-rehabilitacion-digital-puede-dejar-atras-a-los-pacientes-con-mas-enfermedades-cronicas.html"
     },
     {
-      "company": "OLVG",
-      "place": "Amsterdam",
+      "company": "Wolters Kluwer",
+      "place": "Alphen aan den Rijn",
       "country": "NL",
-      "sector": "Telehealth",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Amsterdam: OLVG hospital now runs 56 pathways mixing home monitoring and visits",
-      "summary": "Gestational diabetes, asthma, broken ankles or stroke: a nurse follows readings remotely. An in-house AI also flags patients who will need support after discharge. The hospital publishes neither costs nor outcomes.",
-      "url": "https://www.icthealth.nl/nieuws/olvg-breidt-digitale-zorg-uit-met-ai-en-56-hybride-zorgpaden"
-    },
-    {
-      "company": "Radboudumc",
-      "place": "Nijmegen",
-      "country": "NL",
-      "sector": "Cybersecurity",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Cyberattacks: Nijmegen hospital will shut down first and investigate later",
-      "summary": "On strong suspicion, a system can be isolated immediately. A flaw can now be exploited within hours, rather than weeks. In one month the hospital blocked nearly 130,000 phishing emails.",
-      "url": "https://www.icthealth.nl/nieuws/radboudumc-gaat-sneller-ingrijpen-bij-dreigende-cyberaanvallen"
-    },
-    {
-      "company": "Carmenda",
-      "place": "Nijmegen",
-      "country": "NL",
-      "sector": "Health data",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Care data: a free Dutch tool masks names in seconds, with no internet connection",
-      "summary": "Masking a few hundred reports by hand takes a full day. The tool runs on site, so data never leaves. Its authors warn that it misses some items: a human check is still needed.",
-      "url": "https://www.icthealth.nl/nieuws/privacytool-moet-hergebruik-zorgdata-vereenvoudigen"
-    },
-    {
-      "company": "Complejo Hospitalario Universitario de Ourense",
-      "place": "Ourense",
-      "country": "ES",
-      "sector": "Health data",
-      "pillar": "innovation",
-      "signalType": "grant_award",
-      "strength": 2,
-      "title": "Cancer: in Ourense, the FARO network aims to link hospitals without moving data",
-      "summary": "Each hospital keeps its records and shares only pooled results. The project won the innovation prize of Spain's hospital pharmacists. It has only run in one department so far: the pilot will show whether it scales.",
-      "url": "https://diariofarma.com/2026/12/28/faro-una-iniciativa-para-conectar-hospitalesy-generar-evidencia-real-en-oncologia-sin-mover-datos"
-    },
-    {
-      "company": "gematik",
-      "place": "Berlin",
-      "country": "DE",
-      "sector": "Health data",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "Germany: the electronic patient record gets a search engine from January",
-      "summary": "Doctors will be able to search for a word without opening documents one by one. Rollout will be gradual over the first half, at the pace of practice software updates. More than 100 million documents had been uploaded by April.",
-      "url": "https://www.netz-trends.de/elektronische-patientenakte-volltextsuche-januar-2027/"
+      "sector": "Clinical AI",
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "Decision support: Dutch group Wolters Kluwer closes its AgileMD acquisition, worth up to $100M",
+      "summary": "It pays $40M upfront and the rest depending on performance. AgileMD puts medical guidelines inside the patient record and flags patients who are deteriorating. The publisher of UpToDate is moving from advice to action.",
+      "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-completes-acquisition-of-clinical-decision-support-platform-agilemd"
     }
   ],
   "brefsIntl": [
     {
-      "company": "NHG Health",
-      "place": "Singapore",
-      "sector": "Cybersecurity",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
+      "company": "Penn Medicine",
+      "place": "Philadelphia",
+      "sector": "Health data",
+      "pillar": "innovation",
+      "signalType": "publication_preprint",
       "strength": 2,
-      "title": "Singapore: 1.1 million people hit by a leak outside the medical record",
-      "summary": "The breach at NHG Health may have come through an outside supplier. Medical records, stored separately, were not accessed. The lesson applies in Europe too: administrative tools have become the way in.",
-      "url": "https://www.icthealth.org/news/singapore-healthcare-cyber-incidents-reveal-risks-beyond-clinical-it"
+      "title": "Dementia: four US hospital networks test drugs without sharing patient files",
+      "summary": "With the LATTE method, each one sends only count tables, just once. Several common drugs appear linked to less dementia: a lead, not proof. The idea is relevant to the European Health Data Space.",
+      "url": "https://saluddigital.com/big-data/algoritmo-permite-a-hospitales-emular-ensayos-clinicos-sin-compartir-datos-de-pacientes/"
     }
   ],
   "word": {
-    "term": "PACS",
-    "full": "Picture Archiving and Communication System",
-    "fr": "Medical image archive",
-    "field": "Imaging · Hospital software",
-    "definition": "The software that stores all of a hospital's X-rays, MRIs and CT scans and displays them on the doctor's screen.",
+    "term": "HDS",
+    "full": "Hébergeur de Données de Santé (French health data hosting certification)",
+    "fr": "Certified health data hosting",
+    "field": "Health data · Regulation",
+    "definition": "The certificate required in France for any company that stores health data on someone else's behalf.",
     "parts": [
       {
-        "label": "Scanners",
-        "role": "the source: they produce images in a common format, DICOM"
+        "label": "Host",
+        "role": "the keeper: it stores and backs up the data"
       },
       {
-        "label": "Archive",
-        "role": "the memory: it files and keeps the exams"
+        "label": "Framework",
+        "role": "the rulebook: ISO 27001 security plus health-specific requirements"
       },
       {
-        "label": "Workstation",
-        "role": "the window: where the radiologist reads and compares"
+        "label": "Auditor",
+        "role": "the check: an accredited body issues the certificate"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Intake",
-        "t": "The CT or MRI scanner sends its images to the archive over the hospital network."
+        "h": "Choose",
+        "t": "The company gets certified or rents from a host that already is, a common startup route."
       },
       {
         "n": "2",
-        "h": "Filing",
-        "t": "The system compresses them, files them and links them to the patient's record."
+        "h": "Audit",
+        "t": "An auditor checks up to six activities, from the data center to backups."
       },
       {
         "n": "3",
-        "h": "Sharing",
-        "t": "The doctor opens them at a workstation; a gateway can send them to an outside network."
+        "h": "Renew",
+        "t": "The certificate lasts three years, with a check every year."
       }
     ],
-    "why": "It is the mandatory checkpoint for imaging AI: an algorithm not connected to the PACS does not get used. In France, the DRIM-M network is pushing every department to install a gateway. Young companies are focusing on cloud, sharing between sites and bundled access to AI tools.",
+    "why": "Without HDS there is no contract with a French hospital, so it is one of the first questions to ask a startup. On December 15, France's top administrative court ruled the exemption for public hospital groups illegal, which could send customers to certified hosts. The exact scope of the ruling is still debated.",
     "startups": [
       {
-        "name": "Incepto Medical",
-        "use": "Platform giving access to several imaging AIs from the radiologist's tools; partnership renewed with Elsan in 2026",
-        "place": "France"
+        "name": "Beemo Technologie",
+        "use": "Off-site backup of hospital and clinic data; HDS V2 certified in its own name, announced in December 2026",
+        "place": "Pérols, France"
       },
       {
-        "name": "Medicai",
-        "use": "Cloud PACS connected to CT, MRI and X-ray machines; expanding in the US",
-        "place": "Romania"
+        "name": "Clever Cloud",
+        "use": "Hosts health data in France; selected in 2026 for the EU institutions' sovereign cloud",
+        "place": "Nantes, France"
       },
       {
-        "name": "Collective Minds Radiology",
-        "use": "Image-sharing platform for hospitals and clinical trials; direct transfer launched in November 2026",
-        "place": "Stockholm area, Sweden"
+        "name": "Lifen",
+        "use": "Medical document exchange; relies on an HDS-certified host rather than its own data center",
+        "place": "Paris, France"
       }
     ],
     "sources": [
       {
-        "publisher": "TechTarget",
-        "title": "Picture archiving and communication system (PACS)",
-        "url": "https://www.techtarget.com/searchhealthit/definition/picture-archiving-and-communication-system-PACS"
+        "publisher": "Clever Cloud",
+        "title": "Health Data Hosting",
+        "url": "https://www.clever.cloud/health-data-hosting/"
       },
       {
-        "publisher": "Elsan",
-        "title": "IA en santé : le groupe Elsan renouvelle son partenariat avec la start-up française Incepto",
-        "url": "https://www.elsan.care/fr/presse/ia-en-sante-le-groupe-elsan-renouvelle-son-partenariat-avec-la-start-francaise-incepto"
+        "publisher": "IT Social",
+        "title": "La certification HDS V2 ouvre au français Beemo le marché de la sauvegarde des établissements de santé",
+        "url": "https://itsocial.fr/cloud-infrastructure-it/cloud-infrastructure-it-actualites/la-certification-hds-v2-ouvre-au-francais-beemo-le-marche-de-la-sauvegarde-des-hopitaux-et-des-cliniques/"
       },
       {
-        "publisher": "Romania Insider",
-        "title": "Romanian-born health-tech startup Medicai plans rapid growth in the United States",
-        "url": "https://www.romania-insider.com/romanian-startup-medicai-plans-growth-usa-2025"
+        "publisher": "Application Santé Numérique",
+        "title": "Le Conseil d'État annule l'exemption HDS des GHT : ce que change la décision du 15 décembre 2026",
+        "url": "https://application-sante-numerique.fr/blog/conseil-etat-annule-exemption-hds-ght-hebergement-donnees-sante/"
       },
       {
-        "publisher": "Radiology Business",
-        "title": "Collective Minds introduces Instant Data Access to reduce manual work in image upload for clinical trial sites",
-        "url": "https://radiologybusiness.com/press-release/collective-minds-introduces-instant-data-access-reduce-manual-work-image-upload-clinical-trial-sites"
+        "publisher": "AWS",
+        "title": "AWS accompagne les solutions d'échanges de données médicales proposées par Lifen",
+        "url": "https://aws.amazon.com/fr/solutions/case-studies/lifen"
       }
     ]
   }
