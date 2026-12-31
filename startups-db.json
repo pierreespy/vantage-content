@@ -2908,36 +2908,489 @@
       "fit": {
         "today": [
           {
-            "fund": "Angels Santé",
-            "fundId": "angels-sante",
-            "vehicle": "Réseau Angels Santé",
-            "invested": false,
-            "why": "Start-up biotech française en préclinique, profil type d'un premier tour avec business angels, comme Tolergyx.",
-            "whyEn": "French preclinical biotech startup, a typical angel-led first round profile, like Tolergyx.",
-            "score": 77
-          },
-          {
             "fund": "Advent France Biotechnology",
             "fundId": "advent-france-biotechnology",
             "vehicle": "AdBio Fund III",
+            "score": 76,
             "invested": false,
-            "why": "Spin-off académique (CNRS) avec une modalité anti-infectieuse nouvelle.",
-            "whyEn": "Academic (CNRS) spin-off with a novel anti-infective modality.",
-            "score": 67
+            "competitors": [],
+            "penalty": 0,
+            "why": "Candidat préclinique de première catégorie issu du CNRS, au stade exact du fonds.",
+            "whyEn": "First-in-class preclinical candidate from CNRS, exactly at the fund's stage."
+          },
+          {
+            "fund": "Angels Santé",
+            "fundId": "angels-sante",
+            "vehicle": "Réseau Angels Santé",
+            "score": 76,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Projet français précoce, déjà soutenu par des business angels grenoblois.",
+            "whyEn": "Early French project already backed by Grenoble business angels."
+          },
+          {
+            "fund": "Elaia",
+            "fundId": "elaia",
+            "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+            "score": 75,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Vingt-cinq ans de recherche publique transformés en antiviral, le type de deeptech que le fonds amorce.",
+            "whyEn": "Twenty-five years of public research turned into an antiviral, the kind of deeptech this fund seeds."
           },
           {
             "fund": "Kurma Partners",
             "fundId": "kurma-partners",
             "vehicle": "Kurma Biofund IV",
+            "score": 72,
             "invested": false,
-            "why": "Plateforme de leurres glycosylés au stade préclinique.",
-            "whyEn": "Glycan decoy platform at preclinical stage.",
-            "score": 62
+            "competitors": [],
+            "penalty": 0,
+            "why": "Actif thérapeutique très en amont, compatible avec un fonds qui finance dès la création.",
+            "whyEn": "Very early therapeutic asset, suited to a fund that invests from inception."
+          },
+          {
+            "fund": "Daphni",
+            "fundId": "daphni",
+            "vehicle": "daphni Blue",
+            "score": 69,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Science en rupture au tout début, mais peu de données dans le modèle.",
+            "whyEn": "Breakthrough science at the very start, but little data in the model."
           }
         ],
-        "watch": []
+        "watch": [
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "InnoBio 3",
+            "score": 66,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Bpifrance opère déjà l'aide France 2030 de 2 M€ et soutenait le premier tour.",
+            "whyEn": "Bpifrance already runs the €2M France 2030 grant and backed the first round."
+          },
+          {
+            "fund": "Sofinnova Partners",
+            "fundId": "sofinnova-partners",
+            "vehicle": "Sofinnova Capital XI",
+            "score": 62,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Approche antivirale originale, mais la grippe est un marché de vaccins et de génériques.",
+            "whyEn": "Original antiviral approach, but flu is a market of vaccines and generics."
+          },
+          {
+            "fund": "Sowefund",
+            "fundId": "sowefund",
+            "vehicle": "Plateforme de co-investissement Sowefund",
+            "score": 61,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Un spray contre la grippe se comprend vite, un atout pour des particuliers.",
+            "whyEn": "A flu spray is quickly understood, an asset with individual investors."
+          },
+          {
+            "fund": "Jeito Capital",
+            "fundId": "jeito-capital",
+            "vehicle": "Jeito II",
+            "score": 60,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Maladie infectieuse respiratoire, comme Pulmocide, mais très en amont pour Jeito.",
+            "whyEn": "Respiratory infectious disease, like Pulmocide, but very early for Jeito."
+          },
+          {
+            "fund": "UI Investissement",
+            "fundId": "ui-investissement",
+            "vehicle": "Pertinence Invest 3",
+            "score": 56,
+            "invested": false,
+            "competitors": [
+              "Fabentech"
+            ],
+            "penalty": 5,
+            "why": "Biotech issue d'un laboratoire public en région, terrain classique du fonds.",
+            "whyEn": "Regional biotech from a public laboratory, classic ground for this fund."
+          },
+          {
+            "fund": "Andera Partners",
+            "fundId": "andera-partners",
+            "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+            "score": 55,
+            "invested": false,
+            "competitors": [
+              "ReViral"
+            ],
+            "penalty": 5,
+            "why": "Antiviral original, encore trop loin de la clinique pour l'équipe.",
+            "whyEn": "Original antiviral, still too far from the clinic for the team."
+          }
+        ]
       },
-      "fitAt": "2026-12-09"
+      "fitAt": "2026-12-31",
+      "fitInputs": [
+        {
+          "fund": "elaia",
+          "vehicle": "Elaia DeepTech Seed 3 (DTS3)",
+          "criteria": {
+            "technology": 80,
+            "indication": 70,
+            "clinicalNeed": 80,
+            "businessModel": 65,
+            "regulatoryPath": 60,
+            "marketSize": 70,
+            "aiData": 20,
+            "impact": 80,
+            "scalability": 70,
+            "portfolioSimilarity": 50,
+            "synergies": 55,
+            "coInvestors": 55,
+            "exitPath": 60,
+            "team": 80,
+            "ecosystem": 65
+          },
+          "competitors": [],
+          "peers": [
+            "Mablink"
+          ],
+          "invested": false,
+          "why": "Vingt-cinq ans de recherche publique transformés en antiviral, le type de deeptech que le fonds amorce.",
+          "whyEn": "Twenty-five years of public research turned into an antiviral, the kind of deeptech this fund seeds."
+        },
+        {
+          "fund": "advent-france-biotechnology",
+          "vehicle": "AdBio Fund III",
+          "criteria": {
+            "technology": 80,
+            "indication": 65,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 15,
+            "impact": 75,
+            "scalability": 65,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 75,
+            "ecosystem": 65
+          },
+          "competitors": [],
+          "peers": [
+            "Ribonexus"
+          ],
+          "invested": false,
+          "why": "Candidat préclinique de première catégorie issu du CNRS, au stade exact du fonds.",
+          "whyEn": "First-in-class preclinical candidate from CNRS, exactly at the fund's stage."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Biofund IV",
+          "criteria": {
+            "technology": 75,
+            "indication": 60,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 15,
+            "impact": 75,
+            "scalability": 65,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 70,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Vico Therapeutics"
+          ],
+          "invested": false,
+          "why": "Actif thérapeutique très en amont, compatible avec un fonds qui finance dès la création.",
+          "whyEn": "Very early therapeutic asset, suited to a fund that invests from inception."
+        },
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Capital XI",
+          "criteria": {
+            "technology": 70,
+            "indication": 55,
+            "clinicalNeed": 80,
+            "businessModel": 65,
+            "regulatoryPath": 65,
+            "marketSize": 75,
+            "aiData": 15,
+            "impact": 75,
+            "scalability": 65,
+            "portfolioSimilarity": 40,
+            "synergies": 50,
+            "coInvestors": 45,
+            "exitPath": 65,
+            "team": 65,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "F2G"
+          ],
+          "invested": false,
+          "why": "Approche antivirale originale, mais la grippe est un marché de vaccins et de génériques.",
+          "whyEn": "Original antiviral approach, but flu is a market of vaccines and generics."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "InnoBio 3",
+          "criteria": {
+            "technology": 75,
+            "indication": 65,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 15,
+            "impact": 80,
+            "scalability": 65,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 75,
+            "exitPath": 60,
+            "team": 70,
+            "ecosystem": 85
+          },
+          "competitors": [],
+          "peers": [
+            "Aelis Farma"
+          ],
+          "invested": false,
+          "why": "Bpifrance opère déjà l'aide France 2030 de 2 M€ et soutenait le premier tour.",
+          "whyEn": "Bpifrance already runs the €2M France 2030 grant and backed the first round."
+        },
+        {
+          "fund": "angels-sante",
+          "vehicle": "Réseau Angels Santé",
+          "criteria": {
+            "technology": 75,
+            "indication": 75,
+            "clinicalNeed": 80,
+            "businessModel": 70,
+            "regulatoryPath": 60,
+            "marketSize": 60,
+            "aiData": 15,
+            "impact": 75,
+            "scalability": 60,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 65,
+            "exitPath": 50,
+            "team": 70,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Steminov"
+          ],
+          "invested": false,
+          "why": "Projet français précoce, déjà soutenu par des business angels grenoblois.",
+          "whyEn": "Early French project already backed by Grenoble business angels."
+        },
+        {
+          "fund": "seventure-partners",
+          "vehicle": "Health for Life Capital III",
+          "criteria": {
+            "technology": 50,
+            "indication": 45,
+            "clinicalNeed": 75,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 65,
+            "aiData": 15,
+            "impact": 70,
+            "scalability": 65,
+            "portfolioSimilarity": 35,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 60,
+            "ecosystem": 50
+          },
+          "competitors": [
+            {
+              "name": "Eligo Bioscience",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "Eligo Bioscience"
+          ],
+          "invested": false,
+          "why": "Prévention d'une infection respiratoire, loin du microbiote qui guide ce fonds.",
+          "whyEn": "Preventing a respiratory infection, far from the microbiome focus of this fund."
+        },
+        {
+          "fund": "daphni",
+          "vehicle": "daphni Blue",
+          "criteria": {
+            "technology": 65,
+            "indication": 55,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 55,
+            "marketSize": 65,
+            "aiData": 20,
+            "impact": 75,
+            "scalability": 65,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 50,
+            "team": 70,
+            "ecosystem": 50
+          },
+          "competitors": [],
+          "peers": [
+            "Generare"
+          ],
+          "invested": false,
+          "why": "Science en rupture au tout début, mais peu de données dans le modèle.",
+          "whyEn": "Breakthrough science at the very start, but little data in the model."
+        },
+        {
+          "fund": "ui-investissement",
+          "vehicle": "Pertinence Invest 3",
+          "criteria": {
+            "technology": 70,
+            "indication": 60,
+            "clinicalNeed": 75,
+            "businessModel": 65,
+            "regulatoryPath": 65,
+            "marketSize": 60,
+            "aiData": 15,
+            "impact": 75,
+            "scalability": 65,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 55,
+            "exitPath": 55,
+            "team": 65,
+            "ecosystem": 70
+          },
+          "competitors": [
+            {
+              "name": "Fabentech",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "Nosopharm"
+          ],
+          "invested": false,
+          "why": "Biotech issue d'un laboratoire public en région, terrain classique du fonds.",
+          "whyEn": "Regional biotech from a public laboratory, classic ground for this fund."
+        },
+        {
+          "fund": "sowefund",
+          "vehicle": "Plateforme de co-investissement Sowefund",
+          "criteria": {
+            "technology": 60,
+            "indication": 60,
+            "clinicalNeed": 75,
+            "businessModel": 70,
+            "regulatoryPath": 60,
+            "marketSize": 60,
+            "aiData": 15,
+            "impact": 80,
+            "scalability": 65,
+            "portfolioSimilarity": 35,
+            "synergies": 45,
+            "coInvestors": 55,
+            "exitPath": 45,
+            "team": 65,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Continuum+"
+          ],
+          "invested": false,
+          "why": "Un spray contre la grippe se comprend vite, un atout pour des particuliers.",
+          "whyEn": "A flu spray is quickly understood, an asset with individual investors."
+        },
+        {
+          "fund": "jeito-capital",
+          "vehicle": "Jeito II",
+          "criteria": {
+            "technology": 55,
+            "indication": 45,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 65,
+            "aiData": 10,
+            "impact": 65,
+            "scalability": 60,
+            "portfolioSimilarity": 35,
+            "synergies": 45,
+            "coInvestors": 40,
+            "exitPath": 60,
+            "team": 60,
+            "ecosystem": 45
+          },
+          "competitors": [],
+          "peers": [
+            "Pulmocide"
+          ],
+          "invested": false,
+          "why": "Maladie infectieuse respiratoire, comme Pulmocide, mais très en amont pour Jeito.",
+          "whyEn": "Respiratory infectious disease, like Pulmocide, but very early for Jeito."
+        },
+        {
+          "fund": "andera-partners",
+          "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+          "criteria": {
+            "technology": 55,
+            "indication": 45,
+            "clinicalNeed": 70,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 65,
+            "aiData": 10,
+            "impact": 65,
+            "scalability": 60,
+            "portfolioSimilarity": 40,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 60,
+            "team": 60,
+            "ecosystem": 50
+          },
+          "competitors": [
+            {
+              "name": "ReViral",
+              "overlap": "adjacent"
+            }
+          ],
+          "peers": [
+            "ReViral"
+          ],
+          "invested": false,
+          "why": "Antiviral original, encore trop loin de la clinique pour l'équipe.",
+          "whyEn": "Original antiviral, still too far from the clinic for the team."
+        }
+      ],
+      "fitVersion": 3
     },
     "DyNAtrix": {
       "name": "DyNAtrix",
@@ -68526,6 +68979,309 @@
       "evidence": 1,
       "sources": [
         "https://www.biospace.com/press-releases/stimcardio-announces-first-patient-enrollment-in-neuropulse-pivotal-study-for-atrial-fibrillation"
+      ],
+      "createdAt": "2026-12-31",
+      "updatedAt": "2026-12-31"
+    },
+    "Abionyx Pharma": {
+      "name": "Abionyx Pharma",
+      "country": "France",
+      "countryEn": "France",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 1,
+      "sources": [
+        "https://www.ideal-investisseur.fr/actions-b/la-piste-dabionyx-contre-le-sepsis-des-particules-protectrices-88-moins-nombreuses-chez-les-malades/32552.html",
+        "https://abionyx.com/images/PR/Abionyx_PR_RACERSpositiveresults_EN_55235.pdf"
+      ],
+      "createdAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "fitInputs": [
+        {
+          "fund": "sofinnova-partners",
+          "vehicle": "Sofinnova Crossover II",
+          "criteria": {
+            "technology": 65,
+            "indication": 60,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 65,
+            "marketSize": 75,
+            "aiData": 15,
+            "impact": 75,
+            "scalability": 70,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 50,
+            "exitPath": 65,
+            "team": 60,
+            "ecosystem": 60
+          },
+          "competitors": [],
+          "peers": [
+            "Abivax"
+          ],
+          "invested": false,
+          "why": "Société cotée avec un actif de sepsis testé chez l'humain, profil accessible à un fonds de sociétés cotées.",
+          "whyEn": "Listed company with a sepsis asset tested in humans, a profile a crossover fund can access."
+        },
+        {
+          "fund": "andera-partners",
+          "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+          "criteria": {
+            "technology": 65,
+            "indication": 70,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 65,
+            "marketSize": 75,
+            "aiData": 15,
+            "impact": 75,
+            "scalability": 70,
+            "portfolioSimilarity": 65,
+            "synergies": 45,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 60,
+            "ecosystem": 60
+          },
+          "competitors": [
+            {
+              "name": "Inotrem",
+              "overlap": "direct"
+            }
+          ],
+          "peers": [
+            "Inotrem"
+          ],
+          "invested": false,
+          "why": "Sepsis, un sujet déjà traité avec Inotrem, concurrent direct en portefeuille.",
+          "whyEn": "Sepsis, a topic already covered through Inotrem, a direct competitor in the portfolio."
+        },
+        {
+          "fund": "bpifrance",
+          "vehicle": "Large Venture",
+          "criteria": {
+            "technology": 65,
+            "indication": 60,
+            "clinicalNeed": 85,
+            "businessModel": 65,
+            "regulatoryPath": 65,
+            "marketSize": 70,
+            "aiData": 15,
+            "impact": 75,
+            "scalability": 70,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 60,
+            "exitPath": 55,
+            "team": 60,
+            "ecosystem": 75
+          },
+          "competitors": [],
+          "peers": [
+            "Poxel"
+          ],
+          "invested": false,
+          "why": "Biotech française cotée sur une urgence hospitalière sans traitement ciblé.",
+          "whyEn": "French listed biotech in a hospital emergency with no targeted treatment."
+        },
+        {
+          "fund": "kurma-partners",
+          "vehicle": "Kurma Growth Opportunities",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 70,
+            "aiData": 15,
+            "impact": 70,
+            "scalability": 65,
+            "portfolioSimilarity": 45,
+            "synergies": 50,
+            "coInvestors": 50,
+            "exitPath": 60,
+            "team": 55,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Medincell"
+          ],
+          "invested": false,
+          "why": "Actif clinique coté, mais le sepsis reste absent du portefeuille.",
+          "whyEn": "Listed clinical asset, though sepsis is absent from the portfolio."
+        },
+        {
+          "fund": "seventure-partners",
+          "vehicle": "Health for Life Capital III",
+          "criteria": {
+            "technology": 55,
+            "indication": 50,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 70,
+            "aiData": 15,
+            "impact": 70,
+            "scalability": 65,
+            "portfolioSimilarity": 45,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 55,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Citryll"
+          ],
+          "invested": false,
+          "why": "Biologie des lipides et inflammation, à la marge du microbiote.",
+          "whyEn": "Lipid biology and inflammation, at the edge of the microbiome thesis."
+        },
+        {
+          "fund": "truffle-capital",
+          "vehicle": "Truffle Medeor",
+          "criteria": {
+            "technology": 60,
+            "indication": 55,
+            "clinicalNeed": 80,
+            "businessModel": 60,
+            "regulatoryPath": 60,
+            "marketSize": 70,
+            "aiData": 15,
+            "impact": 70,
+            "scalability": 65,
+            "portfolioSimilarity": 50,
+            "synergies": 45,
+            "coInvestors": 45,
+            "exitPath": 55,
+            "team": 60,
+            "ecosystem": 55
+          },
+          "competitors": [],
+          "peers": [
+            "Evexta Bio"
+          ],
+          "invested": false,
+          "why": "Biotech clinique française, proche par le stade d'Evexta Bio.",
+          "whyEn": "French clinical-stage biotech, close to Evexta Bio in stage."
+        }
+      ],
+      "fit": {
+        "today": [
+          {
+            "fund": "Andera Partners",
+            "fundId": "andera-partners",
+            "vehicle": "BioDiscovery 7 (andera Life Sciences)",
+            "score": 61,
+            "invested": false,
+            "competitors": [
+              "Inotrem"
+            ],
+            "penalty": 12,
+            "why": "Sepsis, un sujet déjà traité avec Inotrem, concurrent direct en portefeuille.",
+            "whyEn": "Sepsis, a topic already covered through Inotrem, a direct competitor in the portfolio."
+          }
+        ],
+        "watch": [
+          {
+            "fund": "Sofinnova Partners",
+            "fundId": "sofinnova-partners",
+            "vehicle": "Sofinnova Crossover II",
+            "score": 63,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Société cotée avec un actif de sepsis testé chez l'humain, profil accessible à un fonds de sociétés cotées.",
+            "whyEn": "Listed company with a sepsis asset tested in humans, a profile a crossover fund can access."
+          },
+          {
+            "fund": "Bpifrance",
+            "fundId": "bpifrance",
+            "vehicle": "Large Venture",
+            "score": 63,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Biotech française cotée sur une urgence hospitalière sans traitement ciblé.",
+            "whyEn": "French listed biotech in a hospital emergency with no targeted treatment."
+          },
+          {
+            "fund": "Kurma Partners",
+            "fundId": "kurma-partners",
+            "vehicle": "Kurma Growth Opportunities",
+            "score": 60,
+            "invested": false,
+            "competitors": [],
+            "penalty": 0,
+            "why": "Actif clinique coté, mais le sepsis reste absent du portefeuille.",
+            "whyEn": "Listed clinical asset, though sepsis is absent from the portfolio."
+          }
+        ]
+      },
+      "fitAt": "2026-12-31",
+      "fitVersion": 3
+    },
+    "Ipsophène": {
+      "name": "Ipsophène",
+      "country": "France",
+      "countryEn": "France",
+      "founded": 2021,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": null,
+      "stageEn": null,
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": null,
+      "sources": [
+        "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/paracetamol-ipsophene-va-faire-100-de-made-in-france-avec-des-matieres-premieres-venant-de-france-et-de-l-union-europeenne-3473165.html"
+      ],
+      "createdAt": "2026-12-31",
+      "updatedAt": "2026-12-31"
+    },
+    "Formycon": {
+      "name": "Formycon",
+      "country": "Allemagne",
+      "countryEn": "Germany",
+      "founded": 2012,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": "https://www.linkedin.com/company/formycon",
+      "evidence": 4,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/zydus-and-formycon-sign-exclusive-licensing-agreement-for-pembrolizumab-biosimilar-fyb206-for-european-market-302976464.html",
+        "https://linkedin.com/company/formycon"
+      ],
+      "createdAt": "2026-12-31",
+      "updatedAt": "2026-12-31"
+    },
+    "Sumitomo Pharma": {
+      "name": "Sumitomo Pharma",
+      "country": "Japon",
+      "countryEn": "Japan",
+      "founded": null,
+      "sector": "Biotech",
+      "sectorEn": "Biotech",
+      "stage": "Cotée",
+      "stageEn": "Listed",
+      "lastRound": null,
+      "linkedin": null,
+      "evidence": 4,
+      "sources": [
+        "https://europepharmatoday.com/news/sumitomo-enzomenib-kmt2a-leukemia-filings-december-2026"
       ],
       "createdAt": "2026-12-31",
       "updatedAt": "2026-12-31"
