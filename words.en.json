@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "words": [
+    {
+      "term": "Cold Plasma",
+      "full": "Cold Plasma (ionized gas at low temperature)",
+      "fr": "Cold plasma",
+      "field": "Sterilization · Wound care",
+      "definition": "An electrified gas that stays close to room temperature and kills microbes without burning equipment or skin.",
+      "parts": [
+        {
+          "label": "Gas",
+          "role": "the raw material: oxygen, argon or plain air"
+        },
+        {
+          "label": "Electric field",
+          "role": "the spark: it turns the gas into plasma"
+        },
+        {
+          "label": "Reactive species",
+          "role": "the weapon: they attack microbes"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Inject",
+          "t": "Gas flows into a sterile pouch around the instrument, or out of a pen held above the wound."
+        },
+        {
+          "n": "2",
+          "h": "Energize",
+          "t": "An electric field strips electrons from the gas, making it active."
+        },
+        {
+          "n": "3",
+          "h": "Switch off",
+          "t": "The power stops and, with oxygen, the plasma turns back into oxygen with no chemical residue."
+        }
+      ],
+      "why": "About half of sterile devices in the US go through ethylene oxide, a gas under regulatory pressure, so there is room for an alternative. But the effect on tissue is very shallow, a few dozen microns, and depends heavily on the device. Check before investing: evidence for the intended use, CE marking and cost per cycle.",
+      "startups": [
+        {
+          "name": "Aurora Stérilisation",
+          "use": "Oxygen plasma for flexible endoscopes; Aqsaniit CE marked in December 2026",
+          "place": "Rouen, France"
+        },
+        {
+          "name": "neoplas med",
+          "use": "kINPen MED argon plasma pen for wounds; MDR certified in 2024",
+          "place": "Greifswald, Germany"
+        },
+        {
+          "name": "terraplasma medical",
+          "use": "plasma care handheld device for wounds; 250-patient US trial in preparation",
+          "place": "Munich area, Germany"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Aurora Sterilisation",
+          "title": "Le plasma d'oxygène • De l'oxygène à la stérilisation",
+          "url": "https://www.aurora-sterilisation.com/a-propos/plasma-oxygene"
+        },
+        {
+          "publisher": "FDA",
+          "title": "Sterilization for Medical Devices",
+          "url": "https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/sterilization-medical-devices"
+        },
+        {
+          "publisher": "Frontiers in Medicine",
+          "title": "Advancing chronic and acute wound healing with cold atmospheric plasma: cellular and molecular mechanisms, benefits, risks, and future directions",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11907477/"
+        },
+        {
+          "publisher": "neoplas med",
+          "title": "neoplas med GmbH",
+          "url": "https://neoplas-med.eu/en/"
+        }
+      ],
+      "date": "2026-12-31",
+      "dateLong": "Dec 31, 2026"
+    },
     {
       "term": "PACS",
       "full": "Picture Archiving and Communication System",

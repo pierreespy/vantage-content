@@ -1,232 +1,263 @@
 {
-  "dateLong": "Dec 30, 2026",
+  "dateLong": "Dec 31, 2026",
   "ticker": [
     {
-      "company": "BIOTRONIK",
-      "amount": "FDA",
-      "kind": "reg"
-    },
-    {
-      "company": "PELICAN HEALTH",
-      "amount": "€1.3M",
-      "kind": "lev"
-    },
-    {
-      "company": "AUDIOPROTHÈSES",
-      "amount": "60% → 50%",
-      "kind": "reg"
-    },
-    {
-      "company": "SAXXO (RACHIS)",
-      "amount": "Recall",
-      "kind": "reg"
-    },
-    {
-      "company": "PROFLEX SPINE",
-      "amount": "Trial in 2027",
+      "company": "AURORA STÉRIL.",
+      "amount": "Scaling up",
       "kind": "tech"
     },
     {
-      "company": "MHH HANOVRE",
-      "amount": "1st valve",
+      "company": "CH ROANNE",
+      "amount": "1st kidneys",
+      "kind": "tech"
+    },
+    {
+      "company": "ALGOSTIM",
+      "amount": "Launch planned",
+      "kind": "new"
+    },
+    {
+      "company": "BLUEPRINT",
+      "amount": "Safety notice",
+      "kind": "reg"
+    },
+    {
+      "company": "INTODNA",
+      "amount": "€1M",
+      "kind": "lev"
+    },
+    {
+      "company": "HM / TOUMAI",
+      "amount": "1st surgery",
       "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "FDA approval · Neurotech",
-    "title": "Chronic pain: FDA approves BIOTRONIK's stimulator that measures the patient's activity every day",
-    "deck": "Announced on December 29, Prospera RM+ is a spinal cord stimulator with a built-in motion sensor that automatically sends active minutes to the care team. The Berlin-based group plans a limited US launch in early 2027. The appeal: judging therapy on facts, not just on how patients feel. Whether this tracking improves pain relief still has to be shown.",
-    "company": "BIOTRONIK",
-    "sector": "Neurotech",
-    "pillar": "marche",
-    "signalType": "regulatory_milestone",
-    "strength": 5,
-    "url": "https://www.prnewswire.com/news-releases/fda-approves-biotronik-neuros-prospera-rm-a-spinal-cord-stimulator-scs-with-automatic-daily-activity-monitoring-302975541.html"
+    "kicker": "Scale-up · Sterilization",
+    "title": "Endoscopes: in Rouen, Aurora Stérilisation prepares to manufacture its cold-plasma machine",
+    "deck": "Aqsaniit, CE marked earlier in December, sterilizes flexible endoscopes at low temperature using oxygen and no toxic gas. The 27-person company, which receives €800,000 in i-Démo funding for its next step, is now moving to manufacturing. What is at stake: these long, fragile tubes are mostly just disinfected today. It still has to persuade hospitals to buy.",
+    "company": "Aurora Stérilisation",
+    "sector": "MedTech",
+    "pillar": "innovation",
+    "signalType": "grant_award",
+    "strength": 3,
+    "url": "https://www.lejournaldesentreprises.com/sante/dispositifs-medicaux/aurora-sterilisation-prepare-son-industrialisation-en-normandie/"
   },
   "milestone": {
-    "company": "Smart Scoliosis Developments",
-    "milestone": "First trial scheduled",
-    "title": "Adolescent scoliosis: an implant that straightens the spine without locking it will be tested in Madrid",
-    "summary": "La Paz hospital plans a 15-patient pilot trial starting in the second quarter of 2027. The ProFlex Spine implant, made of nitinol, a metal that springs back to its shape, corrects the curve gradually.",
-    "why": "Standard surgery fuses the vertebrae and costs flexibility. The young Madrid company is targeting CE marking in 2029 and says it needs several million euros. Note that the La Paz surgeon quoted is also its co-founder, and no patient has yet been treated in the trial.",
-    "place": "Madrid",
-    "sector": "Orthopaedics",
+    "company": "HM Hospitales",
+    "milestone": "First surgery",
+    "title": "Surgical robotics: a hospital near Madrid starts out with China's Toumai",
+    "summary": "In Móstoles, HM Puerta del Sur hospital removed a colorectal cancer in under 90 minutes with this four-armed robot. The patient went home on day four. This is a single patient, so it says nothing about being better than standard surgery.",
+    "why": "Toumai, made by MicroPort MedBot, received the CE mark for remote surgery in June. A private group using it in two hospitals within three weeks means one more rival for da Vinci, and more pressure on Europe's young robotics companies.",
+    "place": "Móstoles",
+    "sector": "Surgical robotics",
     "signalType": "clinical_update",
-    "url": "https://www.immedicohospitalario.es/noticia/59573/hacia-una-nueva-filosofia-de-tratamiento-de-la-escoliosis-sin-fusion.html"
+    "url": "https://www.immedicohospitalario.es/noticia/59614/hm-puerta-del-sur-realiza-su-primera-intervencion-con-cirugia-robot.html"
+  },
+  "deal": {
+    "company": "intoDNA",
+    "amount": "€1M",
+    "round": "Investment",
+    "thesis": "Bitspiration Biotech III is writing its first check to this spin-out of Krakow's Jagiellonian University. Its test shows, cell by cell, how a tumor repairs its DNA. With more than $10M in cumulative revenue already, the money should open a US lab and target tests that match patients to the right drug.",
+    "sector": "Diagnostics",
+    "url": "https://polandinsight.com/intodna-bitspiration-funding-us-expansion/"
   },
   "brefsEurope": [
     {
-      "company": "Pelican Health",
-      "place": "La Tronche",
+      "company": "Centre hospitalier de Roanne",
+      "place": "Roanne",
       "country": "FR",
-      "sector": "MedTech",
-      "pillar": "financement",
-      "signalType": "funding_round",
-      "strength": 3,
-      "title": "Small intestine: France's Pelican Health raises €1.3M for its swallowable sampling capsule",
-      "summary": "Sowefund and Grenoble Angels took part in the seed round, listed on December 28 by Licorne Society. The electronics-free capsule collects intestinal fluid without endoscopy or anaesthesia. Next steps: clinical studies, then CE marking.",
-      "url": "https://www.licornesociety.com/levees-de-fonds"
+      "sector": "Surgical robotics",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Kidney cancer: Roanne hospital now operates with a robot",
+      "summary": "Kidneys, prostates and ureters have been removed with the da Vinci Xi, the hospital said on December 28. The next step, within weeks, is removing only the diseased part of the kidney, a more delicate procedure.",
+      "url": "https://www.tl7.fr/actualite/cancer-du-rein-l-hopital-de-roanne-opere-avec-l-aide-d-un-robot"
     },
     {
-      "company": "Assurance maladie",
+      "company": "AlgoStim",
       "place": "Paris",
       "country": "FR",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "reimbursement",
-      "strength": 2,
-      "title": "Hearing aids: quotes signed before January 1 keep the 60% reimbursement rate",
-      "summary": "France's health insurer clarifies that the quote date counts, not the delivery date. After that it will cover 50% of the base: €200 per ear instead of €240 for an adult. Top-up insurers absorb the gap on the zero-copay range.",
-      "url": "https://www.acuite.fr/actualites/profession/baisse-du-remboursement-en-audioprothese-jusqua-a339624"
+      "sector": "MedTech",
+      "pillar": "naissances",
+      "signalType": "company_incorporation",
+      "strength": 3,
+      "title": "Intensive care: AlgoStim, which exercises the breathing muscles of ventilated patients, is set to become a startup",
+      "summary": "The project led by Isabelle Vivodtzev (Inserm, Sorbonne University) won first place in the Île-de-France innovators' prize, worth €50,000, on December 8. It stimulates chest and abdominal muscles to get patients off the ventilator sooner. The region says the company should be created by the end of 2026.",
+      "url": "https://www.iledefrance.fr/toutes-les-actualites/sante-les-3-laureats-du-prix-des-innovateurs-ile-de-france-2026"
     },
     {
-      "company": "Orthopaedic & Spine Development",
-      "place": "Avignon",
+      "company": "Stryker",
+      "place": "Pusignan",
       "country": "FR",
       "sector": "MedTech",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "Spine surgery: France's OSD recalls batches of Saxxo connectors",
-      "summary": "The French regulator ANSM published the recall on December 28 for hospital pharmacies. The public notice gives no reason. OSD has belonged since 2021 to Implanet, a spinal implant specialist.",
-      "url": "https://ansm.sante.fr/informations-de-securite/connecteurs-de-la-gamme-saxxo-rachis-orthopaedic-spine-development"
+      "title": "Shoulder implants: Stryker switches off two functions in its Blueprint planning software",
+      "summary": "France's ANSM published the notice on December 30. One bug could produce a misaligned custom guide, another could offer an incompatible part. An update is promised by January: a reminder that software is now a source of risk in the operating room.",
+      "url": "https://ansm.sante.fr/informations-de-securite/logiciel-de-planification-preoperatoire-blueprint-version-4-2-2-et-version-4-3-1-tornier"
     },
     {
-      "company": "Medizinische Hochschule Hannover",
-      "place": "Hanover",
-      "country": "DE",
+      "company": "RAL Diagnostics",
+      "place": "Martillac",
+      "country": "FR",
+      "sector": "Diagnostics",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 1,
+      "title": "Fertility: RAL Diagnostics recalls a batch of stain used in semen analysis",
+      "summary": "An overly thick reagent can make slides hard to read, or misread, and delay a diagnosis. Batch P71948 of the Vita-Eosine kit is affected, with the defect seen in 0.84% of cases.",
+      "url": "https://ansm.sante.fr/informations-de-securite/anatomocytopathologie-kit-vita-eosine-ral-diagnostics"
+    },
+    {
+      "company": "Centre d'imagerie de Nogaro",
+      "place": "Nogaro",
+      "country": "FR",
+      "sector": "Imaging",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 1,
+      "title": "Rural France: Nogaro opens an MRI and a CT scanner",
+      "summary": "People in the Bas-Armagnac area will no longer always have to travel far for these scans. The center already offered X-ray, ultrasound and mammography. Heavy imaging is slowly moving out of the big cities.",
+      "url": "https://www.ladepeche.fr/2026/12/29/a-nogaro-lirm-et-le-scanner-du-centre-dimagerie-ont-ete-inaugures-13724162.php"
+    },
+    {
+      "company": "Boule Diagnostics",
+      "place": "Stockholm",
+      "country": "SE",
+      "sector": "Diagnostics",
+      "pillar": "financement",
+      "signalType": "funding_round",
+      "strength": 4,
+      "title": "Blood testing: Sweden's Boule Diagnostics raises SEK 155.9 million on the stock market",
+      "summary": "The offer was 237% subscribed. The company is dropping its instruments to focus on consumables, a steadier business. The price is steep: shareholders who sat it out are diluted by about 83%.",
+      "url": "https://borsvarlden.com/artiklar/boule-diagnostics-foretradesemission-tecknad-till-237-procent"
+    },
+    {
+      "company": "Ospedale di Pinerolo",
+      "place": "Pinerolo",
+      "country": "IT",
       "sector": "Cardio",
       "pillar": "innovation",
       "signalType": "clinical_update",
       "strength": 2,
-      "title": "Mitral valve: Hanover implants its first replacement through the groin vein",
-      "summary": "The 81-year-old patient was too frail for open-heart surgery and his valve too damaged for a clip. With this Edwards system, the hospital says it can now replace all four heart valves by catheter. This is a single case, with no published follow-up.",
-      "url": "https://www.mhh.de/en/presse/mhh-insight/homepage-news-detailed-view/mitral-valve-replacement-implanted-without-surgery"
-    },
-    {
-      "company": "Siemens Healthineers",
-      "place": "Erlangen",
-      "country": "DE",
-      "sector": "Imaging",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "CT and MRI: Siemens Healthineers adds an AI assistant that spots bottlenecks",
-      "summary": "Built with Microsoft and tested at Geneva University Hospitals among others, the tool answers plain-language questions on how scanners are used. No measured gains have been published: that is the figure to ask for before buying.",
-      "url": "https://www.immedicohospitalario.es/noticia/59601/siemens-healthineers-incorpora-inteligencia-artificial-agentica-para.html"
-    },
-    {
-      "company": "Diputación de Granada",
-      "place": "Granada",
-      "country": "ES",
-      "sector": "Cardio",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Cardiac arrest: more than 90 rural pharmacies in Granada get a defibrillator",
-      "summary": "The province is funding the scheme with €146,289, and 15 training sessions are planned. Areas far from emergency services come first. The idea is easy to copy: pharmacies open long hours and everyone knows them.",
-      "url": "https://diariofarma.com/2026/12/28/mas-de-90-farmacias-rurales-de-granada-contaran-con-desfibriladores-externos-dea"
+      "title": "Heart: near Turin, a single lead protects against cardiac arrest and paces the heart",
+      "summary": "A 60-year-old man received the implant on December 28 and went home the next day. Fewer wires in the heart means a simpler procedure. After Clermont-Ferrand, the technique is reaching mid-sized hospitals.",
+      "url": "https://www.lavalsusa.it/cardiologia-a-pinerolo-il-primo-impianto-in-piemonte-di-un-innovativo-elettrocatetere/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "C2N Diagnostics",
-      "place": "Saint Louis",
-      "sector": "Diagnostics",
-      "pillar": "innovation",
-      "signalType": "publication_preprint",
-      "strength": 3,
-      "title": "Alzheimer's: a US blood test holds up in 3,345 patients, including a Swedish cohort",
-      "summary": "In JAMA Neurology, 94.3% of positive PrecivityAD2 results matched amyloid plaques and 92% of negatives matched their absence. But 18.5% of patients fall in an intermediate zone and need further tests.",
-      "url": "https://www.biospace.com/press-releases/international-study-published-in-jama-neurology-demonstrates-consistent-performance-of-c2n-diagnostics-precivityad2-blood-test-across-primary-and-specialty-care"
+      "company": "InspireMD",
+      "place": "Miami",
+      "sector": "Cardio",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 5,
+      "title": "Stroke: the FDA approves InspireMD's original CGuard carotid stent",
+      "summary": "Announced on December 28, the approval lets the company return to the US market after recalling the delivery system of a newer version. Its selling point: a very fine mesh that holds back debris.",
+      "url": "https://orthospinenews.com/2026/12/28/inspiremd-announces-fda-approval-of-original-cguard-carotid-stent-system-for-carotid-artery-stenting-cas-procedures/"
     },
     {
-      "company": "MIMEDX",
-      "place": "Marietta",
-      "sector": "Biomaterials",
-      "pillar": "financement",
-      "signalType": "acquisition",
-      "strength": 5,
-      "title": "Wounds and surgery: MIMEDX closes its acquisition of Sanara MedTech",
-      "summary": "Each Sanara share is paid $33 in cash plus 0.4735 MIMEDX share, backed by a $300M loan from Hayfin. MIMEDX moves into the operating room and gains OsStic, a bone adhesive due in 2027: a pricing benchmark for biomaterials.",
-      "url": "https://www.biospace.com/press-releases/mimedx-completes-acquisition-of-sanara-medtech"
+      "company": "StimCardio",
+      "place": "Los Angeles",
+      "sector": "Neurotech",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 3,
+      "title": "Atrial fibrillation: a nerve-stimulating wristband enters a pivotal trial in 450 patients",
+      "summary": "After ablation, the rhythm disorder returns in 30% to 40% of patients. StimCardio is comparing its Rhyvive wristband with a sham device at up to 25 centers. Success would interest every maker of ablation catheters.",
+      "url": "https://www.biospace.com/press-releases/stimcardio-announces-first-patient-enrollment-in-neuropulse-pivotal-study-for-atrial-fibrillation"
+    },
+    {
+      "company": "Samsung",
+      "place": "Suwon",
+      "sector": "MedTech",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "Hearing: Samsung turns two earbud models into hearing aids in the US",
+      "summary": "The feature, cleared by the FDA this year, targets mild to moderate hearing loss in adults. After Apple, consumer brands are entering the hearing-aid market from the low end, just as France cuts its reimbursement.",
+      "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/"
     }
   ],
   "word": {
-    "term": "Ingestible Capsule",
-    "full": "Ingestible Sampling Capsule",
-    "fr": "Swallowable capsule",
-    "field": "Gastroenterology · Diagnostics",
-    "definition": "A pill you swallow that collects fluid from the small intestine, an area that endoscopy struggles to reach.",
+    "term": "Cold Plasma",
+    "full": "Cold Plasma (ionized gas at low temperature)",
+    "fr": "Cold plasma",
+    "field": "Sterilization · Wound care",
+    "definition": "An electrified gas that stays close to room temperature and kills microbes without burning equipment or skin.",
     "parts": [
       {
-        "label": "Coating",
-        "role": "the shield: it survives stomach acid"
+        "label": "Gas",
+        "role": "the raw material: oxygen, argon or plain air"
       },
       {
-        "label": "Inlet",
-        "role": "the door: it lets fluid in at the right place"
+        "label": "Electric field",
+        "role": "the spark: it turns the gas into plasma"
       },
       {
-        "label": "Chamber",
-        "role": "the vault: it seals and keeps the sample"
+        "label": "Reactive species",
+        "role": "the weapon: they attack microbes"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Swallow",
-        "t": "The patient takes the capsule like a tablet, without anaesthesia."
+        "h": "Inject",
+        "t": "Gas flows into a sterile pouch around the instrument, or out of a pen held above the wound."
       },
       {
         "n": "2",
-        "h": "Sample",
-        "t": "The coating dissolves according to intestinal acidity; fluid enters, then the chamber closes."
+        "h": "Energize",
+        "t": "An electric field strips electrons from the gas, making it active."
       },
       {
         "n": "3",
-        "h": "Analyse",
-        "t": "The capsule is recovered after it is passed, and its content is analysed in the lab."
+        "h": "Switch off",
+        "t": "The power stops and, with oxygen, the plasma turns back into oxygen with no chemical residue."
       }
     ],
-    "why": "The market has no winner yet: a 2024 review found that no sampling prototype had delivered the decisive clinical data. Three things set companies apart: an uncontaminated sample, a known sampling site and easy recovery. A company that proves them in patients gains a real lead.",
+    "why": "About half of sterile devices in the US go through ethylene oxide, a gas under regulatory pressure, so there is room for an alternative. But the effect on tissue is very shallow, a few dozen microns, and depends heavily on the device. Check before investing: evidence for the intended use, CE marking and cost per cycle.",
     "startups": [
       {
-        "name": "Pelican Health",
-        "use": "Electronics-free capsule that samples the small intestine; €1.3M seed round in 2026",
-        "place": "La Tronche, France"
+        "name": "Aurora Stérilisation",
+        "use": "Oxygen plasma for flexible endoscopes; Aqsaniit CE marked in December 2026",
+        "place": "Rouen, France"
       },
       {
-        "name": "Nimble Science",
-        "use": "SIMBA capsule, which opens and closes with acidity; benchmarked against endoscopy in a study",
-        "place": "Calgary, Canada"
+        "name": "neoplas med",
+        "use": "kINPen MED argon plasma pen for wounds; MDR certified in 2024",
+        "place": "Greifswald, Germany"
       },
       {
-        "name": "Microvitality",
-        "use": "Tufts University spin-out capsule with a self-sealing valve; preparing its first human study",
-        "place": "Massachusetts, United States"
+        "name": "terraplasma medical",
+        "use": "plasma care handheld device for wounds; 250-patient US trial in preparation",
+        "place": "Munich area, Germany"
       }
     ],
     "sources": [
       {
-        "publisher": "Alimentary Pharmacology & Therapeutics",
-        "title": "Review article: Current status and future directions of ingestible electronic devices in gastroenterology",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952964"
+        "publisher": "Aurora Sterilisation",
+        "title": "Le plasma d'oxygène • De l'oxygène à la stérilisation",
+        "url": "https://www.aurora-sterilisation.com/a-propos/plasma-oxygene"
       },
       {
-        "publisher": "NutraIngredients",
-        "title": "Tech start-up seeks to address 'data blind spot' in small intestine sampling",
-        "url": "https://www.nutraingredients.com/Article/2026/01/15/microvitality-unveils-ingestible-capsule-to-unlock-small-intestine-data"
+        "publisher": "FDA",
+        "title": "Sterilization for Medical Devices",
+        "url": "https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/sterilization-medical-devices"
       },
       {
-        "publisher": "medRxiv",
-        "title": "Clinical sampling of small intestine luminal content for microbiome multi-omics analysis: a performance analysis of the SIMBA capsule and benchmarking against endoscopy",
-        "url": "https://www.medrxiv.org/content/10.1101/2024.04.04.24305299.full.pdf"
+        "publisher": "Frontiers in Medicine",
+        "title": "Advancing chronic and acute wound healing with cold atmospheric plasma: cellular and molecular mechanisms, benefits, risks, and future directions",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11907477/"
       },
       {
-        "publisher": "Licorne Society",
-        "title": "Levées de fonds des startups en France 2025 & 2026",
-        "url": "https://www.licornesociety.com/levees-de-fonds"
+        "publisher": "neoplas med",
+        "title": "neoplas med GmbH",
+        "url": "https://neoplas-med.eu/en/"
       }
     ]
   }
