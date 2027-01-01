@@ -2,6 +2,86 @@
   "generatedAt": "2027-01-01",
   "words": [
     {
+      "term": "Medication Reconciliation",
+      "full": "Medication Reconciliation (conciliation des traitements médicamenteux)",
+      "fr": "Conciliation médicamenteuse",
+      "field": "Logiciel hospitalier · Sécurité des soins",
+      "definition": "Vérifier, à l'entrée et à la sortie de l'hôpital, que la liste des médicaments d'un patient est complète et sans erreur.",
+      "parts": [
+        {
+          "label": "Sources",
+          "role": "les indices : patient, ordonnances, pharmacie de ville"
+        },
+        {
+          "label": "Bilan",
+          "role": "la liste : tout ce qui est pris ou à prendre"
+        },
+        {
+          "label": "Pharmacien",
+          "role": "le contrôle : il repère les écarts avec l'ordonnance"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Recueillir",
+          "t": "L'équipe croise plusieurs sources, y compris les médicaments pris sans ordonnance."
+        },
+        {
+          "n": "2",
+          "h": "Comparer",
+          "t": "La liste validée est mise face à la nouvelle prescription pour trouver oublis et doublons."
+        },
+        {
+          "n": "3",
+          "h": "Transmettre",
+          "t": "Le résultat est partagé avec le médecin, puis avec la ville à la sortie."
+        }
+      ],
+      "why": "Chaque entrée, transfert ou sortie est une occasion d'erreur, et la Haute Autorité de santé pousse cette vérification. Le travail est long, donc un logiciel qui lit les ordonnances fait gagner du temps. Le secteur se concentre déjà : Equasens négocie la majorité de Synapse Medicine. À vérifier : le branchement au dossier patient et le statut de dispositif médical.",
+      "startups": [
+        {
+          "name": "Posos",
+          "use": "Lit et structure les ordonnances ; algorithmes de prescription certifiés CE IIb, intégrés à la plateforme de Corti en 2026",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Bimedoc",
+          "use": "Relie pharmacie de ville et hôpital ; revendique plus de 80 établissements et près de 1 500 officines",
+          "place": "France"
+        },
+        {
+          "name": "Synapse Medicine",
+          "use": "Module de conciliation pour l'hôpital ; en négociation exclusive avec Equasens depuis novembre 2026, vente non conclue",
+          "place": "Bordeaux, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "HAS",
+          "title": "Mettre en œuvre la conciliation des traitements médicamenteux en établissement de santé",
+          "url": "https://www.has-sante.fr/jcms/c_2736453/fr/mettre-en-oeuvre-la-conciliation-des-traitements-medicamenteux-en-etablissement-de-sante"
+        },
+        {
+          "publisher": "Posos",
+          "title": "Posos rejoint le Corti Agentic Framework comme Expert des médicaments et de l'aide à la prescription",
+          "url": "https://www.posos.co/articles/posos-rejoint-le-corti-agentic-framework-comme-expert-des-medicaments-et-de-laide-a-la-prescription"
+        },
+        {
+          "publisher": "Bimedoc",
+          "title": "Bimedoc - Votre solution de soins pharmaceutiques",
+          "url": "https://www.bimedoc.com/"
+        },
+        {
+          "publisher": "Exit Club",
+          "title": "Equasens en négociations exclusives pour prendre la majorité de Synapse Medicine",
+          "url": "https://www.exit.club/actualites/synapse-medicine-equasens-negociations-exclusives-20261125"
+        }
+      ],
+      "date": "2027-01-01",
+      "dateLong": "1 janv. 2027"
+    },
+    {
       "term": "CTA",
       "full": "Clinical Trial Application (demande d'autorisation d'essai clinique)",
       "fr": "Demande d'autorisation d'essai",

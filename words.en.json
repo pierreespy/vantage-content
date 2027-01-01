@@ -2,6 +2,86 @@
   "generatedAt": "2027-01-01",
   "words": [
     {
+      "term": "Medication Reconciliation",
+      "full": "Medication Reconciliation",
+      "fr": "Checking the full list of medicines",
+      "field": "Hospital software · Patient safety",
+      "definition": "Checking, on entering and leaving hospital, that a patient's list of medicines is complete and free of errors.",
+      "parts": [
+        {
+          "label": "Sources",
+          "role": "the clues: patient, prescriptions, local pharmacy"
+        },
+        {
+          "label": "List",
+          "role": "the record: everything taken or to be taken"
+        },
+        {
+          "label": "Pharmacist",
+          "role": "the check: spots gaps with the prescription"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Collect",
+          "t": "The team cross-checks several sources, including medicines taken without a prescription."
+        },
+        {
+          "n": "2",
+          "h": "Compare",
+          "t": "The validated list is set against the new prescription to find omissions and duplicates."
+        },
+        {
+          "n": "3",
+          "h": "Share",
+          "t": "The result is shared with the doctor, then with community care on discharge."
+        }
+      ],
+      "why": "Every admission, transfer or discharge is a chance for error, and France's health authority promotes this check. The work is slow, so software that reads prescriptions saves time. The sector is already consolidating: Equasens is negotiating a majority stake in Synapse Medicine. Check two things: the link to the patient record and medical device status.",
+      "startups": [
+        {
+          "name": "Posos",
+          "use": "Reads and structures prescriptions; CE IIb certified prescribing algorithms, added to Corti's platform in 2026",
+          "place": "Paris, France"
+        },
+        {
+          "name": "Bimedoc",
+          "use": "Links community pharmacies and hospitals; claims more than 80 facilities and nearly 1,500 pharmacies",
+          "place": "France"
+        },
+        {
+          "name": "Synapse Medicine",
+          "use": "Hospital reconciliation module; in exclusive talks with Equasens since November 2026, sale not completed",
+          "place": "Bordeaux, France"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "HAS",
+          "title": "Mettre en œuvre la conciliation des traitements médicamenteux en établissement de santé",
+          "url": "https://www.has-sante.fr/jcms/c_2736453/fr/mettre-en-oeuvre-la-conciliation-des-traitements-medicamenteux-en-etablissement-de-sante"
+        },
+        {
+          "publisher": "Posos",
+          "title": "Posos rejoint le Corti Agentic Framework comme Expert des médicaments et de l'aide à la prescription",
+          "url": "https://www.posos.co/articles/posos-rejoint-le-corti-agentic-framework-comme-expert-des-medicaments-et-de-laide-a-la-prescription"
+        },
+        {
+          "publisher": "Bimedoc",
+          "title": "Bimedoc - Votre solution de soins pharmaceutiques",
+          "url": "https://www.bimedoc.com/"
+        },
+        {
+          "publisher": "Exit Club",
+          "title": "Equasens en négociations exclusives pour prendre la majorité de Synapse Medicine",
+          "url": "https://www.exit.club/actualites/synapse-medicine-equasens-negociations-exclusives-20261125"
+        }
+      ],
+      "date": "2027-01-01",
+      "dateLong": "Jan 1, 2027"
+    },
+    {
       "term": "CTA",
       "full": "Clinical Trial Application",
       "fr": "Request to start a human trial",

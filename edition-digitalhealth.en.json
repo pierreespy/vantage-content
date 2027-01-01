@@ -1,253 +1,256 @@
 {
-  "dateLong": "Dec 31, 2026",
+  "dateLong": "Jan 1, 2027",
   "ticker": [
     {
-      "company": "PRO SANTÉ CONNECT",
-      "amount": "Order published",
-      "kind": "reg"
-    },
-    {
-      "company": "COVID LONG",
-      "amount": "Decree",
-      "kind": "reg"
-    },
-    {
-      "company": "STĒTO / SANOFI",
-      "amount": "Exclusive deal",
+      "company": "CIRCLE HEALTH",
+      "amount": "Cyberattack",
       "kind": "tech"
     },
     {
-      "company": "SYNLAB",
-      "amount": "Data breach",
+      "company": "BIO LOGBOOK",
+      "amount": "20-doctor test",
       "kind": "tech"
     },
     {
-      "company": "SYSTEM C",
-      "amount": "Carlyle invests",
-      "kind": "lev"
+      "company": "RDV MANQUÉS",
+      "amount": "Fee struck down",
+      "kind": "reg"
     },
     {
-      "company": "AGILEMD",
-      "amount": "≤ $100M",
-      "kind": "mna"
+      "company": "EHDS",
+      "amount": "March 26",
+      "kind": "reg"
+    },
+    {
+      "company": "CONSIP",
+      "amount": "€460M",
+      "kind": "tech"
+    },
+    {
+      "company": "TELLMI",
+      "amount": "≤ £1M",
+      "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "Regulation · Software access",
-    "title": "Health software: Pro Santé Connect login becomes unavoidable in France, with a first deadline in June",
-    "deck": "Published on December 30, the order requires every digital health service to accept this login for care professionals, in principle with two proofs of identity. Those that manage their own accounts must certify compliance by June 30, 2027. For a young software company it is a cost, but also a selling point against slower rivals.",
-    "company": "Ministère de la Santé",
-    "sector": "Regulatory",
+    "kicker": "Cybersecurity · Hospitals",
+    "title": "Cyberattack: Circle, Britain's largest private hospital group, shuts down part of its IT",
+    "deck": "The threat was spotted on December 26. Hospitals remain open, but patients cannot phone them and records can no longer be reached remotely. A hacking group called Wasp claims the attack and threatens to publish data on January 10, which nobody has been able to verify. For any software vendor, the question becomes: what still works without the system?",
+    "company": "Circle Health Group",
+    "sector": "Cybersecurity",
     "pillar": "marche",
     "signalType": "regulatory_milestone",
     "strength": 3,
-    "url": "https://www.dpo-partage.fr/pro-sante-connect-identification-electronique-arrete-2026/"
+    "url": "https://periskopi.com/en/2026/12/cyberattack-disrupts-it-systems-at-britains-largest-private-hospital-group"
   },
   "milestone": {
-    "company": "Mon espace santé",
-    "milestone": "Decree published",
-    "title": "Long Covid: patients in France can finally register through Mon espace santé",
-    "summary": "The decree published on December 29 lets people declare their symptoms, then fill in a questionnaire on their care and treatments. The law dates from January 2022, and France's top administrative court had to order the state to act.",
-    "why": "This is a real-life test: a public health record that collects what patients say, not just documents. If it works, other chronic diseases could follow. But a long questionnaire needs motivated patients.",
-    "place": "Paris",
-    "sector": "Health data",
-    "signalType": "regulatory_milestone",
-    "url": "https://www.jim.fr/viewarticle/plateforme-r%C3%A9f%C3%A9rencement-des-covid-longs-enfin-2026a1001e8a"
-  },
-  "deal": {
-    "company": "System C",
-    "amount": "Undisclosed",
-    "round": "Debt and equity",
-    "thesis": "Carlyle is investing in this UK patient-record supplier, but CVC keeps the majority after six years. Rather than sell, the fund is buying time and fresh money for AI that writes consultation notes. Its medicines tools serve more than 350 hospital sites. Regulatory clearance is still needed.",
-    "sector": "Hospital software",
-    "url": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/"
+    "company": "Bio Logbook",
+    "milestone": "Practice pilot",
+    "title": "Blood tests: twenty doctors will try a Nantes tool that compares your results with people like you",
+    "summary": "Bio Logbook's CE-marked tool opens inside Maiia Médecin, Cegedim Santé's software. The pilot runs for two months from early 2027, with patients informed beforehand. The agreement was announced on December 18.",
+    "why": "A value can be \"normal\" for everyone and abnormal for you: that is where the tool wants to help. For a company of about a dozen people, getting inside software already in place beats selling to each practice. But twenty doctors will measure usage, not health benefit.",
+    "place": "Nantes",
+    "sector": "Clinical AI",
+    "signalType": "early_partnership",
+    "url": "https://www.ideal-investisseur.fr/actions-b/cegedim-sante-va-tester-un-outil-daide-a-la-lecture-des-analyses-medicales-aupres-de-vingt-medecins/32025.html"
   },
   "brefsEurope": [
     {
-      "company": "Stēto",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Telehealth",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Diabetes: Stēto teams up with Sanofi to monitor insulin patients remotely",
-      "summary": "The exclusive deal, announced in December, first targets office-based endocrinologists. Patients share readings from their phone and clinicians spot anomalies. For the young company, Sanofi mainly brings sales reach.",
-      "url": "https://presseagence.fr/paris-sante-diabete-sous-insuline-sanofi-et-steto-misent-sur-le-suivi-a-distance/"
-    },
-    {
-      "company": "Assurance maladie",
+      "company": "Conseil constitutionnel",
       "place": "Paris",
       "country": "FR",
       "sector": "Regulatory",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "AI and health: France's Assurance maladie plans a public assistant, open to all by spring",
-      "summary": "It will answer with cited sources, without making diagnoses, and will redirect emergencies to medical services. A version linked to the medical record is targeted for 2028. Private health-advice apps will face a free rival.",
-      "url": "https://dubasque.org/un-assistant-de-sante-public-bientot-a-portee-de-main-ce-que-lassurance-maladie-prepare-pour-chacun-dentre-nous/"
-    },
-    {
-      "company": "Synlab",
-      "place": "Paris",
-      "country": "FR",
-      "sector": "Cybersecurity",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "Data breach: Synlab hit by the hacking of an old tool supplied by Cegedim",
-      "summary": "The network of nearly 400 labs announced it on December 29. Social security numbers and health data were sitting in old support tickets. The lesson: a tool that is retired but never emptied is still an open door.",
-      "url": "https://www.cyberattaque.org/les-laboratoires-synlab-alertent-leurs-patients-apres-une-fuite-de-donnees/"
+      "title": "Missed appointments: France's \"no-show fee\" is struck down for lack of clear rules",
+      "summary": "The judges said the law failed to state who would get the money or how patients would be told. Practices therefore keep their usual tools: reminders, waiting lists, online cancellation. That keeps demand alive for scheduling software.",
+      "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-918-dc-du-30-decembre-2026-communique-de-presse"
     },
     {
-      "company": "Centre hospitalier de Chaumont",
-      "place": "Chaumont",
-      "country": "FR",
-      "sector": "Cybersecurity",
-      "pillar": "innovation",
-      "signalType": "publication_preprint",
-      "strength": 2,
-      "title": "Cyberattack: Chaumont hospital explains how one weak login opened everything",
-      "summary": "Hackers got in through remote access that had no second check. The alarm was raised within fifteen minutes, but rebuilding the user directory took nearly three months. A useful account for every hospital.",
-      "url": "https://www.dpo-partage.fr/cyberattaque-etablissement-de-sante-retex-cert-sante-chaumont-chu-bordeaux/"
-    },
-    {
-      "company": "Ideas Lab",
-      "place": "Meuse",
+      "company": "Station S",
+      "place": "Nantes",
       "country": "FR",
       "sector": "Digital Health",
       "pillar": "naissances",
       "signalType": "early_partnership",
       "strength": 1,
-      "title": "Independent living: Basil, a box with no camera or microphone, is being tested in eastern France",
-      "summary": "Sensors on doors or the fridge flag a change in routine to caregivers and family. The project comes from the Ideas Lab incubator, inside a disability charity. It is still a prototype.",
-      "url": "https://presseagence.fr/chaumont-autonomie-le-numerique-au-service-des-soignants-de-demain/"
+      "title": "Nantes: students will show their treatment-tracking apps on January 28",
+      "summary": "The second Connected Health Challenge brings the technical university together with professionals in the city's health district, near the future hospital. These are school projects, not yet companies, but a good place to recruit.",
+      "url": "https://infos-media-nantes.fr/nantes-iut-defi-sante-connectee-station-s-28-janvier-2027/"
     },
     {
-      "company": "Amsterdam UMC",
-      "place": "Amsterdam",
-      "country": "NL",
-      "sector": "Health data",
-      "pillar": "innovation",
-      "signalType": "grant_award",
-      "strength": 3,
-      "title": "Digital twins: the Netherlands funds virtual copies of hearts, aortas and daily life with dementia",
-      "summary": "Three health projects are among six selected, for €16.3M in total. Amsterdam UMC leads two, to predict treatment length and aortic disease progression. This is research: nothing reaches the bedside tomorrow.",
-      "url": "https://www.icthealth.nl/nieuws/nwo-steunt-drie-medische-onderzoeksprojecten-met-digital-twins"
-    },
-    {
-      "company": "Syddansk Universitet",
-      "place": "Odense",
-      "country": "DK",
-      "sector": "Telehealth",
-      "pillar": "innovation",
-      "signalType": "publication_preprint",
+      "company": "Union européenne",
+      "place": "Brussels",
+      "country": "BE",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "Online rehab: Danish researchers warn that the sickest patients are being left out",
-      "summary": "Writing in The BMJ, they note that studies almost always look at one disease at a time. Yet Denmark wants a third of municipal post-hospital programs to be mostly digital by 2028. That is evidence waiting to be produced, and so a market.",
-      "url": "https://www.consalud.es/profesionales/la-rehabilitacion-digital-puede-dejar-atras-a-los-pacientes-con-mas-enfermedades-cronicas.html"
+      "title": "Health data: the EU regulation applies on March 26, but the practical part waits until 2029",
+      "summary": "By then, each country must name its authorities. Cross-border record sharing and the use of data for research mostly arrive in 2029, then 2031. That gives vendors about two years to adopt the common formats.",
+      "url": "https://www.dpo-partage.fr/ehds-26-mars-2027-application/"
     },
     {
-      "company": "Wolters Kluwer",
-      "place": "Alphen aan den Rijn",
+      "company": "gematik",
+      "place": "Berlin",
+      "country": "DE",
+      "sector": "Cybersecurity",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Germany: the agency behind the electronic patient record admits an IT intrusion",
+      "summary": "Detected on December 24, it exposed names and email addresses of staff and partners. According to gematik, no medical records are affected. The immediate risk: very convincing fake emails sent across the sector.",
+      "url": "https://www.toptechnews.de/2026/12/31/gematik-cyberangriff-interne-it-patientendaten-nicht-betroffen/"
+    },
+    {
+      "company": "Consip",
+      "place": "Rome",
+      "country": "IT",
+      "sector": "Health data",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Italy: €460M in ready-made contracts for hospital data and AI",
+      "summary": "Since December 30, public hospitals can order without running their own tender, for 24 months. Almaviva, Engineering and GPI are among those selected. For a start-up, the way in is through them. It is a ceiling, not actual spending.",
+      "url": "https://www.rivista.ai/2026/12/30/consip-sanita-digitale-intelligenza-artificiale-460-milioni"
+    },
+    {
+      "company": "Tellmi",
+      "place": "Somerset",
+      "country": "GB",
+      "sector": "Mental health",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "Youth mental health: Tellmi wins up to £1M from the NHS in Somerset",
+      "summary": "The five-year contract starts on April 1. The app lets young people talk to each other under moderation and reach professionals. It helps while waiting for an appointment but does not replace specialist care.",
+      "url": "https://distilledpost.com/post/somersets-ps1-million-mental-health-deal-tests-nhs-digital-ambitions"
+    },
+    {
+      "company": "Erasmus MC",
+      "place": "Rotterdam",
       "country": "NL",
       "sector": "Clinical AI",
-      "pillar": "financement",
-      "signalType": "acquisition",
-      "strength": 5,
-      "title": "Decision support: Dutch group Wolters Kluwer closes its AgileMD acquisition, worth up to $100M",
-      "summary": "It pays $40M upfront and the rest depending on performance. AgileMD puts medical guidelines inside the patient record and flags patients who are deteriorating. The publisher of UpToDate is moving from advice to action.",
-      "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-completes-acquisition-of-clinical-decision-support-platform-agilemd"
+      "pillar": "innovation",
+      "signalType": "early_partnership",
+      "strength": 2,
+      "title": "Colon cancer: Rotterdam leads an AI that combines scans, tissue and lab results",
+      "summary": "The COLIMA project brings together eight hospitals in Europe and Canada and targets cancers that have spread to the liver. It should help choose treatment and follow-up. It uses only existing data: proof in patients will come later.",
+      "url": "https://ioplus.nl/en/posts/dutch-led-ai-project-aims-to-improve-colon-cancer-care"
+    },
+    {
+      "company": "Ministerie van VWS",
+      "place": "The Hague",
+      "country": "NL",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Netherlands: watchdog says ministry is ignoring its advice on sharing records",
+      "summary": "After three years, the program has barely improved care, according to the AcICT. Yet the ministry is aiming for €340M in yearly savings from 2029. A useful warning for every country building such networks.",
+      "url": "https://www.computable.nl/2026/12/30/acict-vws-negeert-belangrijkste-adviezen-voor-digitalisering-zorg/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "Penn Medicine",
-      "place": "Philadelphia",
-      "sector": "Health data",
+      "company": "IMVARIA",
+      "place": "United States",
+      "sector": "Clinical AI",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 5,
+      "title": "Lung cancer: FDA clears Bronchosolve AI to assess suspicious spots",
+      "summary": "IMVARIA's tool helps assess a nodule seen on a scan. The FDA also pre-approved certain future updates without a new filing. That is a real advantage for fast-changing software.",
+      "url": "https://www.mobihealthnews.com/news/imvaria-gains-fda-clearance-lung-nodule-detection-tool"
+    },
+    {
+      "company": "Orlando Health",
+      "place": "Orlando",
+      "sector": "Cybersecurity",
       "pillar": "innovation",
-      "signalType": "publication_preprint",
+      "signalType": "clinical_update",
       "strength": 2,
-      "title": "Dementia: four US hospital networks test drugs without sharing patient files",
-      "summary": "With the LATTE method, each one sends only count tables, just once. Several common drugs appear linked to less dementia: a lead, not proof. The idea is relevant to the European Health Data Space.",
-      "url": "https://saluddigital.com/big-data/algoritmo-permite-a-hospitales-emular-ensayos-clinicos-sin-compartir-datos-de-pacientes/"
+      "title": "Florida: Orlando Health gets its patient records back eleven days after the attack",
+      "summary": "The Epic software has been working again since December 31. Pharmacy, imaging and lab systems are still being reconnected. It is still unknown whether data leaked.",
+      "url": "https://beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restores-epic-systemwide-after-ai-enabled-cyberattack"
     }
   ],
   "word": {
-    "term": "HDS",
-    "full": "Hébergeur de Données de Santé (French health data hosting certification)",
-    "fr": "Certified health data hosting",
-    "field": "Health data · Regulation",
-    "definition": "The certificate required in France for any company that stores health data on someone else's behalf.",
+    "term": "Medication Reconciliation",
+    "full": "Medication Reconciliation",
+    "fr": "Checking the full list of medicines",
+    "field": "Hospital software · Patient safety",
+    "definition": "Checking, on entering and leaving hospital, that a patient's list of medicines is complete and free of errors.",
     "parts": [
       {
-        "label": "Host",
-        "role": "the keeper: it stores and backs up the data"
+        "label": "Sources",
+        "role": "the clues: patient, prescriptions, local pharmacy"
       },
       {
-        "label": "Framework",
-        "role": "the rulebook: ISO 27001 security plus health-specific requirements"
+        "label": "List",
+        "role": "the record: everything taken or to be taken"
       },
       {
-        "label": "Auditor",
-        "role": "the check: an accredited body issues the certificate"
+        "label": "Pharmacist",
+        "role": "the check: spots gaps with the prescription"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Choose",
-        "t": "The company gets certified or rents from a host that already is, a common startup route."
+        "h": "Collect",
+        "t": "The team cross-checks several sources, including medicines taken without a prescription."
       },
       {
         "n": "2",
-        "h": "Audit",
-        "t": "An auditor checks up to six activities, from the data center to backups."
+        "h": "Compare",
+        "t": "The validated list is set against the new prescription to find omissions and duplicates."
       },
       {
         "n": "3",
-        "h": "Renew",
-        "t": "The certificate lasts three years, with a check every year."
+        "h": "Share",
+        "t": "The result is shared with the doctor, then with community care on discharge."
       }
     ],
-    "why": "Without HDS there is no contract with a French hospital, so it is one of the first questions to ask a startup. On December 15, France's top administrative court ruled the exemption for public hospital groups illegal, which could send customers to certified hosts. The exact scope of the ruling is still debated.",
+    "why": "Every admission, transfer or discharge is a chance for error, and France's health authority promotes this check. The work is slow, so software that reads prescriptions saves time. The sector is already consolidating: Equasens is negotiating a majority stake in Synapse Medicine. Check two things: the link to the patient record and medical device status.",
     "startups": [
       {
-        "name": "Beemo Technologie",
-        "use": "Off-site backup of hospital and clinic data; HDS V2 certified in its own name, announced in December 2026",
-        "place": "Pérols, France"
-      },
-      {
-        "name": "Clever Cloud",
-        "use": "Hosts health data in France; selected in 2026 for the EU institutions' sovereign cloud",
-        "place": "Nantes, France"
-      },
-      {
-        "name": "Lifen",
-        "use": "Medical document exchange; relies on an HDS-certified host rather than its own data center",
+        "name": "Posos",
+        "use": "Reads and structures prescriptions; CE IIb certified prescribing algorithms, added to Corti's platform in 2026",
         "place": "Paris, France"
+      },
+      {
+        "name": "Bimedoc",
+        "use": "Links community pharmacies and hospitals; claims more than 80 facilities and nearly 1,500 pharmacies",
+        "place": "France"
+      },
+      {
+        "name": "Synapse Medicine",
+        "use": "Hospital reconciliation module; in exclusive talks with Equasens since November 2026, sale not completed",
+        "place": "Bordeaux, France"
       }
     ],
     "sources": [
       {
-        "publisher": "Clever Cloud",
-        "title": "Health Data Hosting",
-        "url": "https://www.clever.cloud/health-data-hosting/"
+        "publisher": "HAS",
+        "title": "Mettre en œuvre la conciliation des traitements médicamenteux en établissement de santé",
+        "url": "https://www.has-sante.fr/jcms/c_2736453/fr/mettre-en-oeuvre-la-conciliation-des-traitements-medicamenteux-en-etablissement-de-sante"
       },
       {
-        "publisher": "IT Social",
-        "title": "La certification HDS V2 ouvre au français Beemo le marché de la sauvegarde des établissements de santé",
-        "url": "https://itsocial.fr/cloud-infrastructure-it/cloud-infrastructure-it-actualites/la-certification-hds-v2-ouvre-au-francais-beemo-le-marche-de-la-sauvegarde-des-hopitaux-et-des-cliniques/"
+        "publisher": "Posos",
+        "title": "Posos rejoint le Corti Agentic Framework comme Expert des médicaments et de l'aide à la prescription",
+        "url": "https://www.posos.co/articles/posos-rejoint-le-corti-agentic-framework-comme-expert-des-medicaments-et-de-laide-a-la-prescription"
       },
       {
-        "publisher": "Application Santé Numérique",
-        "title": "Le Conseil d'État annule l'exemption HDS des GHT : ce que change la décision du 15 décembre 2026",
-        "url": "https://application-sante-numerique.fr/blog/conseil-etat-annule-exemption-hds-ght-hebergement-donnees-sante/"
+        "publisher": "Bimedoc",
+        "title": "Bimedoc - Votre solution de soins pharmaceutiques",
+        "url": "https://www.bimedoc.com/"
       },
       {
-        "publisher": "AWS",
-        "title": "AWS accompagne les solutions d'échanges de données médicales proposées par Lifen",
-        "url": "https://aws.amazon.com/fr/solutions/case-studies/lifen"
+        "publisher": "Exit Club",
+        "title": "Equasens en négociations exclusives pour prendre la majorité de Synapse Medicine",
+        "url": "https://www.exit.club/actualites/synapse-medicine-equasens-negociations-exclusives-20261125"
       }
     ]
   }
