@@ -2,6 +2,86 @@
   "generatedAt": "2027-01-01",
   "words": [
     {
+      "term": "CTA",
+      "full": "Clinical Trial Application (demande d'autorisation d'essai clinique)",
+      "fr": "Demande d'autorisation d'essai",
+      "field": "Réglementaire · Développement clinique",
+      "definition": "Le dossier qu'une société dépose en Europe pour avoir le droit de tester un médicament chez l'humain.",
+      "parts": [
+        {
+          "label": "Dossier",
+          "role": "la preuve : fabrication, tests animaux, plan de l'essai"
+        },
+        {
+          "label": "CTIS",
+          "role": "le guichet : un seul site pour toute l'Union européenne"
+        },
+        {
+          "label": "États",
+          "role": "les juges : agences du médicament et comités d'éthique"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Déposer",
+          "t": "La société envoie une seule demande en ligne, valable pour jusqu'à 30 pays européens."
+        },
+        {
+          "n": "2",
+          "h": "Évaluer",
+          "t": "Les pays examinent ensemble la science, puis chacun rend sa propre décision."
+        },
+        {
+          "n": "3",
+          "h": "Démarrer",
+          "t": "Une fois l'accord obtenu, le premier volontaire peut recevoir le produit."
+        }
+      ],
+      "why": "C'est le moment où une biotech passe du laboratoire à l'humain, souvent juste avant ou après une levée. L'examen prend 60 jours, jusqu'à 106 si l'Europe pose des questions ; un circuit pilote vise 70 jours. À vérifier : un dépôt n'est pas un accord, et un accord ne dit rien de l'efficacité.",
+      "startups": [
+        {
+          "name": "Saniona",
+          "use": "Dossier européen du SAN2668 contre des épilepsies graves de l'enfant, déposé fin décembre 2026 selon BioWorld",
+          "place": "Glostrup, Danemark"
+        },
+        {
+          "name": "AstronauTx",
+          "use": "Feu vert britannique du 16 décembre 2026 pour tester l'ATX1225, qui vise un sommeil plus profond",
+          "place": "Londres, Royaume-Uni"
+        },
+        {
+          "name": "CAMP4 Therapeutics",
+          "use": "Accord de plusieurs pays de l'UE en octobre 2026 pour le CMP-002, contre une maladie rare du cerveau",
+          "place": "Watertown, États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EMA",
+          "title": "Clinical Trials Regulation",
+          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/clinical-trials-human-medicines/clinical-trials-regulation"
+        },
+        {
+          "publisher": "ACT EU / CTCG",
+          "title": "Update on FAST-EU (Facilitating and Accelerating Strategic Clinical Trials)",
+          "url": "https://accelerating-clinical-trials.europa.eu/system/files/2026-03/Update%20on%20FAST-EU%20%28Facilitating%20and%20Accelerating_M.Lunzer%20%28CTCG%20%2C%20AGES%29.pdf"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "AstronauTx receives Clinical Trial Authorisation for first-in-human Phase 1 trial of ATX1225",
+          "url": "https://www.biospace.com/press-releases/astronautx-receives-clinical-trial-authorisation-for-first-in-human-phase-1-trial-of-atx1225"
+        },
+        {
+          "publisher": "Finviz / GlobeNewswire",
+          "title": "CAMP4 Therapeutics Receives Clinical Trial Application Approval for Phase 1/2 Clinical Trial of CMP-002 in Patients with SYNGAP1-Related Disorder in the European Union",
+          "url": "https://finviz.com/news/408640/camp4-therapeutics-receives-clinical-trial-application-approval-for-phase-12-clinical-trial-of-cmp-002-in-patients-with-syngap1-related-disorder-in-the-european-union"
+        }
+      ],
+      "date": "2027-01-01",
+      "dateLong": "1 janv. 2027"
+    },
+    {
       "term": "Pedicle Screw",
       "full": "Pedicle Screw Fixation (vis pédiculaire)",
       "fr": "Vis pédiculaire",

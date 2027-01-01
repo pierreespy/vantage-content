@@ -2,6 +2,86 @@
   "generatedAt": "2027-01-01",
   "words": [
     {
+      "term": "CTA",
+      "full": "Clinical Trial Application",
+      "fr": "Request to start a human trial",
+      "field": "Regulatory · Clinical development",
+      "definition": "The file a company submits in Europe for permission to test a drug in humans.",
+      "parts": [
+        {
+          "label": "File",
+          "role": "the evidence: manufacturing, animal tests, trial plan"
+        },
+        {
+          "label": "CTIS",
+          "role": "the counter: one website for the whole European Union"
+        },
+        {
+          "label": "Countries",
+          "role": "the judges: drug agencies and ethics committees"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Submit",
+          "t": "The company sends one online application, covering up to 30 European countries."
+        },
+        {
+          "n": "2",
+          "h": "Assess",
+          "t": "Countries review the science together, then each issues its own decision."
+        },
+        {
+          "n": "3",
+          "h": "Start",
+          "t": "Once approval is granted, the first volunteer can receive the product."
+        }
+      ],
+      "why": "This is when a biotech moves from the lab to humans, often just before or after a funding round. Review takes 60 days, up to 106 if regulators ask questions; a pilot track aims for 70 days. Keep in mind: a filing is not an approval, and an approval says nothing about whether the drug works.",
+      "startups": [
+        {
+          "name": "Saniona",
+          "use": "EU filing for SAN2668 in severe childhood epilepsies, submitted in late December 2026 according to BioWorld",
+          "place": "Glostrup, Denmark"
+        },
+        {
+          "name": "AstronauTx",
+          "use": "UK clearance on December 16, 2026 to test ATX1225, which aims for deeper sleep",
+          "place": "London, UK"
+        },
+        {
+          "name": "CAMP4 Therapeutics",
+          "use": "Approval from several EU countries in October 2026 for CMP-002, in a rare brain disorder",
+          "place": "Watertown, USA"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EMA",
+          "title": "Clinical Trials Regulation",
+          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/clinical-trials-human-medicines/clinical-trials-regulation"
+        },
+        {
+          "publisher": "ACT EU / CTCG",
+          "title": "Update on FAST-EU (Facilitating and Accelerating Strategic Clinical Trials)",
+          "url": "https://accelerating-clinical-trials.europa.eu/system/files/2026-03/Update%20on%20FAST-EU%20%28Facilitating%20and%20Accelerating_M.Lunzer%20%28CTCG%20%2C%20AGES%29.pdf"
+        },
+        {
+          "publisher": "BioSpace",
+          "title": "AstronauTx receives Clinical Trial Authorisation for first-in-human Phase 1 trial of ATX1225",
+          "url": "https://www.biospace.com/press-releases/astronautx-receives-clinical-trial-authorisation-for-first-in-human-phase-1-trial-of-atx1225"
+        },
+        {
+          "publisher": "Finviz / GlobeNewswire",
+          "title": "CAMP4 Therapeutics Receives Clinical Trial Application Approval for Phase 1/2 Clinical Trial of CMP-002 in Patients with SYNGAP1-Related Disorder in the European Union",
+          "url": "https://finviz.com/news/408640/camp4-therapeutics-receives-clinical-trial-application-approval-for-phase-12-clinical-trial-of-cmp-002-in-patients-with-syngap1-related-disorder-in-the-european-union"
+        }
+      ],
+      "date": "2027-01-01",
+      "dateLong": "Jan 1, 2027"
+    },
+    {
       "term": "Pedicle Screw",
       "full": "Pedicle Screw Fixation",
       "fr": "Spine anchoring screw",
