@@ -2,6 +2,86 @@
   "generatedAt": "2027-01-02",
   "words": [
     {
+      "term": "siRNA",
+      "full": "Small interfering RNA (petit ARN interférent)",
+      "fr": "Petit ARN interférent",
+      "field": "ARN · Extinction de gènes",
+      "definition": "Un petit morceau d'ARN qui détruit le message d'un gène, pour que la cellule ne fabrique plus une protéine nuisible.",
+      "parts": [
+        {
+          "label": "Brin guide",
+          "role": "l'adresse : il reconnaît le message à détruire"
+        },
+        {
+          "label": "RISC",
+          "role": "les ciseaux : la machine de la cellule qui coupe"
+        },
+        {
+          "label": "Transporteur",
+          "role": "le livreur : il amène l'ARN dans le bon organe"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Livrer",
+          "t": "Le petit ARN entre dans la cellule, souvent accroché à un sucre qui vise le foie."
+        },
+        {
+          "n": "2",
+          "h": "Repérer",
+          "t": "Son brin guide se charge dans la machine RISC et trouve le message du gène."
+        },
+        {
+          "n": "3",
+          "h": "Couper",
+          "t": "RISC coupe le message, puis recommence sur un autre : une dose agit longtemps."
+        }
+      ],
+      "why": "Une piqûre peut agir des mois : chez City Therapeutics, l'effet d'une seule dose a duré environ six mois chez des volontaires sains. Le foie est bien maîtrisé. La valeur se déplace donc vers ceux qui atteignent les reins, les vaisseaux ou une tumeur. À vérifier avant d'investir : la preuve que le produit arrive vraiment dans l'organe visé, chez l'humain.",
+      "startups": [
+        {
+          "name": "Undecimal Bio",
+          "use": "Transporteurs pour viser le rein et les vaisseaux ; 18 M$ d'amorçage en octobre 2026, menés par 4BIO et IQ Capital",
+          "place": "Cambridge, Royaume-Uni"
+        },
+        {
+          "name": "Silexion Therapeutics",
+          "use": "SIL204 contre KRAS, injecté dans la tumeur du pancréas ; phase 2/3 en Israël et en Allemagne",
+          "place": "Israël"
+        },
+        {
+          "name": "City Therapeutics",
+          "use": "ARN plus courts contre les caillots, en phase 1 ; 99,5 M$ de Series B en juin 2026",
+          "place": "États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "PubMed",
+          "title": "RNA interference in the era of nucleic acid therapeutics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38409587/"
+        },
+        {
+          "publisher": "European Biotechnology Magazine",
+          "title": "Undecimal raises $18M to take siRNA beyond the liver",
+          "url": "https://european-biotechnology.com/latest-news/undecimal-raises-18m-to-take-sirna-beyond-the-liver/"
+        },
+        {
+          "publisher": "City Therapeutics",
+          "title": "City Therapeutics Announces $99.5 Million Series B Financing to Advance Next-Generation RNAi Therapeutics",
+          "url": "https://investors.citytx.com/news-releases/news-release-details/city-therapeutics-announces-995-million-series-b-financing"
+        },
+        {
+          "publisher": "Investing.com",
+          "title": "City Therapeutics reports Phase 1 data for FXI drug candidate",
+          "url": "https://www.investing.com/news/company-news/city-therapeutics-reports-phase-1-data-for-fxi-drug-candidate-93CH-5083659"
+        }
+      ],
+      "date": "2027-01-02",
+      "dateLong": "2 janv. 2027"
+    },
+    {
       "term": "MIGS",
       "full": "Minimally Invasive Glaucoma Surgery (chirurgie mini-invasive du glaucome)",
       "fr": "Chirurgie mini-invasive du glaucome",

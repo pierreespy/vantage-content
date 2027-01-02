@@ -1,71 +1,71 @@
 {
-  "dateLong": "Jan 1, 2027",
+  "dateLong": "Jan 2, 2027",
   "ticker": [
     {
-      "company": "BIOSIMILAIRES DMLA",
-      "amount": "Law published",
+      "company": "HAS",
+      "amount": "Penalty ≤ 10%",
       "kind": "reg"
     },
     {
-      "company": "OCULIS",
-      "amount": "Trial missed",
-      "kind": "tech"
+      "company": "ABCELY",
+      "amount": "Liquidation",
+      "kind": "mna"
     },
     {
-      "company": "BESPONSA",
-      "amount": "Rehab funding",
+      "company": "SANOFI / INSMED",
+      "amount": "$41B",
+      "kind": "mna"
+    },
+    {
+      "company": "DÉSESCALADE",
+      "amount": "3-year trial",
       "kind": "reg"
     },
     {
-      "company": "PROVEPHARM",
-      "amount": "New R&D head",
+      "company": "SILEXION",
+      "amount": "1st EU patients",
       "kind": "tech"
     },
     {
-      "company": "IA / LÉON BÉRARD",
-      "amount": "19.5% in Phase 2",
-      "kind": "tech"
-    },
-    {
-      "company": "SANIONA",
-      "amount": "EU filing",
+      "company": "SANDOZ",
+      "amount": "Generic launched",
       "kind": "reg"
     }
   ],
   "lead": {
-    "kicker": "Market access · Ophthalmology",
-    "title": "Eye disease: a new French law lets pharmacists test swapping macular degeneration drugs for cheaper copies",
-    "deck": "Published on December 31, France's social security budget opens a three-year trial in this disease of the retina. What is new: the copy need not match the prescribed product, if that product has no recognized added benefit. Nothing changes yet, as the decree and the list are still missing. Doctors can object on medical grounds.",
-    "company": "Ministère de la Santé",
+    "kicker": "Market access · Reimbursement",
+    "title": "Reimbursed drugs: France's health authority must re-examine some every year, with fines possible",
+    "deck": "The law published on December 31 lets the HAS ask a drug company for new data, due within five years. Without an answer, the penalty can reach 10% of the product's annual sales. If the opinion is negative, ministers must say publicly what they intend to do. For a biotech, proof no longer stops at reimbursement: later studies need a budget too.",
+    "company": "Haute Autorité de santé",
     "sector": "Regulatory",
     "pillar": "marche",
     "signalType": "reimbursement",
     "strength": 3,
-    "url": "https://www.santematin.fr/dmla-biosimilaires-substitution-pharmacie-experimentation-loi-2027"
+    "url": "https://www.santematin.fr/medicaments-rembourses-haute-autorite-sante-reevaluation-annuelle-2027"
   },
   "milestone": {
-    "company": "Oculis",
-    "milestone": "Trial missed",
-    "title": "Dry eye: Oculis's drops fail, even in patients selected by their genes",
-    "summary": "In PREDICT-1, 176 patients received licaminlimab or drops with no active ingredient. After 29 days, discomfort had not eased enough, either in carriers of the targeted genetic marker or in the whole group. The product was well tolerated.",
-    "why": "Sorting patients by their genes was supposed to give a clearer signal: here it was not enough. The Swiss company is leaving dry eye and betting everything on Privosegtor, for the optic nerve. It says it has cash into 2030.",
-    "place": "Zug",
-    "sector": "Ophthalmology",
+    "company": "Silexion Therapeutics",
+    "milestone": "First EU patients",
+    "title": "Pancreatic cancer: Silexion treats its first European patients by injecting the tumour",
+    "summary": "SIL204 silences KRAS, a gene that drives the tumour to grow. The first four patients in this phase 2/3 trial were treated in Tel Aviv, Munich and Ulm, on top of chemotherapy. No side effect forced a dose limit, the company says.",
+    "why": "Direct injection aims to solve the big problem with these RNA drugs: reaching anything other than the liver. But four patients say nothing about efficacy. A safety committee rules in late January on a higher dose, and first biomarker data are due by the end of March.",
+    "place": "Munich and Ulm",
+    "sector": "Oncology",
     "signalType": "clinical_update",
-    "url": "https://6ix.com/news/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease"
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428821/0/en/silexion-therapeutics-announces-successful-completion-of-first-cohort-dosing-in-phase-2-3-clinical-trial-of-sil204-in-locally-advanced-pancreatic-cancer.html"
   },
   "brefsEurope": [
     {
-      "company": "Centre Léon Bérard",
-      "place": "Lyon",
+      "company": "Abcely",
+      "place": "Nantes",
       "country": "FR",
-      "sector": "AI drug discovery",
-      "pillar": "innovation",
-      "signalType": "publication_preprint",
+      "sector": "Oncology",
+      "pillar": "financement",
+      "signalType": "acquisition",
       "strength": 2,
-      "title": "AI-designed drugs: 78% pass Phase 1, but fewer than 20% pass Phase 2",
-      "summary": "Lyon oncologist Loïc Verlingue took part in this count of 129 products tested in humans. AI helps find well-tolerated molecules, but not yet to prove they work. Another estimate gives 28%, close to the industry average.",
-      "url": "https://www.clubic.com/actualite-646162-cancer-medicaments-ia-essais-cliniques-efficacite.html"
+      "title": "Nantes: Abcely, a biotech betting on IgA antibodies against cancer, goes into liquidation",
+      "summary": "The court ruled on December 9, less than three months after insolvency protection began. Abcely had raised more than €2.4M in 2023, with GO Capital and Angels Santé. What happens to its patents is unknown: an opening for a buyer.",
+      "url": "https://infos-media-nantes.fr/nantes-biotech-abcely-liquidation-judiciaire-decembre-2026/"
     },
     {
       "company": "Ministère de la Santé",
@@ -73,149 +73,172 @@
       "country": "FR",
       "sector": "Regulatory",
       "pillar": "marche",
-      "signalType": "reimbursement",
+      "signalType": "grant_award",
       "strength": 2,
-      "title": "Besponsa and Takhzyro: separate funding, but only in rehabilitation care",
-      "summary": "On the same day, these treatments for a leukemia and a rare swelling disorder leave the list used by acute-care hospitals. There, the cost falls back on the hospital. For a drugmaker, losing that list can slow sales.",
-      "url": "https://www.santematin.fr/besponsa-takhzyro-liste-en-sus-soins-readaptation-janvier-2027"
+      "title": "Lighter treatments: France's public insurer may fund trials that drug companies won't",
+      "summary": "For three years, academic teams will be able to test whether patients can be treated for less time or less intensively without losing out. No budget is set. A positive result would cut sales of some products.",
+      "url": "https://www.santematin.fr/recherche-clinique-allegement-traitements-financement-assurance-maladie-2027"
     },
     {
-      "company": "Provepharm",
-      "place": "Marseille",
+      "company": "Sanofi",
+      "place": "Paris",
       "country": "FR",
       "sector": "Biotech",
-      "pillar": "marche",
-      "signalType": "leadership_hire",
-      "strength": 3,
-      "title": "Provepharm: Sébastien Ballet takes charge of research and medical affairs",
-      "summary": "The neuroscience PhD joins the executive committee of the Marseille drugmaker. The role also covers regulatory affairs and safety monitoring. The company develops dyes that help surgeons see tissue.",
-      "url": "https://gomet.net/sebastien-ballet-nouveau-directeur-provepharm/"
+      "pillar": "financement",
+      "signalType": "acquisition",
+      "strength": 5,
+      "title": "Biotech buyouts: with Insmed at $41B, Sanofi signed by far the biggest deal of 2026",
+      "summary": "A tally published on January 1 puts the top 25 deals at $156B, more than a quarter of it from this one purchase. It still has to close, in the first half of the year. Lilly was the busiest buyer, with eight acquisitions.",
+      "url": "https://www.biopharmawatch.com/blog/biotech-mergers-acquisitions-2026-ranked"
     },
     {
-      "company": "Saniona",
-      "place": "Glostrup",
-      "country": "DK",
-      "sector": "Neuroscience",
+      "company": "Sandoz",
+      "place": "Basel",
+      "country": "CH",
+      "sector": "Biotech",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
       "strength": 3,
-      "title": "Severe childhood epilepsies: Saniona asks Europe to clear its first human trial",
-      "summary": "According to BioWorld, the filing for SAN2668 went in at the end of December. The trial would start in healthy volunteers. The idea: keep the seizure-fighting power of benzodiazepines with fewer unwanted effects.",
-      "url": "https://www.bioworld.com/articles/736240-saniona-files-cta-for-san-2668"
+      "title": "Diabetes: Switzerland's Sandoz launches its copy of Ozempic in Canada",
+      "summary": "After Brazil, it is the company's second country for this type of product. Two rivals, Apotex and Dr. Reddy's, have been there since May. Canada is becoming a real-life test of falling prices, ahead of Europe.",
+      "url": "https://www.webdisclosure.com/press-release/sandoz-group-ag-etr-sandoz-launches-generic-semaglutide-in-canada-advancing-access-to-affordable-glp-1-treatment-option-in-key-global-market-LrLJgEqSkqK"
     },
     {
-      "company": "Biotech Booster",
-      "place": "The Hague",
-      "country": "NL",
+      "company": "Novartis",
+      "place": "Basel",
+      "country": "CH",
+      "sector": "Oncology",
+      "pillar": "marche",
+      "signalType": "reimbursement",
+      "strength": 3,
+      "title": "Prostate cancer: South Korea still does not cover Novartis's Pluvicto",
+      "summary": "The radioactive drug did not clear the public insurer's expert review. Nuclear medicine doctors protested on December 31: six cycles cost patients more than 200 million won. A reminder that approval alone is not enough.",
+      "url": "https://world-today-journal.com/pluvicto-costs-200-million-won-south-korea-declines-health/"
+    },
+    {
+      "company": "University of Copenhagen",
+      "place": "Copenhagen",
+      "country": "DK",
+      "sector": "Biotech",
+      "pillar": "innovation",
+      "signalType": "publication_preprint",
+      "strength": 2,
+      "title": "Antibiotic resistance: bacteria also share shields against the viruses meant to kill them",
+      "summary": "Copenhagen researchers analysed nearly half a million small rings of DNA, called plasmids. These often carry such defences, according to Nature Microbiology. Companies developing phage treatments will have to take this into account.",
+      "url": "https://nordiclifescience.org/bacteria-share-phage-defenses-study-finds/"
+    },
+    {
+      "company": "NIHR",
+      "place": "London",
+      "country": "GB",
       "sector": "Fund",
       "pillar": "financement",
       "signalType": "grant_award",
-      "strength": 3,
-      "title": "Netherlands: €23.3M for 57 biotech projects still close to the lab",
-      "summary": "Health is only part of the batch, with MimeCure in Groningen targeting damaged lungs and Alturos in Tilburg working on Alzheimer's. Each team has two years. More rounds are planned through 2031: a pool worth watching.",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/28/biotech-sector-belangrijk-voor-maatschappij-en-economische-groei-kabinet-investeert-in-57-nieuwe-projecten"
-    },
-    {
-      "company": "Savara",
-      "place": "United Kingdom",
-      "country": "GB",
-      "sector": "Biotech",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "Rare lung disease: UK decision on molgramostim slips to early 2027",
-      "summary": "US-based Savara expected a decision by the end of December; it is still discussing the label with the regulator, MHRA. The inhaled product would be the country's first drug for autoimmune pulmonary alveolar proteinosis.",
-      "url": "https://www.biospace.com/press-releases/savara-provides-u-k-regulatory-update-on-the-molgramostim-marketing-authorisation-application-maa-for-autoimmune-pulmonary-alveolar-proteinosis-autoimmune-pap"
+      "title": "Dementia: four countries line up £28.5M for large joint clinical trials",
+      "summary": "The UK is teaming up with Australia, Switzerland and Canada. The call is due to open in January and fund three to five trials, for up to five years. A source of public money for testing a product that is already well advanced.",
+      "url": "https://www.ddw-online.com/international-partners-launch-28-million-dementia-research-initiative-45138-202612/"
     }
   ],
   "brefsIntl": [
     {
-      "company": "CSPC Pharmaceutical Group",
-      "place": "Shijiazhuang",
-      "sector": "Biotech",
-      "pillar": "financement",
-      "signalType": "early_partnership",
+      "company": "FDA",
+      "place": "United States",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 3,
+      "title": "United States: 61 new drugs approved in 2026, the highest count since 2014",
+      "summary": "That is 15 more than in 2025, and half work in a new way. Cancer leads, ahead of rare diseases. The first PROTAC, which makes the cell destroy a protein, is among them.",
+      "url": "https://flcube.com/fda-cder-cleared-61-novel-drugs-in-2026-most-approvals-since-2014-half-first-in-class/"
+    },
+    {
+      "company": "Verastem Oncology",
+      "place": "Massachusetts",
+      "sector": "Oncology",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
       "strength": 4,
-      "title": "China: nearly $190B in licenses sold abroad in 2026, a record",
-      "summary": "More than 220 deals were signed, but only about $12B is paid upfront. The largest ties CSPC to AstraZeneca, worth up to $18.5B in obesity. For a European biotech, that is direct competition for big pharma's attention.",
-      "url": "https://en.sedaily.com/business/2026/12/31/chinas-biotech-licensing-deals-near-190-billion-in-record"
+      "title": "Pancreatic cancer: Verastem opens a phase 3 trial in first-line treatment",
+      "summary": "The VS-7375 pill targets a specific form of KRAS called G12D. In 22 previously treated patients, tumours shrank markedly in 41% of cases. The drug will now be compared with chemotherapy, the only real test.",
+      "url": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-advances-vs-7375-kras-g12d-clinical-program"
     }
   ],
   "word": {
-    "term": "CTA",
-    "full": "Clinical Trial Application",
-    "fr": "Request to start a human trial",
-    "field": "Regulatory · Clinical development",
-    "definition": "The file a company submits in Europe for permission to test a drug in humans.",
+    "term": "siRNA",
+    "full": "Small interfering RNA",
+    "fr": "Small interfering RNA",
+    "field": "RNA · Gene silencing",
+    "definition": "A small piece of RNA that destroys a gene's message, so the cell stops making a harmful protein.",
     "parts": [
       {
-        "label": "File",
-        "role": "the evidence: manufacturing, animal tests, trial plan"
+        "label": "Guide strand",
+        "role": "the address: it recognises the message to destroy"
       },
       {
-        "label": "CTIS",
-        "role": "the counter: one website for the whole European Union"
+        "label": "RISC",
+        "role": "the scissors: the cell machinery that cuts"
       },
       {
-        "label": "Countries",
-        "role": "the judges: drug agencies and ethics committees"
+        "label": "Carrier",
+        "role": "the courier: it takes the RNA to the right organ"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Submit",
-        "t": "The company sends one online application, covering up to 30 European countries."
+        "h": "Deliver",
+        "t": "The small RNA enters the cell, often attached to a sugar that targets the liver."
       },
       {
         "n": "2",
-        "h": "Assess",
-        "t": "Countries review the science together, then each issues its own decision."
+        "h": "Find",
+        "t": "Its guide strand loads into the RISC machinery and finds the gene's message."
       },
       {
         "n": "3",
-        "h": "Start",
-        "t": "Once approval is granted, the first volunteer can receive the product."
+        "h": "Cut",
+        "t": "RISC cuts the message, then moves on to another: one dose lasts a long time."
       }
     ],
-    "why": "This is when a biotech moves from the lab to humans, often just before or after a funding round. Review takes 60 days, up to 106 if regulators ask questions; a pilot track aims for 70 days. Keep in mind: a filing is not an approval, and an approval says nothing about whether the drug works.",
+    "why": "One injection can work for months: at City Therapeutics, the effect of a single dose lasted about six months in healthy volunteers. The liver is well mastered. Value is therefore shifting to those who can reach the kidneys, blood vessels or a tumour. To check before investing: proof that the drug really reaches the target organ, in humans.",
     "startups": [
       {
-        "name": "Saniona",
-        "use": "EU filing for SAN2668 in severe childhood epilepsies, submitted in late December 2026 according to BioWorld",
-        "place": "Glostrup, Denmark"
+        "name": "Undecimal Bio",
+        "use": "Carriers aimed at the kidney and blood vessels; $18M seed in October 2026, led by 4BIO and IQ Capital",
+        "place": "Cambridge, UK"
       },
       {
-        "name": "AstronauTx",
-        "use": "UK clearance on December 16, 2026 to test ATX1225, which aims for deeper sleep",
-        "place": "London, UK"
+        "name": "Silexion Therapeutics",
+        "use": "SIL204 against KRAS, injected into pancreatic tumours; phase 2/3 in Israel and Germany",
+        "place": "Israel"
       },
       {
-        "name": "CAMP4 Therapeutics",
-        "use": "Approval from several EU countries in October 2026 for CMP-002, in a rare brain disorder",
-        "place": "Watertown, USA"
+        "name": "City Therapeutics",
+        "use": "Shorter RNAs against blood clots, in phase 1; $99.5M Series B in June 2026",
+        "place": "United States"
       }
     ],
     "sources": [
       {
-        "publisher": "EMA",
-        "title": "Clinical Trials Regulation",
-        "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/clinical-trials-human-medicines/clinical-trials-regulation"
+        "publisher": "PubMed",
+        "title": "RNA interference in the era of nucleic acid therapeutics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38409587/"
       },
       {
-        "publisher": "ACT EU / CTCG",
-        "title": "Update on FAST-EU (Facilitating and Accelerating Strategic Clinical Trials)",
-        "url": "https://accelerating-clinical-trials.europa.eu/system/files/2026-03/Update%20on%20FAST-EU%20%28Facilitating%20and%20Accelerating_M.Lunzer%20%28CTCG%20%2C%20AGES%29.pdf"
+        "publisher": "European Biotechnology Magazine",
+        "title": "Undecimal raises $18M to take siRNA beyond the liver",
+        "url": "https://european-biotechnology.com/latest-news/undecimal-raises-18m-to-take-sirna-beyond-the-liver/"
       },
       {
-        "publisher": "BioSpace",
-        "title": "AstronauTx receives Clinical Trial Authorisation for first-in-human Phase 1 trial of ATX1225",
-        "url": "https://www.biospace.com/press-releases/astronautx-receives-clinical-trial-authorisation-for-first-in-human-phase-1-trial-of-atx1225"
+        "publisher": "City Therapeutics",
+        "title": "City Therapeutics Announces $99.5 Million Series B Financing to Advance Next-Generation RNAi Therapeutics",
+        "url": "https://investors.citytx.com/news-releases/news-release-details/city-therapeutics-announces-995-million-series-b-financing"
       },
       {
-        "publisher": "Finviz / GlobeNewswire",
-        "title": "CAMP4 Therapeutics Receives Clinical Trial Application Approval for Phase 1/2 Clinical Trial of CMP-002 in Patients with SYNGAP1-Related Disorder in the European Union",
-        "url": "https://finviz.com/news/408640/camp4-therapeutics-receives-clinical-trial-application-approval-for-phase-12-clinical-trial-of-cmp-002-in-patients-with-syngap1-related-disorder-in-the-european-union"
+        "publisher": "Investing.com",
+        "title": "City Therapeutics reports Phase 1 data for FXI drug candidate",
+        "url": "https://www.investing.com/news/company-news/city-therapeutics-reports-phase-1-data-for-fxi-drug-candidate-93CH-5083659"
       }
     ]
   }
