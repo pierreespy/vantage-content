@@ -1,256 +1,255 @@
 {
-  "dateLong": "Jan 1, 2027",
+  "dateLong": "Jan 2, 2027",
   "ticker": [
     {
-      "company": "CIRCLE HEALTH",
-      "amount": "Cyberattack",
-      "kind": "tech"
-    },
-    {
-      "company": "BIO LOGBOOK",
-      "amount": "20-doctor test",
-      "kind": "tech"
-    },
-    {
-      "company": "RDV MANQUÉS",
-      "amount": "Fee struck down",
+      "company": "LOGICIELS SANTÉ",
+      "amount": "Approval",
       "kind": "reg"
     },
     {
-      "company": "EHDS",
-      "amount": "March 26",
-      "kind": "reg"
-    },
-    {
-      "company": "CONSIP",
-      "amount": "€460M",
+      "company": "REGISTRE CANCERS",
+      "amount": "Mid-2027",
       "kind": "tech"
     },
     {
-      "company": "TELLMI",
-      "amount": "≤ £1M",
+      "company": "CERTIFICAT DÉCÈS",
+      "amount": "New form",
+      "kind": "reg"
+    },
+    {
+      "company": "CENTRES DE SANTÉ",
+      "amount": "Flat fee",
+      "kind": "reg"
+    },
+    {
+      "company": "ITALIE / SIAP",
+      "amount": "Weekly",
+      "kind": "reg"
+    },
+    {
+      "company": "NOTTINGHAMSHIRE",
+      "amount": "£688,000",
       "kind": "tech"
     }
   ],
   "lead": {
-    "kicker": "Cybersecurity · Hospitals",
-    "title": "Cyberattack: Circle, Britain's largest private hospital group, shuts down part of its IT",
-    "deck": "The threat was spotted on December 26. Hospitals remain open, but patients cannot phone them and records can no longer be reached remotely. A hacking group called Wasp claims the attack and threatens to publish data on January 10, which nobody has been able to verify. For any software vendor, the question becomes: what still works without the system?",
-    "company": "Circle Health Group",
-    "sector": "Cybersecurity",
+    "kicker": "Regulation · Software",
+    "title": "Billing software: French vendors will need the public insurer's approval to stay in practices",
+    "deck": "The law published on December 31 gives the head of the public health funds the power to approve this software. A vendor that is late with updates risks a fine or losing approval. Electronic billing will also extend to teleconsultation companies, psychologists and patient transport, between 2028 and 2029. Small vendors will have to choose: invest, or rely on an engine that is already approved.",
+    "company": "Assurance maladie",
+    "sector": "Regulatory",
     "pillar": "marche",
     "signalType": "regulatory_milestone",
     "strength": 3,
-    "url": "https://periskopi.com/en/2026/12/cyberattack-disrupts-it-systems-at-britains-largest-private-hospital-group"
+    "url": "https://www.santematin.fr/tiers-payant-justificatifs-facturation-assurance-maladie-loi-2027"
   },
   "milestone": {
-    "company": "Bio Logbook",
-    "milestone": "Practice pilot",
-    "title": "Blood tests: twenty doctors will try a Nantes tool that compares your results with people like you",
-    "summary": "Bio Logbook's CE-marked tool opens inside Maiia Médecin, Cegedim Santé's software. The pilot runs for two months from early 2027, with patients informed beforehand. The agreement was announced on December 18.",
-    "why": "A value can be \"normal\" for everyone and abnormal for you: that is where the tool wants to help. For a company of about a dozen people, getting inside software already in place beats selling to each practice. But twenty doctors will measure usage, not health benefit.",
-    "place": "Nantes",
-    "sector": "Clinical AI",
-    "signalType": "early_partnership",
-    "url": "https://www.ideal-investisseur.fr/actions-b/cegedim-sante-va-tester-un-outil-daide-a-la-lecture-des-analyses-medicales-aupres-de-vingt-medecins/32025.html"
+    "company": "Institut national du cancer",
+    "milestone": "Shared tool mid-2027",
+    "title": "Cancer registry: one shared system for France's 27 local registries by mid-2027",
+    "summary": "The health ministry gave this date on December 31, after tests in 2026. These registries cover only 20 to 24% of the population. Their records have already been matched with care data at a rate above 95%, for 819,000 people.",
+    "why": "Knowing who is ill, where and on what treatment helps both research and product evaluation. For young data companies the need is clear: filling in these records without retyping. But the full registry is still several years away.",
+    "place": "Boulogne-Billancourt",
+    "sector": "Health data",
+    "signalType": "regulatory_milestone",
+    "url": "https://www.santematin.fr/registre-national-cancers-registres-locaux-systeme-informatique-2027"
   },
   "brefsEurope": [
     {
-      "company": "Conseil constitutionnel",
+      "company": "Inserm",
+      "place": "Paris",
+      "country": "FR",
+      "sector": "Health data",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "Death certificates: a new French form since January 1, to count causes better",
+      "summary": "It moves closer to the WHO model and gives more detail on accidents, pregnancy and child deaths. Care is needed with 2027 figures: a cause may rise simply because it is better recorded. Software using these data will have to adapt.",
+      "url": "https://www.santematin.fr/certificats-deces-statistiques-mortalite-nouveaux-modeles-2027"
+    },
+    {
+      "company": "Ministère de la Santé",
       "place": "Paris",
       "country": "FR",
       "sector": "Regulatory",
       "pillar": "marche",
-      "signalType": "regulatory_milestone",
+      "signalType": "reimbursement",
       "strength": 2,
-      "title": "Missed appointments: France's \"no-show fee\" is struck down for lack of clear rules",
-      "summary": "The judges said the law failed to state who would get the money or how patients would be told. Practices therefore keep their usual tools: reminders, waiting lists, online cancellation. That keeps demand alive for scheduling software.",
-      "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-918-dc-du-30-decembre-2026-communique-de-presse"
+      "title": "Health centres: paid for the patients they follow rather than for each visit",
+      "summary": "The law opens this flat fee for general practice when the patient's regular doctor works at the centre. The amount will depend on patient numbers and profiles. Remote follow-up and prevention then start to pay: an opening for digital tools.",
+      "url": "https://www.santematin.fr/centres-sante-forfait-medecine-generale-patientele-2027"
     },
     {
-      "company": "Station S",
-      "place": "Nantes",
-      "country": "FR",
-      "sector": "Digital Health",
-      "pillar": "naissances",
-      "signalType": "early_partnership",
-      "strength": 1,
-      "title": "Nantes: students will show their treatment-tracking apps on January 28",
-      "summary": "The second Connected Health Challenge brings the technical university together with professionals in the city's health district, near the future hospital. These are school projects, not yet companies, but a good place to recruit.",
-      "url": "https://infos-media-nantes.fr/nantes-iut-defi-sante-connectee-station-s-28-janvier-2027/"
-    },
-    {
-      "company": "Union européenne",
-      "place": "Brussels",
-      "country": "BE",
-      "sector": "Regulatory",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "Health data: the EU regulation applies on March 26, but the practical part waits until 2029",
-      "summary": "By then, each country must name its authorities. Cross-border record sharing and the use of data for research mostly arrive in 2029, then 2031. That gives vendors about two years to adopt the common formats.",
-      "url": "https://www.dpo-partage.fr/ehds-26-mars-2027-application/"
-    },
-    {
-      "company": "gematik",
-      "place": "Berlin",
-      "country": "DE",
-      "sector": "Cybersecurity",
-      "pillar": "marche",
-      "signalType": "regulatory_milestone",
-      "strength": 2,
-      "title": "Germany: the agency behind the electronic patient record admits an IT intrusion",
-      "summary": "Detected on December 24, it exposed names and email addresses of staff and partners. According to gematik, no medical records are affected. The immediate risk: very convincing fake emails sent across the sector.",
-      "url": "https://www.toptechnews.de/2026/12/31/gematik-cyberangriff-interne-it-patientendaten-nicht-betroffen/"
-    },
-    {
-      "company": "Consip",
+      "company": "Ministero della Salute",
       "place": "Rome",
       "country": "IT",
-      "sector": "Health data",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Italy: €460M in ready-made contracts for hospital data and AI",
-      "summary": "Since December 30, public hospitals can order without running their own tender, for 24 months. Almaviva, Engineering and GPI are among those selected. For a start-up, the way in is through them. It is a ceiling, not actual spending.",
-      "url": "https://www.rivista.ai/2026/12/30/consip-sanita-digitale-intelligenza-artificiale-460-milioni"
-    },
-    {
-      "company": "Tellmi",
-      "place": "Somerset",
-      "country": "GB",
-      "sector": "Mental health",
-      "pillar": "marche",
-      "signalType": "early_partnership",
-      "strength": 3,
-      "title": "Youth mental health: Tellmi wins up to £1M from the NHS in Somerset",
-      "summary": "The five-year contract starts on April 1. The app lets young people talk to each other under moderation and reach professionals. It helps while waiting for an appointment but does not replace specialist care.",
-      "url": "https://distilledpost.com/post/somersets-ps1-million-mental-health-deal-tests-nhs-digital-ambitions"
-    },
-    {
-      "company": "Erasmus MC",
-      "place": "Rotterdam",
-      "country": "NL",
-      "sector": "Clinical AI",
-      "pillar": "innovation",
-      "signalType": "early_partnership",
-      "strength": 2,
-      "title": "Colon cancer: Rotterdam leads an AI that combines scans, tissue and lab results",
-      "summary": "The COLIMA project brings together eight hospitals in Europe and Canada and targets cancers that have spread to the liver. It should help choose treatment and follow-up. It uses only existing data: proof in patients will come later.",
-      "url": "https://ioplus.nl/en/posts/dutch-led-ai-project-aims-to-improve-colon-cancer-care"
-    },
-    {
-      "company": "Ministerie van VWS",
-      "place": "The Hague",
-      "country": "NL",
       "sector": "Regulatory",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
       "strength": 2,
-      "title": "Netherlands: watchdog says ministry is ignoring its advice on sharing records",
-      "summary": "After three years, the program has barely improved care, according to the AcICT. Yet the ministry is aiming for €340M in yearly savings from 2029. A useful warning for every country building such networks.",
-      "url": "https://www.computable.nl/2026/12/30/acict-vws-negeert-belangrijkste-adviezen-voor-digitalisering-zorg/"
+      "title": "Italy: family doctors' data now go up to the ministry every week",
+      "summary": "Until now it was monthly. Software vendors complain of rules that differ by region and ask who will pay for the updates. A market split into twenty-one pieces, which is hard for a start-up.",
+      "url": "https://www.sbircialanotizia.it/articoli/2027/01/02/siap-medici-base-pediatri-dati-settimanali-0axh7/"
+    },
+    {
+      "company": "Gemeinsamer Bewertungsausschuss",
+      "place": "Berlin",
+      "country": "DE",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "reimbursement",
+      "strength": 2,
+      "title": "Germany: filling in the patient record is still compulsory, but no longer paid",
+      "summary": "Since January 1, practices have lost this payment, scrapped by a savings law. A typical Bavarian dental practice could bill about €3,830 a year. The sales pitch changes: software now has to save time.",
+      "url": "https://bzb-online.de/artikel/pflicht-ohne-plus-befuellung-der-epa-wird-ab-2027-nicht-mehr-verguetet/"
+    },
+    {
+      "company": "Nottinghamshire Healthcare",
+      "place": "Nottingham",
+      "country": "GB",
+      "sector": "Clinical AI",
+      "pillar": "marche",
+      "signalType": "early_partnership",
+      "strength": 3,
+      "title": "AI note-taking: a Nottingham NHS trust opens a £688,000 tender",
+      "summary": "The software must listen to the consultation and draft the note. Bids are due by January 19, for a two-year contract from March that can run until 2031. A contract of a size a young company can handle.",
+      "url": "https://htn.co.uk/2026/12/29/clinical-avt-tender-launches-at-nottinghamshire-healthcare/"
+    },
+    {
+      "company": "Zorgverzekeraars Nederland",
+      "place": "Zeist",
+      "country": "NL",
+      "sector": "Fund",
+      "pillar": "financement",
+      "signalType": "grant_award",
+      "strength": 3,
+      "title": "Netherlands: €600M to spread AI dictation, online triage and home monitoring",
+      "summary": "The window is set to run from January 1 to 31, for projects between 2027 and 2029. Only six proven uses qualify. Care providers apply for the money themselves, so vendors need to help them build the case.",
+      "url": "https://dejongzorgadvies.nl/artikelen/doorbraakmiddelen-azwa-subsidie-zorgtoepassingen/"
+    },
+    {
+      "company": "UMCG",
+      "place": "Groningen",
+      "country": "NL",
+      "sector": "Hospital software",
+      "pillar": "innovation",
+      "signalType": "clinical_update",
+      "strength": 2,
+      "title": "Intensive care: eight Dutch hospitals now record only what helps the patient",
+      "summary": "The ZIRE programme, launched in April, removes pointless boxes; more units will follow in 2027. Groningen and 's-Hertogenbosch report more involved teams, without giving figures. Sometimes the right innovation is to record less.",
+      "url": "https://www.icthealth.nl/nieuws/zire-brengt-eigenaarschap-voor-kwaliteit-terug-naar-ic-teams"
     }
   ],
   "brefsIntl": [
     {
-      "company": "IMVARIA",
-      "place": "United States",
-      "sector": "Clinical AI",
+      "company": "Baylor Scott & White Health",
+      "place": "Dallas",
+      "sector": "Cybersecurity",
       "pillar": "marche",
       "signalType": "regulatory_milestone",
-      "strength": 5,
-      "title": "Lung cancer: FDA clears Bronchosolve AI to assess suspicious spots",
-      "summary": "IMVARIA's tool helps assess a nodule seen on a scan. The FDA also pre-approved certain future updates without a new filing. That is a real advantage for fast-changing software.",
-      "url": "https://www.mobihealthnews.com/news/imvaria-gains-fda-clearance-lung-nodule-detection-tool"
+      "strength": 2,
+      "title": "Texas: hospital network Baylor Scott & White warns nearly 8 million people of a data breach",
+      "summary": "Social Security numbers may have been taken, but no medical records, the group says. The intrusion dates from November. Even without health data, the scale makes it one of the sector's very large leaks.",
+      "url": "https://www.click2houston.com/news/texas/2026/12/31/nearly-8-million-texans-affected-by-baylor-scott-white-health-data-breach/"
     },
     {
-      "company": "Orlando Health",
-      "place": "Orlando",
-      "sector": "Cybersecurity",
+      "company": "Amazon",
+      "place": "Seattle",
+      "sector": "Clinical AI",
       "pillar": "innovation",
-      "signalType": "clinical_update",
+      "signalType": "publication_preprint",
       "strength": 2,
-      "title": "Florida: Orlando Health gets its patient records back eleven days after the attack",
-      "summary": "The Epic software has been working again since December 31. Pharmacy, imaging and lab systems are still being reconnected. It is still unknown whether data leaked.",
-      "url": "https://beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restores-epic-systemwide-after-ai-enabled-cyberattack"
+      "title": "Amazon's health assistant: researchers made it believe they had extra permissions",
+      "summary": "The Rein Security team also obtained internal technical information. No other patient's data were reached, and Amazon has made fixes. The lesson: access rights must be checked outside the AI.",
+      "url": "https://www.icthealth.org/news/amazon-health-ai-findings-raise-concerns-over-agent-security"
+    },
+    {
+      "company": "DEA",
+      "place": "Washington",
+      "sector": "Regulatory",
+      "pillar": "marche",
+      "signalType": "regulatory_milestone",
+      "strength": 2,
+      "title": "United States: court suspends the video-visit rule for hospice prescriptions",
+      "summary": "The rule on controlled drugs had only just taken effect on January 1. The pause is temporary and covers hospice care only. For telehealth platforms, the rest of the rule still applies.",
+      "url": "https://hospicenews.com/2027/01/01/court-suspends-portion-of-dea-telehealth-prescribing-rule/"
     }
   ],
   "word": {
-    "term": "Medication Reconciliation",
-    "full": "Medication Reconciliation",
-    "fr": "Checking the full list of medicines",
-    "field": "Hospital software · Patient safety",
-    "definition": "Checking, on entering and leaving hospital, that a patient's list of medicines is complete and free of errors.",
+    "term": "Patient Registry",
+    "full": "Patient Registry",
+    "fr": "Patient registry",
+    "field": "Health data · Research",
+    "definition": "An organised file that follows people with the same disease or treatment over time, asking the same questions about everyone.",
     "parts": [
       {
-        "label": "Sources",
-        "role": "the clues: patient, prescriptions, local pharmacy"
+        "label": "Patients",
+        "role": "the group: same disease or same treatment"
       },
       {
-        "label": "List",
-        "role": "the record: everything taken or to be taken"
+        "label": "Shared form",
+        "role": "the rule: the same data for everyone"
       },
       {
-        "label": "Pharmacist",
-        "role": "the check: spots gaps with the prescription"
+        "label": "Follow-up",
+        "role": "time: what changes over the months"
       }
     ],
     "how": [
       {
         "n": "1",
-        "h": "Collect",
-        "t": "The team cross-checks several sources, including medicines taken without a prescription."
+        "h": "Enrol",
+        "t": "Define who enters the registry and why."
       },
       {
         "n": "2",
-        "h": "Compare",
-        "t": "The validated list is set against the new prescription to find omissions and duplicates."
+        "h": "Fill in",
+        "t": "A clinician, or an AI with human review, pulls the data from the record."
       },
       {
         "n": "3",
-        "h": "Share",
-        "t": "The result is shared with the doctor, then with community care on discharge."
+        "h": "Use",
+        "t": "Researchers compare patient journeys, with quality checks."
       }
     ],
-    "why": "Every admission, transfer or discharge is a chance for error, and France's health authority promotes this check. The work is slow, so software that reads prescriptions saves time. The sector is already consolidating: Equasens is negotiating a majority stake in Synapse Medicine. Check two things: the link to the patient record and medical device status.",
+    "why": "The European Medicines Agency has set a framework for studies based on these registries, with rules on data quality. The weak point is data entry, which is slow and costly. Start-ups are handing it to AI. Treat their promises with care: at Carta, the reported accuracy is almost the same as by hand. The benefit is therefore time saved, not precision.",
     "startups": [
       {
-        "name": "Posos",
-        "use": "Reads and structures prescriptions; CE IIb certified prescribing algorithms, added to Corti's platform in 2026",
-        "place": "Paris, France"
+        "name": "MAGE-X",
+        "use": "Pre-fills cardiac surgery registries at Saint-Joseph hospital; fundraising planned for the first half of 2027",
+        "place": "Marseille, France"
       },
       {
-        "name": "Bimedoc",
-        "use": "Links community pharmacies and hospitals; claims more than 80 facilities and nearly 1,500 pharmacies",
-        "place": "France"
+        "name": "Carta Healthcare",
+        "use": "Helps fill in surgery registries; reports 99.36% accuracy in 11 hospitals, versus 99.32% by hand",
+        "place": "United States"
       },
       {
-        "name": "Synapse Medicine",
-        "use": "Hospital reconciliation module; in exclusive talks with Equasens since November 2026, sale not completed",
-        "place": "Bordeaux, France"
+        "name": "Triomics",
+        "use": "Reads charts for cancer registries; $22M raised in May 2026",
+        "place": "United States"
       }
     ],
     "sources": [
       {
-        "publisher": "HAS",
-        "title": "Mettre en œuvre la conciliation des traitements médicamenteux en établissement de santé",
-        "url": "https://www.has-sante.fr/jcms/c_2736453/fr/mettre-en-oeuvre-la-conciliation-des-traitements-medicamenteux-en-etablissement-de-sante"
+        "publisher": "EMA",
+        "title": "Generating high-quality evidence from registry-based studies",
+        "url": "https://www.ema.europa.eu/en/news/generating-high-quality-evidence-registry-based-studies"
       },
       {
-        "publisher": "Posos",
-        "title": "Posos rejoint le Corti Agentic Framework comme Expert des médicaments et de l'aide à la prescription",
-        "url": "https://www.posos.co/articles/posos-rejoint-le-corti-agentic-framework-comme-expert-des-medicaments-et-de-laide-a-la-prescription"
+        "publisher": "mySIH",
+        "title": "MAGE-X constitue son Advisory Board et accélère son développement à l'aube de 2027",
+        "url": "https://www.mysih.fr/mage-x-constitue-son-advisory-board-et-accelere-son-developpement-a-laube-de-2027/"
       },
       {
-        "publisher": "Bimedoc",
-        "title": "Bimedoc - Votre solution de soins pharmaceutiques",
-        "url": "https://www.bimedoc.com/"
+        "publisher": "Carta Healthcare",
+        "title": "Accuracy Held at 99% as Hospitals Moved NSQIP Abstraction to AI",
+        "url": "https://www.carta.healthcare/news-and-pr/accuracy-held-at-99-as-hospitals-moved-nsqip-abstraction-to-ai/"
       },
       {
-        "publisher": "Exit Club",
-        "title": "Equasens en négociations exclusives pour prendre la majorité de Synapse Medicine",
-        "url": "https://www.exit.club/actualites/synapse-medicine-equasens-negociations-exclusives-20261125"
+        "publisher": "HIT Consultant",
+        "title": "Triomics Secures $22M to Automate Oncology AI Chart Abstraction",
+        "url": "https://hitconsultant.net/2026/05/28/triomics-raises-22m-series-b-oncology-ai/"
       }
     ]
   }

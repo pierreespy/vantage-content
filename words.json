@@ -2,6 +2,86 @@
   "generatedAt": "2027-01-02",
   "words": [
     {
+      "term": "Patient Registry",
+      "full": "Patient Registry (registre de patients)",
+      "fr": "Registre de patients",
+      "field": "Données de santé · Recherche",
+      "definition": "Un fichier organisé qui suit dans le temps, avec les mêmes questions pour tous, les personnes ayant une même maladie ou un même traitement.",
+      "parts": [
+        {
+          "label": "Patients",
+          "role": "le groupe : même maladie ou même traitement"
+        },
+        {
+          "label": "Fiche commune",
+          "role": "la règle : les mêmes données pour chacun"
+        },
+        {
+          "label": "Suivi",
+          "role": "le temps : ce qui change au fil des mois"
+        }
+      ],
+      "how": [
+        {
+          "n": "1",
+          "h": "Inclure",
+          "t": "On définit qui entre dans le registre et pourquoi."
+        },
+        {
+          "n": "2",
+          "h": "Remplir",
+          "t": "Un soignant, ou une IA qu'on relit, tire les données du dossier."
+        },
+        {
+          "n": "3",
+          "h": "Exploiter",
+          "t": "Les chercheurs comparent les parcours, sous contrôle de la qualité."
+        }
+      ],
+      "why": "L'Agence européenne du médicament a fixé un cadre pour les études fondées sur ces registres, avec des règles sur la qualité des données. Le point faible est la saisie, longue et chère. Des start-up la confient à l'IA. Prudence sur leurs promesses : chez Carta, la justesse annoncée est presque la même qu'à la main. L'intérêt est donc le temps gagné, pas la précision.",
+      "startups": [
+        {
+          "name": "MAGE-X",
+          "use": "Préremplit les registres de chirurgie cardiaque de l'hôpital Saint-Joseph ; levée prévue au premier semestre 2027",
+          "place": "Marseille, France"
+        },
+        {
+          "name": "Carta Healthcare",
+          "use": "Aide à remplir les registres de chirurgie ; 99,36 % de justesse annoncés dans 11 hôpitaux, contre 99,32 % à la main",
+          "place": "États-Unis"
+        },
+        {
+          "name": "Triomics",
+          "use": "Lit les dossiers pour les registres du cancer ; 22 M$ levés en mai 2026",
+          "place": "États-Unis"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "EMA",
+          "title": "Generating high-quality evidence from registry-based studies",
+          "url": "https://www.ema.europa.eu/en/news/generating-high-quality-evidence-registry-based-studies"
+        },
+        {
+          "publisher": "mySIH",
+          "title": "MAGE-X constitue son Advisory Board et accélère son développement à l'aube de 2027",
+          "url": "https://www.mysih.fr/mage-x-constitue-son-advisory-board-et-accelere-son-developpement-a-laube-de-2027/"
+        },
+        {
+          "publisher": "Carta Healthcare",
+          "title": "Accuracy Held at 99% as Hospitals Moved NSQIP Abstraction to AI",
+          "url": "https://www.carta.healthcare/news-and-pr/accuracy-held-at-99-as-hospitals-moved-nsqip-abstraction-to-ai/"
+        },
+        {
+          "publisher": "HIT Consultant",
+          "title": "Triomics Secures $22M to Automate Oncology AI Chart Abstraction",
+          "url": "https://hitconsultant.net/2026/05/28/triomics-raises-22m-series-b-oncology-ai/"
+        }
+      ],
+      "date": "2027-01-02",
+      "dateLong": "2 janv. 2027"
+    },
+    {
       "term": "siRNA",
       "full": "Small interfering RNA (petit ARN interférent)",
       "fr": "Petit ARN interférent",
